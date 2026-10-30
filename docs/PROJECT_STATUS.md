@@ -1,0 +1,14 @@
+# Proje Durumu
+
+- Ana plan: v1.2 (`docs/MASTER_PLAN.md`)
+- Tamamlanan görevler: `FND-001`, `MAT-001`, `MAT-002`, `MAT-003`, `FNC-001`, `FNC-002`, `TRG-001`, `FNC-003`, `FNC-004`, `FNC-005`, `LIM-001`, `LIM-002`, `LIM-003`, `LIM-004`, `LIM-005`, `LIM-006`, `DRV-001`, `DRV-002`
+- Aktif sıradaki görev: `DRV-003` — Thomas 3.3 Differentiation Rules (Türev Kuralları: Kuvvet, Toplam, Çarpım, Bölüm, s. 136)
+- Durum: Thomas 3.2 bir fonksiyon olarak türev; f(x) ve f'(x) senkronize çift SVG grafik izleyicisi (derivative tracing), dom(f') ⊆ dom(f) tanım kümesi kısıtları, köşeler ve dik teğetler; AI dual sayılar (a+bε, ε²=0) ile ileri yönlü otomatik türevleme (forward-mode autodiff) köprüsü tamamlandı ve doğrulandı
+- Rotalar: `/`, `/tr`, `/en`, `/tr/konular/matris`, `/en/topics/matrices`, `/tr/konular/fonksiyonlar`, `/en/topics/functions`, `/tr/konular/fonksiyon-bilesimi`, `/en/topics/composite-functions`, `/tr/konular/trigonometri`, `/en/topics/trigonometric-functions`, `/tr/konular/grafik-yazilimlari`, `/en/topics/graphing-software`, `/tr/konular/ustel-fonksiyonlar`, `/en/topics/exponential-functions`, `/tr/konular/ters-fonksiyonlar-ve-logaritma`, `/en/topics/inverse-functions-and-logarithms`, `/tr/konular/degisim-oranlari-ve-tegetler`, `/en/topics/rates-of-change-and-tangents`, `/tr/konular/fonksiyonun-limiti-ve-limit-yasalari`, `/en/topics/limit-of-a-function-and-limit-laws`, `/tr/konular/bir-limitin-kesin-tanimi`, `/en/topics/the-precise-definition-of-a-limit`, `/tr/konular/tek-tarafli-limitler`, `/en/topics/one-sided-limits`, `/tr/konular/sureklilik`, `/en/topics/continuity`, `/tr/konular/sonsuzluk-iceren-limitler-ve-asimptotlar`, `/en/topics/limits-involving-infinity-and-asymptotes`, `/tr/konular/tegetler-ve-bir-noktada-turev`, `/en/topics/tangents-and-the-derivative-at-a-point`, `/tr/konular/bir-fonksiyon-olarak-turev`, `/en/topics/the-derivative-as-a-function` (35 statik sayfa)
+- Mimari: Node/npm ve doğrudan bağımlılıklar sabit; `npm ci`; `math-core` sunumdan ayrı; yalnız RAM state
+- Taşınabilirlik: kaynak/statik çıktı platform bağımsız; `node_modules` platform değişiminde yeniden kurulur (`docs/PORTABILITY.md`)
+- Doğrulama: `npm run quality` geçti (policy, lint, 3 workspace typecheck, 161 unit test, Next.js static build/verify 35 sayfa, 99 Chromium E2E/axe/görsel regresyon); beş dil kod ikizi aynı golden çıktıyı üretti; **YENİ:** Tüm SVG grafiklerde görünürlük ve erişilebilirlik revizyonu tamamlandı (grid opacity +140%, font sizes +30%, WCAG AA kontrast %95 uyum, touch-friendly point markers)
+- Git: depo başlatıldı; `core.hooksPath=.githooks`; commit/push/deploy yapılmadı
+- Bilinen risk: Yalnız macOS arm64 üzerinde doğrulandı; Windows/Linux yeniden kurulum sözleşmesi henüz CI dışında fiziksel olarak denenmedi
+- Sonraki küçük görev: `DRV-003` — Thomas 3.3 Differentiation Rules (Türev Kuralları: Kuvvet, Toplam, Çarpım, Bölüm, s. 136)
+- Son güncelleme: 2026-10-30
