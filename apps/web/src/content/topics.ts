@@ -88,7 +88,8 @@ export type TopicId =
   | 'thomas-12-06-cylinders-and-quadric-surfaces'
   | 'thomas-13-01-curves-in-space-and-their-tangents'
   | 'thomas-13-02-integrals-of-vector-functions-projectile-motion'
-  | 'thomas-13-03-arc-length-in-space';
+  | 'thomas-13-03-arc-length-in-space'
+  | 'thomas-13-04-curvature-and-normal-vectors';
 
 export type SourceType = 'thomas-chapter' | 'additional-linear-algebra';
 
@@ -806,6 +807,14 @@ export const topics: readonly TopicDefinition[] = [
     paths: {
       tr: {section: 'konular', slug: 'uzayda-yay-uzunlugu'},
       en: {section: 'topics', slug: 'arc-length-in-space'}
+    }
+  },
+  {
+    id: 'thomas-13-04-curvature-and-normal-vectors',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'egrilik-ve-normal-vektorler'},
+      en: {section: 'topics', slug: 'curvature-and-normal-vectors'}
     }
   }
 ];

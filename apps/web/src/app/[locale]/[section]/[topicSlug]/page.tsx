@@ -3,6 +3,7 @@ import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 
 import {SpaceArcLengthLab} from '@/components/space-arc-length/space-arc-length-lab';
+import {CurvatureLab} from '@/components/curvature/curvature-lab';
 import {ProjectileMotionLab} from '@/components/projectile-motion/projectile-motion-lab';
 import {SpaceCurvesLab} from '@/components/space-curves/space-curves-lab';
 import {QuadricSurfacesLab} from '@/components/quadric-surfaces/quadric-surfaces-lab';
@@ -108,6 +109,11 @@ export async function generateMetadata({params}: TopicPageProps): Promise<Metada
   if (!isLocale(locale)) return {};
   const topic = resolveTopicPath(locale, section, topicSlug);
   if (!topic) return {};
+
+  if (topic.id === 'thomas-13-04-curvature-and-normal-vectors') {
+    const t = await getTranslations({locale, namespace: 'CurvatureLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
 
   if (topic.id === 'thomas-13-03-arc-length-in-space') {
     const t = await getTranslations({locale, namespace: 'SpaceArcLengthLab'});
@@ -555,6 +561,10 @@ export default async function TopicPage({params}: TopicPageProps) {
   if (!topic) notFound();
 
   setRequestLocale(locale);
+
+  if (topic.id === 'thomas-13-04-curvature-and-normal-vectors') {
+    return <CurvatureLab />;
+  }
 
   if (topic.id === 'thomas-13-03-arc-length-in-space') {
     return <SpaceArcLengthLab />;

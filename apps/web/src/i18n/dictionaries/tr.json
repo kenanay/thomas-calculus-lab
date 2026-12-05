@@ -4470,7 +4470,120 @@
       "backToCurriculum": "Müfredat Kataloğuna Dön"
     }
   }
+
+
+,
+  "CurvatureLab": {
+    "metadataTitle": "Eğrinin Eğriliği ve Normal Vektörleri · Thomas 13.4",
+    "metadataDescription": "Uzay eğrilerinde eğrilik κ, birim normal vektör N, oskülatör çember ve yay uzunluğu parametresi s",
+    "breadcrumbHome": "Ana Sayfa",
+    "chapterBadge": "Bölüm 13 · Uzayda Vektör Fonksiyonları ve Hareket",
+    "sectionCode": "§13.4",
+    "sourceBadge": "Thomas 13e, s. 774–780",
+    "title": "Eğrinin Eğriliği ve Normal Vektörleri",
+    "description": "Bir uzay eğrisinin ne kadar büküldüğünü ölçen eğrilik (curvature) κ, dönüşün yönünü gösteren birim ana normal vektör N ve eğriyi en iyi yaklaşan oskülatör çemberi keşfedin.",
+    "previousLink": "← Uzayda Yay Uzunluğu",
+    "sourceTitle": "Kaynak ve Atıf",
+    "sourceBody": "Bu laboratuvar Thomas' Calculus 13. baskı §13.4 (s. 774–780) temel alınarak Kenan AY tarafından özgün simülasyonlar ve etkileşimli örneklerle geliştirilmiştir.",
+    "attribution": "Geliştirici: Kenan AY · Kaynak: Thomas' Calculus 13e",
+    "studio": {
+      "badge": "DENEY · Etkileşimli",
+      "title": "Eğrilik Hesaplayıcısı",
+      "subtitle": "Eğriyi seçin, t parametresini değiştirin, eğrilik κ, birim normal N ve oskülatör çember merkez hesaplamalarını görün",
+      "modelLabel": "Uzay Eğrisi Modeli",
+      "parameterLabel": "Parametre",
+      "resetButton": "Sıfırla",
+      "sliderLabel": "t parametresi kaydırıcısı",
+      "rangeHint": "Aralık: {min} ≤ t ≤ {max}",
+      "curvatureLabel": "Eğrilik",
+      "exactLabel": "Kesin",
+      "radiusLabel": "Eğrilik Yarıçapı",
+      "speedLabel": "Sürat",
+      "positionLabel": "Konum",
+      "tangentLabel": "Birim Teğet",
+      "normalLabel": "Birim Normal",
+      "formulaTitle": "Ana Formüller",
+      "visualizationPlaceholder": "3B eğri, birim vektörler ve oskülatör çember burada görselleştirilecek",
+      "visualizationHint": "Canvas/Three.js ile T, N vektörleri ve oskülatör çember",
+      "inputError": "Lütfen geçerli bir sayı girin"
+    },
+    "lesson": {
+      "badge": "DERS · 15 Katman",
+      "title": "Öğretim Katmanları",
+      "subtitle": "Hikâyeden ispata, basit sezgiden AI uygulamalarına uzanan 15 adımlı öğrenme yolu",
+      "layers": {
+        "story": {"tag": "Hikâye", "title": "Keskin Dönüş Problemi", "body": "Otonom araç yörüngesinde keskin dönüşleri nasıl tespit eder, güvenli hızı nasıl ayarlarız?"},
+        "intuition": {"tag": "Sezgi", "title": "Eğrinin Ne Kadar Büküldüğü", "body": "Düz çizgi: κ=0. Küçük daire: büyük κ (keskin dönüş). Büyük daire: küçük κ (yumuşak viraj). κ, birim teğetin yay uzunluğuna göre değişim hızıdır."},
+        "prerequisite": {"tag": "Önkoşul", "title": "Yay Uzunluğu s(t) ve Birim Teğet T", "body": "VVF-003'teki s(t) = ∫|v(τ)|dτ ve T = dr/ds = v/|v| kavramları gerekli."},
+        "definition": {"tag": "Tanım", "title": "Eğrilik κ = |dT/ds|", "body": "Eğrilik, birim teğet vektörün yay uzunluğuna göre değişim hızının büyüklüğüdür. Zaman parametresinde: κ = |v×a|/|v|³."},
+        "geometric": {"tag": "Geometrik", "title": "Oskülatör Çember", "body": "Eğriyi o noktada en iyi yaklaşan çember. Yarıçapı ρ = 1/κ, merkezi r + ρN."},
+        "algebraic": {"tag": "Cebirsel", "title": "Vektörel Çarpım Formülü", "body": "κ(t) = |v(t) × a(t)| / |v(t)|³ hızı ve ivmeyi doğrudan kullanır."},
+        "numerical": {"tag": "Sayısal", "title": "Hesaplama Adımları", "body": "1) v ve a hesapla 2) v×a vektörel çarpımı 3) |v×a|/|v|³ oranı 4) N = T'/|T'|"},
+        "theorem": {"tag": "Teorem", "title": "T ⊥ N Her Zaman", "body": "Birim teğet T ve birim ana normal N her zaman dik açılıdır (T·N = 0)."},
+        "proof": {"tag": "İspat", "title": "T·T = 1 ⇒ T·(dT/ds) = 0", "body": "|T|²=1 sabit ⇒ d/ds(T·T)=0 ⇒ 2T·(dT/ds)=0 ⇒ T ⊥ dT/ds ⇒ T ⊥ N."},
+        "counterexample": {"tag": "Karşı Örnek", "title": "Düz Çizgide κ = 0", "body": "r(t) = ⟨t, 2t, 3t⟩ düz çizgi, T sabit, dT/ds = 0, κ = 0, oskülatör çember yok (ρ = ∞)."},
+        "algorithmic": {"tag": "Algoritmik", "title": "Sayısal Türev ile T'(t)", "body": "T(t) = v(t)/|v(t)| analitik türevi zor olabilir; merkezi farklar ile T'(t) ≈ [T(t+h) - T(t-h)]/(2h)."},
+        "engineering": {"tag": "Mühendislik", "title": "Robot Rota Planlama", "body": "Yüksek κ bölgelerde hızı düşürerek yanal ivme sınırını aşmaktan kaçınır, pürüzsüz takip sağlanır."},
+        "aibridge": {"tag": "AI", "title": "Eğrilik Cezalı Yörünge Üretimi", "body": "Sinirsel ağ tahmin ettiği rotaya eğrilik cezası (∫κ²ds) ekleyerek gerçekçi dönüş yarıçapları ve sürülebilir yollar üretir."},
+        "traps": {"tag": "Tuzaklar", "title": "Yaygın Hatalar", "body": "κ'yı ivme büyüklüğü ile karıştırma; sıfır hızda κ tanımsız; vektörel çarpım işareti vs. büyüklük."},
+        "summary": {"tag": "Özet", "title": "Eğrilik Neden Önemli?", "body": "Eğrilik, uzay eğrilerinin geometrisini sayısallaştırır, robotikte güvenli hız profilleri oluşturur, AI'da gerçekçi yörüngeler üretir."}
+      },
+      "trapsTitle": "Yaygın Öğrenci Tuzakları",
+      "trapsList": {
+        "t1": {"title": "κ'yı İvme ile Karıştırma", "body": "κ ivme büyüklüğü |a| değildir; κ = |v×a|/|v|³ formülü hız normalleştirilmiş değişim oranıdır."},
+        "t2": {"title": "Sıfır Hızda κ Tanımsız", "body": "|v|=0 noktasında formül 0/0 verir; eğrilik tanımlı değildir, parametrelendirme düzgün değildir."},
+        "t3": {"title": "Vektörel Çarpım Yönü", "body": "κ hesabında |v×a| büyüklüğü kullanılır, yönü değil; N bulmak için dT/dt yönü gerekir."}
+      },
+      "quizTitle": "Kavram Kontrolü Testi",
+      "quizList": {
+        "q1": {
+          "question": "3-4-5 helis r(t)=⟨3cos t, 3sin t, 4t⟩ için eğrilik κ nedir?",
+          "a": "κ = 3/25 (sabit)",
+          "b": "κ = 1/5",
+          "c": "κ = 4/25",
+          "d": "κ değişken"
+        },
+        "q2": {
+          "question": "Yarıçapı R olan çember için eğrilik κ nedir?",
+          "a": "κ = R",
+          "b": "κ = 1/R",
+          "c": "κ = 2πR",
+          "d": "κ = 0"
+        },
+        "q3": {
+          "question": "Birim teğet T ve birim normal N arasındaki açı nedir?",
+          "a": "0°",
+          "b": "45°",
+          "c": "90°",
+          "d": "180°"
+        }
+      },
+      "correctFeedback": "Doğru!",
+      "incorrectFeedback": "Yanlış, tekrar deneyin."
+    },
+    "aiBridge": {
+      "badge": "KÖPRÜ · AI & Robotik",
+      "title": "Yapay Zekâ ve Robotik Uygulamaları",
+      "subtitle": "Eğrilik kavramının otonom sistemler, yörünge planlama ve sinirsel ağlarda kullanımı",
+      "application1Title": "Smooth Path Planning",
+      "application1Body": "Robot ve otonom araç yörünge planlayıcıları hız profillerini eğrilik sınırlarına göre ayarlar: yüksek κ bölgelerde hızı düşürerek yanal ivme sınırını aşmaktan kaçınır.",
+      "application1Code": "v_safe = sqrt(a_max / κ)",
+      "application2Title": "Curvature Penalty (Eğrilik Cezası)",
+      "application2Body": "Sinirsel ağ tahmin ettiği yörüngelere eğrilik cezası (∫κ²ds) ekleyerek gerçekçi dönüş yarıçapları ve sürülebilir rotalar üretir.",
+      "application2Code": "loss = mse_loss + λ ∫κ²ds",
+      "application3Title": "Minimum Turning Radius",
+      "application3Body": "Araç kinematik kısıtları max κ belirler; ρ_min = 1/κ_max dönüş yarıçapı altına inen yörüngeler fiziksel olarak takip edilemez.",
+      "application4Title": "Trajectory Regularization",
+      "application4Body": "Makine öğrenmesi modellerinde eğrilik regülarizasyonu pürüzsüz, titreşimsiz yörüngeler üretir, kontrolü kararlı tutar.",
+      "summaryTitle": "Özet",
+      "summaryBody": "Eğrilik κ, uzay eğrilerinin geometrik özelliklerini sayısallaştırarak robotikte güvenli hız profilleri, AI'da gerçekçi yörünge üretimi ve kontrol sistemlerinde kararlılık sağlar."
+    },
+    "codeTabs": {
+      "badge": "KOD · 4 Dil",
+      "title": "Çok Dilli Kod Örnekleri",
+      "subtitle": "Python, TypeScript, C++, Rust dillerinde özdeş eğrilik hesaplayıcısı (3-4-5 helis altın durumu)",
+      "noteTitle": "Altın Durum",
+      "noteBody": "Her dil aynı girdi (helix t=1.0) için κ=0.12 (3/25) sonucunu hesaplar. Geliştirici: Kenan AY."
+    }
+  }
 }
-
-
-

@@ -247,5 +247,6 @@ export * from './quadric-surfaces';
 export * from './space-curves';
 export * from './projectile-motion';
 export * from './space-arc-length';
+export * from './curvature';
 
 
