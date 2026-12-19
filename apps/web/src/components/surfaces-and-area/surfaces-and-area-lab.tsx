@@ -7,6 +7,7 @@ import { SurfacesAndAreaStudio } from './surfaces-and-area-studio';
 import { SurfacesAndAreaLesson } from './surfaces-and-area-lesson';
 import { SurfacesAndAreaAiBridgeCard } from './surfaces-and-area-ai-bridge-card';
 import { SurfacesAndAreaCodeTabs } from './surfaces-and-area-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function SurfacesAndAreaLab() {
   const t = useTranslations('SurfacesAndAreaLab');
@@ -58,6 +59,21 @@ export function SurfacesAndAreaLab() {
       </header>
 
       <SurfacesAndAreaStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-parametric-torus.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Torus Yüzey Ağı (scene-parametric-torus.glb)'
+            : '3D Parametric Torus Mesh (scene-parametric-torus.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'R = 2a, r = 0,75a parametrik torus üçgen ağı (glTF 2.0)'
+            : 'Parametric torus triangle mesh R = 2a, r = 0.75a (glTF 2.0)'
+        }
+      />
 
       <SurfacesAndAreaLesson />
 

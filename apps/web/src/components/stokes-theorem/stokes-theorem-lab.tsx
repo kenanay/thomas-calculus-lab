@@ -7,6 +7,7 @@ import { StokesTheoremStudio } from './stokes-theorem-studio';
 import { StokesTheoremLesson } from './stokes-theorem-lesson';
 import { StokesTheoremAiBridgeCard } from './stokes-theorem-ai-bridge-card';
 import { StokesTheoremCodeTabs } from './stokes-theorem-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function StokesTheoremLab() {
   const t = useTranslations('StokesTheoremLab');
@@ -58,6 +59,21 @@ export function StokesTheoremLab() {
       </header>
 
       <StokesTheoremStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-stokes.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Stokes Yarım Küre Kubbesi (scene-stokes.glb)'
+            : '3D Stokes Hemisphere Dome (scene-stokes.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'Yönlendirilmiş üst yarım küre yüzeyi ve kapalı ekvator sınırı (glTF 2.0)'
+            : 'Oriented upper hemisphere surface with closed equatorial boundary (glTF 2.0)'
+        }
+      />
 
       <StokesTheoremLesson />
 

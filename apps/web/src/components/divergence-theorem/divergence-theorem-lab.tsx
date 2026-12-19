@@ -7,6 +7,7 @@ import { DivergenceTheoremStudio } from './divergence-theorem-studio';
 import { DivergenceTheoremLesson } from './divergence-theorem-lesson';
 import { DivergenceTheoremAiBridgeCard } from './divergence-theorem-ai-bridge-card';
 import { DivergenceTheoremCodeTabs } from './divergence-theorem-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function DivergenceTheoremLab() {
   const t = useTranslations('DivergenceTheoremLab');
@@ -54,6 +55,21 @@ export function DivergenceTheoremLab() {
       </header>
 
       <DivergenceTheoremStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-vector-field.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Kontrol Hacmi & Kapalı Yüzey (scene-vector-field.glb)'
+            : '3D Control Volume & Closed Surface (scene-vector-field.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? '6 yüzlü kapalı küp kontrol hacmi — Gauss Diverjans Teoremi (glTF 2.0)'
+            : '6-face closed cubic control volume — Gauss Divergence Theorem (glTF 2.0)'
+        }
+      />
 
       <DivergenceTheoremLesson />
 

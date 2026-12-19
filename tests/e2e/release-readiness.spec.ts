@@ -85,4 +85,22 @@ test.describe('REL-001 · Pre-Release Quality Gate (L10N, PRIV, A11Y)', () => {
     const axe = await new AxeBuilder({ page }).analyze();
     expect(axe.violations).toEqual([]);
   });
+
+  test('WGL-001: Optional lazy-loaded 3D WebGL (.glb) scene opens cleanly and passes axe-core', async ({
+    page
+  }) => {
+    await page.goto('/tr/konular/stokes-teoremi');
+    const toggle = page.getByTestId('toggle-3d-glb-scene');
+    await expect(toggle).toBeVisible();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    // Either WebGL canvas or graceful 2D fallback status must appear
+    const viewer = page.locator('[data-testid="webgl-glb-canvas"], [role="status"]');
+    await expect(viewer.first()).toBeVisible();
+
+    const axe = await new AxeBuilder({ page }).analyze();
+    expect(axe.violations).toEqual([]);
+  });
 });
