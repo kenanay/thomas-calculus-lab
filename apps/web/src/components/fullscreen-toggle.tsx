@@ -104,7 +104,7 @@ export function FullscreenToggle({ locale }: { readonly locale: Locale }) {
       aria-pressed={isFullscreen}
       title={label}
       onClick={() => void toggleFullscreen()}
-      className="fixed right-4 bottom-4 z-50 inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/95 px-3.5 py-2 text-xs font-semibold text-white shadow-lg backdrop-blur transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
+      className="inline-flex items-center gap-2 rounded-full border border-slate-700 bg-slate-900/95 px-3.5 py-2 text-xs font-semibold text-white shadow-lg backdrop-blur transition hover:bg-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
     >
       <svg
         width="14"

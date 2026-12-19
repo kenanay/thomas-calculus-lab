@@ -103,4 +103,54 @@ test.describe('REL-001 · Pre-Release Quality Gate (L10N, PRIV, A11Y)', () => {
     const axe = await new AxeBuilder({ page }).analyze();
     expect(axe.violations).toEqual([]);
   });
+
+  test('Light/Dark theme toggle keeps simulation SVG colors intact, uses zero storage, and passes contrast in light & dark modes', async ({
+    page
+  }) => {
+    // 1. Check §1.1 (.function-lab-layout) in Light Mode for zero faint/invisible text violations
+    await page.goto('/tr/konular/fonksiyonlar');
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+    const titleColorLight = await page
+      .locator('.topic-title')
+      .evaluate((el) => getComputedStyle(el).color);
+    expect(titleColorLight).toBe('rgb(19, 37, 31)');
+
+    const axeLightFn = await new AxeBuilder({ page }).analyze();
+    expect(axeLightFn.violations).toEqual([]);
+
+    // 2. Check §14.8 (Tailwind lab with SVG simulation) in Light vs Dark mode
+    await page.goto('/tr/konular/lagrange-carpanlari');
+    const themeBtn = page.getByTestId('theme-toggle');
+    await expect(themeBtn).toBeVisible();
+    await expect(themeBtn).toHaveAttribute('aria-pressed', 'false');
+
+    const simSvg = page.locator('main svg').first();
+    const svgBgBefore = await simSvg.evaluate((el) => getComputedStyle(el).backgroundColor);
+
+    await themeBtn.click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(themeBtn).toHaveAttribute('aria-pressed', 'true');
+
+    const bodyBgDark = await page
+      .locator('body')
+      .evaluate((el) => getComputedStyle(el).backgroundColor);
+    expect(bodyBgDark).toBe('rgb(11, 17, 32)');
+
+    // Simulation SVG background must remain unchanged in dark mode
+    const svgBgAfter = await simSvg.evaluate((el) => getComputedStyle(el).backgroundColor);
+    expect(svgBgAfter).toBe(svgBgBefore);
+
+    // Zero browser storage used for theme state
+    const storageState = await page.evaluate(() => ({
+      localLen: window.localStorage.length,
+      sessionLen: window.sessionStorage.length,
+      cookies: document.cookie
+    }));
+    expect(storageState.localLen).toBe(0);
+    expect(storageState.sessionLen).toBe(0);
+    expect(storageState.cookies).toBe('');
+
+    const axeDark = await new AxeBuilder({ page }).analyze();
+    expect(axeDark.violations).toEqual([]);
+  });
 });

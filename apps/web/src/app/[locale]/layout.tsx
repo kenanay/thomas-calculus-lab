@@ -5,6 +5,7 @@ import {notFound} from 'next/navigation';
 import type {ReactNode} from 'react';
 
 import {FullscreenToggle} from '@/components/fullscreen-toggle';
+import {ThemeToggle} from '@/components/theme-toggle';
 import {isLocale, locales, type Locale} from '@/i18n/routing';
 import '@/styles/globals.css';
 
@@ -40,13 +41,19 @@ export default async function LocaleLayout({children, params}: LocaleLayoutProps
 
   return (
     <html lang={locale}>
+      <head>
+        <meta name="color-scheme" content="light" />
+      </head>
       <body>
         <a className="skip-link" href="#main-content">
           {locale === 'tr' ? 'Ana içeriğe geç' : 'Skip to main content'}
         </a>
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
-          <FullscreenToggle locale={locale} />
+          <div className="fixed right-4 bottom-4 z-50 flex flex-wrap items-center justify-end gap-2">
+            <ThemeToggle locale={locale} />
+            <FullscreenToggle locale={locale} />
+          </div>
         </NextIntlClientProvider>
       </body>
     </html>
