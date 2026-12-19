@@ -127,7 +127,7 @@ export function VolumetricAiBridgeCard({ locale }: VolumetricAiBridgeCardProps) 
         >
           {/* Background grid */}
           <line x1="40" y1="130" x2="560" y2="130" stroke="#334155" strokeWidth="1" />
-          <text x="565" y="134" fill="#64748b" fontSize="10">z (derinlik / depth)</text>
+          <text x="556" y="157" textAnchor="end" fill="#64748b" fontSize="10">z (derinlik / depth)</text>
 
           {/* Draw discrete layers */}
           {simulation.layers.map((layer, idx) => {

@@ -211,7 +211,7 @@ export function NewtonStudio({ locale }: NewtonStudioProps) {
                 />
                 <text
                   x={xScale(meta.exactRoot)}
-                  y={yScale(0) + 16}
+                  y={yScale(0) + 28}
                   fill="#34d399"
                   fontSize="10"
                   textAnchor="middle"

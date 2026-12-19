@@ -128,9 +128,10 @@ CurvatureResult compute_curvature_helix345(double t) {
 
 int main() {
     auto result = compute_curvature_helix345(1.0);
-    std::cout << std::fixed << std::setprecision(6);
-    std::cout << "Helix345 t=" << result.t 
-              << ": κ=" << result.curvature 
+    std::cout << std::fixed << std::setprecision(2)
+              << "Helix345 t=" << result.t
+              << std::setprecision(6)
+              << ": κ=" << result.curvature
               << ", exact=" << result.exact << std::endl;
     return 0;
 }

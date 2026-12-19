@@ -11,6 +11,8 @@ import {
 
 type Language = 'python' | 'typescript' | 'cpp' | 'rust';
 
+const GOLDEN_OUTPUT = 'Helix345 t=1.00: κ=0.120000, exact=0.120000';
+
 export function CurvatureCodeTabs() {
   const t = useTranslations('CurvatureLab.codeTabs');
   const [activeTab, setActiveTab] = useState<Language>('python');
@@ -57,6 +59,7 @@ export function CurvatureCodeTabs() {
         {(Object.keys(tabLabels) as Language[]).map((lang) => (
           <button
             key={lang}
+            type="button"
             role="tab"
             aria-selected={activeTab === lang}
             aria-controls={`code-panel-${lang}`}
@@ -64,8 +67,8 @@ export function CurvatureCodeTabs() {
             onClick={() => setActiveTab(lang)}
             className={`rounded-t-lg px-4 py-2 text-sm font-semibold transition ${
               activeTab === lang
-                ? 'border-b-2 border-indigo-600 text-indigo-600 dark:border-indigo-400 dark:text-indigo-400'
-                : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-100'
+                ? 'border-b-2 border-indigo-700 text-indigo-700 dark:border-indigo-400 dark:text-indigo-400'
+                : 'text-slate-700 hover:text-slate-900 dark:text-slate-300 dark:hover:text-slate-100'
             }`}
           >
             {tabLabels[lang]}
@@ -81,22 +84,29 @@ export function CurvatureCodeTabs() {
             id={`code-panel-${lang}`}
             aria-labelledby={`tab-${lang}`}
             hidden={activeTab !== lang}
-            className="rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950"
+            className="rounded-2xl border border-slate-800 bg-slate-950 p-4"
           >
-            <pre className="overflow-x-auto text-xs">
-              <code className="text-slate-900 dark:text-slate-100">
-                {snippets[lang]}
-              </code>
+            <pre
+              tabIndex={0}
+              className="overflow-x-auto font-mono text-xs leading-relaxed text-slate-100"
+            >
+              <code>{snippets[lang]}</code>
             </pre>
           </div>
         ))}
       </div>
 
-      <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
-        <h3 className="text-sm font-bold text-slate-900 dark:text-slate-100">
+      <div className="mt-4 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-4 dark:border-emerald-900/50 dark:bg-emerald-950/30">
+        <h3 className="text-xs font-bold uppercase tracking-wide text-emerald-800 dark:text-emerald-300">
           {t('noteTitle')}
         </h3>
-        <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+        <pre
+          tabIndex={0}
+          className="mt-1.5 overflow-x-auto font-mono text-xs text-slate-900 dark:text-slate-100"
+        >
+          <code>{GOLDEN_OUTPUT}</code>
+        </pre>
+        <p className="mt-1.5 text-xs leading-relaxed text-slate-700 dark:text-slate-300">
           {t('noteBody')}
         </p>
       </div>

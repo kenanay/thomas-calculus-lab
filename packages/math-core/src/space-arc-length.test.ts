@@ -66,7 +66,13 @@ describe('space-arc-length math-core (Thomas 13.3)', () => {
 
     const errors = res.convergenceRows.map((row) => row.absoluteError);
     for (let i = 1; i < errors.length; i++) {
-      expect(errors[i]!).toBeLessThan(errors[i - 1]!);
+      const curr = errors[i];
+      const prev = errors[i - 1];
+      expect(curr).toBeDefined();
+      expect(prev).toBeDefined();
+      if (curr !== undefined && prev !== undefined) {
+        expect(curr).toBeLessThan(prev);
+      }
     }
     expect(res.relativeAccuracyPct).toBeGreaterThan(99);
   });

@@ -2,6 +2,34 @@ import type {Metadata} from 'next';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 
+import {DivergenceTheoremLab} from '@/components/divergence-theorem/divergence-theorem-lab';
+import {StokesTheoremLab} from '@/components/stokes-theorem/stokes-theorem-lab';
+import {SurfaceIntegralsLab} from '@/components/surface-integrals/surface-integrals-lab';
+import {SurfacesAndAreaLab} from '@/components/surfaces-and-area/surfaces-and-area-lab';
+import {GreensTheoremLab} from '@/components/greens-theorem/greens-theorem-lab';
+import {PathIndependencePotentialLab} from '@/components/path-independence-potential/path-independence-potential-lab';
+import {VectorFieldsWorkFluxLab} from '@/components/vector-fields-work-flux/vector-fields-work-flux-lab';
+import {LineIntegralsLab} from '@/components/line-integrals/line-integrals-lab';
+import {MultipleIntegralSubstitutionsLab} from '@/components/multiple-integral-substitutions/multiple-integral-substitutions-lab';
+import {TripleCylindricalSphericalLab} from '@/components/triple-cylindrical-spherical/triple-cylindrical-spherical-lab';
+import {MomentsCenters3DLab} from '@/components/moments-centers-3d/moments-centers-3d-lab';
+import {TripleIntegralsRectangularLab} from '@/components/triple-integrals-rectangular/triple-integrals-rectangular-lab';
+import {DoubleIntegralsPolarLab} from '@/components/double-integrals-polar/double-integrals-polar-lab';
+import {AreaDoubleIntegrationLab} from '@/components/area-double-integration/area-double-integration-lab';
+import {DoubleIntegralsGeneralLab} from '@/components/double-integrals-general/double-integrals-general-lab';
+import {DoubleIntegralsRectanglesLab} from '@/components/double-integrals-rectangles/double-integrals-rectangles-lab';
+import {ConstrainedPartialsLab} from '@/components/constrained-partials/constrained-partials-lab';
+import {TaylorTwoVariablesLab} from '@/components/taylor-two-variables/taylor-two-variables-lab';
+import {LagrangeMultipliersLab} from '@/components/lagrange-multipliers/lagrange-multipliers-lab';
+import {MultivariableExtremaLab} from '@/components/multivariable-extrema/multivariable-extrema-lab';
+import {TangentPlanesLab} from '@/components/tangent-planes/tangent-planes-lab';
+import {DirectionalGradientLab} from '@/components/directional-gradient/directional-gradient-lab';
+import {MultivariableChainRuleLab} from '@/components/multivariable-chain-rule/multivariable-chain-rule-lab';
+import {PartialDerivativesLab} from '@/components/partial-derivatives/partial-derivatives-lab';
+import {MultivariableLimitsLab} from '@/components/multivariable-limits/multivariable-limits-lab';
+import {MultivariableFunctionsLab} from '@/components/multivariable-functions/multivariable-functions-lab';
+import {PolarKinematicsLab} from '@/components/polar-kinematics/polar-kinematics-lab';
+import {AccelerationComponentsLab} from '@/components/acceleration-components/acceleration-components-lab';
 import {SpaceArcLengthLab} from '@/components/space-arc-length/space-arc-length-lab';
 import {CurvatureLab} from '@/components/curvature/curvature-lab';
 import {ProjectileMotionLab} from '@/components/projectile-motion/projectile-motion-lab';
@@ -109,6 +137,146 @@ export async function generateMetadata({params}: TopicPageProps): Promise<Metada
   if (!isLocale(locale)) return {};
   const topic = resolveTopicPath(locale, section, topicSlug);
   if (!topic) return {};
+
+  if (topic.id === 'thomas-16-08-the-divergence-theorem-and-a-unified-theory') {
+    const t = await getTranslations({locale, namespace: 'DivergenceTheoremLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-07-stokes-theorem') {
+    const t = await getTranslations({locale, namespace: 'StokesTheoremLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-06-surface-integrals') {
+    const t = await getTranslations({locale, namespace: 'SurfaceIntegralsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-05-surfaces-and-area') {
+    const t = await getTranslations({locale, namespace: 'SurfacesAndAreaLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-04-greens-theorem-in-the-plane') {
+    const t = await getTranslations({locale, namespace: 'GreensTheoremLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-03-path-independence-and-potential-functions') {
+    const t = await getTranslations({locale, namespace: 'PathIndependencePotentialLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-02-vector-fields-work-circulation-and-flux') {
+    const t = await getTranslations({locale, namespace: 'VectorFieldsWorkFluxLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-16-01-line-integrals') {
+    const t = await getTranslations({locale, namespace: 'LineIntegralsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-08-substitutions-in-multiple-integrals') {
+    const t = await getTranslations({locale, namespace: 'MultipleIntegralSubstitutionsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-07-triple-integrals-in-cylindrical-and-spherical-coordinates') {
+    const t = await getTranslations({locale, namespace: 'TripleCylindricalSphericalLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-06-moments-and-centers-of-mass-3d') {
+    const t = await getTranslations({locale, namespace: 'MomentsCenters3DLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-05-triple-integrals-in-rectangular-coordinates') {
+    const t = await getTranslations({locale, namespace: 'TripleIntegralsRectangularLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-04-double-integrals-in-polar-form') {
+    const t = await getTranslations({locale, namespace: 'DoubleIntegralsPolarLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-03-area-by-double-integration') {
+    const t = await getTranslations({locale, namespace: 'AreaDoubleIntegrationLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-02-double-integrals-over-general-regions') {
+    const t = await getTranslations({locale, namespace: 'DoubleIntegralsGeneralLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-15-01-double-and-iterated-integrals-over-rectangles') {
+    const t = await getTranslations({locale, namespace: 'DoubleIntegralsRectanglesLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-10-partial-derivatives-with-constrained-variables') {
+    const t = await getTranslations({locale, namespace: 'ConstrainedPartialsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-09-taylors-formula-for-two-variables') {
+    const t = await getTranslations({locale, namespace: 'TaylorTwoVariablesLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-08-lagrange-multipliers') {
+    const t = await getTranslations({locale, namespace: 'LagrangeMultipliersLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-07-extreme-values-and-saddle-points') {
+    const t = await getTranslations({locale, namespace: 'MultivariableExtremaLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-06-tangent-planes-and-differentials') {
+    const t = await getTranslations({locale, namespace: 'TangentPlanesLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-05-directional-derivatives-and-gradient-vectors') {
+    const t = await getTranslations({locale, namespace: 'DirectionalGradientLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-04-the-chain-rule') {
+    const t = await getTranslations({locale, namespace: 'MultivariableChainRuleLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-03-partial-derivatives') {
+    const t = await getTranslations({locale, namespace: 'PartialDerivativesLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-02-limits-and-continuity-in-higher-dimensions') {
+    const t = await getTranslations({locale, namespace: 'MultivariableLimitsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-14-01-functions-of-several-variables') {
+    const t = await getTranslations({locale, namespace: 'MultivariableFunctionsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-13-06-velocity-and-acceleration-in-polar-coordinates') {
+    const t = await getTranslations({locale, namespace: 'PolarKinematicsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
+
+  if (topic.id === 'thomas-13-05-tangential-and-normal-components-of-acceleration') {
+    const t = await getTranslations({locale, namespace: 'AccelerationComponentsLab'});
+    return {title: t('metadataTitle'), description: t('metadataDescription'), authors: [{name: 'Kenan AY'}]};
+  }
 
   if (topic.id === 'thomas-13-04-curvature-and-normal-vectors') {
     const t = await getTranslations({locale, namespace: 'CurvatureLab'});
@@ -561,6 +729,118 @@ export default async function TopicPage({params}: TopicPageProps) {
   if (!topic) notFound();
 
   setRequestLocale(locale);
+
+  if (topic.id === 'thomas-16-08-the-divergence-theorem-and-a-unified-theory') {
+    return <DivergenceTheoremLab />;
+  }
+
+  if (topic.id === 'thomas-16-07-stokes-theorem') {
+    return <StokesTheoremLab />;
+  }
+
+  if (topic.id === 'thomas-16-06-surface-integrals') {
+    return <SurfaceIntegralsLab />;
+  }
+
+  if (topic.id === 'thomas-16-05-surfaces-and-area') {
+    return <SurfacesAndAreaLab />;
+  }
+
+  if (topic.id === 'thomas-16-04-greens-theorem-in-the-plane') {
+    return <GreensTheoremLab />;
+  }
+
+  if (topic.id === 'thomas-16-03-path-independence-and-potential-functions') {
+    return <PathIndependencePotentialLab />;
+  }
+
+  if (topic.id === 'thomas-16-02-vector-fields-work-circulation-and-flux') {
+    return <VectorFieldsWorkFluxLab />;
+  }
+
+  if (topic.id === 'thomas-16-01-line-integrals') {
+    return <LineIntegralsLab />;
+  }
+
+  if (topic.id === 'thomas-15-08-substitutions-in-multiple-integrals') {
+    return <MultipleIntegralSubstitutionsLab />;
+  }
+
+  if (topic.id === 'thomas-15-07-triple-integrals-in-cylindrical-and-spherical-coordinates') {
+    return <TripleCylindricalSphericalLab />;
+  }
+
+  if (topic.id === 'thomas-15-06-moments-and-centers-of-mass-3d') {
+    return <MomentsCenters3DLab />;
+  }
+
+  if (topic.id === 'thomas-15-05-triple-integrals-in-rectangular-coordinates') {
+    return <TripleIntegralsRectangularLab />;
+  }
+
+  if (topic.id === 'thomas-15-04-double-integrals-in-polar-form') {
+    return <DoubleIntegralsPolarLab />;
+  }
+
+  if (topic.id === 'thomas-15-03-area-by-double-integration') {
+    return <AreaDoubleIntegrationLab />;
+  }
+
+  if (topic.id === 'thomas-15-02-double-integrals-over-general-regions') {
+    return <DoubleIntegralsGeneralLab />;
+  }
+
+  if (topic.id === 'thomas-15-01-double-and-iterated-integrals-over-rectangles') {
+    return <DoubleIntegralsRectanglesLab />;
+  }
+
+  if (topic.id === 'thomas-14-10-partial-derivatives-with-constrained-variables') {
+    return <ConstrainedPartialsLab />;
+  }
+
+  if (topic.id === 'thomas-14-09-taylors-formula-for-two-variables') {
+    return <TaylorTwoVariablesLab />;
+  }
+
+  if (topic.id === 'thomas-14-08-lagrange-multipliers') {
+    return <LagrangeMultipliersLab />;
+  }
+
+  if (topic.id === 'thomas-14-07-extreme-values-and-saddle-points') {
+    return <MultivariableExtremaLab />;
+  }
+
+  if (topic.id === 'thomas-14-06-tangent-planes-and-differentials') {
+    return <TangentPlanesLab />;
+  }
+
+  if (topic.id === 'thomas-14-05-directional-derivatives-and-gradient-vectors') {
+    return <DirectionalGradientLab />;
+  }
+
+  if (topic.id === 'thomas-14-04-the-chain-rule') {
+    return <MultivariableChainRuleLab />;
+  }
+
+  if (topic.id === 'thomas-14-03-partial-derivatives') {
+    return <PartialDerivativesLab />;
+  }
+
+  if (topic.id === 'thomas-14-02-limits-and-continuity-in-higher-dimensions') {
+    return <MultivariableLimitsLab />;
+  }
+
+  if (topic.id === 'thomas-14-01-functions-of-several-variables') {
+    return <MultivariableFunctionsLab />;
+  }
+
+  if (topic.id === 'thomas-13-06-velocity-and-acceleration-in-polar-coordinates') {
+    return <PolarKinematicsLab />;
+  }
+
+  if (topic.id === 'thomas-13-05-tangential-and-normal-components-of-acceleration') {
+    return <AccelerationComponentsLab />;
+  }
 
   if (topic.id === 'thomas-13-04-curvature-and-normal-vectors') {
     return <CurvatureLab />;

@@ -89,7 +89,35 @@ export type TopicId =
   | 'thomas-13-01-curves-in-space-and-their-tangents'
   | 'thomas-13-02-integrals-of-vector-functions-projectile-motion'
   | 'thomas-13-03-arc-length-in-space'
-  | 'thomas-13-04-curvature-and-normal-vectors';
+  | 'thomas-13-04-curvature-and-normal-vectors'
+  | 'thomas-13-05-tangential-and-normal-components-of-acceleration'
+  | 'thomas-13-06-velocity-and-acceleration-in-polar-coordinates'
+  | 'thomas-14-01-functions-of-several-variables'
+  | 'thomas-14-02-limits-and-continuity-in-higher-dimensions'
+  | 'thomas-14-03-partial-derivatives'
+  | 'thomas-14-04-the-chain-rule'
+  | 'thomas-14-05-directional-derivatives-and-gradient-vectors'
+  | 'thomas-14-06-tangent-planes-and-differentials'
+  | 'thomas-14-07-extreme-values-and-saddle-points'
+  | 'thomas-14-08-lagrange-multipliers'
+  | 'thomas-14-09-taylors-formula-for-two-variables'
+  | 'thomas-14-10-partial-derivatives-with-constrained-variables'
+  | 'thomas-15-01-double-and-iterated-integrals-over-rectangles'
+  | 'thomas-15-02-double-integrals-over-general-regions'
+  | 'thomas-15-03-area-by-double-integration'
+  | 'thomas-15-04-double-integrals-in-polar-form'
+  | 'thomas-15-05-triple-integrals-in-rectangular-coordinates'
+  | 'thomas-15-06-moments-and-centers-of-mass-3d'
+  | 'thomas-15-07-triple-integrals-in-cylindrical-and-spherical-coordinates'
+  | 'thomas-15-08-substitutions-in-multiple-integrals'
+  | 'thomas-16-01-line-integrals'
+  | 'thomas-16-02-vector-fields-work-circulation-and-flux'
+  | 'thomas-16-03-path-independence-and-potential-functions'
+  | 'thomas-16-04-greens-theorem-in-the-plane'
+  | 'thomas-16-05-surfaces-and-area'
+  | 'thomas-16-06-surface-integrals'
+  | 'thomas-16-07-stokes-theorem'
+  | 'thomas-16-08-the-divergence-theorem-and-a-unified-theory';
 
 export type SourceType = 'thomas-chapter' | 'additional-linear-algebra';
 
@@ -815,6 +843,233 @@ export const topics: readonly TopicDefinition[] = [
     paths: {
       tr: {section: 'konular', slug: 'egrilik-ve-normal-vektorler'},
       en: {section: 'topics', slug: 'curvature-and-normal-vectors'}
+    }
+  },
+  {
+    id: 'thomas-13-05-tangential-and-normal-components-of-acceleration',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'ivmenin-tegetsel-ve-normal-bilesenleri'},
+      en: {section: 'topics', slug: 'tangential-and-normal-components-of-acceleration'}
+    }
+  },
+  {
+    id: 'thomas-13-06-velocity-and-acceleration-in-polar-coordinates',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'kutupsal-koordinatlarda-hiz-ve-ivme'},
+      en: {section: 'topics', slug: 'velocity-and-acceleration-in-polar-coordinates'}
+    }
+  },
+  {
+    id: 'thomas-14-01-functions-of-several-variables',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'cok-degiskenli-fonksiyonlar'},
+      en: {section: 'topics', slug: 'functions-of-several-variables'}
+    }
+  },
+  {
+    id: 'thomas-14-02-limits-and-continuity-in-higher-dimensions',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'yuksek-boyutlarda-limitler-ve-sureklilik'},
+      en: {section: 'topics', slug: 'limits-and-continuity-in-higher-dimensions'}
+    }
+  },
+  {
+    id: 'thomas-14-03-partial-derivatives',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'kismi-turevler'},
+      en: {section: 'topics', slug: 'partial-derivatives'}
+    }
+  },
+  {
+    id: 'thomas-14-04-the-chain-rule',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'cok-degiskenli-zincir-kurali'},
+      en: {section: 'topics', slug: 'multivariable-chain-rule'}
+    }
+  },
+  {
+    id: 'thomas-14-05-directional-derivatives-and-gradient-vectors',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'yonlu-turevler-ve-gradyan-vektorleri'},
+      en: {section: 'topics', slug: 'directional-derivatives-and-gradient-vectors'}
+    }
+  },
+  {
+    id: 'thomas-14-06-tangent-planes-and-differentials',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'teget-duzlemler-ve-diferansiyeller'},
+      en: {section: 'topics', slug: 'tangent-planes-and-differentials'}
+    }
+  },
+  {
+    id: 'thomas-14-07-extreme-values-and-saddle-points',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'cok-degiskenli-ekstremum-ve-eyer-noktalari'},
+      en: {section: 'topics', slug: 'extreme-values-and-saddle-points'}
+    }
+  },
+  {
+    id: 'thomas-14-08-lagrange-multipliers',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'lagrange-carpanlari'},
+      en: {section: 'topics', slug: 'lagrange-multipliers'}
+    }
+  },
+  {
+    id: 'thomas-14-09-taylors-formula-for-two-variables',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'iki-degiskenli-taylor-formulu'},
+      en: {section: 'topics', slug: 'taylors-formula-for-two-variables'}
+    }
+  },
+  {
+    id: 'thomas-14-10-partial-derivatives-with-constrained-variables',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'kisitli-degiskenlerle-kismi-turevler'},
+      en: {section: 'topics', slug: 'partial-derivatives-with-constrained-variables'}
+    }
+  },
+  {
+    id: 'thomas-15-01-double-and-iterated-integrals-over-rectangles',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'dikdortgenler-uzerinde-cift-integraller'},
+      en: {section: 'topics', slug: 'double-and-iterated-integrals-over-rectangles'}
+    }
+  },
+  {
+    id: 'thomas-15-02-double-integrals-over-general-regions',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'genel-bolgeler-uzerinde-cift-integraller'},
+      en: {section: 'topics', slug: 'double-integrals-over-general-regions'}
+    }
+  },
+  {
+    id: 'thomas-15-03-area-by-double-integration',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'cift-integralle-alan'},
+      en: {section: 'topics', slug: 'area-by-double-integration'}
+    }
+  },
+  {
+    id: 'thomas-15-04-double-integrals-in-polar-form',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'kutupsal-bicimde-cift-integraller'},
+      en: {section: 'topics', slug: 'double-integrals-in-polar-form'}
+    }
+  },
+  {
+    id: 'thomas-15-05-triple-integrals-in-rectangular-coordinates',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'dikdortgen-koordinatlarda-uc-katli-integraller'},
+      en: {section: 'topics', slug: 'triple-integrals-in-rectangular-coordinates'}
+    }
+  },
+  {
+    id: 'thomas-15-06-moments-and-centers-of-mass-3d',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'uc-boyutlu-momentler-ve-kutle-merkezleri'},
+      en: {section: 'topics', slug: 'moments-and-centers-of-mass-3d'}
+    }
+  },
+  {
+    id: 'thomas-15-07-triple-integrals-in-cylindrical-and-spherical-coordinates',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'silindirik-ve-kuresel-koordinatlarda-uc-katli-integraller'},
+      en: {section: 'topics', slug: 'triple-integrals-in-cylindrical-and-spherical-coordinates'}
+    }
+  },
+  {
+    id: 'thomas-15-08-substitutions-in-multiple-integrals',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'cok-katli-integrallerde-degisken-degistirme'},
+      en: {section: 'topics', slug: 'substitutions-in-multiple-integrals'}
+    }
+  },
+  {
+    id: 'thomas-16-01-line-integrals',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'egrisel-integraller'},
+      en: {section: 'topics', slug: 'line-integrals'}
+    }
+  },
+  {
+    id: 'thomas-16-02-vector-fields-work-circulation-and-flux',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'vektor-alanlari-is-dolasim-ve-aki'},
+      en: {section: 'topics', slug: 'vector-fields-work-circulation-and-flux'}
+    }
+  },
+  {
+    id: 'thomas-16-03-path-independence-and-potential-functions',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'yoldan-bagimsizlik-ve-potansiyel-fonksiyonlar'},
+      en: {section: 'topics', slug: 'path-independence-and-potential-functions'}
+    }
+  },
+  {
+    id: 'thomas-16-04-greens-theorem-in-the-plane',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'duzlemde-green-teoremi'},
+      en: {section: 'topics', slug: 'greens-theorem-in-the-plane'}
+    }
+  },
+  {
+    id: 'thomas-16-05-surfaces-and-area',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'parametrik-yuzeyler-ve-yuzey-alani'},
+      en: {section: 'topics', slug: 'surfaces-and-area'}
+    }
+  },
+  {
+    id: 'thomas-16-06-surface-integrals',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'yuzey-integralleri'},
+      en: {section: 'topics', slug: 'surface-integrals'}
+    }
+  },
+  {
+    id: 'thomas-16-07-stokes-theorem',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'stokes-teoremi'},
+      en: {section: 'topics', slug: 'stokes-theorem'}
+    }
+  },
+  {
+    id: 'thomas-16-08-the-divergence-theorem-and-a-unified-theory',
+    sourceType: 'thomas-chapter',
+    paths: {
+      tr: {section: 'konular', slug: 'diverjans-teoremi-ve-birlesik-teori'},
+      en: {
+        section: 'topics',
+        slug: 'the-divergence-theorem-and-a-unified-theory'
+      }
     }
   }
 ];

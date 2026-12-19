@@ -37,7 +37,7 @@ export function HomePage({copy, locale}: HomePageProps) {
   const localeLabel = locale.toLocaleUpperCase(locale === 'tr' ? 'tr-TR' : 'en-US');
 
   return (
-    <main id="main-content" className="min-h-screen overflow-hidden">
+    <main id="main-content" className="relative min-h-screen overflow-hidden">
       <div aria-hidden="true" className="ambient ambient-one" />
       <div aria-hidden="true" className="ambient ambient-two" />
 

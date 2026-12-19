@@ -362,8 +362,16 @@ export function PhasePlanesStudio({ locale }: StudioProps) {
                       opacity="0.75"
                     />
                     <text
-                      x={Math.min(320, Math.max(45, (nc.x1Px + nc.x2Px) / 2))}
-                      y={Math.min(280, Math.max(30, (nc.y1Px + nc.y2Px) / 2 - 5))}
+                      x={
+                        nc.axis === 'dx-zero'
+                          ? 48
+                          : Math.min(310, Math.max(48, (nc.x1Px + nc.x2Px) / 2 + 6))
+                      }
+                      y={
+                        nc.axis === 'dx-zero'
+                          ? Math.min(275, Math.max(30, (nc.y1Px + nc.y2Px) / 2 - 6))
+                          : 34
+                      }
                       fill={nc.axis === 'dx-zero' ? '#67e8f9' : '#fcd34d'}
                       fontSize="8.5"
                       fontFamily="monospace"

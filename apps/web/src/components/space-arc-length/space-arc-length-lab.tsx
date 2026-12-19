@@ -17,6 +17,10 @@ export function SpaceArcLengthLab() {
     locale === 'en'
       ? '/en/topics/integrals-of-vector-functions-and-projectile-motion'
       : '/tr/konular/vektor-fonksiyonlarinin-integralleri-ve-egik-atis';
+  const nextHref =
+    locale === 'en'
+      ? '/en/topics/curvature-and-normal-vectors'
+      : '/tr/konular/egrilik-ve-normal-vektorler';
 
   return (
     <main
@@ -80,6 +84,12 @@ export function SpaceArcLengthLab() {
             className="font-semibold text-indigo-700 hover:underline dark:text-indigo-300"
           >
             ← {t('footer.prevTopic')}
+          </Link>
+          <Link
+            href={nextHref}
+            className="font-semibold text-sky-700 hover:underline dark:text-sky-300"
+          >
+            {t('footer.nextTopic')} →
           </Link>
           <Link
             href={homeHref}

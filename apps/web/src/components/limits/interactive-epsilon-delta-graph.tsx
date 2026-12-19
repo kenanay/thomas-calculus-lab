@@ -177,9 +177,9 @@ export function InteractiveEpsilonDeltaGraph({
                 strokeDasharray="4 3"
               />
               <text
-                x={padding - 6}
-                y={topSvgY + 4}
-                textAnchor="end"
+                x={padding + 6}
+                y={topSvgY - 4}
+                textAnchor="start"
                 fill="#f59e0b"
                 fontSize="10"
                 fontFamily="monospace"
@@ -198,9 +198,9 @@ export function InteractiveEpsilonDeltaGraph({
                 strokeDasharray="4 3"
               />
               <text
-                x={padding - 6}
-                y={bottomSvgY + 4}
-                textAnchor="end"
+                x={padding + 6}
+                y={bottomSvgY + 12}
+                textAnchor="start"
                 fill="#f59e0b"
                 fontSize="10"
                 fontFamily="monospace"
@@ -314,8 +314,8 @@ export function InteractiveEpsilonDeltaGraph({
             strokeDasharray="2 3"
           />
           <text
-            x={padding - 6}
-            y={lSvgY + 4}
+            x={svgWidth - padding - 6}
+            y={lSvgY - 4}
             textAnchor="end"
             fill="#f59e0b"
             fontSize="10"

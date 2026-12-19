@@ -16,6 +16,10 @@ export function CurvatureLab() {
     locale === 'en'
       ? '/en/topics/arc-length-in-space'
       : '/tr/konular/uzayda-yay-uzunlugu';
+  const nextHref =
+    locale === 'en'
+      ? '/en/topics/tangential-and-normal-components-of-acceleration'
+      : '/tr/konular/ivmenin-tegetsel-ve-normal-bilesenleri';
 
   return (
     <main
@@ -54,7 +58,7 @@ export function CurvatureLab() {
             href={prevHref}
             className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20"
           >
-            ← {t('previousLink')}
+            {t('previousLink')}
           </Link>
         </div>
       </header>
@@ -71,26 +75,35 @@ export function CurvatureLab() {
       {/* Polyglot Code Examples */}
       <CurvatureCodeTabs />
 
-      {/* Thomas Source & Attribution */}
-      <section
-        aria-labelledby="curvature-source-heading"
-        className="rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm dark:border-slate-800 dark:bg-slate-800/40"
-      >
-        <h2
-          id="curvature-source-heading"
-          className="text-xl font-bold text-slate-900 dark:text-slate-100"
-        >
-          {t('sourceTitle')}
-        </h2>
-        <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-          {t('sourceBody')}
-        </p>
-        <div className="mt-4 rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-700 dark:bg-slate-900">
-          <p className="text-xs text-slate-500 dark:text-slate-400">
+      {/* Footer Navigation & Attribution */}
+      <footer className="flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-slate-200 bg-white p-6 text-xs text-slate-700 shadow-sm dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+        <div>
+          <p className="font-semibold text-slate-900 dark:text-slate-100">
             {t('attribution')}
           </p>
+          <p className="mt-0.5">{t('footer.privacyNote')}</p>
         </div>
-      </section>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link
+            href={prevHref}
+            className="font-semibold text-indigo-700 hover:underline dark:text-indigo-300"
+          >
+            {t('previousLink')}
+          </Link>
+          <Link
+            href={nextHref}
+            className="font-semibold text-sky-700 hover:underline dark:text-sky-300"
+          >
+            {t('footer.nextTopic')} →
+          </Link>
+          <Link
+            href={homeHref}
+            className="font-semibold text-emerald-700 hover:underline dark:text-emerald-300"
+          >
+            {t('footer.backToCurriculum')} →
+          </Link>
+        </div>
+      </footer>
     </main>
   );
 }

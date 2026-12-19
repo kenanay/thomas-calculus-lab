@@ -14,9 +14,11 @@
 }
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 body {
   margin: 0;
+  overflow-x: hidden;
   background: var(--paper);
   color: var(--ink);
   font-family:
@@ -3603,6 +3605,39 @@ h1 {
   border-radius: 8px;
   padding: 14px;
   margin: 12px 0;
+}
+
+/* Responsive overflow containment for all 117 interactive labs (style-only guard) */
+.function-lab-container,
+.function-lab-container > *,
+.code-tabs-panel,
+.studio-panel,
+.fn-workspace-single {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.function-lab-container pre,
+.code-tabs-panel pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.function-lab-container svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.function-lab-container table {
+  max-width: 100%;
+}
+
+@media (max-width: 640px) {
+  .code-tabs-panel,
+  .studio-panel,
+  .fn-workspace-single {
+    overflow-x: auto;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

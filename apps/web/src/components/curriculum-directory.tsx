@@ -24,6 +24,293 @@ type CurriculumChapter = Readonly<{
 
 const CHAPTERS: readonly CurriculumChapter[] = [
   {
+    chapterId: 'ch-16-integrals-and-vector-fields',
+    numberTr: 'BÖLÜM 16',
+    numberEn: 'CHAPTER 16',
+    titleTr: 'İntegraller ve Vektör Alanları (Integrals and Vector Fields)',
+    titleEn: 'Integrals and Vector Fields',
+    topics: [
+      {
+        id: 'thomas-16-01-line-integrals',
+        code: '§16.1',
+        sourceBadge: 'Thomas Ch. 16 (s. 950)',
+        bridgeBadge: 'KÖPRÜ: Uzamsal Modellerde Yol Maliyeti (Path Cost in Spatial Models)',
+        titleTr: 'Eğrisel İntegraller',
+        titleEn: 'Line Integrals',
+        descTr: 'Skaler alan f(x, y, z) içinden geçen eğri C boyunca yay uzunluğu diferansiyeli ds = ‖r\'(t)‖ dt ile perde alanını ve tel kütlesini hesapla, hız yeniden parametreleme değişmezliğini ve uzamsal AI yol maliyetini incele.',
+        descEn: 'Integrate scalar fields f(x, y, z) along curves C via arc-length differential ds = ‖r\'(t)‖ dt for curtain areas and wire masses, verify speed reparametrization invariance, and compute spatial AI path cost.'
+      },
+      {
+        id: 'thomas-16-02-vector-fields-work-circulation-and-flux',
+        code: '§16.2',
+        sourceBadge: 'Thomas Ch. 16 (s. 957)',
+        bridgeBadge: 'KÖPRÜ: Vektör Alanı Simülasyonu (Vector Field Simulation)',
+        titleTr: 'Vektör Alanları ve Eğrisel İntegraller: İş, Dolaşım ve Akı',
+        titleEn: 'Vector Fields and Line Integrals: Work, Circulation, and Flux',
+        descTr: '2B vektör alanlarında teğet T boyunca iş/dolaşım (∫ F·dr) ile dış normal n boyunca yönlü akıyı (∫ F·n ds) ayrı görselleştir; saf girdap, radyal kaynak, karışık spiral ve açık AI akışında yönelim değişimini sına.',
+        descEn: 'Visualize tangential work/circulation (∫ F·dr) separately from outward normal flux (∫ F·n ds) across pure vortex, radial source, mixed spiral, and open AI vector-field flows with live orientation reversal.'
+      },
+      {
+        id: 'thomas-16-03-path-independence-and-potential-functions',
+        code: '§16.3',
+        sourceBadge: 'Thomas Ch. 16 (s. 969)',
+        bridgeBadge: 'KÖPRÜ: Potansiyel Alanları & Enerji Peyzajları (Potential Fields & Energy Landscapes)',
+        titleTr: 'Yoldan Bağımsızlık, Korunumlu Alanlar ve Potansiyel Fonksiyonlar',
+        titleEn: 'Path Independence, Conservative Fields, and Potential Functions',
+        descTr: 'Aynı uçlar A(0,0) → B(2,2) arasındaki düz C₁ ve bükülebilir C₂(b) yollarının integrallerini canlı karşılaştır; korunumlu alanlarda f(B) − f(A) eşitliğini, korunumsuz alanda kapalı döngü farkını ve AI enerji peyzajını incele.',
+        descEn: 'Compare straight C₁ vs. bowed C₂(b) path integrals between identical endpoints A(0,0) → B(2,2); verify f(B) − f(A) on conservative fields, nonzero loop circulation on non-conservative fields, and AI energy landscapes.'
+      },
+      {
+        id: 'thomas-16-04-greens-theorem-in-the-plane',
+        code: '§16.4',
+        sourceBadge: 'Thomas Ch. 16 (s. 980)',
+        bridgeBadge: 'KÖPRÜ: Akış ve Alan Dolaşımı (Flow and Field Circulation)',
+        titleTr: 'Düzlemde Green Teoremi',
+        titleEn: 'Green’s Theorem in the Plane',
+        descTr: 'Kapalı sınır integrali ∮_∂R ile içerideki mikro-hücre curl (N_x − M_y) ve diverjans (M_x + N_y) çift integralini canlı eşitle; dikdörtgen, disk, Green alan formülü ve sıkıştırılamaz Taylor-Green CFD girdabını doğrula.',
+        descEn: 'Connect closed boundary integrals ∮_∂R live to interior micro-cell curl (N_x − M_y) and divergence (M_x + N_y) double integrals across rectangle, disk, Green area formula, and incompressible Taylor-Green CFD vortex.'
+      },
+      {
+        id: 'thomas-16-05-surfaces-and-area',
+        code: '§16.5',
+        sourceBadge: 'Thomas Ch. 16 (s. 992)',
+        bridgeBadge: 'KÖPRÜ: Yüzey Ağı Geometrisi (Surface Mesh Geometry)',
+        titleTr: 'Parametrik Yüzeyler ve Yüzey Alanı',
+        titleEn: 'Surfaces and Area',
+        descTr: 'Parametrik yüzey r(u, v) parçasını, teğet vektörleri r_u, r_v ile normal vektörü N = r_u × r_v’yi 3B çiz; koni, yarım küre, paraboloid ve 3B torus mesh üzerinde analitik yüzey alanıyla üçgen ağ (2n² triangle mesh) alanını canlı kıyasla.',
+        descEn: 'Plot parametric surface patches r(u, v) with tangent vectors r_u, r_v and surface normal N = r_u × r_v in 3D; compare exact surface area against midpoint parametric integral and 3D triangle mesh area (2n² triangles) on cone, hemisphere, paraboloid, and torus mesh.'
+      },
+      {
+        id: 'thomas-16-06-surface-integrals',
+        code: '§16.6',
+        sourceBadge: 'Thomas Ch. 16 (s. 1004)',
+        bridgeBadge: 'KÖPRÜ: Akışkan ve Fiziksel Alan İntegrasyonu (Fluid & Field Flux)',
+        titleTr: 'Yüzey İntegralleri',
+        titleEn: 'Surface Integrals',
+        descTr: 'Skaler yüzey integrali ∬_S G dσ ile yönlendirilmiş vektör akısını Φ = ∬_S F·n dσ 3B incele; +n / −n yönelim anahtarıyla akının işaret değiştirdiğini, skaler integralin sabit kaldığını ve CFD silindir kontrol yüzeyi akısını canlı doğrula.',
+        descEn: 'Explore scalar surface integrals ∬_S G dσ and oriented vector flux Φ = ∬_S F·n dσ in 3D; toggle +n / −n orientation to see flux flip sign while scalar integrals stay invariant across cone, paraboloid, hemisphere, and CFD cylinder control surfaces.'
+      },
+      {
+        id: 'thomas-16-07-stokes-theorem',
+        code: '§16.7',
+        sourceBadge: 'Thomas Ch. 16 (s. 1014)',
+        bridgeBadge: 'KÖPRÜ: 3B Alan Diferansiyel İlişkileri (3D Field Differential Relations)',
+        titleTr: 'Stokes Teoremi',
+        titleEn: 'Stokes’ Theorem',
+        descTr: '3B yönlendirilmiş yüzey üzerindeki rotasyonel akısı ∬_S (∇×F)·n dσ ile kapalı sınır eğrisi dolaşımını ∮_C F·dr eş zamanlı doğrula; yarım küre, paraboloid, eğik düzlem elipsi ve 3B vortisite kubbesinde sağ el yönelimini canlı test et.',
+        descEn: 'Verify 3D surface curl flux ∬_S (∇×F)·n dσ against closed boundary circulation ∮_C F·dr simultaneously across hemisphere, paraboloid cap, tilted plane ellipse, and 3D vorticity dome with live right-hand orientation.'
+      },
+      {
+        id: 'thomas-16-08-the-divergence-theorem-and-a-unified-theory',
+        code: '§16.8',
+        sourceBadge: 'Thomas Ch. 16 (s. 1026)',
+        bridgeBadge: 'KÖPRÜ: Korunum ve Diferansiyel Fiziksel Modelleme (Conservation Laws)',
+        titleTr: 'Diverjans Teoremi ve Birleşik Teori',
+        titleEn: 'The Divergence Theorem and a Unified Theory',
+        descTr: 'Kapalı 3B yüzey akısı ∬_∂D F·n dσ ile hacim diverjans integralini ∭_D (∇·F) dV küp, küre, kapalı silindir ve korunum kontrol hacmi üzerinde canlı eşitle; FTC–Green–Stokes–Gauss Birleşik Teorisi ile Thomas 13e müfredatını tamamla.',
+        descEn: 'Verify closed 3D surface flux ∬_∂D F·n dσ against volume divergence ∭_D (∇·F) dV across cubic box, sphere, closed cylinder, and conservation control volume—completing the Unified Theory (FTC–Green–Stokes–Gauss).'
+      }
+    ]
+  },
+  {
+    chapterId: 'ch-15-multiple-integrals',
+    numberTr: 'BÖLÜM 15',
+    numberEn: 'CHAPTER 15',
+    titleTr: 'Çok Katlı İntegraller (Multiple Integrals)',
+    titleEn: 'Multiple Integrals',
+    topics: [
+      {
+        id: 'thomas-15-01-double-and-iterated-integrals-over-rectangles',
+        code: '§15.1',
+        sourceBadge: 'Thomas Ch. 15 (s. 882)',
+        bridgeBadge: 'KÖPRÜ: 2B Olasılık Yoğunluğu İntegrali (Integrating 2D Density)',
+        titleTr: 'Dikdörtgenler Üzerinde Çift ve Tekrarlı İntegraller',
+        titleEn: 'Double and Iterated Integrals over Rectangles',
+        descTr: 'Dikdörtgen R = [a, b] × [c, d] üzerinde 2B Riemann yükseklik karoları, orta nokta/alt-sol/üst-sağ toplamları, Fubini teoremiyle dy dx ↔ dx dy kesit alanı A(x) / B(y) kıyası ve 2B olasılık yoğunluğu marjinalleştirmesi.',
+        descEn: '2D Riemann height tiles over rectangles R = [a, b] × [c, d], midpoint/corner sums, Fubini theorem order swap dy dx ↔ dx dy with cross-sectional area A(x) / B(y), and 2D probability density marginalization.'
+      },
+      {
+        id: 'thomas-15-02-double-integrals-over-general-regions',
+        code: '§15.2',
+        sourceBadge: 'Thomas Ch. 15 (s. 887)',
+        bridgeBadge: 'KÖPRÜ: Düzensiz Bölge Olasılığı (Irregular-Domain Probability)',
+        titleTr: 'Genel Bölgeler Üzerinde Çift İntegraller',
+        titleEn: 'Double Integrals over General Regions',
+        descTr: 'Düzensiz R bölgelerinde iç/orta/dış karo maskelemesi, Tip I (dy dx) ve Tip II (dx dy) değişken sınırları, Fubini sıra değişimi kurtarışı (sin(x²)) ve eğrisel karar bölgelerinde ortak olasılık integrali.',
+        descEn: 'Inner/midpoint/outer tile masking on general regions R, Type I (dy dx) and Type II (dx dy) variable bounds, Fubini order-reversal rescue for sin(x²), and joint probability over curved decision domains.'
+      },
+      {
+        id: 'thomas-15-03-area-by-double-integration',
+        code: '§15.3',
+        sourceBadge: 'Thomas Ch. 15 (s. 896)',
+        bridgeBadge: 'KÖPRÜ: Alan Tabanlı Normalizasyon (Area-Based Normalization)',
+        titleTr: 'Çift İntegralle Alan Hesabı',
+        titleEn: 'Area by Double Integration',
+        descTr: '2B kapalı R bölgelerinin ∬ 1 dA ile küçük alan karolarıyla doldurulması, iç/dış alan kıskacı, tek integral vs. bölünmüş şerit seçimi, ortalama değer teoremi ve düzgün olasılık yoğunluğu normalizasyonu p = 1/A(R).',
+        descEn: 'Filling 2D closed regions R with small area tiles via ∬ 1 dA, inner/outer area bracketing, single-strip vs. split-region order selection, average value theorem, and uniform density normalization p = 1/A(R).'
+      },
+      {
+        id: 'thomas-15-04-double-integrals-in-polar-form',
+        code: '§15.4',
+        sourceBadge: 'Thomas Ch. 15 (s. 900)',
+        bridgeBadge: 'KÖPRÜ: Radyal Olasılık Yoğunlukları (Radial Probability Densities)',
+        titleTr: 'Kutupsal Biçimde Çift İntegraller',
+        titleEn: 'Double Integrals in Polar Form',
+        descTr: 'Kutupsal sektör dilimleriyle dA = r dr dθ Jacobian alan faktörünü görünür kılma, r unutma tuzağı kıyaslaması, disk Gauss kubbesi, üst halka, kardioid alanı ve 2B izotropik Gauss → Rayleigh radyal olasılık yoğunluğu.',
+        descEn: 'Making the polar Jacobian area factor dA = r dr dθ visible via annular sector patches, omit-r trap contrast, disk Gaussian dome, half-annulus, cardioid area, and 2D isotropic Gaussian → Rayleigh radial probability density.'
+      },
+      {
+        id: 'thomas-15-05-triple-integrals-in-rectangular-coordinates',
+        code: '§15.5',
+        sourceBadge: 'Thomas Ch. 15 (s. 906)',
+        bridgeBadge: 'KÖPRÜ: 3B Doluluk ve Alan Hacmi (3D Occupancy & Field Volume)',
+        titleTr: 'Dikdörtgen Koordinatlarda Üç Katlı İntegraller',
+        titleEn: 'Triple Integrals in Rectangular Coordinates',
+        descTr: 'İzometrik 3B voxel küpleriyle hacim ve yoğunluk toplamı ∭ F(x, y, z) dV, z/y/x dilimleme düzlemleri, 6 tekrarlı integrasyon sırası, O(1/n²) orta nokta yakınsaması ve AI 3B doluluk ızgarası kubbesi.',
+        descEn: 'Isometric 3D voxel stacking for volume and field integrals ∭ F(x, y, z) dV, z/y/x cross-section slicing, 6 iterated orders, O(1/n²) midpoint convergence, and AI 3D occupancy dome.'
+      },
+      {
+        id: 'thomas-15-06-moments-and-centers-of-mass-3d',
+        code: '§15.6',
+        sourceBadge: 'Thomas Ch. 15 (s. 915)',
+        bridgeBadge: 'KÖPRÜ: Ağırlıklı Uzamsal Dağılımlar (Weighted Spatial Distributions)',
+        titleTr: '3B Momentler ve Kütle Merkezleri',
+        titleEn: 'Moments and Centers of Mass (3D)',
+        descTr: '3B yoğunluk gradyanı α ile kütle merkezi (x̄, ȳ, z̄) kaymasını geometrik merkezden canlı izleme, Iₓ/Iᵧ/I_z eylemsizlik momentleri, jiratasyon yarıçapı R_z ve AI 3B uzamsal dikkat ağırlık merkezi.',
+        descEn: 'Track 3D center of mass (x̄, ȳ, z̄) shifting away from the geometric centroid under density gradient α, moments of inertia Iₓ/Iᵧ/I_z, radius of gyration R_z, and AI weighted spatial distributions.'
+      },
+      {
+        id: 'thomas-15-07-triple-integrals-in-cylindrical-and-spherical-coordinates',
+        code: '§15.7',
+        sourceBadge: 'Thomas Ch. 15 (s. 922)',
+        bridgeBadge: 'KÖPRÜ: Küresel Veri İntegrasyonu (Spherical Coordinate Data Integration)',
+        titleTr: 'Silindirik ve Küresel Koordinatlarda Üç Katlı İntegraller',
+        titleEn: 'Triple Integrals in Cylindrical and Spherical Coordinates',
+        descTr: 'Kartezyen (dx dy dz), silindirik (r dz dr dθ) ve küresel (ρ² sin φ dρ dφ dθ) parçalara ayırma biçimlerini canlı değiştirerek koni-küre, paraboloid ve 3B radyal AI olasılık yoğunluğu integrallerini kıyasla.',
+        descEn: 'Switch live between Cartesian (dx dy dz), cylindrical (r dz dr dθ), and spherical (ρ² sin φ dρ dφ dθ) partitions across ice-cream cone, paraboloid, hemisphere, and 3D spherical AI density integrals.'
+      },
+      {
+        id: 'thomas-15-08-substitutions-in-multiple-integrals',
+        code: '§15.8',
+        sourceBadge: 'Thomas Ch. 15 (s. 934)',
+        bridgeBadge: 'KÖPRÜ: Olasılıkta Değişken Değiştirme (Change of Variables in Probability)',
+        titleTr: 'Çok Katlı İntegrallerde Değişken Değiştirme',
+        titleEn: 'Substitutions in Multiple Integrals',
+        descTr: 'Koordinat ızgarasını (u, v) → (x, y) dönüşümüyle canlı eğip Jacobian alan/hacim faktörü |∂(x,y)/∂(u,v)| etkisini paralelkenar kayma, parabolik bükme, eliptik kutupsal ve AI RealNVP Normalizing Flow üzerinde incele.',
+        descEn: 'Warp the coordinate grid live via (u, v) → (x, y) to observe the Jacobian area/volume factor |∂(x,y)/∂(u,v)| across parallelogram shear, parabolic warp, elliptic polar, and AI RealNVP Normalizing Flows.'
+      }
+    ]
+  },
+  {
+    chapterId: 'ch-14-partial-derivatives',
+    numberTr: 'BÖLÜM 14',
+    numberEn: 'CHAPTER 14',
+    titleTr: 'Kısmi Türevler (Partial Derivatives)',
+    titleEn: 'Partial Derivatives',
+    topics: [
+      {
+        id: 'thomas-14-01-functions-of-several-variables',
+        code: '§14.1',
+        sourceBadge: 'Thomas Ch. 14 (s. 793)',
+        bridgeBadge: 'KÖPRÜ: İki Parametreli Kayıp Yüzeyi (Loss Landscape)',
+        titleTr: 'Çok Değişkenli Fonksiyonlar',
+        titleEn: 'Functions of Several Variables',
+        descTr: 'z = f(x, y) 3B yüzey grafiği ile 2B eşyükselti eğrilerinin (level curves) eşzamanlı gösterimi, doğal tanım kümesi topolojisi (iç/sınır noktaları, açık/kapalı, sınırlı/sınırsız bölgeler), eşdeğer yüzeyler ve iki parametreli yapay zekâ kayıp yüzeyi.',
+        descEn: 'Coupled 3D surface z = f(x, y) and 2D level-curve contour map, natural domain topology (interior/boundary points, open/closed, bounded/unbounded regions), level surfaces, and two-parameter neural loss landscapes.'
+      },
+      {
+        id: 'thomas-14-02-limits-and-continuity-in-higher-dimensions',
+        code: '§14.2',
+        sourceBadge: 'Thomas Ch. 14 (s. 801)',
+        bridgeBadge: 'KÖPRÜ: Çok Boyutlu Model Sürekliliği & Lipschitz Dayanıklılığı',
+        titleTr: 'Yüksek Boyutlarda Limitler ve Süreklilik',
+        titleEn: 'Limits and Continuity in Higher Dimensions',
+        descTr: 'Çok değişkenli ε-δ disk limiti, İki-Yol Testi (Two-Path Test), doğrusal ışınlar y = mx ile parabolik yol y = x² tuzağı, kutupsal sıkıştırma |f(r,θ)| ≤ 3r, kaldırılabilir süreksizlikler ve çok boyutlu yapay zekâ model sürekliliği.',
+        descEn: 'Multivariable ε-δ disk limits, Two-Path Test for nonexistence, linear rays y = mx vs parabolic path y = x² trap, polar squeeze |f(r,θ)| ≤ 3r, removable continuous extensions, and multidimensional AI model continuity.'
+      },
+      {
+        id: 'thomas-14-03-partial-derivatives',
+        code: '§14.3',
+        sourceBadge: 'Thomas Ch. 14 (s. 810)',
+        bridgeBadge: 'KÖPRÜ: Ağırlık Başına Duyarlılık (Per-Weight Sensitivity) & Hessian',
+        titleTr: 'Kısmi Türevler',
+        titleEn: 'Partial Derivatives',
+        descTr: '3B yüzeyi y = y₀ ve x = x₀ dikey düzlemleriyle keserek f_x ve f_y kısmi teğet eğimleri, ikinci mertebe karma türev simetrisi (Clairaut f_xy = f_yx), Laplace harmonik denklemi (f_xx + f_yy = 0) ve yapay zekâ ağırlık duyarlılığı.',
+        descEn: 'Slicing 3D surfaces with y = y₀ and x = x₀ vertical planes to measure f_x and f_y tangent slopes, Clairaut mixed partial symmetry (f_xy = f_yx), Laplace harmonic PDE (f_xx + f_yy = 0), and per-weight AI sensitivity.'
+      },
+      {
+        id: 'thomas-14-04-the-chain-rule',
+        code: '§14.4',
+        sourceBadge: 'Thomas Ch. 14 (s. 821)',
+        bridgeBadge: 'KÖPRÜ: Geriye Yayılım (Backpropagation) ve Hesaplama Çizgeleri',
+        titleTr: 'Çok Değişkenli Zincir Kuralı',
+        titleEn: 'The Chain Rule (Multivariable)',
+        descTr: 'Çok girdili bağımlılık ağacı (branch diagram), iki/üç ara değişkenli türev toplamı dw/dt = w_x x_t + w_y y_t + w_z z_t, kutupsal geri çekme, kapalı türev dy/dx = -F_x/F_y ve ResNet artık blok geriye yayılımı.',
+        descEn: 'Multivariable dependency tree (branch diagram), two/three-branch total derivative dw/dt = w_x x_t + w_y y_t + w_z z_t, polar pullback, implicit formula dy/dx = -F_x/F_y, and ResNet residual backpropagation.'
+      },
+      {
+        id: 'thomas-14-05-directional-derivatives-and-gradient-vectors',
+        code: '§14.5',
+        sourceBadge: 'Thomas Ch. 14 (s. 830)',
+        bridgeBadge: 'KÖPRÜ: En Dik İniş Yönü (Steepest Descent / Gradient Descent)',
+        titleTr: 'Yönlü Türevler ve Gradyan Vektörleri',
+        titleEn: 'Directional Derivatives and Gradient Vectors',
+        descTr: 'Eşyükselti eğrileri üzerinde gradyan oku ∇f = ⟨f_x, f_y⟩, dönen birim yön vektörü u(α) için yönlü türev D_u f = ∇f·u = |∇f|cos(φ), en dik tırmanış (+|∇f|), en dik iniş (-|∇f|), kontura diklik ve yapay zekâ gradyan inişi.',
+        descEn: 'Gradient arrow ∇f = ⟨f_x, f_y⟩ over level curves, rotatable unit direction u(α) for directional derivative D_u f = ∇f·u = |∇f|cos(φ), steepest ascent (+|∇f|), steepest descent (-|∇f|), contour orthogonality, and AI gradient descent.'
+      },
+      {
+        id: 'thomas-14-06-tangent-planes-and-differentials',
+        code: '§14.6',
+        sourceBadge: 'Thomas Ch. 14 (s. 839)',
+        bridgeBadge: 'KÖPRÜ: Yerel Doğrusal Modeller (Local Linear Models) ve Jakobiyenler',
+        titleTr: 'Teğet Düzlemler ve Diferansiyeller',
+        titleEn: 'Tangent Planes and Differentials',
+        descTr: '3B yüzey üzerinde teğet düzlem L(x, y) ve yukarı normal vektör n = ⟨-f_x, -f_y, 1⟩, toplam diferansiyel dz = f_x dx + f_y dy ile gerçek değişim Δz karşılaştırması, kuadratik hata küçülmesi ve Jakobiyen yerel doğrusal modelleri.',
+        descEn: '3D surface tangent plane L(x, y) and upward normal n = ⟨-f_x, -f_y, 1⟩, total differential dz = f_x dx + f_y dy vs true change Δz, quadratic error shrinkage, and local linear Jacobian models.'
+      },
+      {
+        id: 'thomas-14-07-extreme-values-and-saddle-points',
+        code: '§14.7',
+        sourceBadge: 'Thomas Ch. 14 (s. 848)',
+        bridgeBadge: 'KÖPRÜ: Kayıp Yüzeyi Eyer Noktaları (Loss Landscape Saddle Points)',
+        titleTr: 'Ekstremum Değerler ve Eyer Noktaları',
+        titleEn: 'Extreme Values and Saddle Points',
+        descTr: 'Çanak ve eyer yüzeylerde kritik noktalar (∇f = 0), Hessian matrisi H, diskriminant D = f_xx f_yy - f_xy² ve özdeğerlerle yerel min/maks/eyer/kararsız sınıflandırması, asal eğrilik kesitleri ve derin öğrenme kayıp yüzeyi eyerleri.',
+        descEn: 'Critical points (∇f = 0) on bowls and saddles, Hessian matrix H, discriminant D = f_xx f_yy - f_xy² and eigenvalues for local min/max/saddle/inconclusive classification, principal curvature slices, and deep learning saddle points.'
+      },
+      {
+        id: 'thomas-14-08-lagrange-multipliers',
+        code: '§14.8',
+        sourceBadge: 'Thomas Ch. 14 (s. 857)',
+        bridgeBadge: 'KÖPRÜ: Kısıtlı Optimizasyon (Constrained Optimization), Ridge L2 & KKT',
+        titleTr: 'Lagrange Çarpanları',
+        titleEn: 'Lagrange Multipliers',
+        descTr: 'Kısıt eğrisi g(x, y) = 0 ile eşyükselti eğrisi f(x, y) = c teğetliği, gradyan paralellik koşulu ∇f = λ∇g, kolineerlik artığı det[∇f, ∇g] = 0, gölge fiyat yorumu ve yapay zekâ Ridge L2 / SVM KKT ikililiği.',
+        descEn: 'Tangency of constraint curve g(x, y) = 0 and level curve f(x, y) = c, gradient collinearity ∇f = λ∇g, cross-product residual det[∇f, ∇g] = 0, shadow price sensitivity, and AI Ridge L2 / SVM KKT duality.'
+      },
+      {
+        id: 'thomas-14-09-taylors-formula-for-two-variables',
+        code: '§14.9',
+        sourceBadge: 'Thomas Ch. 14 (s. 866)',
+        bridgeBadge: 'KÖPRÜ: İkinci Mertebe Optimizasyon (Newton, L-BFGS) ve Hessian Köprüsü',
+        titleTr: 'İki Değişkenli Taylor Formülü',
+        titleEn: 'Taylor’s Formula for Two Variables',
+        descTr: '3B yüzeyde 1. derece teğet düzlem T₁ ile 2. derece Hessian paraboloidi T₂ kıyası, kübik hata küçülmesi (|E₂| ~ 8×), 2B Newton adımı -H⁻¹∇f ve ikinci mertebe yapay zekâ optimizasyonu.',
+        descEn: 'Comparing 1st-order tangent plane T₁ and 2nd-order Hessian paraboloid T₂ on 3D surfaces, cubic error decay (|E₂| ~ 8×), 2D Newton step -H⁻¹∇f, and second-order AI optimization.'
+      },
+      {
+        id: 'thomas-14-10-partial-derivatives-with-constrained-variables',
+        code: '§14.10',
+        sourceBadge: 'Thomas Ch. 14 (s. 870)',
+        bridgeBadge: 'KÖPRÜ: Kısıt Altında Kapalı Duyarlılık (Implicit Sensitivity / DEQ)',
+        titleTr: 'Kısıtlı Değişkenlerle Kısmi Türevler',
+        titleEn: 'Partial Derivatives with Constrained Variables',
+        descTr: 'g(x, y, z) = 0 kısıt yüzeyinde (∂w/∂x)_y ile (∂w/∂x)_z farkı, doğrudan ve dolaylı duyarlılık ayrışımı, üçlü döngüsel çarpım = -1 özdeşliği ve yapay zekâ kapalı hipergradyanları.',
+        descEn: 'Contrasting (∂w/∂x)_y vs (∂w/∂x)_z on constraint surfaces g(x, y, z) = 0, direct vs indirect sensitivity decomposition, cyclic triple product = -1, and AI implicit hypergradients.'
+      }
+    ]
+  },
+  {
     chapterId: 'ch-13-vector-valued-functions-and-motion-in-space',
     numberTr: 'BÖLÜM 13',
     numberEn: 'CHAPTER 13',
@@ -59,6 +346,36 @@ const CHAPTERS: readonly CurriculumChapter[] = [
         titleEn: 'Arc Length in Space',
         descTr: 'Uzaysal eğriyi n adet çokgen kiriş parçasına bölerek yay uzunluğu L = ∫|v(t)|dt hesabı, yay uzunluğu parametresi s(t), hız bağıntısı ds/dt = |v(t)|, birim teğet T = dr/ds ve robot rota maliyeti.',
         descEn: 'Approximating 3D space curve distance by n polygonal chords converging to L = ∫|v(t)|dt, arc-length parameter s(t), speed relation ds/dt = |v(t)|, unit tangent T = dr/ds, and robot path cost.'
+      },
+      {
+        id: 'thomas-13-04-curvature-and-normal-vectors',
+        code: '§13.4',
+        sourceBadge: 'Thomas Ch. 13 (s. 774)',
+        bridgeBadge: 'KÖPRÜ: Pürüzsüz Yol Planlama (Smooth Path Planning) ve Eğrilik Cezası',
+        titleTr: 'Eğrinin Eğriliği ve Normal Vektörleri',
+        titleEn: 'Curvature and Normal Vectors of a Curve',
+        descTr: 'Uzay eğrilerinde eğrilik κ = |dT/ds| = |v×a|/|v|³, birim ana normal vektör N = T\'/|T\'|, eğrilik yarıçapı ρ = 1/κ, oskülatör çember r + ρN ve otonom araç minimum dönüş yarıçapı.',
+        descEn: 'Curvature κ = |dT/ds| = |v×a|/|v|³, unit principal normal vector N = T\'/|T\'|, radius of curvature ρ = 1/κ, osculating circle r + ρN, and autonomous vehicle minimum turning radius.'
+      },
+      {
+        id: 'thomas-13-05-tangential-and-normal-components-of-acceleration',
+        code: '§13.5',
+        sourceBadge: 'Thomas Ch. 13 (s. 778)',
+        bridgeBadge: 'KÖPRÜ: Sürtünme Çemberi (Kamm Friction Circle) ve Viraj/Hızlanma Kontrolü',
+        titleTr: 'İvmenin Teğetsel ve Normal Bileşenleri',
+        titleEn: 'Tangential and Normal Components of Acceleration',
+        descTr: 'Hareketli TNB (Frenet–Serret) çatısı, binormal B = T×N, ivmenin oskülatör düzlemdeki dik ayrışımı a = a_T T + a_N N, burulma (torsiyon) τ = ((v×a)·r\'\'\')/|v×a|² ve otonom sürüşte sürtünme çemberi.',
+        descEn: 'Moving TNB (Frenet–Serret) frame, binormal B = T×N, orthogonal decomposition a = a_T T + a_N N in the osculating plane, torsion τ = ((v×a)·r\'\'\')/|v×a|², and autonomous cornering/braking control.'
+      },
+      {
+        id: 'thomas-13-06-velocity-and-acceleration-in-polar-coordinates',
+        code: '§13.6',
+        sourceBadge: 'Thomas Ch. 13 (s. 784)',
+        bridgeBadge: 'KÖPRÜ: Radar/LiDAR Kutupsal EKF, Coriolis Telafisi ve Yörünge Kontrolü',
+        titleTr: 'Kutupsal Koordinatlarda Hız ve İvme',
+        titleEn: 'Velocity and Acceleration in Polar Coordinates',
+        descTr: 'Dönen birim vektörler u_r ve u_θ, kutupsal hız v = ṙ u_r + rθ̇ u_θ, radyal/enine ivme a = (r̈ - rθ̇²)u_r + (rθ̈ + 2ṙθ̇)u_θ, Coriolis terimi 2ṙθ̇, Kepler 2. Yasası dA/dt = ½r²θ̇ ve kutupsal radar hedef takibi.',
+        descEn: 'Moving polar unit vectors u_r and u_θ, polar velocity v = ṙ u_r + rθ̇ u_θ, radial/transverse acceleration a = (r̈ - rθ̇²)u_r + (rθ̈ + 2ṙθ̇)u_θ, Coriolis term 2ṙθ̇, Kepler Second Law dA/dt = ½r²θ̇, and polar radar EKF tracking.'
       }
     ]
   },
@@ -1043,8 +1360,8 @@ export function CurriculumDirectory({locale}: CurriculumDirectoryProps) {
 
       <p className="curriculum-lead">
         {isTr
-          ? 'Thomas’ Calculus 13e sırasına bağlı, matematik motoru görselleştirmeden ayrılmış 88 tam işlevli laboratuvar. İlgilendiğiniz konuyu seçerek doğrudan çalışmaya başlayabilirsiniz.'
-          : '88 fully functioning laboratories aligned with Thomas’ Calculus 13e, decoupled into pure mathematics and presentations. Choose any topic below to open its laboratory.'}
+          ? `Thomas’ Calculus 13e sırasına bağlı, matematik motoru görselleştirmeden ayrılmış ${CHAPTERS.reduce((sum, ch) => sum + ch.topics.length, 0)} tam işlevli laboratuvar. İlgilendiğiniz konuyu seçerek doğrudan çalışmaya başlayabilirsiniz.`
+          : `${CHAPTERS.reduce((sum, ch) => sum + ch.topics.length, 0)} fully functioning laboratories aligned with Thomas’ Calculus 13e, decoupled into pure mathematics and presentations. Choose any topic below to open its laboratory.`}
       </p>
 
       <div className="chapters-container">
@@ -1080,7 +1397,7 @@ export function CurriculumDirectory({locale}: CurriculumDirectoryProps) {
                     <Link
                       href={topicPath(item.id, locale)}
                       className="topic-card-link"
-                      aria-label={`${item.code} ${isTr ? item.titleTr : item.titleEn} ${isTr ? 'atölyesini aç' : 'open lab'}`}
+                      aria-label={`${isTr ? 'Atölyeyi Aç' : 'Open Lab'}: ${item.code} ${isTr ? item.titleTr : item.titleEn}`}
                     >
                       <span>{isTr ? 'Atölyeyi Aç' : 'Open Lab'}</span>
                       <span aria-hidden="true">→</span>
