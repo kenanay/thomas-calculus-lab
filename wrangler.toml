@@ -1,0 +1,8 @@
+# Cloudflare Pages configuration for Thomas' Calculus Lab (Kenan AY)
+# Dashboard build command: npm ci && npm run build
+# Build output directory: apps/web/out
+# Node version: 22
+
+name = "thomas-calculus-lab"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "apps/web/out"
