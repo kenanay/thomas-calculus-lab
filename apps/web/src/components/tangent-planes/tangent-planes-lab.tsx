@@ -7,6 +7,7 @@ import { TangentPlanesStudio } from './tangent-planes-studio';
 import { TangentPlanesLesson } from './tangent-planes-lesson';
 import { TangentPlanesAiBridgeCard } from './tangent-planes-ai-bridge-card';
 import { TangentPlanesCodeTabs } from './tangent-planes-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function TangentPlanesLab() {
   const t = useTranslations('TangentPlanesLab');
@@ -60,6 +61,21 @@ export function TangentPlanesLab() {
 
       {/* Interactive 3D Tangent Plane & Differential Studio */}
       <TangentPlanesStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-tangent-surface.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Eliptik Paraboloid Kubbesi (scene-tangent-surface.glb)'
+            : '3D Elliptic Paraboloid Dome (scene-tangent-surface.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'z = 0,7 − 0,5(x² + 0,7y²) düzgün teğet düzlem yüzeyi (glTF 2.0)'
+            : 'Smooth tangent-plane dome z = 0.7 − 0.5(x² + 0.7y²) (glTF 2.0)'
+        }
+      />
 
       {/* 15-Layer Lesson + Traps + Quiz */}
       <TangentPlanesLesson />

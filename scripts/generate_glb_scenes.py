@@ -234,11 +234,49 @@ def main() -> int:
     pos, norm, idx = build_parametric_mesh(eval_saddle, -1.0, 1.0, -1.0, 1.0, 22, 22)
     s4 = write_glb(OUT_DIR / "scene-quadric-saddle.glb", "scene-quadric-saddle", pos, norm, idx, (0.22, 0.68, 0.96, 1.0))
 
-    print(f"Generated 4 glTF 2.0 .glb assets in {OUT_DIR}:")
+    # 5. §6.4 Surface of Revolution (rotated profile around z-axis)
+    def eval_revolution(u: float, theta: float):
+        # u in [-1, 1], r(u) = 0.55 + 0.25*cos(2.2*u)
+        r = 0.55 + 0.25 * math.cos(2.2 * u)
+        dr_du = -0.25 * 2.2 * math.sin(2.2 * u)
+        ct, st = math.cos(theta), math.sin(theta)
+        p = (r * ct, r * st, u)
+        n = (ct, st, -dr_du)
+        return p, n
+
+    pos, norm, idx = build_parametric_mesh(eval_revolution, -1.0, 1.0, 0, 2 * math.pi, 22, 32)
+    s5 = write_glb(OUT_DIR / "scene-revolution.glb", "scene-revolution", pos, norm, idx, (0.95, 0.55, 0.22, 1.0))
+
+    # 6. §14.6 Tangent Surface (Elliptic Paraboloid Dome z = 0.7 - 0.5*(x^2 + 0.7*y^2))
+    def eval_tangent_dome(x: float, y: float):
+        z = 0.7 - 0.5 * (x * x + 0.7 * y * y)
+        p = (x, y, z)
+        n = (x, 0.7 * y, 1.0)
+        return p, n
+
+    pos, norm, idx = build_parametric_mesh(eval_tangent_dome, -1.0, 1.0, -1.0, 1.0, 22, 22)
+    s6 = write_glb(OUT_DIR / "scene-tangent-surface.glb", "scene-tangent-surface", pos, norm, idx, (0.24, 0.82, 0.62, 1.0))
+
+    # 7. §14.7 Optimization Landscape (Double-well + Saddle z = 0.45*(x^4 - 1.4*x^2 + y^2))
+    def eval_opt_landscape(x: float, y: float):
+        z = 0.45 * (x**4 - 1.4 * x * x + y * y) + 0.15
+        dz_dx = 0.45 * (4 * x**3 - 2.8 * x)
+        dz_dy = 0.9 * y
+        p = (x, y, z)
+        n = (-dz_dx, -dz_dy, 1.0)
+        return p, n
+
+    pos, norm, idx = build_parametric_mesh(eval_opt_landscape, -1.1, 1.1, -1.0, 1.0, 24, 22)
+    s7 = write_glb(OUT_DIR / "scene-optimization.glb", "scene-optimization", pos, norm, idx, (0.92, 0.36, 0.58, 1.0))
+
+    print(f"Generated 7 glTF 2.0 .glb assets in {OUT_DIR}:")
     print(f" - scene-parametric-torus.glb ({s1} bytes)")
     print(f" - scene-stokes.glb ({s2} bytes)")
     print(f" - scene-vector-field.glb ({s3} bytes)")
     print(f" - scene-quadric-saddle.glb ({s4} bytes)")
+    print(f" - scene-revolution.glb ({s5} bytes)")
+    print(f" - scene-tangent-surface.glb ({s6} bytes)")
+    print(f" - scene-optimization.glb ({s7} bytes)")
     return 0
 
 

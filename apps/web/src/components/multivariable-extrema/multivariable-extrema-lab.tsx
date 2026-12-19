@@ -7,6 +7,7 @@ import { MultivariableExtremaStudio } from './multivariable-extrema-studio';
 import { MultivariableExtremaLesson } from './multivariable-extrema-lesson';
 import { MultivariableExtremaAiBridgeCard } from './multivariable-extrema-ai-bridge-card';
 import { MultivariableExtremaCodeTabs } from './multivariable-extrema-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function MultivariableExtremaLab() {
   const t = useTranslations('MultivariableExtremaLab');
@@ -60,6 +61,21 @@ export function MultivariableExtremaLab() {
 
       {/* Interactive 3D Critical Points & Principal Curvature Studio */}
       <MultivariableExtremaStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-optimization.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Çift Çukurlu Optimizasyon & Eyer Yüzeyi (scene-optimization.glb)'
+            : '3D Double-Well Optimization & Saddle Landscape (scene-optimization.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'z = 0,45(x⁴ − 1,4x² + y²) + 0,15 çift minimum + merkez eyer noktası (glTF 2.0)'
+            : 'Double-well loss landscape with central saddle point (glTF 2.0)'
+        }
+      />
 
       {/* 15-Layer Lesson + Traps + Quiz */}
       <MultivariableExtremaLesson />

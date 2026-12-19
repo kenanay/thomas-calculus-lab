@@ -7,6 +7,7 @@ import { QuadricSurfacesStudio } from './quadric-surfaces-studio';
 import { QuadricSurfacesLesson } from './quadric-surfaces-lesson';
 import { QuadricSurfacesAiBridgeCard } from './quadric-surfaces-ai-bridge-card';
 import { QuadricSurfacesCodeTabs } from './quadric-surfaces-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function QuadricSurfacesLab() {
   const t = useTranslations('QuadricSurfacesLab');
@@ -60,6 +61,21 @@ export function QuadricSurfacesLab() {
 
       {/* Interactive Studio */}
       <QuadricSurfacesStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-quadric-saddle.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Hiperbolik Paraboloid Eyer Yüzeyi (scene-quadric-saddle.glb)'
+            : '3D Hyperbolic Paraboloid Saddle (scene-quadric-saddle.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'z = 0,5(x² − y²) kuadrik eyer yüzeyi üçgen ağı (glTF 2.0)'
+            : 'Quadric saddle surface triangle mesh z = 0.5(x² − y²) (glTF 2.0)'
+        }
+      />
 
       {/* 15-Layer Lesson + Traps + Quiz */}
       <QuadricSurfacesLesson />

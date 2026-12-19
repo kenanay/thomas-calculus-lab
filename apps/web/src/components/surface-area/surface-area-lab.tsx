@@ -6,6 +6,7 @@ import { SurfaceAreaStudio } from './surface-area-studio';
 import { SurfaceAreaAiBridgeCard } from './surface-area-ai-bridge-card';
 import { SurfaceAreaLesson } from './surface-area-lesson';
 import { SurfaceAreaCodeTabs } from './surface-area-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 type SurfaceAreaLabProps = Readonly<{
   locale: string;
@@ -45,6 +46,21 @@ export function SurfaceAreaLab({ locale }: SurfaceAreaLabProps) {
       >
         <SurfaceAreaStudio locale={locale as 'tr' | 'en'} />
       </section>
+
+      <Optional3DScenePanel
+        sceneFile="scene-revolution.glb"
+        locale={isTr ? 'tr' : 'en'}
+        title={
+          isTr
+            ? '3B Dönel Yüzey Kabuğu (scene-revolution.glb)'
+            : '3D Surface of Revolution Shell (scene-revolution.glb)'
+        }
+        caption={
+          isTr
+            ? 'r(z) = 0,55 + 0,25 cos(2,2z) profilinin eksen etrafında dönel ağı (glTF 2.0)'
+            : 'Axisymmetric revolved surface r(z) = 0.55 + 0.25 cos(2.2z) (glTF 2.0)'
+        }
+      />
 
       {/* AI Bridge Card */}
       <SurfaceAreaAiBridgeCard locale={locale as 'tr' | 'en'} />

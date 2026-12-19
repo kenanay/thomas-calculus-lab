@@ -9,7 +9,10 @@ const SCENE_FILES = [
   'scene-parametric-torus.glb',
   'scene-stokes.glb',
   'scene-vector-field.glb',
-  'scene-quadric-saddle.glb'
+  'scene-quadric-saddle.glb',
+  'scene-revolution.glb',
+  'scene-tangent-surface.glb',
+  'scene-optimization.glb'
 ] as const;
 
 describe('WGL-001 · glTF 2.0 (.glb) 3D math scenes', () => {

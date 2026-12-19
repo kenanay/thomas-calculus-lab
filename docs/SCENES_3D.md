@@ -15,7 +15,10 @@
   - `scene-parametric-torus.glb` (§16.5 Parametrik Yüzeyler — $R = 2, r = 0.75$ torus ağı)
   - `scene-stokes.glb` (§16.7 Stokes Teoremi — üst yarım küre + yönlendirilmiş ekvator sınırı)
   - `scene-vector-field.glb` (§16.8 Diverjans Teoremi — birim küp kontrol hacmi + dışa akış yönleri)
-  - `scene-quadric-saddle.glb` (§12.6 Kuadrik Yüzeyler — hiperbolik paraboloid $z = x^2 - y^2$)
+  - `scene-quadric-saddle.glb` (§12.6 Kuadrik Yüzeyler — hiperbolik paraboloid $z = 0.5(x^2 - y^2)$)
+  - `scene-revolution.glb` (§6.4 Dönel Yüzeylerin Alanları — eksenel dönel yüzey kabuğu)
+  - `scene-tangent-surface.glb` (§14.6 Teğet Düzlemler — eliptik paraboloid kubbe)
+  - `scene-optimization.glb` (§14.7 Ekstremum ve Eyer Noktaları — çift çukurlu kayıp/optimizasyon yüzeyi)
 
 ## Performans, Erişilebilirlik ve Fallback
 - **Varlık bütçesi:** Her `.glb` dosyası `< 100 KB` (sıkıştırılmış üçgen yoğunluğu).
