@@ -7,6 +7,7 @@ import { LagrangeMultipliersStudio } from './lagrange-multipliers-studio';
 import { LagrangeMultipliersLesson } from './lagrange-multipliers-lesson';
 import { LagrangeMultipliersAiBridgeCard } from './lagrange-multipliers-ai-bridge-card';
 import { LagrangeMultipliersCodeTabs } from './lagrange-multipliers-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function LagrangeMultipliersLab() {
   const t = useTranslations('LagrangeMultipliersLab');
@@ -60,6 +61,21 @@ export function LagrangeMultipliersLab() {
 
       {/* Interactive Tangency & Gradient Collinearity Studio */}
       <LagrangeMultipliersStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-lagrange-constraint.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Lagrange Kısıt Silindiri ve Amaç Kesiti (scene-lagrange-constraint.glb)'
+            : '3D Lagrange Constraint Cylinder & Objective Slice (scene-lagrange-constraint.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'Eliptik kısıt silindiri üzerinde doğrusal amaç fonksiyonunun tepe (maksimum) ve dip (minimum) profili (glTF 2.0)'
+            : 'Linear objective slice along an elliptic constraint cylinder showing constrained max/min ridge (glTF 2.0)'
+        }
+      />
 
       {/* 15-Layer Lesson + Traps + Quiz */}
       <LagrangeMultipliersLesson />

@@ -54,6 +54,13 @@ def build_control_cube() -> None:
     export_glb("scene-vector-field.glb")
 
 
+def build_spherical_shell() -> None:
+    clear_scene()
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=1.05, segments=30, ring_count=20)
+    export_glb("scene-spherical-shell.glb")
+
+
 if __name__ == "__main__":
     build_torus()
     build_control_cube()
+    build_spherical_shell()

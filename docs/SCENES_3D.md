@@ -19,6 +19,9 @@
   - `scene-revolution.glb` (§6.4 Dönel Yüzeylerin Alanları — eksenel dönel yüzey kabuğu)
   - `scene-tangent-surface.glb` (§14.6 Teğet Düzlemler — eliptik paraboloid kubbe)
   - `scene-optimization.glb` (§14.7 Ekstremum ve Eyer Noktaları — çift çukurlu kayıp/optimizasyon yüzeyi)
+  - `scene-lagrange-constraint.glb` (§14.8 Lagrange Çarpanları — eliptik kısıt silindiri üzerinde doğrusal amaç kesiti)
+  - `scene-spherical-shell.glb` (§15.7 Silindirik ve Küresel Koordinatlar — $270^\circ$ kesitli küresel kabuk)
+  - `scene-flux-tube.glb` (§16.2 Vektör Alanları, İş, Dolaşım ve Akı — kapalı akış çizgisi boyunca 3B akı tüpü)
 
 ## Performans, Erişilebilirlik ve Fallback
 - **Varlık bütçesi:** Her `.glb` dosyası `< 100 KB` (sıkıştırılmış üçgen yoğunluğu).

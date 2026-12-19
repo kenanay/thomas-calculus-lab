@@ -269,7 +269,60 @@ def main() -> int:
     pos, norm, idx = build_parametric_mesh(eval_opt_landscape, -1.1, 1.1, -1.0, 1.0, 24, 22)
     s7 = write_glb(OUT_DIR / "scene-optimization.glb", "scene-optimization", pos, norm, idx, (0.92, 0.36, 0.58, 1.0))
 
-    print(f"Generated 7 glTF 2.0 .glb assets in {OUT_DIR}:")
+    # 8. §14.8 Lagrange Constraint Cylinder trimmed by linear objective f(x, y) = 0.55x + 0.45y
+    def eval_lagrange_constraint(u: float, theta: float):
+        a, b = 0.95, 0.72
+        ct, st = math.cos(theta), math.sin(theta)
+        x, y = a * ct, b * st
+        z_bottom = -0.55
+        z_top = 0.55 * x + 0.45 * y + 0.35
+        z = z_bottom + u * (z_top - z_bottom)
+        p = (x, y, z)
+        n = (b * ct, a * st, 0.0)
+        return p, n
+
+    pos, norm, idx = build_parametric_mesh(eval_lagrange_constraint, 0.0, 1.0, 0.0, 2 * math.pi, 14, 36)
+    s8 = write_glb(OUT_DIR / "scene-lagrange-constraint.glb", "scene-lagrange-constraint", pos, norm, idx, (0.14, 0.76, 0.54, 1.0))
+
+    # 9. §15.7 Spherical Coordinates Cutaway Shell (rho=1.05, phi in [0.02, 2pi/3], theta in [0, 3pi/2])
+    def eval_spherical_shell(phi: float, theta: float):
+        rho = 1.05
+        sp, cp, ct, st = math.sin(phi), math.cos(phi), math.cos(theta), math.sin(theta)
+        p = (rho * sp * ct, rho * sp * st, rho * cp - 0.1)
+        n = (sp * ct, sp * st, cp)
+        return p, n
+
+    pos, norm, idx = build_parametric_mesh(eval_spherical_shell, 0.02, 2 * math.pi / 3, 0.0, 1.5 * math.pi, 20, 30)
+    s9 = write_glb(OUT_DIR / "scene-spherical-shell.glb", "scene-spherical-shell", pos, norm, idx, (0.96, 0.68, 0.18, 1.0))
+
+    # 10. §16.2 Vector Field Circulation & Flux Tube (warped closed streamline loop)
+    def eval_flux_tube(u: float, v: float):
+        # Centerline c(v) = (0.82 cos v, 0.82 sin v, 0.24 sin(2v))
+        R, r0 = 0.82, 0.23
+        cv, sv = math.cos(v), math.sin(v)
+        cx, cy, cz = R * cv, R * sv, 0.24 * math.sin(2 * v)
+        # Tangent T = c'(v) normalized
+        tx, ty, tz = -R * sv, R * cv, 0.48 * math.cos(2 * v)
+        tx, ty, tz = normalize(tx, ty, tz)
+        # Radial-like normal N in xy-plane orthogonalized against T
+        rx, ry, rz = cv, sv, 0.0
+        dot = rx * tx + ry * ty + rz * tz
+        nx0, ny0, nz0 = normalize(rx - dot * tx, ry - dot * ty, rz - dot * tz)
+        # Binormal B = T x N
+        bx = ty * nz0 - tz * ny0
+        by = tz * nx0 - tx * nz0
+        bz = tx * ny0 - ty * nx0
+        cu, su = math.cos(u), math.sin(u)
+        onx = cu * nx0 + su * bx
+        ony = cu * ny0 + su * by
+        onz = cu * nz0 + su * bz
+        p = (cx + r0 * onx, cy + r0 * ony, cz + r0 * onz)
+        return p, (onx, ony, onz)
+
+    pos, norm, idx = build_parametric_mesh(eval_flux_tube, 0.0, 2 * math.pi, 0.0, 2 * math.pi, 18, 36)
+    s10 = write_glb(OUT_DIR / "scene-flux-tube.glb", "scene-flux-tube", pos, norm, idx, (0.36, 0.56, 0.98, 1.0))
+
+    print(f"Generated 10 glTF 2.0 .glb assets in {OUT_DIR}:")
     print(f" - scene-parametric-torus.glb ({s1} bytes)")
     print(f" - scene-stokes.glb ({s2} bytes)")
     print(f" - scene-vector-field.glb ({s3} bytes)")
@@ -277,6 +330,9 @@ def main() -> int:
     print(f" - scene-revolution.glb ({s5} bytes)")
     print(f" - scene-tangent-surface.glb ({s6} bytes)")
     print(f" - scene-optimization.glb ({s7} bytes)")
+    print(f" - scene-lagrange-constraint.glb ({s8} bytes)")
+    print(f" - scene-spherical-shell.glb ({s9} bytes)")
+    print(f" - scene-flux-tube.glb ({s10} bytes)")
     return 0
 
 

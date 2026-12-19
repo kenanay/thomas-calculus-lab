@@ -7,6 +7,7 @@ import { TripleCylindricalSphericalStudio } from './triple-cylindrical-spherical
 import { TripleCylindricalSphericalLesson } from './triple-cylindrical-spherical-lesson';
 import { TripleCylindricalSphericalAiBridgeCard } from './triple-cylindrical-spherical-ai-bridge-card';
 import { TripleCylindricalSphericalCodeTabs } from './triple-cylindrical-spherical-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function TripleCylindricalSphericalLab() {
   const t = useTranslations('TripleCylindricalSphericalLab');
@@ -58,6 +59,21 @@ export function TripleCylindricalSphericalLab() {
       </header>
 
       <TripleCylindricalSphericalStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-spherical-shell.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Küresel Koordinat Kabuğu Kesiti (scene-spherical-shell.glb)'
+            : '3D Spherical Coordinates Cutaway Shell (scene-spherical-shell.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'ρ = 1,05, φ ∈ [0, 2π/3], θ ∈ [0, 3π/2] küresel dilim ve dışa bakan birim normaller (glTF 2.0)'
+            : 'Spherical shell cutaway for ρ = 1.05, φ ∈ [0, 2π/3], θ ∈ [0, 3π/2] with outward unit normals (glTF 2.0)'
+        }
+      />
 
       <TripleCylindricalSphericalLesson />
 

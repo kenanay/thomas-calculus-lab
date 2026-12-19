@@ -7,6 +7,7 @@ import { VectorFieldsWorkFluxStudio } from './vector-fields-work-flux-studio';
 import { VectorFieldsWorkFluxLesson } from './vector-fields-work-flux-lesson';
 import { VectorFieldsWorkFluxAiBridgeCard } from './vector-fields-work-flux-ai-bridge-card';
 import { VectorFieldsWorkFluxCodeTabs } from './vector-fields-work-flux-code-tabs';
+import { Optional3DScenePanel } from '@/components/webgl/optional-3d-scene-panel';
 
 export function VectorFieldsWorkFluxLab() {
   const t = useTranslations('VectorFieldsWorkFluxLab');
@@ -58,6 +59,21 @@ export function VectorFieldsWorkFluxLab() {
       </header>
 
       <VectorFieldsWorkFluxStudio />
+
+      <Optional3DScenePanel
+        sceneFile="scene-flux-tube.glb"
+        locale={locale}
+        title={
+          locale === 'tr'
+            ? '3B Vektör Alanı Dolaşım ve Akı Tüpü (scene-flux-tube.glb)'
+            : '3D Vector Field Circulation & Flux Tube (scene-flux-tube.glb)'
+        }
+        caption={
+          locale === 'tr'
+            ? 'Kapalı 3B akış çizgisi boyunca sarılmış akı tüpü ve dışa bakan yüzey normalleri (glTF 2.0)'
+            : 'Closed 3D streamline flux tube with analytical outward unit normals (glTF 2.0)'
+        }
+      />
 
       <VectorFieldsWorkFluxLesson />
 
