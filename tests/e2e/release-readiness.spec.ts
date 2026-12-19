@@ -57,4 +57,32 @@ test.describe('REL-001 · Pre-Release Quality Gate (L10N, PRIV, A11Y)', () => {
     const axe = await new AxeBuilder({ page }).analyze();
     expect(axe.violations).toEqual([]);
   });
+
+  test('Fullscreen toggle button and F keyboard shortcut work cleanly without hijacking inputs', async ({
+    page
+  }) => {
+    await page.goto('/tr/konular/diverjans-teoremi-ve-birlesik-teori');
+    const toggleBtn = page.getByTestId('fullscreen-toggle');
+    await expect(toggleBtn).toBeVisible();
+    await expect(toggleBtn).toContainText('Tam Ekran (F)');
+    await expect(toggleBtn).toHaveAttribute('aria-pressed', 'false');
+
+    // Keyboard shortcut F toggles fullscreen on
+    await page.keyboard.press('f');
+    await expect(toggleBtn).toHaveAttribute('aria-pressed', 'true');
+    await expect(page.locator('html')).toHaveAttribute('data-fullscreen', 'true');
+
+    // Pressing F again exits fullscreen
+    await page.keyboard.press('f');
+    await expect(toggleBtn).toHaveAttribute('aria-pressed', 'false');
+
+    // Typing f inside a text input must NOT toggle fullscreen
+    const scaleInput = page.locator('#divthm-scale-input');
+    await scaleInput.focus();
+    await page.keyboard.press('f');
+    await expect(toggleBtn).toHaveAttribute('aria-pressed', 'false');
+
+    const axe = await new AxeBuilder({ page }).analyze();
+    expect(axe.violations).toEqual([]);
+  });
 });

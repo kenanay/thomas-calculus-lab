@@ -3640,6 +3640,18 @@ h1 {
   }
 }
 
+/* Fullscreen layout expansion (triggered via Fullscreen API or F shortcut) */
+html:fullscreen .function-lab-container,
+html[data-fullscreen="true"] .function-lab-container {
+  max-width: min(1920px, 98vw);
+  padding-inline: 1rem;
+}
+
+html:fullscreen .shell,
+html[data-fullscreen="true"] .shell {
+  width: min(1800px, calc(100% - 32px));
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

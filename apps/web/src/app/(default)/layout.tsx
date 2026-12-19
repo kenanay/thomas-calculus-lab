@@ -3,6 +3,7 @@ import {NextIntlClientProvider} from 'next-intl';
 import {getMessages, getTranslations, setRequestLocale} from 'next-intl/server';
 import type {ReactNode} from 'react';
 
+import {FullscreenToggle} from '@/components/fullscreen-toggle';
 import {defaultLocale} from '@/i18n/routing';
 import '@/styles/globals.css';
 
@@ -27,6 +28,7 @@ export default async function DefaultLayout({children}: Readonly<{children: Reac
         <a className="skip-link" href="#main-content">Ana içeriğe geç</a>
         <NextIntlClientProvider locale={defaultLocale} messages={messages}>
           {children}
+          <FullscreenToggle locale={defaultLocale} />
         </NextIntlClientProvider>
       </body>
     </html>

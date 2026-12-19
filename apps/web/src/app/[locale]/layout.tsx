@@ -4,6 +4,7 @@ import {getMessages, getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import type {ReactNode} from 'react';
 
+import {FullscreenToggle} from '@/components/fullscreen-toggle';
 import {isLocale, locales, type Locale} from '@/i18n/routing';
 import '@/styles/globals.css';
 
@@ -45,6 +46,7 @@ export default async function LocaleLayout({children, params}: LocaleLayoutProps
         </a>
         <NextIntlClientProvider locale={locale} messages={messages}>
           {children}
+          <FullscreenToggle locale={locale} />
         </NextIntlClientProvider>
       </body>
     </html>
