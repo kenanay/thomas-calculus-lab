@@ -29,3 +29,15 @@ Kritik güvenlik veya matematik doğruluğu hatasında en küçük güvenli düz
 - Geri dönüş: `git revert` ile `16.4.3` + `package-lock.json` sürümüne anında dönülebilir.
 - Durum: Onaylandı
 - Onaylayan: Kenan AY (kullanıcı talebi)
+
+## CR-002
+- Talep: Dolaylı geliştirme/derleme bağımlılıklarındaki 10 `npm audit` açığının (`cross-spawn`, `minimatch`, `semver`, `vite`) kırıcı olmayan `npm audit fix` ile giderilmesi (`SEC-002`).
+- Neden: `npm audit` raporunda 2 kritik (`cross-spawn`, `vite`) ve 8 orta (`minimatch`, `semver`) düzey dolaylı dev/build bağımlılığı uyarısı mevcut.
+- Etkilenen plan/ADR: Yok (doğrudan bağımlılık sürümleri ve mimari değişmez; yalnız `package-lock.json` güncellenir).
+- Kapsam ve ilgili dosyalar: `package-lock.json`, `docs/CHANGE_CONTROL.md`, `tasks/SEC-002.md`, `docs/PROJECT_STATUS.md`.
+- Alternatif: Dolaylı uyarıları açık bırakmak (geliştirme/CI ortamında bilinen güvenlik açıkları kalır).
+- Risk: Çok düşük (yalnız semver uyumlu lockfile yamaları; `--force` kullanılmaz).
+- Test: `npm audit` (0 açık), `policy_guard`, `lint`, `typecheck`, `vitest` (237 dosya / 1.155 test), `npm run build` (239 statik sayfa, exit 0), `verify_static_export`, `audit_release_readiness`.
+- Geri dönüş: `git revert` ile önceki `package-lock.json` sürümüne dönülebilir.
+- Durum: Onaylandı
+- Onaylayan: Kenan AY (kullanıcı talebi)
