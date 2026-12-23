@@ -5,7 +5,7 @@ export const PARAMETRIC_CALCULUS_SNIPPETS: Record<
   string
 > = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.2: Calculus with Parametric Curves
+# Section 11.2: Calculus with Parametric Curves
 
 import math
 
@@ -32,7 +32,7 @@ print(
 )`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.2: Calculus with Parametric Curves
+// Section 11.2: Calculus with Parametric Curves
 
 const t = 1.0;
 
@@ -57,7 +57,7 @@ console.log(
 );`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.2: Calculus with Parametric Curves
+// Section 11.2: Calculus with Parametric Curves
 
 #include <cmath>
 #include <iomanip>
@@ -87,7 +87,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.2: Calculus with Parametric Curves
+// Section 11.2: Calculus with Parametric Curves
 
 fn main() {
     let t = 1.0_f64;

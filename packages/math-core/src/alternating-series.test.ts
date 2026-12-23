@@ -5,7 +5,7 @@ import {
   simulateAlternatingSeries,
 } from './alternating-series';
 
-describe('Thomas 10.6 Alternating Series and Conditional Convergence Math Engine', () => {
+describe('§10.6 Alternating Series and Conditional Convergence Math Engine', () => {
   it('exposes all 4 canonical Alternating Series models', () => {
     expect(Object.keys(ALTERNATING_SERIES_MODELS)).toEqual([
       'alt-harmonic',
@@ -71,7 +71,7 @@ describe('Thomas 10.6 Alternating Series and Conditional Convergence Math Engine
     expect(res.theorem16ErrorBound).toBeCloseTo(0.0476, 4);
   });
 
-  it('detects Condition 2 violation on Nonmonotonic Alternating Series (Thomas Ex. 2)', () => {
+  it('detects Condition 2 violation on Nonmonotonic Alternating Series (Ex. 2)', () => {
     const res = simulateAlternatingSeries({
       modelId: 'alt-nonmonotonic-trap',
       paramP: 1.0,

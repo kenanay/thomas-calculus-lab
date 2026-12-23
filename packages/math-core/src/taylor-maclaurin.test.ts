@@ -8,7 +8,7 @@ import {
   simulateTaylorMaclaurin,
 } from './taylor-maclaurin';
 
-describe('taylor-maclaurin (Thomas 10.8 Taylor and Maclaurin Series)', () => {
+describe('taylor-maclaurin (§10.8 Taylor and Maclaurin Series)', () => {
   it('exposes all 4 canonical Taylor and Maclaurin models with bilingual metadata', () => {
     expect(Object.keys(TAYLOR_MACLAURIN_MODELS)).toEqual([
       'maclaurin-exp',

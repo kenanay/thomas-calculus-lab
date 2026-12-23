@@ -26,7 +26,7 @@ export type FunctionMeta = Readonly<{
   rangeDescription: Readonly<{tr: string; en: string}>;
   domainDescription: Readonly<{tr: string; en: string}>;
   sourceSection: string;
-  sourceType: 'thomas' | 'ai-bridge';
+  sourceType: 'Calculus' | 'ai-bridge';
 }>;
 
 export type EvaluationOutput = Readonly<{
@@ -50,8 +50,8 @@ export const FUNCTION_CATALOG: Readonly<Record<RelationId, FunctionMeta>> = {
     domainInterval: {min: -Infinity, max: Infinity, minInclusive: false, maxInclusive: false},
     domainDescription: {tr: '(-∞, ∞)', en: '(-∞, ∞)'},
     rangeDescription: {tr: '[0, ∞)', en: '[0, ∞)'},
-    sourceSection: 'Thomas §1.1',
-    sourceType: 'thomas'
+    sourceSection: '§1.1',
+    sourceType: 'Calculus'
   },
   'square-root': {
     id: 'square-root',
@@ -60,8 +60,8 @@ export const FUNCTION_CATALOG: Readonly<Record<RelationId, FunctionMeta>> = {
     domainInterval: {min: 0, max: Infinity, minInclusive: true, maxInclusive: false},
     domainDescription: {tr: '[0, ∞)', en: '[0, ∞)'},
     rangeDescription: {tr: '[0, ∞)', en: '[0, ∞)'},
-    sourceSection: 'Thomas §1.1',
-    sourceType: 'thomas'
+    sourceSection: '§1.1',
+    sourceType: 'Calculus'
   },
   reciprocal: {
     id: 'reciprocal',
@@ -76,8 +76,8 @@ export const FUNCTION_CATALOG: Readonly<Record<RelationId, FunctionMeta>> = {
     },
     domainDescription: {tr: '(-∞, 0) ∪ (0, ∞)', en: '(-∞, 0) ∪ (0, ∞)'},
     rangeDescription: {tr: '(-∞, 0) ∪ (0, ∞)', en: '(-∞, 0) ∪ (0, ∞)'},
-    sourceSection: 'Thomas §1.1',
-    sourceType: 'thomas'
+    sourceSection: '§1.1',
+    sourceType: 'Calculus'
   },
   'semi-circle': {
     id: 'semi-circle',
@@ -86,8 +86,8 @@ export const FUNCTION_CATALOG: Readonly<Record<RelationId, FunctionMeta>> = {
     domainInterval: {min: -2, max: 2, minInclusive: true, maxInclusive: true},
     domainDescription: {tr: '[-2, 2]', en: '[-2, 2]'},
     rangeDescription: {tr: '[0, 2]', en: '[0, 2]'},
-    sourceSection: 'Thomas §1.1',
-    sourceType: 'thomas'
+    sourceSection: '§1.1',
+    sourceType: 'Calculus'
   },
   circle: {
     id: 'circle',
@@ -96,8 +96,8 @@ export const FUNCTION_CATALOG: Readonly<Record<RelationId, FunctionMeta>> = {
     domainInterval: {min: -2, max: 2, minInclusive: true, maxInclusive: true},
     domainDescription: {tr: '[-2, 2]', en: '[-2, 2]'},
     rangeDescription: {tr: '[-2, 2]', en: '[-2, 2]'},
-    sourceSection: 'Thomas §1.1 (Düşey Doğru Testi Karşı Örneği)',
-    sourceType: 'thomas'
+    sourceSection: '§1.1 (Düşey Doğru Testi Karşı Örneği)',
+    sourceType: 'Calculus'
   },
   relu: {
     id: 'relu',

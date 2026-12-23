@@ -5,7 +5,7 @@ import {
   listLinesPlanesModels
 } from './lines-planes';
 
-describe('lines-planes math-core (Thomas 12.5)', () => {
+describe('lines-planes math-core (§12.5)', () => {
   it('lists all 4 canonical 3D lines and planes models', () => {
     const models = listLinesPlanesModels();
     expect(models).toHaveLength(4);
@@ -17,7 +17,7 @@ describe('lines-planes math-core (Thomas 12.5)', () => {
     ]);
   });
 
-  it('evaluates ray-plane-intersection golden values at t = 1.00 (Thomas Ex. 5)', () => {
+  it('evaluates ray-plane-intersection golden values at t = 1.00 (Ex. 5)', () => {
     const res = evaluateLinesPlanes({
       modelId: 'ray-plane-intersection',
       parameterT: 1.0
@@ -33,7 +33,7 @@ describe('lines-planes math-core (Thomas 12.5)', () => {
     expect(res.queryPointSToPlaneDistance).toBeCloseTo(2 / 3, 6);
   });
 
-  it('evaluates thomas-line-plane-hit golden values at t = 1.00 (Thomas Ex. 8–9)', () => {
+  it('evaluates thomas-line-plane-hit golden values at t = 1.00 (Ex. 8–9)', () => {
     const res = evaluateLinesPlanes({
       modelId: 'thomas-line-plane-hit',
       parameterT: 1.0
@@ -47,7 +47,7 @@ describe('lines-planes math-core (Thomas 12.5)', () => {
     expect(res.queryPointSToPlaneDistance).toBeCloseTo(11 / 7, 6);
   });
 
-  it('evaluates two-planes-intersection-line golden values at t = 1.00 (Thomas Ex. 7 & 10)', () => {
+  it('evaluates two-planes-intersection-line golden values at t = 1.00 (Ex. 7 & 10)', () => {
     const res = evaluateLinesPlanes({
       modelId: 'two-planes-intersection-line',
       parameterT: 1.0

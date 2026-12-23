@@ -10,7 +10,7 @@ test.describe('Thomas 10.2 Sonsuz Seriler (Infinite Series) Laboratuvarı', () =
     await expect(
       page.getByRole('heading', { level: 1, name: 'Sonsuz Seriler' })
     ).toBeVisible();
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.2');
+    await expect(page.locator('body')).toContainText('§10.2');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Golden values for Geometric Series (a = 1.0, r = 0.5, N = 15)

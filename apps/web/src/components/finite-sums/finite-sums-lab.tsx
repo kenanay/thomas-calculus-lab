@@ -19,7 +19,7 @@ export function FiniteSumsLab({ locale }: FiniteSumsLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §5.1 (s. 299–310)"}</span>
+          <span className="source-tag">{"§5.1"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Kümülatif Metrikler & AUC-ROC'

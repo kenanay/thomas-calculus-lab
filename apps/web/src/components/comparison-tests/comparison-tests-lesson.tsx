@@ -100,8 +100,8 @@ export function ComparisonTestsLesson({ locale }: ComparisonTestsLessonProps) {
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.4'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.4'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.4'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.4'}
         </span>
         <h2 id="comparison-tests-lesson-heading" className="text-2xl font-bold text-slate-100">
           {isTr
@@ -116,7 +116,7 @@ export function ComparisonTestsLesson({ locale }: ComparisonTestsLessonProps) {
           <h3 className="text-sm font-bold text-emerald-400 uppercase tracking-wider mb-2">
             {isTr
               ? 'Katman 1–4 · Teorem 10: Doğrudan Karşılaştırma Testi (Direct Comparison Test)'
-              : 'Layer 1–4 · Theorem 10: Direct Comparison Test (Thomas p. 600)'}
+              : 'Layer 1–4 · Theorem 10: Direct Comparison Test (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
@@ -138,7 +138,7 @@ export function ComparisonTestsLesson({ locale }: ComparisonTestsLessonProps) {
           <h3 className="text-sm font-bold text-sky-400 uppercase tracking-wider mb-2">
             {isTr
               ? 'Katman 5–8 · Teorem 11: Limit Karşılaştırma Testi (Limit Comparison Test)'
-              : 'Layer 5–8 · Theorem 11: Limit Comparison Test (Thomas p. 601)'}
+              : 'Layer 5–8 · Theorem 11: Limit Comparison Test (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-2">
             {isTr

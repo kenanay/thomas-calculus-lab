@@ -8,7 +8,7 @@ import {
   getModelCriticalPoints
 } from './extreme-values';
 
-describe('Extreme Values Math Engine (Thomas 4.1)', () => {
+describe('Extreme Values Math Engine (§4.1)', () => {
   it('exposes exactly 5 models with valid metadata', () => {
     expect(EXTREME_VALUE_MODELS).toHaveLength(5);
     const meta = getExtremeValueModelMeta('cubic-polynomial');
@@ -95,7 +95,7 @@ describe('Extreme Values Math Engine (Thomas 4.1)', () => {
     });
   });
 
-  describe('Thomas 3-step procedure & EVT', () => {
+  describe('Calculus 3-step procedure & EVT', () => {
     it('validates golden case 1: cubic polynomial on [-0.5, 4.0]', () => {
       const res = evaluateExtremeValues('cubic-polynomial', -0.5, 4.0);
       expect(res.ok).toBe(true);

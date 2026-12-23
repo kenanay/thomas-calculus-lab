@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 2.5
+ * Chapter 2.5
  * Continuity (Süreklilik)
  *
  * Core mathematical engine for:
@@ -11,7 +11,7 @@
  *     - Removable (kaldırılabilir delik süreksizliği)
  *     - Jump (sıçrama süreksizliği)
  *     - Infinite (sonsuz süreksizlik)
- * - Thomas 13e Theorem 11: Intermediate Value Theorem (IVT / Ara Değer Teoremi)
+ * - Kalkülüs Theorem 11: Intermediate Value Theorem (IVT / Ara Değer Teoremi)
  *     If f is continuous on [a, b], and y0 is between f(a) and f(b), then there exists c in [a, b] such that f(c) = y0.
  *     Root finding via Bisection method.
  * - AI & Deep Learning bridge: Why continuity is mandatory for gradient descent,
@@ -238,7 +238,7 @@ export type IvtEvaluation = Readonly<{
 }>;
 
 /**
- * Thomas 13e Theorem 11: Intermediate Value Theorem (IVT)
+ * Calculus Theorem 11: Intermediate Value Theorem (IVT)
  * Validates that f is continuous on [a, b], targetY lies between f(a) and f(b),
  * and computes intermediate root c such that f(c) = targetY via Bisection.
  */

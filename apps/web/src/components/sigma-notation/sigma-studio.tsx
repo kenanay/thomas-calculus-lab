@@ -89,7 +89,7 @@ export function SigmaStudio({ locale }: SigmaStudioProps) {
             <span className="rounded-md bg-amber-500/20 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-amber-400">
               {isTr ? 'İNTERAKTİF SİGMA ATÖLYESİ' : 'INTERACTIVE SIGMA STUDIO'}
             </span>
-            <span className="text-xs text-slate-400">Thomas Ch. 5.2</span>
+            <span className="text-xs text-slate-400">Ch. 5.2</span>
           </div>
           <h2 id="sigma-studio-heading" className="mt-1 text-xl font-bold text-slate-100">
             {isTr

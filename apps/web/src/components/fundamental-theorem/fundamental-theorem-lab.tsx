@@ -19,7 +19,7 @@ export function FundamentalTheoremLab({ locale }: FundamentalTheoremLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §5.4 (s. 328–339)"}</span>
+          <span className="source-tag">{"§5.4"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Nöral ODE & Sürekli Akışlar'

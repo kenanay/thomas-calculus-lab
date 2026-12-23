@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 4.3
+ * Pure TypeScript Math Engine for Chapter 4.3
  * Monotonic Functions and the First Derivative Test
  * (Monoton Fonksiyonlar ve Birinci Türev Testi)
  *

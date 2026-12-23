@@ -5,8 +5,8 @@ import {
   listAccelerationModels
 } from './acceleration-components';
 
-describe('acceleration-components math-core (Thomas 13.5)', () => {
-  it('lists all 4 canonical Thomas 13.5 TNB and acceleration models', () => {
+describe('acceleration-components math-core (§13.5)', () => {
+  it('lists all 4 canonical §13.5 TNB and acceleration models', () => {
     const models = listAccelerationModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -83,7 +83,7 @@ describe('acceleration-components math-core (Thomas 13.5)', () => {
     expect(res.binormalLeakageAB).toBeCloseTo(0.0, 10);
   });
 
-  it('evaluates planar-quadratic-circle (Thomas 13.5 Ex. 3) with a_T=2, a_N=4, tau=0 at t = 1.00', () => {
+  it('evaluates planar-quadratic-circle (§13.5 Ex. 3) with a_T=2, a_N=4, tau=0 at t = 1.00', () => {
     const res = evaluateAccelerationComponents({
       modelId: 'planar-quadratic-circle',
       parameterT: 1.0

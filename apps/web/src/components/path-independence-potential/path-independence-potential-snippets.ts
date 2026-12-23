@@ -7,7 +7,7 @@ export const PATH_IND_GOLDEN_OUTPUT = [
 ].join('\n');
 
 export const PATH_IND_SNIPPETS: Record<PathIndSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §16.3 — Path Independence, Conservative Fields & Potentials
+  python: `# §16.3 — Path Independence, Conservative Fields & Potentials
 # Author: Kenan AY | Verified 6-decimal golden parity (Python 3)
 def integrate_bowed_work(field_fn, bend_b, n):
     dt = 1.0 / n
@@ -39,7 +39,7 @@ if __name__ == "__main__":
     e2 = integrate_bowed_work(ebm_f, 1.0, 20)
     print(f"AIEnergyLandscape20: exact=-4.000000, W1={e1:.6f}, W2={e2:.6f}, diff={e1 - e2:.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §16.3 — Path Independence, Conservative Fields & Potentials
+  typescript: `// §16.3 — Path Independence, Conservative Fields & Potentials
 // Author: Kenan AY | Verified 6-decimal golden parity
 function integrateBowedWork(
   fieldFn: (x: number, y: number) => [number, number],
@@ -69,7 +69,7 @@ const ebmF = (x: number, y: number): [number, number] => [-(x - 1) - 0.5 * x * y
 const e1 = integrateBowedWork(ebmF, 0, 20), e2 = integrateBowedWork(ebmF, 1, 20);
 console.log(\`AIEnergyLandscape20: exact=-4.000000, W1=\${e1.toFixed(6)}, W2=\${e2.toFixed(6)}, diff=\${(e1 - e2).toFixed(6)}\`);`,
 
-  cpp: `// Thomas' Calculus 13e §16.3 — Path Independence, Conservative Fields & Potentials
+  cpp: `// §16.3 — Path Independence, Conservative Fields & Potentials
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -O2 -std=c++17)
 #include <iomanip>
 #include <iostream>
@@ -104,7 +104,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §16.3 — Path Independence, Conservative Fields & Potentials
+  rust: `// §16.3 — Path Independence, Conservative Fields & Potentials
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 fn integrate_bowed_work<F>(field_fn: F, bend_b: f64, n: usize) -> f64
 where

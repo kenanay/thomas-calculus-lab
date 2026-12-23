@@ -9,7 +9,7 @@ export const POLAR_CONICS_SNIPPETS: Record<
   string
 > = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.7: Conics in Polar Coordinates
+# Section 11.7: Conics in Polar Coordinates
 
 import math
 
@@ -40,7 +40,7 @@ print(
 )`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.7: Conics in Polar Coordinates
+// Section 11.7: Conics in Polar Coordinates
 
 const theta = 1.00;
 
@@ -69,7 +69,7 @@ console.log(
 );`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.7: Conics in Polar Coordinates
+// Section 11.7: Conics in Polar Coordinates
 
 #include <cmath>
 #include <iomanip>
@@ -104,7 +104,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.7: Conics in Polar Coordinates
+// Section 11.7: Conics in Polar Coordinates
 
 fn main() {
     let theta = 1.00_f64;

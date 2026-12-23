@@ -303,7 +303,7 @@ export function InteractiveReflectionGraph({
       {/* Observation Insight Card */}
       <div className="plotter-insight-card">
         <div className="insight-header">
-          <span className="insight-pill">{isTr ? 'Thomas 1.6 Yansıma Kuralı' : 'Thomas 1.6 Reflection Rule'}</span>
+          <span className="insight-pill">{isTr ? '§1.6 Yansıma Kuralı' : '§1.6 Reflection Rule'}</span>
           <h3 className="insight-title">
             {isTr ? 'f ve f⁻¹ Eğrilerinin Geometrik Simetrisi' : 'Geometric Symmetry of f and f⁻¹'}
           </h3>

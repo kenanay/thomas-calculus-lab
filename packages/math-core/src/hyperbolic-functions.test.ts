@@ -13,7 +13,7 @@ import {
   GOLDEN_LN2
 } from './hyperbolic-functions';
 
-describe('Thomas 7.3 Hyperbolic Functions (Math Core)', () => {
+describe('§7.3 Hyperbolic Functions (Math Core)', () => {
   it('Golden Case: t = ln(2) matches exact analytical values (1.25, 0.75, 0.60)', () => {
     const coshVal = calcCosh(GOLDEN_LN2);
     const sinhVal = calcSinh(GOLDEN_LN2);

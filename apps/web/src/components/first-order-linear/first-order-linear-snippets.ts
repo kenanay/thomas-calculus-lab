@@ -2,7 +2,7 @@
  * @file first-order-linear-snippets.ts
  * @description Polyglot code examples for Section 9.2: First-Order Linear Differential Equations.
  *
- * Implements the integrating factor solution for Thomas 9.2 Example 2:
+ * Implements the integrating factor solution for §9.2 Example 2:
  *   x * dy/dx - 3y = x^2 (x > 0), y(1) = 1
  * Standard form: dy/dx - (3/x)y = x -> P(x) = -3/x, Q(x) = x
  * Integrating factor: v(x) = x^(-3)
@@ -28,8 +28,8 @@ export const FIRST_ORDER_LINEAR_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'first_order_linear.py',
     code: `"""
-Thomas' Calculus 13e - Section 9.2: First-Order Linear Equations
-Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (Thomas 9.2 Example 2)
+Section 9.2: First-Order Linear Equations
+Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (§9.2 Example 2)
 Developer: Kenan AY
 """
 
@@ -73,8 +73,8 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'firstOrderLinear.ts',
     code: `/**
- * Thomas' Calculus 13e - Section 9.2: First-Order Linear Equations
- * Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (Thomas 9.2 Example 2)
+ * Section 9.2: First-Order Linear Equations
+ * Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (§9.2 Example 2)
  * Developer: Kenan AY
  */
 
@@ -110,8 +110,8 @@ console.log(\`x = \${result.x} -> y = \${result.y} (expected 12.0, v = \${result
     label: 'C++17',
     filename: 'first_order_linear.cpp',
     code: `/**
- * Thomas' Calculus 13e - Section 9.2: First-Order Linear Equations
- * Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (Thomas 9.2 Example 2)
+ * Section 9.2: First-Order Linear Equations
+ * Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (§9.2 Example 2)
  * Developer: Kenan AY
  */
 
@@ -143,7 +143,7 @@ OdeResult solveLinearOde(double x, double c = 2.0) {
 int main() {
     auto res = solveLinearOde(2.0, 2.0);
     std::cout << std::fixed << std::setprecision(4);
-    std::cout << "Thomas 9.2 Ex. 2 C++ Solver (Kenan AY)\\n";
+    std::cout << "§9.2 Ex. 2 C++ Solver (Kenan AY)\\n";
     std::cout << "x = " << res.x << "\\n";
     std::cout << "v(x) = " << res.v << "\\n";
     std::cout << "Particular y_p = " << res.particular << "\\n";
@@ -160,8 +160,8 @@ int main() {
     label: 'Rust',
     filename: 'first_order_linear.rs',
     code: `/**
- * Thomas' Calculus 13e - Section 9.2: First-Order Linear Equations
- * Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (Thomas 9.2 Example 2)
+ * Section 9.2: First-Order Linear Equations
+ * Golden Case: x * dy/dx - 3y = x^2, y(1) = 1 (§9.2 Example 2)
  * Developer: Kenan AY
  */
 
@@ -189,7 +189,7 @@ pub fn solve_linear_ode(x: f64, c: f64) -> OdeResult {
 
 fn main() {
     let res = solve_linear_ode(2.0, 2.0);
-    println!("Thomas 9.2 Rust Solver - Developer: Kenan AY");
+    println!("§9.2 Rust Solver - Developer: Kenan AY");
     println!("x = {:.2} | v(x) = {:.4}", res.x, res.v);
     println!("Particular = {:.2} | Transient = {:.2}", res.particular, res.transient);
     println!("Total y(x) = {:.2} (expected 12.0) | Residual = {:.6}", res.y, res.residual);

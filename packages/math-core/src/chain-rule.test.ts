@@ -7,7 +7,7 @@ import {
 } from './chain-rule';
 
 describe('chain-rule math core', () => {
-  describe('polynomial-power model (Thomas Ex. 2)', () => {
+  describe('polynomial-power model (Ex. 2)', () => {
     it('evaluates golden case at x = 1.0 accurately', () => {
       const res = evaluateChainRule('polynomial-power', 1.0);
       expect(res.ok).toBe(true);

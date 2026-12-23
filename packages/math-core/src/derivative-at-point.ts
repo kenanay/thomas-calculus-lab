@@ -1,4 +1,4 @@
-/** Thomas' Calculus 13e Section 3.1: Tangents and the Derivative at a Point. */
+/** Section 3.1: Tangents and the Derivative at a Point. */
 
 import type {Point2D} from './index';
 import type {LineEquation} from './rates-and-tangents';

@@ -1,7 +1,7 @@
 /**
  * @file ftc-snippets.ts
  * @description Polyglot code examples (Python, TypeScript, C++17, Rust)
- * calculating the golden case for Thomas' Calculus 13e Section 5.4:
+ * calculating the golden case for Section 5.4:
  * "The Fundamental Theorem of Calculus"
  * Model: f(t) = t^2 on interval [0, 3] with accumulation F(x) = \int_0^x t^2 dt = x^3/3.
  * 
@@ -37,7 +37,7 @@ export const FTC_POLYGLOT_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'ru
     descriptionTr: 'Python 3 ile alan birikimi F(x) = ∫₀ˣ t² dt hesabı, F\'(x) = f(x) türev sınaması ve FTC 2 integral hesabı.',
     descriptionEn: 'Python 3 calculation of accumulation F(x) = ∫₀ˣ t² dt, verification of F\'(x) = f(x), and FTC 2 evaluation.',
     code: `"""
-Thomas' Calculus 13e Section 5.4 - The Fundamental Theorem of Calculus
+Section 5.4 - The Fundamental Theorem of Calculus
 Model: f(t) = t^2 on [a, b] = [0, 3], evaluated at x = 2.0
 Developer: Kenan AY
 """
@@ -66,7 +66,7 @@ if __name__ == "__main__":
     num_deriv = numerical_derivative(F, x)
     integral_val = ftc_part2_integral(0.0, 3.0)
 
-    print(f"=== Thomas' Calculus 5.4: FTC Golden Case ===")
+    print(f"=== 5.4: FTC Golden Case ===")
     print(f"1. Accumulation F(2.0) = {accum_val:.6f} (Exact: 8/3 ≈ 2.666667)")
     print(f"2. FTC Part 1 Exact Derivative F'(2.0) = f(2.0) = {exact_deriv:.6f}")
     print(f"3. Numerical Central Difference = {num_deriv:.6f} (Error: {abs(exact_deriv - num_deriv):.2e})")
@@ -80,7 +80,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli birikim fonksiyonu F(x), merkezi fark bölümü türevi ve FTC Part 2 hesaplaması.',
     descriptionEn: 'Type-safe TypeScript implementation of accumulation F(x), central difference derivative, and FTC Part 2.',
     code: `/**
- * Thomas' Calculus 13e Section 5.4 - The Fundamental Theorem of Calculus
+ * Section 5.4 - The Fundamental Theorem of Calculus
  * Model: f(t) = t^2 on [a, b] = [0, 3], evaluated at x = 2.0
  * Developer: Kenan AY
  */
@@ -121,7 +121,7 @@ console.log(\`FTC 2 Integral [0, 3] = \${integralVal.toFixed(6)}\`); // 9.000000
     descriptionTr: 'C++17 standardında yüksek hassasiyetli birikim ve merkezi fark türevi ile FTC doğrulaması.',
     descriptionEn: 'High-precision C++17 implementation of accumulation and central difference derivative for FTC.',
     code: `/**
- * Thomas' Calculus 13e Section 5.4 - The Fundamental Theorem of Calculus
+ * Section 5.4 - The Fundamental Theorem of Calculus
  * Model: f(t) = t^2 on [a, b] = [0, 3], evaluated at x = 2.0
  * Developer: Kenan AY
  */
@@ -170,7 +170,7 @@ int main() {
     descriptionTr: 'Rust ile bellek güvenli ve sıfır maliyetli soyutlamayla FTC 1 ve FTC 2 analitik doğrulaması.',
     descriptionEn: 'Zero-cost, memory-safe Rust implementation of FTC 1 and FTC 2 analytical verification.',
     code: `/**
- * Thomas' Calculus 13e Section 5.4 - The Fundamental Theorem of Calculus
+ * Section 5.4 - The Fundamental Theorem of Calculus
  * Model: f(t) = t^2 on [a, b] = [0, 3], evaluated at x = 2.0
  * Developer: Kenan AY
  */

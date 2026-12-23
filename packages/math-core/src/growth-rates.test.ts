@@ -6,7 +6,7 @@ import {
   simulateAttentionScaling
 } from './growth-rates';
 
-describe('growth-rates (Thomas 7.4 Relative Rates of Growth)', () => {
+describe('growth-rates (§7.4 Relative Rates of Growth)', () => {
   it('Model 1: verifies exponential dominance eˣ vs x³', () => {
     const { fVal, gVal } = evaluateGrowthFunctions('exponential-vs-poly', 10, 3);
     expect(fVal).toBeCloseTo(Math.exp(10), 2);

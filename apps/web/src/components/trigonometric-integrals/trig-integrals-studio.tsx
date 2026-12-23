@@ -203,7 +203,7 @@ export function TrigIntegralsStudio({ locale }: TrigIntegralsStudioProps) {
               : (isTr ? 'Tek Kuvvet u-Dönüşümü' : 'Odd Power u-Sub')}
           </div>
           <span className="text-[10px] text-slate-400 block mt-0.5">
-            {isTr ? 'Thomas 8.3 Kuralı' : 'Thomas 8.3 Rule'}
+            {isTr ? '§8.3 Kuralı' : '§8.3 Rule'}
           </span>
         </div>
       </div>

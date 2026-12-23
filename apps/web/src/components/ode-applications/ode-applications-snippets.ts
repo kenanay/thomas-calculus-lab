@@ -2,7 +2,7 @@
  * @file ode-applications-snippets.ts
  * @description Polyglot code examples for Section 9.3: Applications of Differential Equations.
  *
- * Implements the continuous mixing tank solver (Thomas 9.3 Example 1):
+ * Implements the continuous mixing tank solver (§9.3 Example 1):
  *   dy/dt + (r/V)y = r * c_in
  * Parameters: V = 100 L, r = 5 L/min, c_in = 0.2 kg/L, y(0) = 10 kg
  * Exact solution: y(t) = 20 - 10 * exp(-0.05 * t)
@@ -28,8 +28,8 @@ export const ODE_APPLICATIONS_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'brine_mixing_simulation.py',
     code: `"""
-Thomas' Calculus 13e - Section 9.3: Applications of Differential Equations
-Canonical Case: Constant-Volume Brine Tank (Thomas 9.3 Example 1)
+Section 9.3: Applications of Differential Equations
+Canonical Case: Constant-Volume Brine Tank (§9.3 Example 1)
 Developer: Kenan AY
 """
 import math
@@ -63,8 +63,8 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'brineMixing.ts',
     code: `/**
- * Thomas' Calculus 13e - Section 9.3: Applications of Differential Equations
- * Canonical Case: Constant-Volume Brine Tank (Thomas 9.3 Example 1)
+ * Section 9.3: Applications of Differential Equations
+ * Canonical Case: Constant-Volume Brine Tank (§9.3 Example 1)
  * Developer: Kenan AY
  */
 
@@ -103,8 +103,8 @@ console.log(\`t = \${res.t} min -> y = \${res.saltMass.toFixed(4)} kg (expected 
     label: 'C++17',
     filename: 'brine_mixing.cpp',
     code: `/**
- * Thomas' Calculus 13e - Section 9.3: Applications of Differential Equations
- * Canonical Case: Constant-Volume Brine Tank (Thomas 9.3 Example 1)
+ * Section 9.3: Applications of Differential Equations
+ * Canonical Case: Constant-Volume Brine Tank (§9.3 Example 1)
  * Developer: Kenan AY
  */
 
@@ -133,7 +133,7 @@ BrineResult solveBrineTank(double t, double v = 100.0, double r = 5.0, double ci
 int main() {
     auto res = solveBrineTank(20.0);
     std::cout << std::fixed << std::setprecision(4);
-    std::cout << "Thomas 9.3 Brine Tank Solver (Kenan AY)\\n";
+    std::cout << "§9.3 Brine Tank Solver (Kenan AY)\\n";
     std::cout << "t = " << res.t << " min (tau = " << res.timeConstant << ")\\n";
     std::cout << "Salt Mass y(t)   = " << res.saltMass << " kg (expected 16.3212)\\n";
     std::cout << "Concentration    = " << res.concentration << " kg/L\\n";
@@ -149,8 +149,8 @@ int main() {
     label: 'Rust',
     filename: 'brine_mixing.rs',
     code: `/**
- * Thomas' Calculus 13e - Section 9.3: Applications of Differential Equations
- * Canonical Case: Constant-Volume Brine Tank (Thomas 9.3 Example 1)
+ * Section 9.3: Applications of Differential Equations
+ * Canonical Case: Constant-Volume Brine Tank (§9.3 Example 1)
  * Developer: Kenan AY
  */
 
@@ -182,7 +182,7 @@ pub fn solve_brine_tank(t: f64, v: f64, r: f64, cin: f64, y0: f64) -> BrineResul
 
 fn main() {
     let res = solve_brine_tank(20.0, 100.0, 5.0, 0.2, 10.0);
-    println!("Thomas 9.3 Rust Brine Solver - Developer: Kenan AY");
+    println!("§9.3 Rust Brine Solver - Developer: Kenan AY");
     println!("t = {:.1} min | tau = {:.1} min", res.t, res.time_constant);
     println!("Salt Mass y(t) = {:.4} kg (expected 16.3212)", res.salt_mass);
     println!("Concentration  = {:.4} kg/L | Steady = {:.1} kg", res.concentration, res.steady_state);

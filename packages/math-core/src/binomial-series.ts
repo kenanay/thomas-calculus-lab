@@ -168,7 +168,7 @@ function factorial(n: number): number {
 
 /**
  * Generalized binomial coefficient C(m, k) = m(m - 1)...(m - k + 1) / k!
- * for any real exponent m and non-negative integer k (Thomas 10.10, p. 639).
+ * for any real exponent m and non-negative integer k (§10.10).
  */
 export function generalizedBinomialCoefficient(m: number, k: number): number {
   const safeK = Math.max(0, Math.round(k));

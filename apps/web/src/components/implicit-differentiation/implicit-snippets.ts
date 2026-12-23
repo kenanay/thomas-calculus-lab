@@ -1,5 +1,5 @@
 /**
- * Code snippets for Implicit Differentiation - Thomas' Calculus 13e Section 3.7
+ * Code snippets for Implicit Differentiation - Section 3.7
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate the Folium of Descartes: x^3 + y^3 - 9xy = 0
  * at golden point (4, 2):
@@ -54,7 +54,7 @@ const pythonSnippet: CodeSnippet = {
         "normal_b": normal_b,
     }
 
-# Thomas Örnek 2 altın noktası (4, 2)
+# Örnek 2 altın noktası (4, 2)
 res = evaluate_implicit_folium(4.0, 2.0)
 print(f"Nokta: ({res['x']}, {res['y']})")
 print(f"  F(x, y) kalıntı = {res['residual']:.6f}")
@@ -63,8 +63,8 @@ print(f"  Normal eğimi m_norm = {res['normal_slope']:.4f} (Beklenen: -0.8000)")
 print(f"  Diklik kontrolü m * m_norm = {res['slope'] * res['normal_slope']:.4f}")
 # Çıktı: m = 1.2500, m_norm = -0.8000, çarpım = -1.0000`,
   explanation: {
-    tr: 'Python kodu Thomas 3.7 Örnek 2 kapalı diferansiyel formülünü uygular. (4, 2) noktasında teğet eğimini 1.2500, normal eğimini -0.8000 ve bunların çarpımını -1.0000 (dik açı) olarak doğrular.',
-    en: 'The Python code evaluates Thomas 3.7 Ex. 2 implicit derivative. At (4, 2), it yields tangent slope 1.2500, normal slope -0.8000, and their product -1.0000 (orthogonality).',
+    tr: 'Python kodu §3.7 Örnek 2 kapalı diferansiyel formülünü uygular. (4, 2) noktasında teğet eğimini 1.2500, normal eğimini -0.8000 ve bunların çarpımını -1.0000 (dik açı) olarak doğrular.',
+    en: 'The Python code evaluates §3.7 Ex. 2 implicit derivative. At (4, 2), it yields tangent slope 1.2500, normal slope -0.8000, and their product -1.0000 (orthogonality).',
   },
 };
 

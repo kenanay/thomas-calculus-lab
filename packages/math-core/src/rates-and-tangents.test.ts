@@ -5,7 +5,7 @@ import {
   sampleRatesCurvePoints
 } from './rates-and-tangents';
 
-describe('Thomas 2.1 Rates of Change and Tangents to Curves', () => {
+describe('§2.1 Rates of Change and Tangents to Curves', () => {
   describe('Parabola f(x) = x^2 at x0 = 1', () => {
     it('calculates secant slopes that converge to tangent slope 2 as h -> 0', () => {
       const stateH1 = computeSecantTangentState('parabola', 1.0, 1.0);
@@ -38,7 +38,7 @@ describe('Thomas 2.1 Rates of Change and Tangents to Curves', () => {
     });
   });
 
-  describe('Galileo Free Fall Model s(t) = 4.9 t^2 at t = 2 (Thomas 2.1 example)', () => {
+  describe('Galileo Free Fall Model s(t) = 4.9 t^2 at t = 2 (§2.1 example)', () => {
     it('verifies average velocities converge to instantaneous velocity 19.6 m/s', () => {
       // Interval [2, 3]: average velocity = 24.5 m/s
       const state1 = computeSecantTangentState('free-fall', 2.0, 1.0);

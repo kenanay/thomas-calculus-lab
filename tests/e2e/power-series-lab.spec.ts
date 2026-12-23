@@ -6,7 +6,7 @@ test.describe('SEQ-007: Power Series Lab (/tr/konular/kuvvet-serileri & /en/topi
     await page.goto('/tr/konular/kuvvet-serileri');
 
     await expect(page.locator('h1')).toContainText('Kuvvet Serileri');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.7');
+    await expect(page.locator('body')).toContainText('§10.7');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Default model: geom-power-series at x = 0.50, N = 8 -> P_8 = 1.9961, f(x) = 2.0000, P'_8 = 3.9219, I_8 = 0.6930
@@ -88,7 +88,7 @@ test.describe('SEQ-007: Power Series Lab (/tr/konular/kuvvet-serileri & /en/topi
     await page.goto('/en/topics/power-series');
 
     await expect(page.locator('h1')).toContainText('Power Series');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.7');
+    await expect(page.locator('body')).toContainText('§10.7');
     await expect(page.locator('body')).toContainText('1.9961');
     await expect(page.locator('body')).toContainText('3.9219');
 

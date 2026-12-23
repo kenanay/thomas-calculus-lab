@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.9: Convergence of Taylor Series
+ * Chapter 10.9: Convergence of Taylor Series
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case at x = 1.0, order n = 6:
  * 1) Exponential Remainder Estimation (Theorems 23 & 24, M = e^1 = 2.7183):
@@ -32,7 +32,7 @@ export const TAYLOR_CONVERGENCE_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'taylor_convergence_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.9 Convergence of Taylor Series
+    code: `# Developer: Kenan AY — §10.9 Convergence of Taylor Series
 import math
 
 def solve_taylor_convergence(x: float = 1.0, order_n: int = 6) -> None:
@@ -62,7 +62,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'taylorConvergenceSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.9 Convergence of Taylor Series
+    code: `// Developer: Kenan AY — §10.9 Convergence of Taylor Series
 export function solveTaylorConvergence(x = 1.0, orderN = 6): string {
   let pExp = 0;
   let pSin = 0;
@@ -101,7 +101,7 @@ console.log(solveTaylorConvergence(1.0, 6));
     label: 'C++17',
     filename: 'taylor_convergence_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.9 Convergence of Taylor Series
+    code: `// Developer: Kenan AY — §10.9 Convergence of Taylor Series
 #include <algorithm>
 #include <cmath>
 #include <iomanip>
@@ -148,7 +148,7 @@ int main() {
     label: 'Rust',
     filename: 'taylor_convergence_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.9 Convergence of Taylor Series
+    code: `// Developer: Kenan AY — §10.9 Convergence of Taylor Series
 fn main() {
     let x: f64 = 1.0;
     let order_n: i32 = 6;

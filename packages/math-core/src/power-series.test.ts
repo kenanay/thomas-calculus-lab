@@ -8,7 +8,7 @@ import {
   simulatePowerSeries,
 } from './power-series';
 
-describe('power-series (Thomas 10.7 Power Series)', () => {
+describe('power-series (§10.7 Power Series)', () => {
   it('exposes all 4 canonical power series models with bilingual metadata', () => {
     expect(Object.keys(POWER_SERIES_MODELS)).toEqual([
       'geom-power-series',

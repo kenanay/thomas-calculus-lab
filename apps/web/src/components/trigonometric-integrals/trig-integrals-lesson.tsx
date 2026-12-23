@@ -109,13 +109,13 @@ export function TrigIntegralsLesson({ locale }: TrigIntegralsLessonProps) {
         </span>
         <h2 className="text-2xl font-bold text-white tracking-tight">
           {isTr
-            ? 'Thomas 8.3: Trigonometrik İntegraller, Kuvvet İndirgeme ve Ortogonallik'
-            : 'Thomas 8.3: Trigonometric Integrals, Power Reduction & Orthogonality'}
+            ? '§8.3: Trigonometrik İntegraller, Kuvvet İndirgeme ve Ortogonallik'
+            : '§8.3: Trigonometric Integrals, Power Reduction & Orthogonality'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
           {isTr
-            ? 'Thomas\' Calculus 13e s. 469–475 temel alınarak; Pisagor özdeşlikleri, tek/çift kuvvet stratejileri, yarım açı formülleri, sekant-tanjant dönüşümleri ve Fourier spektral harmonik köprüsü.'
-            : 'Based on Thomas\' Calculus 13e pp. 469–475; Pythagorean identities, odd/even power strategies, half-angle formulas, secant-tangent transformations, and Fourier spectral harmonic bridge.'}
+            ? 'Kalkülüs\' Calculus temel alınarak; Pisagor özdeşlikleri, tek/çift kuvvet stratejileri, yarım açı formülleri, sekant-tanjant dönüşümleri ve Fourier spektral harmonik köprüsü.'
+            : 'Based on Calculus\' Calculus ; Pythagorean identities, odd/even power strategies, half-angle formulas, secant-tangent transformations, and Fourier spectral harmonic bridge.'}
         </p>
 
         {/* Tab Switcher */}
@@ -288,7 +288,7 @@ export function TrigIntegralsLesson({ locale }: TrigIntegralsLessonProps) {
 
           {/* Attribution */}
           <div className="pt-4 border-t border-slate-800 text-xs text-slate-400 flex justify-between items-center">
-            <span>Kaynak: <strong>Thomas&apos; Calculus 13e, Bölüm 8.3 (s. 469–475)</strong></span>
+            <span>Kaynak: <strong>Kalkülüs&apos; Calculus , Bölüm 8.3</strong></span>
             <span>Geliştirici: <strong>Kenan AY</strong></span>
           </div>
         </div>

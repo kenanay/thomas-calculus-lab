@@ -13,7 +13,7 @@ export const SPACE_VECTORS_SNIPPETS: Record<
   SpaceVectorsSnippetLanguage,
   string
 > = {
-  python: `# Developer: Kenan AY | Thomas' Calculus 13e §12.2 Vectors
+  python: `# Developer: Kenan AY | §12.2 Vectors
 import math
 
 def solve_vector_combination(u: tuple[float, float, float], v: tuple[float, float, float], k: float):
@@ -29,7 +29,7 @@ w2, nu2, nw2, uw2 = solve_vector_combination((1.0, -2.0, 2.0), (2.0, 2.0, -1.0),
 print(f"VectorCombo (k=1.50): w=({w1[0]:.2f}, {w1[1]:.2f}, {w1[2]:.2f}), |u|={nu1:.6f}, |w|={nw1:.6f}, u_hat=({uw1[0]:.6f}, {uw1[1]:.6f}, {uw1[2]:.6f})")
 print(f"UnitVelocity (k=1.50): w=({w2[0]:.2f}, {w2[1]:.2f}, {w2[2]:.2f}), |u|={nu2:.6f}, |w|={nw2:.6f}, u_hat=({uw2[0]:.6f}, {uw2[1]:.6f}, {uw2[2]:.6f})")`,
 
-  typescript: `// Developer: Kenan AY | Thomas' Calculus 13e §12.2 Vectors
+  typescript: `// Developer: Kenan AY | §12.2 Vectors
 import { evaluateSpaceVectorLab } from '@calculus/math-core';
 
 const c1 = evaluateSpaceVectorLab({ modelId: 'displacement-combination', k: 1.5 });
@@ -42,7 +42,7 @@ console.log(
   \`UnitVelocity (k=1.50): w=(\${c2.resultantW.x.toFixed(2)}, \${c2.resultantW.y.toFixed(2)}, \${c2.resultantW.z.toFixed(2)}), |u|=\${c2.normU.toFixed(6)}, |w|=\${c2.normW.toFixed(6)}, u_hat=(\${c2.unitW.x.toFixed(6)}, \${c2.unitW.y.toFixed(6)}, \${c2.unitW.z.toFixed(6)})\`
 );`,
 
-  cpp: `// Developer: Kenan AY | Thomas' Calculus 13e §12.2 Vectors
+  cpp: `// Developer: Kenan AY | §12.2 Vectors
 #include <cmath>
 #include <cstdio>
 
@@ -63,7 +63,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Developer: Kenan AY | Thomas' Calculus 13e §12.2 Vectors
+  rust: `// Developer: Kenan AY | §12.2 Vectors
 fn print_case(name: &str, u: (f64, f64, f64), v: (f64, f64, f64), k: f64) {
     let w = (u.0 + k * v.0, u.1 + k * v.1, u.2 + k * v.2);
     let nu = (u.0 * u.0 + u.1 * u.1 + u.2 * u.2).sqrt();

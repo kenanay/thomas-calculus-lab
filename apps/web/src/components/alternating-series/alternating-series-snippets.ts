@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.6: Alternating Series and Conditional Convergence
+ * Chapter 10.6: Alternating Series and Conditional Convergence
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case:
  * 1) Alternating Harmonic (Conditionally Convergent, p=1): ∑ (-1)^(n-1)/n = ln 2 at N = 10
@@ -32,7 +32,7 @@ export const ALTERNATING_SERIES_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'alternating_series_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.6 Alternating Series
+    code: `# Developer: Kenan AY — §10.6 Alternating Series
 import math
 
 def solve_alternating_series(n_terms: int = 10) -> None:
@@ -59,7 +59,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'alternatingSeriesSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.6 Alternating Series
+    code: `// Developer: Kenan AY — §10.6 Alternating Series
 export function solveAlternatingSeries(nTerms = 10): string {
   let sHarm = 0;
   let sP2 = 0;
@@ -91,7 +91,7 @@ console.log(solveAlternatingSeries(10));
     label: 'C++17',
     filename: 'alternating_series_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.6 Alternating Series
+    code: `// Developer: Kenan AY — §10.6 Alternating Series
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -133,7 +133,7 @@ int main() {
     label: 'Rust',
     filename: 'alternating_series_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.6 Alternating Series
+    code: `// Developer: Kenan AY — §10.6 Alternating Series
 use std::f64::consts::{LN_2, PI};
 
 fn main() {

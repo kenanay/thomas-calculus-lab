@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 8.1 - Using Basic Integration Formulas
+ * Section 8.1 - Using Basic Integration Formulas
  * Polyglot code benchmarks in Python, TypeScript, C++17, and Rust.
  *
  * All implementations evaluate identical cases:
@@ -29,7 +29,7 @@ export const INTEGRATION_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'rus
     descriptionTr: 'Python 3 ile temel integral formülleri, tam kareye tamamlama, eşlenik açılımı ve FTC doğrulaması.',
     descriptionEn: 'Python 3 evaluation of basic integration formulas, completing the square, conjugate expansion, and FTC verification.',
     code: `"""
-Thomas' Calculus 13e Section 8.1 - Using Basic Integration Formulas
+Section 8.1 - Using Basic Integration Formulas
 Golden Cases:
 1. Standard Arctan: int_0^1 1/(1+x^2) dx = pi/4 ≈ 0.785398
 2. Completing Square: int_0^1 1/(x^2+2x+2) dx = arctan(2) - arctan(1) ≈ 0.321751
@@ -86,7 +86,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli analitik çözücüler ve bileşik Simpson integrasyon sınaması.',
     descriptionEn: 'Type-safe TypeScript analytical solvers and composite Simpson integration testing.',
     code: `/**
- * Thomas' Calculus 13e Section 8.1 - Using Basic Integration Formulas
+ * Section 8.1 - Using Basic Integration Formulas
  *
  * Developer: Kenan AY
  */
@@ -129,7 +129,7 @@ console.log('5. FTC delta at x=0.5:', verifyFTC().delta);
     descriptionTr: 'C++17 <cmath> ile yüksek başarımlı analitik integral ve türev doğrulama.',
     descriptionEn: 'High-performance analytical integration and derivative check using C++17 <cmath>.',
     code: `/**
- * Thomas' Calculus 13e Section 8.1 - Using Basic Integration Formulas
+ * Section 8.1 - Using Basic Integration Formulas
  * Target: C++17
  *
  * Developer: Kenan AY
@@ -182,7 +182,7 @@ int main() {
     descriptionTr: 'Rust sıfır maliyetli soyutlamalarla temel integral formülleri ve FTC doğrulaması.',
     descriptionEn: 'Rust zero-cost abstractions evaluating basic integration formulas and FTC verification.',
     code: `/**
- * Thomas' Calculus 13e Section 8.1 - Using Basic Integration Formulas
+ * Section 8.1 - Using Basic Integration Formulas
  * Target: Rust 2021
  *
  * Developer: Kenan AY

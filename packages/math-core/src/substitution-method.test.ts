@@ -4,7 +4,7 @@ import {
   simulateNormalizingFlow1D,
 } from './substitution-method';
 
-describe('Substitution Method for Indefinite Integrals (Thomas 5.5)', () => {
+describe('Substitution Method for Indefinite Integrals (§5.5)', () => {
   describe('Canonical Model 1: Polynomial Root Substitution (Golden Case)', () => {
     it('evaluates golden values and verifies derivative matching at x = 1.0', () => {
       const state = calculateSubstitutionState('sub-poly-root', 1.0);

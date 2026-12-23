@@ -19,7 +19,7 @@ export function GrowthLab({ locale }: GrowthLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §7.4 (s. 449–455)"}</span>
+          <span className="source-tag">{"§7.4"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Büyük Dil Modellerinde (LLM) Transformer Dikkat Matrisi O(N²) Karmaşıklığı'

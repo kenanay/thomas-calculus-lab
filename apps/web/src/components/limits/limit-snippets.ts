@@ -12,7 +12,7 @@ export const LIMIT_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §2.2 - Limits & Numerical Stability
+    code: `// §2.2 - Limits & Numerical Stability
 // f(x) = (sqrt(x^2 + 100) - 10) / x^2 as x -> 0 (Analytic Limit: 0.05)
 
 function naiveLimit(x: number): number {
@@ -38,7 +38,7 @@ for (const x of testSteps) {
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.11+ / PyPy',
-    code: `# Thomas' Calculus 13e §2.2 - Limits & Numerical Stability
+    code: `# §2.2 - Limits & Numerical Stability
 # f(x) = (sqrt(x^2 + 100) - 10) / x^2 as x -> 0 (Analytic Limit: 0.05)
 import math
 
@@ -62,7 +62,7 @@ for x in test_steps:
     language: 'rust',
     label: 'Rust',
     compiler: 'Rust 1.92+ (rustc --edition=2021)',
-    code: `// Thomas' Calculus 13e §2.2 - Limits & Numerical Stability
+    code: `// §2.2 - Limits & Numerical Stability
 // f(x) = (sqrt(x^2 + 100) - 10) / x^2 as x -> 0 (Analytic Limit: 0.05)
 
 pub fn naive_limit(x: f64) -> f64 {
@@ -90,7 +90,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'GCC 14 / Clang 19 (-std=c++20 -O3)',
-    code: `// Thomas' Calculus 13e §2.2 - Limits & Numerical Stability
+    code: `// §2.2 - Limits & Numerical Stability
 // f(x) = (sqrt(x^2 + 100) - 10) / x^2 as x -> 0 (Analytic Limit: 0.05)
 #include <iostream>
 #include <iomanip>
@@ -125,7 +125,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'GCC 14 / Clang 19 (-std=c11 -O3 -lm)',
-    code: `// Thomas' Calculus 13e §2.2 - Limits & Numerical Stability
+    code: `// §2.2 - Limits & Numerical Stability
 // f(x) = (sqrt(x^2 + 100) - 10) / x^2 as x -> 0 (Analytic Limit: 0.05)
 #include <stdio.h>
 #include <math.h>

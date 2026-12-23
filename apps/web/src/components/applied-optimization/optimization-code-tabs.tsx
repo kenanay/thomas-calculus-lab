@@ -61,8 +61,8 @@ export function OptimizationCodeTabs({ locale }: OptimizationCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? "Her kod örneği Thomas 13e Bölüm 4.6 altın durumunu bağımsız olarak hesaplar: L = 24 cm levha için V'(x) = 12x² - 192x + 576 = 0 türev kökünü x = 4 cm olarak çözer, V''(4) = -96 < 0 ikinci türev testini uygular ve taban 16×16 cm ile 1024 cm³ mutlak maksimum hacmi kanıtlar."
-              : "Each code snippet independently computes the Thomas 13e Section 4.6 golden case: for a sheet L = 24 cm, solving V'(x) = 12x² - 192x + 576 = 0 root at x = 4 cm, evaluating V''(4) = -96 < 0, and confirming the absolute maximum volume 1024 cm³ with a 16x16 cm base."}
+              ? "Her kod örneği Bölüm 4.6 altın durumunu bağımsız olarak hesaplar: L = 24 cm levha için V'(x) = 12x² - 192x + 576 = 0 türev kökünü x = 4 cm olarak çözer, V''(4) = -96 < 0 ikinci türev testini uygular ve taban 16×16 cm ile 1024 cm³ mutlak maksimum hacmi kanıtlar."
+              : "Each code snippet independently computes the Section 4.6 golden case: for a sheet L = 24 cm, solving V'(x) = 12x² - 192x + 576 = 0 root at x = 4 cm, evaluating V''(4) = -96 < 0, and confirming the absolute maximum volume 1024 cm³ with a 16x16 cm base."}
           </p>
         </div>
       </header>

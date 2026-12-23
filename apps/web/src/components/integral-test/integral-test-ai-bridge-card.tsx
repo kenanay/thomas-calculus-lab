@@ -41,7 +41,7 @@ export function IntegralTestAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-5">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.3’teki <strong>İntegral Testi (Teorem 9)</strong>,{' '}
+            10.3’teki <strong>İntegral Testi (Teorem 9)</strong>,{' '}
             <strong>p-Serisi Eşiği (p &gt; 1)</strong> ve{' '}
             <strong>İntegral Kalan Kestirimi</strong>, stokastik optimizasyon ve büyük dil
             modellerinin (LLM) ölçeklenme yasalarında doğrudan kullanılır.{' '}
@@ -55,7 +55,7 @@ export function IntegralTestAiBridgeCard({
           <>
             The <strong>Integral Test (Theorem 9)</strong>, the{' '}
             <strong>p-Series Threshold (p &gt; 1)</strong>, and the{' '}
-            <strong>Integral Remainder Estimate</strong> in Thomas’ Calculus 10.3 directly govern
+            <strong>Integral Remainder Estimate</strong> in 10.3 directly govern
             stochastic optimization and Neural Scaling Laws. The celebrated{' '}
             <em>Robbins–Monro Theorem (1951)</em> for <strong>Stochastic Gradient Descent (SGD)</strong>{' '}
             relies directly on the p-Series Integral Test to choose step sizes{' '}

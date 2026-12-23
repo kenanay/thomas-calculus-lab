@@ -20,7 +20,7 @@ export function AntiderivativesLesson({ locale }: AntiderivativesLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Ters Türevler (Antiderivatives)'
             : '📚 15-Layer Pedagogy: Antiderivatives'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.8 (s. 281–294)"}</span>
+        <span className="source-tag">{"§4.8"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -345,12 +345,12 @@ export function AntiderivativesLesson({ locale }: AntiderivativesLessonProps) {
             </span>
             <p className="mb-2">
               {isTr
-                ? 'Ters türev alma, kalkülüsün iki ana direği olan Diferansiyel ve İntegral hesapları birbirine bağlayan köprüdür (Kalkülüsün Temel Teoremi). Thomas 4.8, Bölüm 5’teki Belirli İntegral ve Riemann Toplamlarına zemin hazırlar.'
+                ? 'Ters türev alma, kalkülüsün iki ana direği olan Diferansiyel ve İntegral hesapları birbirine bağlayan köprüdür (Kalkülüsün Temel Teoremi). §4.8, Bölüm 5’teki Belirli İntegral ve Riemann Toplamlarına zemin hazırlar.'
                 : 'Antidifferentiation forms the mathematical bridge connecting differential and integral calculus, anticipating the Fundamental Theorem of Calculus in Chapter 5.'}
             </p>
             <div className="text-xs text-slate-400 space-y-1">
-              <p><strong>Kaynak Kitap:</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. Thomas’ Calculus, 13th Edition, Chapter 4.8 “Antiderivatives”, pp. 281–294.</p>
-              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Thomas’ Calculus Lab (2026).</p>
+              <p><strong>Kaynak Kitap:</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. 13th Edition, Chapter 4.8 “Antiderivatives”.</p>
+              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Calculus Lab (2026).</p>
             </div>
           </div>
         </div>

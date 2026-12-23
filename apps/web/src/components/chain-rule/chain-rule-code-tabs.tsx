@@ -61,8 +61,8 @@ export function ChainRuleCodeTabs({ locale }: ChainRuleCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Python, TypeScript, C++ ve Rust kodları Thomas 3.6 Örnek 2 bileşkesini (3x² + 1)³ birebir aynı ara türev çarpımlarıyla (48 × 6 = 288) hesaplar.'
-              : 'Python, TypeScript, C++, and Rust verify Thomas 3.6 Example 2 composite (3x² + 1)³ using identical intermediate rate multipliers (48 × 6 = 288).'}
+              ? 'Python, TypeScript, C++ ve Rust kodları §3.6 Örnek 2 bileşkesini (3x² + 1)³ birebir aynı ara türev çarpımlarıyla (48 × 6 = 288) hesaplar.'
+              : 'Python, TypeScript, C++, and Rust verify §3.6 Example 2 composite (3x² + 1)³ using identical intermediate rate multipliers (48 × 6 = 288).'}
           </p>
         </div>
         <button

@@ -56,8 +56,8 @@ export function DifferentialLesson({ locale }: DifferentialLessonProps) {
     },
     {
       id: 3,
-      questionTr: 'Yapay zekâ ve derin öğrenmede Weight Decay (Ağırlık Sönümleme) ile Thomas 7.2 üstel diferansiyel denklemi arasındaki bağ nedir?',
-      questionEn: 'What connects Weight Decay in deep learning to Thomas 7.2 exponential differential equations?',
+      questionTr: 'Yapay zekâ ve derin öğrenmede Weight Decay (Ağırlık Sönümleme) ile §7.2 üstel diferansiyel denklemi arasındaki bağ nedir?',
+      questionEn: 'What connects Weight Decay in deep learning to §7.2 exponential differential equations?',
       optionsTr: [
         'Ağırlıklar sadece tamsayı olabildiği için bağ yoktur.',
         'L₂ düzenlileştirmenin sürekli gradyan akışı dw/dt = -λ w diferansiyel denklemidir; veri gradyanı yokken ağırlıklar w(t) = w₀ e^(-λt) şeklinde üstel küçülerek aşırı öğrenmeyi (overfitting) engeller.',
@@ -71,8 +71,8 @@ export function DifferentialLesson({ locale }: DifferentialLessonProps) {
         'It strictly forces all weights to zero instantly.',
       ],
       correctIndex: 1,
-      explanationTr: 'Optimizasyon kaybına eklenen ½ λ ||w||² teriminin gradyanı λ w\'dir. Sürekli gradyan inişi dw/dt = -∇L - λ w akışında, veri etkisi olmadığında denklem tam bir Thomas 7.2 üstel sönümlenmesine (dw/dt = -λ w => w = w₀ e^(-λt)) dönüşür.',
-      explanationEn: 'The gradient of the L₂ penalty ½ λ ||w||² is λ w. Continuous gradient descent dw/dt = -∇L - λ w reduces to pure Thomas 7.2 exponential decay dw/dt = -λ w in the absence of loss gradients.',
+      explanationTr: 'Optimizasyon kaybına eklenen ½ λ ||w||² teriminin gradyanı λ w\'dir. Sürekli gradyan inişi dw/dt = -∇L - λ w akışında, veri etkisi olmadığında denklem tam bir §7.2 üstel sönümlenmesine (dw/dt = -λ w => w = w₀ e^(-λt)) dönüşür.',
+      explanationEn: 'The gradient of the L₂ penalty ½ λ ||w||² is λ w. Continuous gradient descent dw/dt = -∇L - λ w reduces to pure §7.2 exponential decay dw/dt = -λ w in the absence of loss gradients.',
     },
   ];
 
@@ -99,8 +99,8 @@ export function DifferentialLesson({ locale }: DifferentialLessonProps) {
           </span>
           <h2 id="diff-lesson-title" className="text-xl font-bold text-slate-100">
             {isTr
-              ? 'Thomas 7.2: Üstel Değişim, Yarılanma Ömrü ve Ayrılabilir Diferansiyel Denklemler'
-              : 'Thomas 7.2: Exponential Change, Half-Life & Separable Differential Equations'}
+              ? '§7.2: Üstel Değişim, Yarılanma Ömrü ve Ayrılabilir Diferansiyel Denklemler'
+              : '§7.2: Exponential Change, Half-Life & Separable Differential Equations'}
           </h2>
         </div>
 
@@ -343,7 +343,7 @@ export function DifferentialLesson({ locale }: DifferentialLessonProps) {
 
       {/* Developer Attribution */}
       <div className="mt-6 pt-4 border-t border-slate-800 text-center text-[11px] text-slate-500">
-        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Thomas’ Calculus 13e Bölüm 7.2 (s. 429–438)</span>
+        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Bölüm 7.2</span>
       </div>
     </section>
   );

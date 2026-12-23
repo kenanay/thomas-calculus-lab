@@ -12,7 +12,7 @@ export const PRECISE_LIMIT_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §2.3 - The Precise Definition of a Limit
+    code: `// §2.3 - The Precise Definition of a Limit
 // Given epsilon > 0, find delta > 0 such that 0 < |x - c| < delta => |f(x) - L| < epsilon
 
 // Case 1: Linear f(x) = 2x - 1, c = 4, L = 7 => delta = epsilon / 2
@@ -20,7 +20,7 @@ function findLinearDelta(epsilon: number): number {
   return epsilon / 2.0;
 }
 
-// Case 2: Asymmetric f(x) = sqrt(x), c = 4, L = 2 (Thomas p. 79)
+// Case 2: Asymmetric f(x) = sqrt(x), c = 4, L = 2 (Calculus)
 function findSqrtDelta(epsilon: number): {delta: number; deltaLeft: number; deltaRight: number} {
   const deltaLeft = 4.0 - Math.pow(2.0 - epsilon, 2);
   const deltaRight = Math.pow(2.0 + epsilon, 2) - 4.0;
@@ -45,7 +45,7 @@ for (const eps of epsilons) {
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.11+ / PyPy',
-    code: `# Thomas' Calculus 13e §2.3 - The Precise Definition of a Limit
+    code: `# §2.3 - The Precise Definition of a Limit
 # Given epsilon > 0, find delta > 0: 0 < |x - c| < delta => |f(x) - L| < epsilon
 
 def find_linear_delta(epsilon: float) -> float:
@@ -53,7 +53,7 @@ def find_linear_delta(epsilon: float) -> float:
     return epsilon / 2.0
 
 def find_sqrt_delta(epsilon: float) -> tuple[float, float, float]:
-    # f(x) = sqrt(x) at c = 4, L = 2 (Thomas p. 79)
+    # f(x) = sqrt(x) at c = 4, L = 2 (Calculus)
     delta_left = 4.0 - (2.0 - epsilon) ** 2
     delta_right = (2.0 + epsilon) ** 2 - 4.0
     return min(delta_left, delta_right), delta_left, delta_right
@@ -71,7 +71,7 @@ for eps in epsilons:
     language: 'rust',
     label: 'Rust',
     compiler: 'Rustc 1.92+ (Edition 2024)',
-    code: `// Thomas' Calculus 13e §2.3 - The Precise Definition of a Limit
+    code: `// §2.3 - The Precise Definition of a Limit
 // Given epsilon > 0, find delta > 0: 0 < |x - c| < delta => |f(x) - L| < epsilon
 
 pub fn find_linear_delta(epsilon: f64) -> f64 {
@@ -101,7 +101,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'GCC 14 / Clang 19 (-std=c++20)',
-    code: `// Thomas' Calculus 13e §2.3 - The Precise Definition of a Limit
+    code: `// §2.3 - The Precise Definition of a Limit
 #include <iostream>
 #include <iomanip>
 #include <cmath>
@@ -141,7 +141,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'C11 (GCC 14 / Clang 19)',
-    code: `// Thomas' Calculus 13e §2.3 - The Precise Definition of a Limit
+    code: `// §2.3 - The Precise Definition of a Limit
 #include <stdio.h>
 #include <math.h>
 

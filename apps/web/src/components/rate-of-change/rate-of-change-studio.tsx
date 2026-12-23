@@ -191,7 +191,7 @@ export function RateOfChangeStudio({ locale }: RateOfChangeStudioProps) {
               className={`btn ${selectedModel === 'cubic-motion' ? 'btn-active' : 'btn-secondary'}`}
               onClick={() => handleModelChange('cubic-motion')}
             >
-              {isTr ? 'Kübik Hareket (Thomas Örnek 2)' : 'Cubic Motion (Thomas Ex. 2)'}
+              {isTr ? 'Kübik Hareket (Örnek 2)' : 'Cubic Motion (Örnek 2)'}
             </button>
             <button
               type="button"

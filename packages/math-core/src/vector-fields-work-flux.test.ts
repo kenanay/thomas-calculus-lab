@@ -4,7 +4,7 @@ import {
   getVecFieldModels
 } from './vector-fields-work-flux';
 
-describe('VCA-002 · Thomas §16.2 Vector Fields: Work, Circulation, and Flux', () => {
+describe('VCA-002 · §16.2 Vector Fields: Work, Circulation, and Flux', () => {
   it('exposes 4 canonical models with valid parameter intervals', () => {
     const models = getVecFieldModels();
     expect(models).toHaveLength(4);

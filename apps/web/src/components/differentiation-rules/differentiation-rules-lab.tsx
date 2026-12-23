@@ -20,7 +20,7 @@ export function DifferentiationRulesLab({locale}: DifferentiationRulesLabProps) 
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §3.3 (s. 136)</span>
+          <span className="source-tag">§3.3</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Hesaplamalı Türevleme & Sembolik Autodiff'

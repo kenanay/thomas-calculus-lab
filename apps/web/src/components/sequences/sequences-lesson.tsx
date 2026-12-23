@@ -21,9 +21,9 @@ export function SequencesLesson({ locale }: LessonProps) {
     {
       id: 1,
       questionTr:
-        'Thomas 10.1 Teorem 5 tablosuna göre a_n = (1 + x/n)^n dizisinin n → ∞ iken limiti nedir ve x = 1 için bu limit hangi değere eşittir?',
+        '§10.1 Teorem 5 tablosuna göre a_n = (1 + x/n)^n dizisinin n → ∞ iken limiti nedir ve x = 1 için bu limit hangi değere eşittir?',
       questionEn:
-        'According to Thomas 10.1 Theorem 5, what is the limit of the sequence a_n = (1 + x/n)^n as n → ∞, and what is its value for x = 1?',
+        'According to §10.1 Theorem 5, what is the limit of the sequence a_n = (1 + x/n)^n as n → ∞, and what is its value for x = 1?',
       optionsTr: [
         'Her x için limit 1 olur; çünkü x/n → 0 olduğundan 1^∞ = 1 çıkar.',
         'Limit e^x olur; x = 1 için dizi monoton artarak e ≈ 2.7183 sayısına yakınsar.',
@@ -69,9 +69,9 @@ export function SequencesLesson({ locale }: LessonProps) {
     {
       id: 3,
       questionTr:
-        'Thomas 10.1 Teorem 6 (Monoton Dizi Teoremi / Monotonic Sequence Theorem) bir gerçek sayı dizisinin yakınsak olması için hangi iki koşulun birlikte sağlanmasını yeterli görür?',
+        '§10.1 Teorem 6 (Monoton Dizi Teoremi / Monotonic Sequence Theorem) bir gerçek sayı dizisinin yakınsak olması için hangi iki koşulun birlikte sağlanmasını yeterli görür?',
       questionEn:
-        'According to Thomas 10.1 Theorem 6 (Monotonic Sequence Theorem), which two conditions together guarantee that a sequence of real numbers converges?',
+        'According to §10.1 Theorem 6 (Monotonic Sequence Theorem), which two conditions together guarantee that a sequence of real numbers converges?',
       optionsTr: [
         'Dizinin tüm terimlerinin pozitif olması ve paydasında n bulunması.',
         'Dizinin hem Sınırlı (Bounded) hem de Monoton (Artan Olmayan veya Azalan Olmayan) olması.',
@@ -107,7 +107,7 @@ export function SequencesLesson({ locale }: LessonProps) {
             : 'Infinite Sequences: ε-N Convergence Corridor, Sandwich Theorem & Monotonic Sequences'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          Thomas’ Calculus 13e, Chapter 10.1, s. 572–583 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
+          Chapter 10.1 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
         </p>
       </div>
 

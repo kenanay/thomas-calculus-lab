@@ -169,7 +169,7 @@ export function GradientTuningBridgeCard({ locale }: GradientTuningBridgeCardPro
               </span>
             </div>
             <div className="text-slate-400">
-              <span>{isTr ? 'Thomas Formülü: ' : 'Thomas Invariant: '}</span>
+              <span>{isTr ? 'Kalkülüs Formülü: ' : 'Kalkülüs Invariant: '}</span>
               <span className="text-emerald-400">
                 {activePreset.modelId === 'box-folding'
                   ? 'x* = L / 6 = 4.0 cm'
@@ -265,8 +265,8 @@ export function GradientTuningBridgeCard({ locale }: GradientTuningBridgeCardPro
           {isTr ? '💡 Makine Öğrenimi Bağlantısı: ' : '💡 Machine Learning Insight: '}
         </span>
         {isTr
-          ? "Thomas 4.6'daki kutu, silindir veya en kısa yol problemleri, konveks/konkav kısıtlı optimizasyonun en temel halidir. Yapay zekâda milyonlarca parametreli kayıp fonksiyonları optimize edilirken analitik türev kökü yerine bu kademeli yaklaşım (SGD/Adam) kullanılır; fiziksel sınır kısıtları ise Projected Gradient Descent ile sağlanır."
-          : "Thomas 4.6 box, cylinder, and least-time models serve as canonical prototypes for constrained optimization. In deep learning, modern optimizers (SGD/Adam) generalize this iterative ascent/descent across millions of parameters, with boundary projections preserving realistic physical weights."}
+          ? "§4.6'daki kutu, silindir veya en kısa yol problemleri, konveks/konkav kısıtlı optimizasyonun en temel halidir. Yapay zekâda milyonlarca parametreli kayıp fonksiyonları optimize edilirken analitik türev kökü yerine bu kademeli yaklaşım (SGD/Adam) kullanılır; fiziksel sınır kısıtları ise Projected Gradient Descent ile sağlanır."
+          : "§4.6 box, cylinder, and least-time models serve as canonical prototypes for constrained optimization. In deep learning, modern optimizers (SGD/Adam) generalize this iterative ascent/descent across millions of parameters, with boundary projections preserving realistic physical weights."}
       </footer>
     </section>
   );

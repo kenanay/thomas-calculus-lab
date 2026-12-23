@@ -9,7 +9,7 @@ test.describe('Thomas 6.3 Yay Uzunluğu Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('6.3 Yay Uzunluğu');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §6.3 (s. 384–391)');
+    await expect(page.locator('body')).toContainText('§6.3');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Robotik Yörünge Parametrelendirmesi & Sarsıntı (Jerk) Yok Etme');
 
     // Studio Heading
@@ -87,7 +87,7 @@ test.describe('Thomas 6.3 Yay Uzunluğu Laboratuvarı', () => {
 
     // Switch to Quiz
     await page.getByRole('button', { name: /Kavrama Quizi/ }).click();
-    await expect(page.locator('body')).toContainText('Thomas 6.3 Yay Uzunluğu Kavrama Değerlendirmesi');
+    await expect(page.locator('body')).toContainText('§6.3 Yay Uzunluğu Kavrama Değerlendirmesi');
 
     // Answer Q1 with correct answer
     await page.getByRole('button', { name: /dL = √\(1 \+ \[f'\(x\)\]²\) dx/ }).click();
@@ -133,7 +133,7 @@ test.describe('Thomas 6.3 Yay Uzunluğu Laboratuvarı', () => {
 
     // Developer attribution
     await expect(page.locator('body')).toContainText('Kenan AY');
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e');
+    await expect(page.locator('body')).toContainText('Calculus Lab');
 
     // Axe-core accessibility scan: must have 0 violations
     const accessibilityScanResults = await new AxeBuilder({ page })

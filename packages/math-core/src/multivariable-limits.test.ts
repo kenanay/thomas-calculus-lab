@@ -5,8 +5,8 @@ import {
   listMultivariableLimitModels
 } from './multivariable-limits';
 
-describe('multivariable-limits math-core (Thomas 14.2)', () => {
-  it('lists all 4 canonical Thomas 14.2 multivariable limit models', () => {
+describe('multivariable-limits math-core (§14.2)', () => {
+  it('lists all 4 canonical §14.2 multivariable limit models', () => {
     const models = listMultivariableLimitModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -32,7 +32,7 @@ describe('multivariable-limits math-core (Thomas 14.2)', () => {
     expect(res.maxPathLimitSpread).toBeCloseTo(1.0, 8);
   });
 
-  it('demonstrates Thomas Ex. 4 parabolic-path trap where all linear rays -> 0 yet y = x^2 -> 1', () => {
+  it('demonstrates Ex. 4 parabolic-path trap where all linear rays -> 0 yet y = x^2 -> 1', () => {
     const lin = evaluateMultivariableLimit({
       modelId: 'parabolic-path-trap',
       stepT: 0.5,

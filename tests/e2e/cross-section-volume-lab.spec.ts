@@ -141,7 +141,7 @@ test.describe('Thomas 6.1 Kesitlerle Hacim Hesabı Laboratuvarı', () => {
 
     // Developer attribution
     await expect(page.locator('body')).toContainText('Kenan AY');
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e');
+    await expect(page.locator('body')).toContainText('Calculus Lab');
 
     // Axe-core accessibility scan: must have 0 violations
     const accessibilityScanResults = await new AxeBuilder({ page })

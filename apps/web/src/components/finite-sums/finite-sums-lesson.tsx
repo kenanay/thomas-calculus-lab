@@ -20,7 +20,7 @@ export function FiniteSumsLesson({ locale }: FiniteSumsLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Sonlu Toplamlarla Alan Tahmini'
             : '📚 15-Layer Pedagogy: Area and Estimating with Finite Sums'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §5.1 (s. 299–310)"}</span>
+        <span className="source-tag">{"§5.1"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -196,10 +196,10 @@ export function FiniteSumsLesson({ locale }: FiniteSumsLessonProps) {
             </p>
           </div>
 
-          {/* Layer 7: Thomas Canonical Parabola Example */}
+          {/* Layer 7: Calculus Canonical Parabola Example */}
           <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-5">
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 block mb-1">
-              {isTr ? 'KATMAN 7 · THOMAS KANONİK ÖRNEK 1 (s. 300)' : 'LAYER 7 · THOMAS CANONICAL EXAMPLE 1 (p. 300)'}
+              {isTr ? 'KATMAN 7 · Kalkülüs KANONİK ÖRNEK 1' : 'LAYER 7 · Kalkülüs CANONICAL EXAMPLE 1'}
             </span>
             <h3 className="text-base font-bold text-slate-100 mb-2">
               {isTr ? 'f(x) = 1 - x² Parabolünün [0, 1] Aralığında n = 4 Hesabı' : 'Parabola f(x) = 1 - x² on [0, 1] with n = 4'}
@@ -357,8 +357,8 @@ export function FiniteSumsLesson({ locale }: FiniteSumsLessonProps) {
                 : 'Finite sums establish the foundational mechanics of integral calculus by approximating irregular areas through step functions. Next in 5.2 (Sigma Notation) and 5.3 (The Definite Integral), taking the limit n → ∞ will formalize continuous integration.'}
             </p>
             <div className="text-xs text-slate-400 space-y-1">
-              <p><strong>Kaynak Kitap:</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. Thomas’ Calculus, 13th Edition, Chapter 5.1 “Area and Estimating with Finite Sums”, pp. 299–310.</p>
-              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Thomas’ Calculus Lab (2026).</p>
+              <p><strong>Kaynak Kitap:</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. 13th Edition, Chapter 5.1 “Area and Estimating with Finite Sums”.</p>
+              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Calculus Lab (2026).</p>
             </div>
           </div>
         </div>

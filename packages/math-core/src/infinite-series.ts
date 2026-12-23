@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.2: Infinite Series
+ * Chapter 10.2: Infinite Series
  * Pure Mathematical Engine for Partial Sums {s_n}, Geometric Series,
  * Telescoping Series, Harmonic Series, Theorem 7 (n-th Term Test for Divergence),
  * and AI Reinforcement Learning Discounted Return / Truncation Error Analogies.
@@ -99,8 +99,8 @@ export const INFINITE_SERIES_MODELS: Record<
 > = {
   'geometric-series': {
     id: 'geometric-series',
-    titleTr: 'Geometrik Seri: ∑ a·r^(n-1) (Thomas 10.2 s. 585)',
-    titleEn: 'Geometric Series: ∑ a·r^(n-1) (Thomas 10.2 p. 585)',
+    titleTr: 'Geometrik Seri: ∑ a·r^(n-1) (§10.2)',
+    titleEn: 'Geometric Series: ∑ a·r^(n-1) (§10.2)',
     categoryTr: 'Geometrik Seri / |r| < 1 Yakınsama',
     categoryEn: 'Geometric Series / |r| < 1 Convergence',
     seriesLatex: '\\sum_{n=1}^{\\infty} a r^{n-1} = a + ar + ar^2 + \\cdots',
@@ -112,15 +112,15 @@ export const INFINITE_SERIES_MODELS: Record<
     defaultMaxN: 15,
     yDomain: [-0.5, 3.5],
     descriptionTr:
-      'Thomas 10.2: Ardışık terimleri sabit bir r ortak çarpanıyla değişen seridir. |r| < 1 olduğunda r^n → 0 olur ve kısmi toplamlar s_n = a(1-r^n)/(1-r) dizisi S = a/(1-r) gerçek toplamına üstel hızla yakınsar. |r| ≥ 1 olduğunda ise lim a_n ≠ 0 olduğundan Teorem 7 gereği ıraksar.',
+      '§10.2: Ardışık terimleri sabit bir r ortak çarpanıyla değişen seridir. |r| < 1 olduğunda r^n → 0 olur ve kısmi toplamlar s_n = a(1-r^n)/(1-r) dizisi S = a/(1-r) gerçek toplamına üstel hızla yakınsar. |r| ≥ 1 olduğunda ise lim a_n ≠ 0 olduğundan Teorem 7 gereği ıraksar.',
     descriptionEn:
-      'Thomas 10.2: A series with constant ratio r between consecutive terms. When |r| < 1, r^n → 0 and the partial sums s_n = a(1-r^n)/(1-r) converge exponentially to S = a/(1-r). When |r| ≥ 1, lim a_n ≠ 0 and the series diverges by Theorem 7.',
+      '§10.2: A series with constant ratio r between consecutive terms. When |r| < 1, r^n → 0 and the partial sums s_n = a(1-r^n)/(1-r) converge exponentially to S = a/(1-r). When |r| ≥ 1, lim a_n ≠ 0 and the series diverges by Theorem 7.',
   },
 
   'telescoping-series': {
     id: 'telescoping-series',
-    titleTr: 'Teleskopik Seri: ∑ a / [n(n+1)] (Thomas 10.2 Örnek 6)',
-    titleEn: 'Telescoping Series: ∑ a / [n(n+1)] (Thomas 10.2 Ex. 6)',
+    titleTr: 'Teleskopik Seri: ∑ a / [n(n+1)] (§10.2 Örnek 6)',
+    titleEn: 'Telescoping Series: ∑ a / [n(n+1)] (§10.2 Ex. 6)',
     categoryTr: 'Teleskopik İptal / Basit Kesirler',
     categoryEn: 'Telescoping Cancellation / Partial Fractions',
     seriesLatex:
@@ -133,15 +133,15 @@ export const INFINITE_SERIES_MODELS: Record<
     defaultMaxN: 15,
     yDomain: [0.0, 1.5],
     descriptionTr:
-      'Thomas 10.2 Örnek 6: Basit kesirlere ayırma ile a/[n(n+1)] = a(1/n - 1/(n+1)) yazıldığında kısmi toplamdaki tüm ara terimler birbirini götürür ve geriye yalnız ilk ile son terim kalır: s_n = a(1 - 1/(n+1)). n → ∞ iken s_n → a toplamına yakınsar.',
+      '§10.2 Örnek 6: Basit kesirlere ayırma ile a/[n(n+1)] = a(1/n - 1/(n+1)) yazıldığında kısmi toplamdaki tüm ara terimler birbirini götürür ve geriye yalnız ilk ile son terim kalır: s_n = a(1 - 1/(n+1)). n → ∞ iken s_n → a toplamına yakınsar.',
     descriptionEn:
-      'Thomas 10.2 Example 6: Using partial fractions a/[n(n+1)] = a(1/n - 1/(n+1)), intermediate terms cancel out in the partial sum, leaving only the first and last terms: s_n = a(1 - 1/(n+1)) → a as n → ∞.',
+      '§10.2 Example 6: Using partial fractions a/[n(n+1)] = a(1/n - 1/(n+1)), intermediate terms cancel out in the partial sum, leaving only the first and last terms: s_n = a(1 - 1/(n+1)) → a as n → ∞.',
   },
 
   'harmonic-divergent': {
     id: 'harmonic-divergent',
-    titleTr: 'Harmonik Seri: ∑ a / n (Thomas 10.2 Örnek 9 — a_n → 0 Tuzağı)',
-    titleEn: 'Harmonic Series: ∑ a / n (Thomas 10.2 Ex. 9 — a_n → 0 Trap)',
+    titleTr: 'Harmonik Seri: ∑ a / n (§10.2 Örnek 9 — a_n → 0 Tuzağı)',
+    titleEn: 'Harmonic Series: ∑ a / n (§10.2 Ex. 9 — a_n → 0 Trap)',
     categoryTr: 'a_n → 0 Tuzağı / Logaritmik Iraksama',
     categoryEn: 'a_n → 0 Trap / Logarithmic Divergence',
     seriesLatex: '\\sum_{n=1}^{\\infty} \\frac{a}{n} = a\\left(1 + \\frac{1}{2} + \\frac{1}{3} + \\cdots\\right)',
@@ -153,15 +153,15 @@ export const INFINITE_SERIES_MODELS: Record<
     defaultMaxN: 20,
     yDomain: [0.0, 4.5],
     descriptionTr:
-      'Thomas 10.2: a_n = a/n → 0 olmasına rağmen harmonik seri ıraksaktır! Terimler 2’nin kuvvetleri halinde gruplandığında her grup en az a/2 katkısı yapar (s_{2^k} > a(1 + k/2)), böylece kısmi toplamlar üst sınır tanımadan logaritmik hızla sonsuza büyür.',
+      '§10.2: a_n = a/n → 0 olmasına rağmen harmonik seri ıraksaktır! Terimler 2’nin kuvvetleri halinde gruplandığında her grup en az a/2 katkısı yapar (s_{2^k} > a(1 + k/2)), böylece kısmi toplamlar üst sınır tanımadan logaritmik hızla sonsuza büyür.',
     descriptionEn:
-      'Thomas 10.2: Even though a_n = a/n → 0, the harmonic series diverges! Grouping terms into powers of 2 shows each block contributes at least a/2 (s_{2^k} > a(1 + k/2)), causing partial sums to grow logarithmically without bound.',
+      '§10.2: Even though a_n = a/n → 0, the harmonic series diverges! Grouping terms into powers of 2 shows each block contributes at least a/2 (s_{2^k} > a(1 + k/2)), causing partial sums to grow logarithmically without bound.',
   },
 
   'nth-term-divergent': {
     id: 'nth-term-divergent',
-    titleTr: 'n. Terim Iraksaklık Testi: ∑ a·n / (n+1) (Thomas 10.2 Teorem 7)',
-    titleEn: 'n-th Term Divergence Test: ∑ a·n / (n+1) (Thomas 10.2 Theorem 7)',
+    titleTr: 'n. Terim Iraksaklık Testi: ∑ a·n / (n+1) (§10.2 Teorem 7)',
+    titleEn: 'n-th Term Divergence Test: ∑ a·n / (n+1) (§10.2 Theorem 7)',
     categoryTr: 'Teorem 7 / lim a_n ≠ 0 Iraksaması',
     categoryEn: 'Theorem 7 / lim a_n ≠ 0 Divergence',
     seriesLatex: '\\sum_{n=1}^{\\infty} \\frac{a n}{n + 1}, \\quad \\lim_{n \\to \\infty} a_n = a \\neq 0',
@@ -173,9 +173,9 @@ export const INFINITE_SERIES_MODELS: Record<
     defaultMaxN: 15,
     yDomain: [0.0, 15.0],
     descriptionTr:
-      'Thomas 10.2 Teorem 7 (Iraksaklık İçin n. Terim Testi): Bir ∑ a_n serisinin yakınsaması için lim a_n = 0 olması zorunludur. Bu seride lim_{n→∞} a·n/(n+1) = a ≠ 0 olduğundan kısmi toplamlara her adımda yaklaşık a kadar sabit bir kütle eklenir ve seri doğrusal olarak ıraksar.',
+      '§10.2 Teorem 7 (Iraksaklık İçin n. Terim Testi): Bir ∑ a_n serisinin yakınsaması için lim a_n = 0 olması zorunludur. Bu seride lim_{n→∞} a·n/(n+1) = a ≠ 0 olduğundan kısmi toplamlara her adımda yaklaşık a kadar sabit bir kütle eklenir ve seri doğrusal olarak ıraksar.',
     descriptionEn:
-      'Thomas 10.2 Theorem 7 (The n-th Term Test for Divergence): If ∑ a_n converges, then lim a_n must equal 0. Here lim_{n→∞} a·n/(n+1) = a ≠ 0, so each step adds nearly a constant mass a to the partial sum and the series diverges linearly.',
+      '§10.2 Theorem 7 (The n-th Term Test for Divergence): If ∑ a_n converges, then lim a_n must equal 0. Here lim_{n→∞} a·n/(n+1) = a ≠ 0, so each step adds nearly a constant mass a to the partial sum and the series diverges linearly.',
   },
 };
 

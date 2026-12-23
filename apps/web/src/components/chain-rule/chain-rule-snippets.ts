@@ -1,5 +1,5 @@
 /**
- * Code snippets for The Chain Rule - Thomas' Calculus 13e Section 3.6
+ * Code snippets for The Chain Rule - Section 3.6
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate F(x) = (3x^2 + 1)^3 at x = 1.0 using the Chain Rule:
  *   u = g(x) = 3x^2 + 1, g'(x) = 6x
@@ -48,7 +48,7 @@ const pythonSnippet: CodeSnippet = {
         "tangent_intercept": intercept,
     }
 
-# Thomas Örnek 2 için x = 1.0 altın testi
+# Örnek 2 için x = 1.0 altın testi
 res = evaluate_chain_rule(1.0)
 print(f"Girdi: x = {res['x']:.2f}")
 print(f"  İç durum u = g(x) = {res['u']:.2f}, du/dx = {res['du_dx']:.2f}")

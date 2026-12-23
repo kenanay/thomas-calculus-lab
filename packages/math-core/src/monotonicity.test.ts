@@ -8,7 +8,7 @@ import {
   simulateGradientDescentAndMomentum
 } from './monotonicity';
 
-describe('Thomas 4.3 Monotonic Functions and the First Derivative Test Math Core', () => {
+describe('§4.3 Monotonic Functions and the First Derivative Test Math Core', () => {
   it('tüm 4 modelin üstverilerini ve modeller listesini eksiksiz sağlar', () => {
     expect(MONOTONICITY_MODELS).toHaveLength(4);
     const meta = getMonotonicityModelMeta('cubic-poly');

@@ -20,7 +20,7 @@ export function ChainRuleLesson({ locale }: ChainRuleLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Zincir Kuralı (The Chain Rule)'
             : '📚 15-Layer Pedagogy: The Chain Rule'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.6 (s. 163–170)"}</span>
+        <span className="source-tag">{"§3.6"}</span>
       </div>
 
       {/* Tabs */}
@@ -92,7 +92,7 @@ export function ChainRuleLesson({ locale }: ChainRuleLessonProps) {
           </div>
 
           <div className="theory-block">
-            <h3>{isTr ? '2. Thomas Teorem 2: Zincir Kuralı İfadesi' : '2. Thomas Theorem 2: The Chain Rule Statement'}</h3>
+            <h3>{isTr ? '2. Teorem 2: Zincir Kuralı İfadesi' : '2. Theorem 2: The Chain Rule Statement'}</h3>
             <p>
               {isTr ? (
                 <>
@@ -135,7 +135,7 @@ export function ChainRuleLesson({ locale }: ChainRuleLessonProps) {
                 <>
                   Basit bir yaklaşımda <code>Δy/Δx = (Δy/Δu) · (Δu/Δx)</code> yazmak cazip gelse de,
                   eğer x&apos;e yakın noktalarda <code>Δu = 0</code> oluyorsa (örneğin sabit bir fonksiyonda veya salınan fonksiyonlarda) paydaya sıfır gelir.
-                  Thomas Calculus bu engeli aşmak için hata fonksiyonu <code>ε(u)</code> yaklaşımını kullanır:
+                  Calculus Lab bu engeli aşmak için hata fonksiyonu <code>ε(u)</code> yaklaşımını kullanır:
                   <br />
                   <strong>{"Δy = f'(u) Δu + ε Δu (burada Δu → 0 iken ε → 0)"}</strong>
                   <br />
@@ -148,7 +148,7 @@ export function ChainRuleLesson({ locale }: ChainRuleLessonProps) {
               ) : (
                 <>
                   Writing <code>Δy/Δx = (Δy/Δu) · (Δu/Δx)</code> is intuitive, but fails if <code>Δu = 0</code> near x (causing division by zero).
-                  Thomas overcomes this via the differentiable error function <code>ε(u)</code>:
+                  Calculus overcomes this via the differentiable error function <code>ε(u)</code>:
                   <br />
                   <strong>{"Δy = f'(u) Δu + ε Δu (where ε → 0 as Δu → 0)"}</strong>
                   <br />
@@ -276,7 +276,7 @@ export function ChainRuleLesson({ locale }: ChainRuleLessonProps) {
                     {"\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dv} \\cdot \\frac{dv}{dx}"}
                   </strong>
                   <br />
-                  Örnek (Thomas Örnek 6): <code>{"F(x) = √(4x² + 1)"}</code> fonksiyonunda <code>v = 2x</code>, <code>u = v² + 1</code>, <code>y = √u</code> ayrılarak her aşama bağımsızca türetilir.
+                  Örnek (Örnek 6): <code>{"F(x) = √(4x² + 1)"}</code> fonksiyonunda <code>v = 2x</code>, <code>u = v² + 1</code>, <code>y = √u</code> ayrılarak her aşama bağımsızca türetilir.
                 </>
               ) : (
                 <>
@@ -288,7 +288,7 @@ export function ChainRuleLesson({ locale }: ChainRuleLessonProps) {
                     {"\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dv} \\cdot \\frac{dv}{dx}"}
                   </strong>
                   <br />
-                  Example (Thomas Ex. 6): In <code>{"F(x) = √(4x² + 1)"}</code>, we set <code>v = 2x</code>, <code>u = v² + 1</code>, and <code>y = √u</code>, differentiating each stage independently.
+                  Example (Ex. 6): In <code>{"F(x) = √(4x² + 1)"}</code>, we set <code>v = 2x</code>, <code>u = v² + 1</code>, and <code>y = √u</code>, differentiating each stage independently.
                 </>
               )}
             </p>

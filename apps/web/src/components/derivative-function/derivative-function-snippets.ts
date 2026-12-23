@@ -29,7 +29,7 @@ export const DERIVATIVE_FUNCTION_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §3.2 - The Derivative as a Function
+    code: `// §3.2 - The Derivative as a Function
 // Forward-mode Autodiff via Dual Numbers: f(x + ε) = f(x) + f'(x)ε where ε² = 0
 
 interface Dual {
@@ -56,7 +56,7 @@ function fDual(x: Dual): Dual {
   return DualOps.sub(DualOps.square(x), DualOps.scale(x, 2.0));
 }
 
-console.log("=== Thomas §3.2 Derivative as a Function & Autodiff ===");
+console.log("=== §3.2 Derivative as a Function & Autodiff ===");
 const samplePoints = [0.0, 1.0, 2.0, 3.0];
 for (const xVal of samplePoints) {
   const result = fDual(DualOps.var(xVal));
@@ -72,7 +72,7 @@ console.log(\`Autodiff at x=3.0: f(3)=\${at3.real.toFixed(1)}, f'(3)=\${at3.dual
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.10+ (Standard Library)',
-    code: `# Thomas' Calculus 13e §3.2 - The Derivative as a Function
+    code: `# §3.2 - The Derivative as a Function
 # Forward-mode Autodiff via Dual Numbers: f(x + ε) = f(x) + f'(x)ε where ε² = 0
 from dataclasses import dataclass
 
@@ -105,7 +105,7 @@ class Dual:
 def f_dual(x: Dual) -> Dual:
     return (x * x) - (2.0 * x)
 
-print("=== Thomas §3.2 Derivative as a Function & Autodiff ===")
+print("=== §3.2 Derivative as a Function & Autodiff ===")
 sample_points = [0.0, 1.0, 2.0, 3.0]
 for x_val in sample_points:
     res = f_dual(Dual(x_val, 1.0))
@@ -119,7 +119,7 @@ print(f"Autodiff at x=3.0: f(3)={at_3.real:.1f}, f'(3)={at_3.dual:.1f}")
     language: 'rust',
     label: 'Rust',
     compiler: 'rustc 1.80+ (2021 Edition)',
-    code: `// Thomas' Calculus 13e §3.2 - The Derivative as a Function
+    code: `// §3.2 - The Derivative as a Function
 // Forward-mode Autodiff via Dual Numbers: f(x + ε) = f(x) + f'(x)ε where ε² = 0
 use std::ops::{Add, Sub, Mul};
 
@@ -164,7 +164,7 @@ fn f_dual(x: Dual) -> Dual {
 }
 
 fn main() {
-    println!("=== Thomas §3.2 Derivative as a Function & Autodiff ===");
+    println!("=== §3.2 Derivative as a Function & Autodiff ===");
     let sample_points = [0.0, 1.0, 2.0, 3.0];
     for &x_val in &sample_points {
         let res = f_dual(Dual::var(x_val));
@@ -180,7 +180,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'g++ -std=c++17 / clang++',
-    code: `// Thomas' Calculus 13e §3.2 - The Derivative as a Function
+    code: `// §3.2 - The Derivative as a Function
 // Forward-mode Autodiff via Dual Numbers: f(x + ε) = f(x) + f'(x)ε where ε² = 0
 #include <iostream>
 #include <iomanip>
@@ -211,7 +211,7 @@ Dual f_dual(Dual x) {
 
 int main() {
     std::cout << std::fixed << std::setprecision(4);
-    std::cout << "=== Thomas §3.2 Derivative as a Function & Autodiff ===" << std::endl;
+    std::cout << "=== §3.2 Derivative as a Function & Autodiff ===" << std::endl;
 
     std::vector<double> sample_points = {0.0, 1.0, 2.0, 3.0};
     for (double x_val : sample_points) {
@@ -232,7 +232,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'gcc -std=c11 / clang',
-    code: `/* Thomas' Calculus 13e §3.2 - The Derivative as a Function */
+    code: `/* §3.2 - The Derivative as a Function */
 /* Forward-mode Autodiff via Dual Numbers: f(x + ε) = f(x) + f'(x)ε where ε² = 0 */
 #include <stdio.h>
 
@@ -275,7 +275,7 @@ Dual f_dual(Dual x) {
 }
 
 int main(void) {
-    printf("=== Thomas §3.2 Derivative as a Function & Autodiff ===\\n");
+    printf("=== §3.2 Derivative as a Function & Autodiff ===\\n");
     double sample_points[] = {0.0, 1.0, 2.0, 3.0};
     for (int i = 0; i < 4; i++) {
         double x_val = sample_points[i];

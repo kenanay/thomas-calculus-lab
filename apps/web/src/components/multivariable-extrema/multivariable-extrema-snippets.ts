@@ -12,7 +12,7 @@ export const MULTIVARIABLE_EXTREMA_SNIPPETS: Record<
   MultivariableExtremaSnippetLang,
   string
 > = {
-  python: `# Kenan AY - Thomas' Calculus 13e §14.7 Extreme Values & Saddle Points
+  python: `# Kenan AY - §14.7 Extreme Values & Saddle Points
 import math
 
 def classify(fxx: float, fxy: float, fyy: float):
@@ -37,7 +37,7 @@ if __name__ == "__main__":
     report("Cubic(0,0)", 0.0, 0.0, -3.0, 0.0)
     report("DoubleWell(0,0)", 0.0, -1.0, 0.0, 1.0)`,
 
-  typescript: `// Kenan AY - Thomas' Calculus 13e §14.7 Extreme Values & Saddle Points
+  typescript: `// Kenan AY - §14.7 Extreme Values & Saddle Points
 function classify(fxx: number, fxy: number, fyy: number) {
   const d = fxx * fyy - fxy * fxy;
   const tr = fxx + fyy;
@@ -66,7 +66,7 @@ report('Cubic(1,1)', -1.0, 6.0, -3.0, 6.0);
 report('Cubic(0,0)', 0.0, 0.0, -3.0, 0.0);
 report('DoubleWell(0,0)', 0.0, -1.0, 0.0, 1.0);`,
 
-  cpp: `// Kenan AY - Thomas' Calculus 13e §14.7 Extreme Values & Saddle Points
+  cpp: `// Kenan AY - §14.7 Extreme Values & Saddle Points
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -92,7 +92,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Kenan AY - Thomas' Calculus 13e §14.7 Extreme Values & Saddle Points
+  rust: `// Kenan AY - §14.7 Extreme Values & Saddle Points
 fn report(label: &str, z: f64, fxx: f64, fxy: f64, fyy: f64) {
     let d = fxx * fyy - fxy * fxy;
     let tr = fxx + fyy;

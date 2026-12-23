@@ -19,7 +19,7 @@ export function CylindricalShellsLab({ locale }: CylindricalShellsLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §6.2 (s. 376–383)"}</span>
+          <span className="source-tag">{"§6.2"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: 3D LiDAR Radyal Voksel Izgarası & CUDA'

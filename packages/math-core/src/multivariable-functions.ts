@@ -65,7 +65,7 @@ const MULTIVARIABLE_MODELS: Record<
   'thomas-paraboloid-dome': {
     id: 'thomas-paraboloid-dome',
     formulaLatex:
-      'z = f(x, y) = 100 - x^2 - y^2 \\qquad (\\text{Thomas 14.1 Ex. 4})',
+      'z = f(x, y) = 100 - x^2 - y^2 \\qquad (\\text{§14.1 Ex. 4})',
     domainRangeLatex:
       '\\text{Dom}(f) = \\mathbb{R}^2 \\text{ (open, unbounded)}, \\quad \\text{Range}(f) = (-\\infty, 100]',
     topologyKind: 'open-unbounded',

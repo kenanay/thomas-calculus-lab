@@ -61,8 +61,8 @@ export function RelatedRatesCodeTabs({ locale }: RelatedRatesCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Her kod örneği, Thomas 13e Bölüm 3.10 altın değerlerini hesaplar: Merdiven için (x=6m, dx/dt=1m/s => dy/dt=-0.75m/s) ve konik depo için (h=2m, dV/dt=2m³/dk => dh/dt=2/π ≈ 0.6366m/dk).'
-              : 'Each snippet evaluates canonical Thomas 13e Section 3.10 golden values: Ladder (x=6m, dx/dt=1m/s => dy/dt=-0.75m/s) and Conical Tank (h=2m, dV/dt=2m³/min => dh/dt=2/π ≈ 0.6366m/min).'}
+              ? 'Her kod örneği, Bölüm 3.10 altın değerlerini hesaplar: Merdiven için (x=6m, dx/dt=1m/s => dy/dt=-0.75m/s) ve konik depo için (h=2m, dV/dt=2m³/dk => dh/dt=2/π ≈ 0.6366m/dk).'
+              : 'Each snippet evaluates canonical Section 3.10 golden values: Ladder (x=6m, dx/dt=1m/s => dy/dt=-0.75m/s) and Conical Tank (h=2m, dV/dt=2m³/min => dh/dt=2/π ≈ 0.6366m/min).'}
           </p>
         </div>
       </header>

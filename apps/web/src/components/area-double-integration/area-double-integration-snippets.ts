@@ -5,7 +5,7 @@ HorizontalStrip: exact=4.500000, inner16x16=3.140625, mid16x16=4.593750, outer16
 QuarterEllipseAI: exact=1.570796, mid16x16=1.585938, p_unif=0.636620, p_est=0.630542`;
 
 export const AREA_DOUBLE_SNIPPETS: Record<AreaDoubleSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.3 — Area by Double Integration
+  python: `# §15.3 — Area by Double Integration
 # Author: Kenan AY | Verified 6-decimal golden parity
 import math
 
@@ -74,7 +74,7 @@ if __name__ == "__main__":
         f"p_unif={1.0 / e_exact:.6f}, p_est={1.0 / e_mid:.6f}"
     )`,
 
-  typescript: `// Thomas' Calculus 13e §15.3 — Area by Double Integration
+  typescript: `// §15.3 — Area by Double Integration
 // Author: Kenan AY | Verified 6-decimal golden parity
 const EPS = 1e-12;
 
@@ -147,7 +147,7 @@ console.log(
   \`QuarterEllipseAI: exact=\${eExact.toFixed(6)}, mid16x16=\${e.mid.toFixed(6)}, p_unif=\${(1 / eExact).toFixed(6)}, p_est=\${(1 / e.mid).toFixed(6)}\`
 );`,
 
-  cpp: `// Thomas' Calculus 13e §15.3 — Area by Double Integration
+  cpp: `// §15.3 — Area by Double Integration
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -std=c++17 -O2)
 #include <cmath>
 #include <iomanip>
@@ -226,7 +226,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.3 — Area by Double Integration
+  rust: `// §15.3 — Area by Double Integration
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

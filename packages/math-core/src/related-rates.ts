@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 3.10
+ * Pure TypeScript Math Engine for Chapter 3.10
  * Related Rates (İlişkili Değişim Oranları / Hızlar)
  *
  * Core Concept:

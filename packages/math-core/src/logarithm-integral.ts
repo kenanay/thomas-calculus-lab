@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 7.1 - The Logarithm Defined as an Integral
+ * Chapter 7.1 - The Logarithm Defined as an Integral
  *
  * Implements:
  * 1. The Natural Logarithm as an Integral:

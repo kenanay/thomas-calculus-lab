@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.6: Alternating Series and Conditional Convergence
+ * Chapter 10.6: Alternating Series and Conditional Convergence
  * (Alternanslı Seriler ve Koşullu Yakınsama, pp. 610–615)
  *
  * Pure mathematical engine separated from presentation.
@@ -136,9 +136,9 @@ export const ALTERNATING_SERIES_MODELS: Record<
     maxParamP: 2.0,
     stepParamP: 0.25,
     theoremNoteTr:
-      'Thomas 10.6 Örnek 1 & s. 612: u_n = 1/n > 0 dizisi monoton azalandır (1/n > 1/(n+1)) ve 0’a yakınsar. Teorem 15 uyarınca seri L = ln 2 ≈ 0.6931 değerine yakınsar; ancak mutlak değer serisi ∑ 1/n = ∞ ıraksadığı için seri KOŞULLU YAKINSAKTIR.',
+      '§10.6 Örnek 1 &: u_n = 1/n > 0 dizisi monoton azalandır (1/n > 1/(n+1)) ve 0’a yakınsar. Teorem 15 uyarınca seri L = ln 2 ≈ 0.6931 değerine yakınsar; ancak mutlak değer serisi ∑ 1/n = ∞ ıraksadığı için seri KOŞULLU YAKINSAKTIR.',
     theoremNoteEn:
-      'Thomas 10.6 Example 1 & p. 612: Since u_n = 1/n > 0 is decreasing and u_n → 0, the series converges to L = ln 2 ≈ 0.6931 by Theorem 15. Because ∑ 1/n = ∞ diverges, the series is CONDITIONALLY CONVERGENT.',
+      '§10.6 Example 1 &: Since u_n = 1/n > 0 is decreasing and u_n → 0, the series converges to L = ln 2 ≈ 0.6931 by Theorem 15. Because ∑ 1/n = ∞ diverges, the series is CONDITIONALLY CONVERGENT.',
   },
   'alt-p-series': {
     id: 'alt-p-series',
@@ -156,9 +156,9 @@ export const ALTERNATING_SERIES_MODELS: Record<
     maxParamP: 2.5,
     stepParamP: 0.25,
     theoremNoteTr:
-      'Thomas 10.6 s. 612: Her p > 0 için u_n = 1/n^p pozitif, azalan ve sıfıra yakınsak olduğundan seri Teorem 15 ile daima yakınsar! Ancak p > 1 iken ∑ 1/n^p < ∞ olduğundan MUTLAK YAKINSAK (p=2 için L = π²/12 ≈ 0.8225), 0 < p ≤ 1 iken KOŞULLU YAKINSAKTIR.',
+      '§10.6: Her p > 0 için u_n = 1/n^p pozitif, azalan ve sıfıra yakınsak olduğundan seri Teorem 15 ile daima yakınsar! Ancak p > 1 iken ∑ 1/n^p < ∞ olduğundan MUTLAK YAKINSAK (p=2 için L = π²/12 ≈ 0.8225), 0 < p ≤ 1 iken KOŞULLU YAKINSAKTIR.',
     theoremNoteEn:
-      'Thomas 10.6 p. 612: For every p > 0, u_n = 1/n^p is positive, decreasing, and approaches 0, so the series converges by Theorem 15! For p > 1 it converges ABSOLUTELY (for p=2, L = π²/12 ≈ 0.8225), whereas for 0 < p ≤ 1 it converges CONDITIONALLY.',
+      '§10.6: For every p > 0, u_n = 1/n^p is positive, decreasing, and approaches 0, so the series converges by Theorem 15! For p > 1 it converges ABSOLUTELY (for p=2, L = π²/12 ≈ 0.8225), whereas for 0 < p ≤ 1 it converges CONDITIONALLY.',
   },
   'alt-leibniz-pi4': {
     id: 'alt-leibniz-pi4',
@@ -175,9 +175,9 @@ export const ALTERNATING_SERIES_MODELS: Record<
     maxParamP: 2.0,
     stepParamP: 0.25,
     theoremNoteTr:
-      'Thomas 10.6: Tek sayıların çarpmaya göre terslerinden oluşan u_n = 1/(2n-1) dizisi Teorem 15’in üç koşulunu sağlar ve L = arctan(1) = π/4 ≈ 0.7854 değerine koşullu yakınsar. Teorem 16 uyarınca hata |π/4 - s_n| ≤ 1/(2n+1) ile sınırlıdır.',
+      '§10.6: Tek sayıların çarpmaya göre terslerinden oluşan u_n = 1/(2n-1) dizisi Teorem 15’in üç koşulunu sağlar ve L = arctan(1) = π/4 ≈ 0.7854 değerine koşullu yakınsar. Teorem 16 uyarınca hata |π/4 - s_n| ≤ 1/(2n+1) ile sınırlıdır.',
     theoremNoteEn:
-      'Thomas 10.6: With odd-reciprocal magnitudes u_n = 1/(2n-1), the series satisfies all three conditions of Theorem 15 and converges conditionally to L = arctan(1) = π/4 ≈ 0.7854, with error bounded by |π/4 - s_n| ≤ 1/(2n+1).',
+      '§10.6: With odd-reciprocal magnitudes u_n = 1/(2n-1), the series satisfies all three conditions of Theorem 15 and converges conditionally to L = arctan(1) = π/4 ≈ 0.7854, with error bounded by |π/4 - s_n| ≤ 1/(2n+1).',
   },
   'alt-nonmonotonic-trap': {
     id: 'alt-nonmonotonic-trap',
@@ -185,8 +185,8 @@ export const ALTERNATING_SERIES_MODELS: Record<
     latexExactSum: 'u_{2k-1} = \\frac{1}{k}, \\; u_{2k} = \\frac{1}{2^k} \\implies u_n \\not\\ge u_{n+1} \\; (\\text{Iraksak})',
     titleTr: 'Teorem 15 Koşul 2 İhlali Tuzağı: Monoton Olmayan Alternanslı Seri (Örnek 2)',
     titleEn: 'Theorem 15 Condition 2 Violation Trap: Nonmonotonic Alternating Series (Ex. 2)',
-    categoryTr: 'Örnek 2 (s. 611) / u_n → 0 Ama Azalan Değil (Iraksak)',
-    categoryEn: 'Example 2 (p. 611) / u_n → 0 Yet Not Decreasing (Divergent)',
+    categoryTr: 'Örnek 2 / u_n → 0 Ama Azalan Değil (Iraksak)',
+    categoryEn: 'Example 2 / u_n → 0 Yet Not Decreasing (Divergent)',
     paramLabelTr: 'Ölçek Çarpanı k',
     paramLabelEn: 'Scale Factor k',
     defaultParamP: 1.0,
@@ -194,9 +194,9 @@ export const ALTERNATING_SERIES_MODELS: Record<
     maxParamP: 2.0,
     stepParamP: 0.25,
     theoremNoteTr:
-      'Thomas 10.6 Örnek 2 (s. 611): u_n > 0 (Koşul 1) ve u_n → 0 (Koşul 3) sağlandığı halde, u_2 = 1/2 = 0.5000 ve u_4 = 1/4 = 0.2500 < u_5 = 1/3 = 0.3333 olduğu için Koşul 2 (u_n ≥ u_{n+1}) İHLAL EDİLİR! Pozitif harmonik terimler negatif geometrik terimlere baskın gelir ve seri +∞’a ıraksar.',
+      '§10.6 Örnek 2: u_n > 0 (Koşul 1) ve u_n → 0 (Koşul 3) sağlandığı halde, u_2 = 1/2 = 0.5000 ve u_4 = 1/4 = 0.2500 < u_5 = 1/3 = 0.3333 olduğu için Koşul 2 (u_n ≥ u_{n+1}) İHLAL EDİLİR! Pozitif harmonik terimler negatif geometrik terimlere baskın gelir ve seri +∞’a ıraksar.',
     theoremNoteEn:
-      'Thomas 10.6 Example 2 (p. 611): Even though u_n > 0 (Condition 1) and u_n → 0 (Condition 3) hold, Condition 2 (u_n ≥ u_{n+1}) FAILS because u_4 = 1/4 < u_5 = 1/3! The positive harmonic terms overwhelm the negative geometric terms and the series diverges to +∞.',
+      '§10.6 Example 2: Even though u_n > 0 (Condition 1) and u_n → 0 (Condition 3) hold, Condition 2 (u_n ≥ u_{n+1}) FAILS because u_4 = 1/4 < u_5 = 1/3! The positive harmonic terms overwhelm the negative geometric terms and the series diverges to +∞.',
   },
 };
 
@@ -264,7 +264,7 @@ function computeExactAlternatingLimit(
 }
 
 /**
- * Pure simulation of Thomas 10.6 Alternating Series Test (Theorem 15),
+ * Pure simulation of §10.6 Alternating Series Test (Theorem 15),
  * Alternating Series Estimation Theorem (Theorem 16), and Conditional/Absolute Convergence.
  */
 export function simulateAlternatingSeries(

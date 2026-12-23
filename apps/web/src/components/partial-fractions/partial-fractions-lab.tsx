@@ -19,7 +19,7 @@ export function PartialFractionsLab({ locale }: PartialFractionsLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §8.5 (s. 480–489)"}</span>
+          <span className="source-tag">{"§8.5"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: State-Space AI Modelleri (S4, Mamba), Transfer Fonksiyonları ve Kutup Ayrışımı'

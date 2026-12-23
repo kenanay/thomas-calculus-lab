@@ -8,7 +8,7 @@ import {
   LINEARIZATION_MODELS
 } from './linearization';
 
-describe('Linearization and Differentials Math Engine (Thomas 3.11)', () => {
+describe('Linearization and Differentials Math Engine (§3.11)', () => {
   describe('Model Metadata and Listing', () => {
     it('provides all 6 models with valid metadata', () => {
       expect(LINEARIZATION_MODELS.length).toBe(6);

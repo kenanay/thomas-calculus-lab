@@ -1,5 +1,5 @@
 /**
- * Polyglot code benchmarks for Thomas' Calculus 13e Section 8.5:
+ * Polyglot code benchmarks for Section 8.5:
  * Integration of Rational Functions by Partial Fractions
  *
  * Languages: Python, TypeScript, C++17, Rust
@@ -23,7 +23,7 @@ export const PARTIAL_FRACTIONS_SNIPPETS: Record<'python' | 'typescript' | 'cpp' 
     descriptionTr: 'Python (math) ile basit kesirler ayrışımı ve analitik integral hesabı.',
     descriptionEn: 'Analytical partial fraction decomposition and exact integration in Python.',
     code: `"""
-Thomas' Calculus 13e Section 8.5 - Partial Fractions
+Section 8.5 - Partial Fractions
 Golden Cases:
 1. Distinct Linear:       int_2^3 (x + 5)/(x^2 + x - 2) dx = ln(3.2) ≈ 1.163151
 2. Repeated Linear:       int_0^1 (x + 2)/(x + 1)^2 dx = ln(2) + 0.5 ≈ 1.193147
@@ -88,7 +88,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli analitik basit kesir parçalanması ve FTC testi.',
     descriptionEn: 'Type-safe partial fraction decomposition and FTC testing in TypeScript.',
     code: `/**
- * Thomas' Calculus 13e Section 8.5 - Partial Fractions
+ * Section 8.5 - Partial Fractions
  * Developer: Kenan AY
  */
 
@@ -136,7 +136,7 @@ console.log('5. FTC Error:', verifyFTC().err.toExponential(2));
     descriptionTr: 'Modern C++17 std::log ve std::atan ile yüksek performanslı analitik çözüm.',
     descriptionEn: 'High-performance analytical integration via C++17 std::log and std::atan.',
     code: `/**
- * Thomas' Calculus 13e Section 8.5 - Partial Fractions
+ * Section 8.5 - Partial Fractions
  * Developer: Kenan AY
  * Compile: g++ -O3 -std=c++17 partial_fractions.cpp -o partial_fractions
  */
@@ -195,7 +195,7 @@ int main() {
     filename: 'partial_fractions.rs',
     descriptionTr: 'Rust ile güvenli bellek ve sıfır maliyetli soyutlama ile analitik rasyonel integrasyon.',
     descriptionEn: 'Memory-safe, zero-cost analytical rational integration in Rust.',
-    code: `//! Thomas' Calculus 13e Section 8.5 - Partial Fractions
+    code: `//! Section 8.5 - Partial Fractions
 //! Developer: Kenan AY
 //! Compile: rustc --opt-level=3 partial_fractions.rs
 

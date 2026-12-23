@@ -4,7 +4,7 @@ import {
   generateSequenceVisualGeometry,
 } from './sequences';
 
-describe('Thomas 10.1 Sequences Math Engine', () => {
+describe('§10.1 Sequences Math Engine', () => {
   it('Model 1 (Compound Euler): evaluates a_n = (1 + 1/n)^n, golden term a_20 = 2.6533, limit e = 2.7183, and threshold N(0.05) = 27', () => {
     const result = solveSequenceModel('compound-euler', 35, 0.05, 1.0);
 

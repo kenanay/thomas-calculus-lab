@@ -5,7 +5,7 @@ import {
   listSpaceCurveModels
 } from './space-curves';
 
-describe('space-curves math-core (Thomas 13.1)', () => {
+describe('space-curves math-core (§13.1)', () => {
   it('lists all 4 canonical 3D space curve models', () => {
     const models = listSpaceCurveModels();
     expect(models).toHaveLength(4);
@@ -17,7 +17,7 @@ describe('space-curves math-core (Thomas 13.1)', () => {
     ]);
   });
 
-  it('evaluates circular-helix golden values at t = 1.00 (Thomas Ex. 3)', () => {
+  it('evaluates circular-helix golden values at t = 1.00 (Ex. 3)', () => {
     const res = evaluateSpaceCurve({
       modelId: 'circular-helix',
       parameterT: 1.0
@@ -49,7 +49,7 @@ describe('space-curves math-core (Thomas 13.1)', () => {
     expect(res.accelerationNorm).toBeCloseTo(2 * Math.sqrt(5), 6);
   });
 
-  it('evaluates viviani-glider-curve golden values at t = 1.00 (Thomas Ex. 4)', () => {
+  it('evaluates viviani-glider-curve golden values at t = 1.00 (Ex. 4)', () => {
     const res = evaluateSpaceCurve({
       modelId: 'viviani-glider-curve',
       parameterT: 1.0
@@ -60,7 +60,7 @@ describe('space-curves math-core (Thomas 13.1)', () => {
     expect(res.dotVA).toBeCloseTo(1.0, 6);
   });
 
-  it('evaluates spherical-constant-length golden values at t = 1.00 (Thomas p. 757)', () => {
+  it('evaluates spherical-constant-length golden values at t = 1.00 (Calculus)', () => {
     const res = evaluateSpaceCurve({
       modelId: 'spherical-constant-length',
       parameterT: 1.0

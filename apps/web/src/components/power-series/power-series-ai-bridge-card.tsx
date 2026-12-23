@@ -45,7 +45,7 @@ export function PowerSeriesAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-4">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.7’deki{' '}
+            10.7’deki{' '}
             <strong>Kuvvet Serileri Yakınsama Teoremi (Teorem 18)</strong> ile{' '}
             <strong>Terim Terim Türev ve İntegrasyon Teoremleri (Teorem 21 &amp; 22)</strong>,
             modern yapay zekâ ve şifreli çıkarım sistemlerinde (Homomorphic Encryption / MPC,
@@ -57,7 +57,7 @@ export function PowerSeriesAiBridgeCard({
           <>
             The <strong>Convergence Theorem for Power Series (Theorem 18)</strong> and{' '}
             <strong>Term-by-Term Differentiation &amp; Integration Theorems (Theorems 21 &amp; 22)</strong>{' '}
-            in Thomas’ Calculus 10.7 define the exact mathematical boundary of{' '}
+            in 10.7 define the exact mathematical boundary of{' '}
             <strong>local function representations</strong> in privacy-preserving AI
             (Homomorphic Encryption / MPC polynomial activations, GPU transcendental kernels, and
             Neumann matrix series <code className="text-emerald-300">(I - W)⁻¹ = ∑ Wⁿ</code>).

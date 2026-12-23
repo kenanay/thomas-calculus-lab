@@ -10,7 +10,7 @@ import {
   type IntegralTablesCasModelId
 } from './integral-tables-cas';
 
-describe('Thomas 8.6 Integral Tables and CAS Math Core', () => {
+describe('§8.6 Integral Tables and CAS Math Core', () => {
   it('Model 1 (Reduction Formula): computes golden case (e² - 1)/4 ≈ 1.597264 on [0, 1]', () => {
     const val = evaluateTablesCasDefinite('reduction-exponential', 0, 1);
     const expected = (Math.exp(2) - 1) / 4;

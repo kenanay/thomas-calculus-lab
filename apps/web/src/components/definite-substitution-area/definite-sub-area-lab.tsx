@@ -19,7 +19,7 @@ export function DefiniteSubAreaLab({ locale }: DefiniteSubAreaLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §5.6 (s. 347–356)"}</span>
+          <span className="source-tag">{"§5.6"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Wasserstein & TV Mesafesi'

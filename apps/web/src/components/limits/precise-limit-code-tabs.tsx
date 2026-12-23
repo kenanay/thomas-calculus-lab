@@ -106,8 +106,8 @@ export function PreciseLimitCodeTabs({locale}: PreciseLimitCodeTabsProps) {
           <span className="compiler-badge">{currentSnippet.compiler}</span>
           <span className="snippet-hint">
             {isTr
-              ? 'Thomas s. 79 lineer ve asimetrik karekök δ tolerans hesaplayıcısı'
-              : 'Thomas p. 79 linear and asymmetric square root delta tolerance solver'}
+              ? 'Kalkülüs lineer ve asimetrik karekök δ tolerans hesaplayıcısı'
+              : 'Calculus linear and asymmetric square root delta tolerance solver'}
           </span>
         </div>
         <pre className="code-pre" tabIndex={0}>

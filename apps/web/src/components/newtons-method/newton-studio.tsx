@@ -411,7 +411,7 @@ export function NewtonStudio({ locale }: NewtonStudioProps) {
           {currentEval && (
             <div className="rounded-xl border border-slate-700/60 bg-slate-950/60 p-3 flex-1 flex flex-col">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-300 mb-2 block">
-                {isTr ? 'Thomas Newton İterasyon Tablosu' : 'Thomas Newton Iteration Table'}
+                {isTr ? 'Kalkülüs Newton İterasyon Tablosu' : 'Kalkülüs Newton Iteration Table'}
               </span>
 
               <div className="overflow-x-auto flex-1">

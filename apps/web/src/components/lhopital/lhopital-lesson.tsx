@@ -20,7 +20,7 @@ export function LHopitalLesson({ locale }: LHopitalLessonProps) {
             ? "📚 15 Katmanlı Pedagojik Ders: Belirsiz Şekiller ve L'Hôpital Kuralı"
             : "📚 15-Layer Pedagogy: Indeterminate Forms and L'Hôpital's Rule"}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.5 (s. 258–266)"}</span>
+        <span className="source-tag">{"§4.5"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -93,7 +93,7 @@ export function LHopitalLesson({ locale }: LHopitalLessonProps) {
             </h3>
             <div className="math-box">
               <p className="font-semibold text-sky-300">
-                {isTr ? 'Teorem 6 (Thomas 13e, s. 258):' : 'Theorem 6 (Thomas 13e, p. 258):'}
+                {isTr ? 'Teorem 6 (Kalkülüs):' : 'Theorem 6 (Kalkülüs):'}
               </p>
               <p className="mt-2 text-slate-200">
                 {isTr
@@ -357,10 +357,10 @@ export function LHopitalLesson({ locale }: LHopitalLessonProps) {
             </p>
             <div className="mt-3 border-t border-slate-700/60 pt-3 text-xs text-slate-400">
               <p>
-                <strong>{isTr ? 'Kaynak Kitap:' : 'Source:'}</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. <em>Thomas’ Calculus</em>, 13th Edition, Chapter 4.5 “Indeterminate Forms and L’Hôpital’s Rule”, pp. 258–266.
+                <strong>{isTr ? 'Kaynak Kitap:' : 'Source:'}</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. <em>Calculus Lab</em>, 13th Edition, Chapter 4.5 “Indeterminate Forms and L’Hôpital’s Rule”.
               </p>
               <p className="mt-1">
-                <strong>{isTr ? 'Geliştirici & Mimari:' : 'Developer & Architecture:'}</strong> Kenan AY — Thomas’ Calculus Lab (2026).
+                <strong>{isTr ? 'Geliştirici & Mimari:' : 'Developer & Architecture:'}</strong> Kenan AY — Calculus Lab (2026).
               </p>
             </div>
           </article>

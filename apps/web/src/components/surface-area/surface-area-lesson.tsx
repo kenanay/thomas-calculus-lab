@@ -163,8 +163,8 @@ export function SurfaceAreaLesson({ locale }: SurfaceAreaLessonProps) {
           <section className="bg-slate-950 p-4 rounded-xl border border-slate-800">
             <h3 className="text-sm font-bold text-slate-100 mb-2">
               {isTr
-                ? '3. Diferansiyel Şerit ve Thomas 6.4 Temel Formülü'
-                : '3. Infinitesimal Band and Thomas 6.4 Fundamental Formula'}
+                ? '3. Diferansiyel Şerit ve §6.4 Temel Formülü'
+                : '3. Infinitesimal Band and §6.4 Fundamental Formula'}
             </h3>
             <p className="mb-2">
               {isTr
@@ -197,8 +197,8 @@ export function SurfaceAreaLesson({ locale }: SurfaceAreaLessonProps) {
           <section className="bg-slate-950 p-4 rounded-xl border border-slate-800">
             <h3 className="text-sm font-bold text-slate-100 mb-2">
               {isTr
-                ? '4. Thomas 6.4 Örnek 1 Altın Durum Çözümü: S ≈ 19.835809'
-                : '4. Thomas 6.4 Example 1 Golden Case: S ≈ 19.835809'}
+                ? '4. §6.4 Örnek 1 Altın Durum Çözümü: S ≈ 19.835809'
+                : '4. §6.4 Example 1 Golden Case: S ≈ 19.835809'}
             </h3>
             <p className="mb-2">
               {isTr
@@ -298,7 +298,7 @@ export function SurfaceAreaLesson({ locale }: SurfaceAreaLessonProps) {
           <div className="flex justify-between items-center bg-slate-950 p-4 rounded-xl border border-slate-800">
             <div>
               <h3 className="text-sm font-bold text-slate-100">
-                {isTr ? 'Thomas 6.4 Dönel Yüzey Alanı Değerlendirmesi' : 'Thomas 6.4 Surface Area Assessment'}
+                {isTr ? '§6.4 Dönel Yüzey Alanı Değerlendirmesi' : '§6.4 Surface Area Assessment'}
               </h3>
               <p className="text-xs text-slate-400">
                 {isTr ? 'Soruları yanıtlayıp sonucunuzu kontrol edin.' : 'Answer the questions and check your mastery.'}
@@ -386,7 +386,7 @@ export function SurfaceAreaLesson({ locale }: SurfaceAreaLessonProps) {
       <div className="mt-8 pt-3 border-t border-slate-800 flex justify-between items-center text-[11px] text-slate-300">
         <div>
           <span>{isTr ? 'Müfredat: ' : 'Curriculum: '}</span>
-          <span className="font-semibold text-slate-200">Thomas&apos; Calculus 13e Bölüm 6.4</span>
+          <span className="font-semibold text-slate-200">Kalkülüs&apos; Calculus Bölüm 6.4</span>
         </div>
         <div>
           <span>{isTr ? 'Geliştirici: ' : 'Developer: '}</span>

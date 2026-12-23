@@ -1,5 +1,5 @@
 /**
- * Polyglot Code Snippets for Thomas 6.3 - Arc Length (Yay Uzunluğu)
+ * Polyglot Code Snippets for §6.3 - Arc Length (Yay Uzunluğu)
  *
  * Evaluates the Golden Case:
  * y = (4\sqrt{2}/3) x^(3/2) - 1 on [0, 1].
@@ -37,7 +37,7 @@ export const ARC_LENGTH_POLYGLOT_SNIPPETS: Record<
     descriptionEn:
       'Python 3 script computing the arc length of y = (4√2/3) x^(3/2) - 1 on [0, 1] via analytical antiderivative F(x) = (1/12)(1+8x)^(3/2) and composite Simpson quadrature to 13/6 ≈ 2.166667.',
     code: `"""
-Thomas' Calculus 13e Section 6.3 - Arc Length
+Section 6.3 - Arc Length
 Curve: y = (4*sqrt(2)/3) * x^(3/2) - 1 on [0, 1].
 L = int_0^1 sqrt(1 + 8*x) dx = 13/6 = 2.16666667...
 
@@ -72,7 +72,7 @@ if __name__ == "__main__":
     l_exact = exact_arc_length(a, b)
     l_num = simpson_arc_length(a, b, 200)
 
-    print("Thomas 6.3 Arc Length (Golden Case)")
+    print("§6.3 Arc Length (Golden Case)")
     print(f"Exact Arc Length : {l_exact:.6f} (13/6 = {13.0/6.0:.6f})")
     print(f"Simpson Quadrature: {l_num:.6f}")
     print(f"Absolute Error   : {abs(l_num - l_exact):.2e}")
@@ -87,7 +87,7 @@ if __name__ == "__main__":
     descriptionEn:
       'TypeScript implementation of arc length with type-safe differential element and composite Simpson quadrature evaluating to 13/6.',
     code: `/**
- * Thomas' Calculus 13e Section 6.3 - Arc Length
+ * Section 6.3 - Arc Length
  * Curve: y = (4*sqrt(2)/3) * x^(3/2) - 1 on [0, 1].
  * Exact length: 13 / 6 = 2.16666667...
  *
@@ -124,7 +124,7 @@ const b = 1;
 const exact = exactArcLength(a, b);
 const num = simpsonArcLength(a, b, 200);
 
-console.log('Thomas 6.3 Arc Length (TypeScript)');
+console.log('§6.3 Arc Length (TypeScript)');
 console.log(\`Exact Arc Length : \${exact.toFixed(6)} (13/6 = \${(13 / 6).toFixed(6)})\`);
 console.log(\`Simpson Arc Length: \${num.toFixed(6)}\`);
 console.log(\`Abs Error        : \${Math.abs(num - exact).toExponential(2)}\`);
@@ -139,7 +139,7 @@ console.log(\`Abs Error        : \${Math.abs(num - exact).toExponential(2)}\`);
     descriptionEn:
       'C++17 high-performance double precision arc length integration verifying the 13/6 analytical result.',
     code: `/**
- * Thomas' Calculus 13e Section 6.3 - Arc Length
+ * Section 6.3 - Arc Length
  * Curve: y = (4*sqrt(2)/3) * x^(3/2) - 1 on [0, 1].
  *
  * Compile: g++ -O3 -std=c++17 arc_length.cpp -o arc_length
@@ -180,7 +180,7 @@ int main() {
     double num = simpson_arc_length(a, b, 200);
 
     std::cout << std::fixed << std::setprecision(6);
-    std::cout << "Thomas 6.3 Arc Length (C++17)\\n";
+    std::cout << "§6.3 Arc Length (C++17)\\n";
     std::cout << "Exact Length   : " << exact << " (13/6)\\n";
     std::cout << "Simpson Length : " << num << "\\n";
     std::cout << "Abs Error      : " << std::abs(num - exact) << "\\n";
@@ -196,7 +196,7 @@ int main() {
       'Rust ile sıfır maliyetli soyutlama ve bellek güvenliği sağlayan yay uzunluğu hesabı.',
     descriptionEn:
       'Rust implementation of arc length calculation with memory safety and zero runtime overhead.',
-    code: `//! Thomas' Calculus 13e Section 6.3 - Arc Length
+    code: `//! Section 6.3 - Arc Length
 //! Curve: y = (4*sqrt(2)/3) * x^(3/2) - 1 on [0, 1].
 //! Exact Length: 13/6 = 2.16666667...
 //!
@@ -234,7 +234,7 @@ fn main() {
     let exact = exact_arc_length(a, b);
     let num = simpson_arc_length(a, b, 200);
 
-    println!("Thomas 6.3 Arc Length (Rust)");
+    println!("§6.3 Arc Length (Rust)");
     println!("Exact Length   : {:.6} (13/6)", exact);
     println!("Simpson Length : {:.6}", num);
     println!("Abs Error      : {:.2e}", (num - exact).abs());

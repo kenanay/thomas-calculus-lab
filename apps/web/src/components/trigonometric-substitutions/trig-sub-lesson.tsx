@@ -109,13 +109,13 @@ export function TrigSubLesson({ locale }: TrigSubLessonProps) {
         </span>
         <h2 className="text-2xl font-bold text-white tracking-tight">
           {isTr
-            ? 'Thomas 8.4: Trigonometrik Değişken Değiştirme ve Dik Üçgen Geometrisi'
-            : 'Thomas 8.4: Trigonometric Substitutions & Right-Triangle Geometry'}
+            ? '§8.4: Trigonometrik Değişken Değiştirme ve Dik Üçgen Geometrisi'
+            : '§8.4: Trigonometric Substitutions & Right-Triangle Geometry'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
           {isTr
-            ? 'Thomas\' Calculus 13e s. 475–480 temel alınarak; √(a² - x²), √(a² + x²), √(x² - a²) radikallerinin dik üçgen eşlemeleri, Pisagor özdeşlikleri, tam kareye tamamlama ve Normalizing Flows Jacobian köprüsü.'
-            : 'Based on Thomas\' Calculus 13e pp. 475–480; right-triangle maps for √(a² - x²), √(a² + x²), √(x² - a²), Pythagorean identities, completing the square, and Normalizing Flows Jacobian bridge.'}
+            ? 'Kalkülüs\' Calculus temel alınarak; √(a² - x²), √(a² + x²), √(x² - a²) radikallerinin dik üçgen eşlemeleri, Pisagor özdeşlikleri, tam kareye tamamlama ve Normalizing Flows Jacobian köprüsü.'
+            : 'Based on Calculus\' Calculus ; right-triangle maps for √(a² - x²), √(a² + x²), √(x² - a²), Pythagorean identities, completing the square, and Normalizing Flows Jacobian bridge.'}
         </p>
 
         {/* Tab Switcher */}
@@ -289,7 +289,7 @@ export function TrigSubLesson({ locale }: TrigSubLessonProps) {
 
           {/* Attribution */}
           <div className="pt-4 border-t border-slate-800 text-xs text-slate-400 flex justify-between items-center">
-            <span>Kaynak: <strong>Thomas&apos; Calculus 13e, Bölüm 8.4 (s. 475–480)</strong></span>
+            <span>Kaynak: <strong>Kalkülüs&apos; Calculus , Bölüm 8.4</strong></span>
             <span>Geliştirici: <strong>Kenan AY</strong></span>
           </div>
         </div>

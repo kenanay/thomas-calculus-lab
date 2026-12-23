@@ -6,7 +6,7 @@ import {
   simulateModelDistributionComparison,
 } from './definite-substitution-area';
 
-describe('definite-substitution-area (Thomas 5.6)', () => {
+describe('definite-substitution-area (§5.6)', () => {
   it('Model 1 (def-sub-limits): verifies bounds transformation and exact value (2*sqrt(2)-1)/3', () => {
     const res = calculateDefiniteAreaState('def-sub-limits');
 

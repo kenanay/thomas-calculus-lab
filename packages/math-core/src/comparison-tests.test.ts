@@ -5,7 +5,7 @@ import {
   simulateComparisonTest,
 } from './comparison-tests';
 
-describe('Thomas 10.4 Comparison Tests Math Engine', () => {
+describe('§10.4 Comparison Tests Math Engine', () => {
   it('exposes all 4 canonical Comparison Test models', () => {
     expect(Object.keys(COMPARISON_TEST_MODELS)).toEqual([
       'direct-cosine-p2',
@@ -38,7 +38,7 @@ describe('Thomas 10.4 Comparison Tests Math Engine', () => {
     expect(res.truncationErrorUpperBound).toBeCloseTo(0.3, 4);
   });
 
-  it('computes Limit Comparison for Rational Series ∑ (2n+1)/(n^3+n+1) vs ∑ 1/n^2 (Thomas Ex. 3)', () => {
+  it('computes Limit Comparison for Rational Series ∑ (2n+1)/(n^3+n+1) vs ∑ 1/n^2 (Ex. 3)', () => {
     const res = simulateComparisonTest({
       modelId: 'limit-rational-p2',
       scaleK: 1.0,

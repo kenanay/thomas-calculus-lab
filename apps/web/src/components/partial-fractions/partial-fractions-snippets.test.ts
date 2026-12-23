@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { PARTIAL_FRACTIONS_SNIPPETS } from './partial-fractions-snippets';
 
-describe('Thomas 8.5 Partial Fractions Snippets', () => {
+describe('§8.5 Partial Fractions Snippets', () => {
   it('contains snippets for all 4 languages with developer attribution', () => {
     const langs = ['python', 'typescript', 'cpp', 'rust'] as const;
     for (const lang of langs) {

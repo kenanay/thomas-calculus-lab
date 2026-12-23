@@ -1,5 +1,5 @@
 /**
- * Code snippets for Related Rates - Thomas' Calculus 13e Section 3.10
+ * Code snippets for Related Rates - Section 3.10
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate the canonical golden cases:
  *   1. Sliding Ladder: L = 10 m, x = 6 m, dx/dt = 1 m/s:

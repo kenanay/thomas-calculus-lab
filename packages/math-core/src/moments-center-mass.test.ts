@@ -6,8 +6,8 @@ import {
   simulateRoboticsZmp,
 } from './moments-center-mass';
 
-describe('Moments and Centers of Mass Math Core (Thomas 6.6)', () => {
-  it('Model 1: verifies the Golden Case parabolic lamina (Thomas 6.6 Example 3)', () => {
+describe('Moments and Centers of Mass Math Core (§6.6)', () => {
+  it('Model 1: verifies the Golden Case parabolic lamina (§6.6 Example 3)', () => {
     // Parabola y = 4 - x^2 on [-2, 2]
     const state = calculateMomentsState('moments-parabola-symmetric', -2.0, 2.0, 0.0, 20);
 

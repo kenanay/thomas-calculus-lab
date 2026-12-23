@@ -6,7 +6,7 @@ test.describe('SEQ-005: Ratio and Root Tests Lab (/tr/konular/mutlak-yakinsama-o
     await page.goto('/tr/konular/mutlak-yakinsama-oran-ve-kok-testleri');
 
     await expect(page.locator('h1')).toContainText('Mutlak Yakınsama; Oran ve Kök Testleri');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.5');
+    await expect(page.locator('body')).toContainText('§10.5');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Default model: ratio-factorial-exp at x = 2.0, N = 10 -> s_10 = 6.3890, r_10 = 0.1818, rho = 0.0000
@@ -87,7 +87,7 @@ test.describe('SEQ-005: Ratio and Root Tests Lab (/tr/konular/mutlak-yakinsama-o
     await page.goto('/en/topics/absolute-convergence-ratio-and-root-tests');
 
     await expect(page.locator('h1')).toContainText('Absolute Convergence; The Ratio and Root Tests');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.5');
+    await expect(page.locator('body')).toContainText('§10.5');
     await expect(page.locator('body')).toContainText('6.3890');
     await expect(page.locator('body')).toContainText('0.1818');
 

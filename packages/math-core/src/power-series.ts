@@ -1,6 +1,6 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.7: Power Series
- * (Kuvvet Serileri, pp. 616–625)
+ * Chapter 10.7: Power Series
+ * (Kuvvet Serileri)
  *
  * Pure mathematical engine separated from presentation.
  * Implements:
@@ -155,9 +155,9 @@ export const POWER_SERIES_MODELS: Record<PowerSeriesModelId, PowerSeriesModelMet
     maxX: 1.3,
     stepX: 0.05,
     theoremNoteTr:
-      'Thomas 10.7 Denklem 2 & Örnek 5–6 (s. 616, 621–622): |x| < 1 için ∑ x^n = 1/(1-x) mutlak yakınsar, |x| ≥ 1 için ıraksar (R = 1, I = (-1, 1)). Teorem 21 ile terim terim türevi ∑ n x^(n-1) = 1/(1-x)² ve Teorem 22 ile terim terim integrali ∑ x^(n+1)/(n+1) = -ln(1-x) aynı R = 1 yakınsama yarıçapını korur.',
+      '§10.7 Denklem 2 & Örnek 5–6: |x| < 1 için ∑ x^n = 1/(1-x) mutlak yakınsar, |x| ≥ 1 için ıraksar (R = 1, I = (-1, 1)). Teorem 21 ile terim terim türevi ∑ n x^(n-1) = 1/(1-x)² ve Teorem 22 ile terim terim integrali ∑ x^(n+1)/(n+1) = -ln(1-x) aynı R = 1 yakınsama yarıçapını korur.',
     theoremNoteEn:
-      'Thomas 10.7 Eq. 2 & Examples 5–6 (pp. 616, 621–622): For |x| < 1, ∑ x^n = 1/(1-x) converges absolutely and diverges for |x| ≥ 1 (R = 1, I = (-1, 1)). By Theorem 21 its term-by-term derivative ∑ n x^(n-1) = 1/(1-x)² and by Theorem 22 its integral ∑ x^(n+1)/(n+1) = -ln(1-x) share the exact same radius R = 1.',
+      '§10.7 Eq. 2 & Examples 5–6: For |x| < 1, ∑ x^n = 1/(1-x) converges absolutely and diverges for |x| ≥ 1 (R = 1, I = (-1, 1)). By Theorem 21 its term-by-term derivative ∑ n x^(n-1) = 1/(1-x)² and by Theorem 22 its integral ∑ x^(n+1)/(n+1) = -ln(1-x) share the exact same radius R = 1.',
   },
   'ln-endpoint-asymmetry': {
     id: 'ln-endpoint-asymmetry',
@@ -180,9 +180,9 @@ export const POWER_SERIES_MODELS: Record<PowerSeriesModelId, PowerSeriesModelMet
     maxX: 1.3,
     stepX: 0.05,
     theoremNoteTr:
-      'Thomas 10.7 Örnek 7 (s. 622): 1/(1+t) = ∑ (-1)^n t^n serisinin [0, x] üzerinde Teorem 22 ile terim terim integrallenmesiyle elde edilir. R = 1 yarıçapı değişmez ancak x = +1 sağ uç noktasında Alternanslı Harmonik Seri ∑ (-1)^(n-1)/n = ln 2 sayesinde koşullu yakınsama kazanılır: I = (-1, 1].',
+      '§10.7 Örnek 7: 1/(1+t) = ∑ (-1)^n t^n serisinin [0, x] üzerinde Teorem 22 ile terim terim integrallenmesiyle elde edilir. R = 1 yarıçapı değişmez ancak x = +1 sağ uç noktasında Alternanslı Harmonik Seri ∑ (-1)^(n-1)/n = ln 2 sayesinde koşullu yakınsama kazanılır: I = (-1, 1].',
     theoremNoteEn:
-      'Thomas 10.7 Example 7 (p. 622): Obtained by integrating 1/(1+t) = ∑ (-1)^n t^n term by term over [0, x] via Theorem 22. Radius R = 1 is preserved, while the right endpoint x = +1 gains conditional convergence via the Alternating Harmonic Series ∑ (-1)^(n-1)/n = ln 2: I = (-1, 1].',
+      '§10.7 Example 7: Obtained by integrating 1/(1+t) = ∑ (-1)^n t^n term by term over [0, x] via Theorem 22. Radius R = 1 is preserved, while the right endpoint x = +1 gains conditional convergence via the Alternating Harmonic Series ∑ (-1)^(n-1)/n = ln 2: I = (-1, 1].',
   },
   'bessel-infinite-radius': {
     id: 'bessel-infinite-radius',
@@ -205,9 +205,9 @@ export const POWER_SERIES_MODELS: Record<PowerSeriesModelId, PowerSeriesModelMet
     maxX: 1.5,
     stepX: 0.05,
     theoremNoteTr:
-      'Thomas 10.7 Örnek 3 (s. 619): Oran Testi ile |u_{n+1}/u_n| = x² / (4(n+1)²) → 0 < 1 limiti her gerçek x sayısı için sağlandığından yakınsama yarıçapı R = ∞ olur ve seri (-∞, ∞) üzerinde her yerde mutlak yakınsar.',
+      '§10.7 Örnek 3: Oran Testi ile |u_{n+1}/u_n| = x² / (4(n+1)²) → 0 < 1 limiti her gerçek x sayısı için sağlandığından yakınsama yarıçapı R = ∞ olur ve seri (-∞, ∞) üzerinde her yerde mutlak yakınsar.',
     theoremNoteEn:
-      'Thomas 10.7 Example 3 (p. 619): By the Ratio Test, |u_{n+1}/u_n| = x² / (4(n+1)²) → 0 < 1 holds for every real x, so the radius of convergence is R = ∞ and the series converges absolutely on (-∞, ∞).',
+      '§10.7 Example 3: By the Ratio Test, |u_{n+1}/u_n| = x² / (4(n+1)²) → 0 < 1 holds for every real x, so the radius of convergence is R = ∞ and the series converges absolutely on (-∞, ∞).',
   },
   'factorial-zero-radius': {
     id: 'factorial-zero-radius',
@@ -230,9 +230,9 @@ export const POWER_SERIES_MODELS: Record<PowerSeriesModelId, PowerSeriesModelMet
     maxX: 1.0,
     stepX: 0.05,
     theoremNoteTr:
-      'Thomas 10.7 Örnek 2c (s. 618): x ≠ 0 olan herhangi bir noktada Oran Testi |u_{n+1}/u_n| = (n+1)|x| → ∞ verir. Dolayısıyla seri x = 0 dışında her yerde ıraksar; yakınsama yarıçapı R = 0 ve yakınsama kümesi tek noktalı {0} kümesidir.',
+      '§10.7 Örnek 2c: x ≠ 0 olan herhangi bir noktada Oran Testi |u_{n+1}/u_n| = (n+1)|x| → ∞ verir. Dolayısıyla seri x = 0 dışında her yerde ıraksar; yakınsama yarıçapı R = 0 ve yakınsama kümesi tek noktalı {0} kümesidir.',
     theoremNoteEn:
-      'Thomas 10.7 Example 2c (p. 618): For any x ≠ 0, the Ratio Test gives |u_{n+1}/u_n| = (n+1)|x| → ∞. Thus the series diverges everywhere except x = 0; its radius of convergence is R = 0 and its interval is {0}.',
+      '§10.7 Example 2c: For any x ≠ 0, the Ratio Test gives |u_{n+1}/u_n| = (n+1)|x| → ∞. Thus the series diverges everywhere except x = 0; its radius of convergence is R = 0 and its interval is {0}.',
   },
 };
 
@@ -457,7 +457,7 @@ export function evaluatePowerSeriesPolynomial(
 }
 
 /**
- * Runs the pure mathematical simulation for Thomas 10.7 Power Series.
+ * Runs the pure mathematical simulation for §10.7 Power Series.
  */
 export function simulatePowerSeries(
   input: PowerSeriesSimulationInput

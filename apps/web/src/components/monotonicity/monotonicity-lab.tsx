@@ -19,7 +19,7 @@ export function MonotonicityLab({ locale }: MonotonicityLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.3 (s. 242–248)"}</span>
+          <span className="source-tag">{"§4.3"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Gradyan Yönü, Eyer Noktaları & Momentum'
@@ -33,8 +33,8 @@ export function MonotonicityLab({ locale }: MonotonicityLabProps) {
         </h1>
         <p className="topic-desc">
           {isTr
-            ? 'Birinci türevin cebirsel işaretiyle (f\'(x) > 0 artan, f\'(x) < 0 azalan) fonksiyonun geometrik davranışını keşfedin. Thomas 4 adımlı işaret tablosu (sign chart) ile sayı doğrusunu aralıklara bölün, test noktalarıyla işaret haritasını çıkarın; kritik noktalarda tepe (+ → -) ve çukurları (- → +) belirleyin. Derin öğrenmede gradyan inişinin yönünü ve eyer/plato düzlüklerinde momentumun kurtarıcı rolünü simüle edin.'
-            : 'Discover the geometric behavior of functions through the algebraic sign of the first derivative (f\'(x) > 0 increasing, f\'(x) < 0 decreasing). Use the Thomas 4-step sign chart to partition the real line, evaluate test values, and classify local extrema at critical points. Simulate gradient descent direction in deep learning and explore how momentum overcomes flat saddle point plateaus.'}
+            ? 'Birinci türevin cebirsel işaretiyle (f\'(x) > 0 artan, f\'(x) < 0 azalan) fonksiyonun geometrik davranışını keşfedin. Kalkülüs 4 adımlı işaret tablosu (sign chart) ile sayı doğrusunu aralıklara bölün, test noktalarıyla işaret haritasını çıkarın; kritik noktalarda tepe (+ → -) ve çukurları (- → +) belirleyin. Derin öğrenmede gradyan inişinin yönünü ve eyer/plato düzlüklerinde momentumun kurtarıcı rolünü simüle edin.'
+            : 'Discover the geometric behavior of functions through the algebraic sign of the first derivative (f\'(x) > 0 increasing, f\'(x) < 0 decreasing). Use the Calculus 4-step sign chart to partition the real line, evaluate test values, and classify local extrema at critical points. Simulate gradient descent direction in deep learning and explore how momentum overcomes flat saddle point plateaus.'}
         </p>
       </header>
 

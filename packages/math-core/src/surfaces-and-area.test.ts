@@ -4,7 +4,7 @@ import {
   getSurfAreaModels
 } from './surfaces-and-area';
 
-describe('VCA-005 · Thomas §16.5 Surfaces and Area', () => {
+describe('VCA-005 · §16.5 Surfaces and Area', () => {
   it('exposes 4 canonical parametric surface models', () => {
     const models = getSurfAreaModels();
     expect(models).toHaveLength(4);

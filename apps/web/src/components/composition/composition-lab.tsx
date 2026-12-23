@@ -95,7 +95,7 @@ export function CompositionLab({locale}: CompositionLabProps) {
       {/* Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §1.2 (s. 14)</span>
+          <span className="source-tag">§1.2</span>
           <span className="source-tag bridge-tag">
             {isTr ? 'KÖPRÜ: Katman İstifleme & Afin Dönüşüm' : 'BRIDGE: Layer Stacking & Affine Transforms'}
           </span>

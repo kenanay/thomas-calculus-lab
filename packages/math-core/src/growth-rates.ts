@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 7.4 - Relative Rates of Growth
+ * Chapter 7.4 - Relative Rates of Growth
  *
  * Mathematical Foundations:
  * 1. Rates of growth comparison as x -> infinity:

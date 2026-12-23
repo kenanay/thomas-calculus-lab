@@ -5,8 +5,8 @@ import {
   listProjectileModels
 } from './projectile-motion';
 
-describe('projectile-motion math-core (Thomas 13.2)', () => {
-  it('lists all 4 canonical Thomas 13.2 vector integral and projectile models', () => {
+describe('projectile-motion math-core (§13.2)', () => {
+  it('lists all 4 canonical §13.2 vector integral and projectile models', () => {
     const models = listProjectileModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -17,7 +17,7 @@ describe('projectile-motion math-core (Thomas 13.2)', () => {
     ]);
   });
 
-  it('evaluates ideal-projectile-45 golden values at t = 1.00 (Thomas Ex. 3)', () => {
+  it('evaluates ideal-projectile-45 golden values at t = 1.00 (Ex. 3)', () => {
     const res = evaluateProjectileMotion({
       modelId: 'ideal-projectile-45',
       parameterT: 1.0
@@ -34,7 +34,7 @@ describe('projectile-motion math-core (Thomas 13.2)', () => {
     expect(res.deltaVelocityIntegral.z).toBeCloseTo(-9.8, 6);
   });
 
-  it('evaluates elevated-launch-cliff golden values at t = 1.00 (Thomas Ex. 5)', () => {
+  it('evaluates elevated-launch-cliff golden values at t = 1.00 (Ex. 5)', () => {
     const res = evaluateProjectileMotion({
       modelId: 'elevated-launch-cliff',
       parameterT: 1.0

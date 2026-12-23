@@ -1,5 +1,5 @@
 /**
- * Differentiation Rules - Thomas 3.3
+ * Differentiation Rules - §3.3
  *
  * Power, Sum, Product, Quotient rules with step-by-step explanations.
  * Supports basic polynomial differentiation.

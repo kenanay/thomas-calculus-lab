@@ -1,5 +1,5 @@
 /**
- * Polyglot code snippets for Thomas 8.7 Numerical Integration (Trapezoidal & Simpson's Rules)
+ * Polyglot code snippets for §8.7 Numerical Integration (Trapezoidal & Simpson's Rules)
  * Computes integral of f(x) = 1/x on [1, 2] with n = 4.
  *
  * Developer: Kenan AY
@@ -18,10 +18,10 @@ export const NUMERICAL_INTEGRATION_SNIPPETS: Record<string, PolyglotSnippet> = {
     language: 'Python',
     filename: 'numerical_integration.py',
     explanationTr:
-      'Python ile Trapez ve Simpson 1/3 yöntemleri. Thomas Örnek 1 f(x)=1/x integralini n=4 adımla hesaplar.',
+      'Python ile Trapez ve Simpson 1/3 yöntemleri. Örnek 1 f(x)=1/x integralini n=4 adımla hesaplar.',
     explanationEn:
-      'Trapezoidal and Simpson 1/3 rules in Python. Computes integral of f(x)=1/x with n=4 from Thomas Example 1.',
-    code: `# Thomas' Calculus 13e - Section 8.7: Numerical Integration
+      'Trapezoidal and Simpson 1/3 rules in Python. Computes integral of f(x)=1/x with n=4 from Example 1.',
+    code: `# Section 8.7: Numerical Integration
 # Geliştirici / Developer: Kenan AY
 # Golden Case: f(x) = 1/x on [1, 2], n = 4
 import math
@@ -65,7 +65,7 @@ if __name__ == "__main__":
     explanationEn:
       'Pure type-safe numerical quadrature and error analysis in TypeScript.',
     code: `/**
- * Thomas' Calculus 13e - Section 8.7: Numerical Integration
+ * Section 8.7: Numerical Integration
  * Geliştirici / Developer: Kenan AY
  * Golden Case: f(x) = 1/x on [1, 2], n = 4
  */
@@ -109,7 +109,7 @@ console.log(\`Simpson   S4: \${sVal.toFixed(6)} (Error: \${Math.abs(sVal - exact
       'C++17 standart kütüphanesiyle yüksek başarımlı doğrusal bellek erişimli kuadratür döngüsü.',
     explanationEn:
       'High-performance linear-memory quadrature evaluation using modern C++17.',
-    code: `// Thomas' Calculus 13e - Section 8.7: Numerical Integration
+    code: `// Section 8.7: Numerical Integration
 // Geliştirici / Developer: Kenan AY
 // Golden Case: f(x) = 1/x on [1, 2], n = 4
 #include <iostream>
@@ -162,7 +162,7 @@ int main() {
       'Rust ile sıfır maliyetli soyutlama ve bellek güvenliğiyle sayısal kuadratür.',
     explanationEn:
       'Zero-cost abstraction and memory-safe numerical quadrature in Rust.',
-    code: `// Thomas' Calculus 13e - Section 8.7: Numerical Integration
+    code: `// Section 8.7: Numerical Integration
 // Geliştirici / Developer: Kenan AY
 // Golden Case: f(x) = 1/x on [1, 2], n = 4
 

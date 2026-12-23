@@ -18,7 +18,7 @@ export function RatesLesson({locale}: RatesLessonProps) {
         <h2 id="rates-lesson-heading" className="panel-title">
           {isTr ? '📚 15 Katmanlı Pedagojik Ders: Değişim Oranları ve Teğetler' : '📚 15-Layer Pedagogy: Rates of Change & Tangents'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §2.1 (s. 59)</span>
+        <span className="source-tag">§2.1</span>
       </div>
 
       {/* Tabs */}
@@ -124,8 +124,8 @@ export function RatesLesson({locale}: RatesLessonProps) {
             </h3>
             <p>
               {isTr
-                ? 'Hava direnci ihmal edildiğinde serbest düşen bir cismin t saniyede kat ettiği mesafe s(t) = 4.9t² metredir (Thomas s. 59). Cismin t = 2 saniye anındaki anlık hızını bulmak için t = 2 ile t = 2 + h aralığındaki ortalama hızı hesaplayalım:'
-                : 'Neglecting air resistance, a heavy object dropped from rest falls s(t) = 4.9t² meters in t seconds (Thomas p. 59). To find the velocity at t = 2 s, we compute average velocity over [2, 2 + h]:'}
+                ? 'Hava direnci ihmal edildiğinde serbest düşen bir cismin t saniyede kat ettiği mesafe s(t) = 4.9t² metredir (Kalkülüs). Cismin t = 2 saniye anındaki anlık hızını bulmak için t = 2 ile t = 2 + h aralığındaki ortalama hızı hesaplayalım:'
+                : 'Neglecting air resistance, a heavy object dropped from rest falls s(t) = 4.9t² meters in t seconds (Calculus). To find the velocity at t = 2 s, we compute average velocity over [2, 2 + h]:'}
             </p>
             <div className="formula-highlight">
               {'v_avg = [s(2 + h) - s(2)] / h = [4.9(2 + h)² - 4.9(4)] / h'}
@@ -229,7 +229,7 @@ export function RatesLesson({locale}: RatesLessonProps) {
             </p>
             <div style={{fontSize: '12px', color: '#8b949e', marginTop: '10px'}}>
               <strong>{isTr ? 'Kaynak: ' : 'Source: '}</strong>
-              Thomas’ Calculus 13e Bölüm 2.1 (s. 59). Geliştirici: Kenan AY.
+              Bölüm 2.1. Geliştirici: Kenan AY.
             </div>
           </section>
         </div>

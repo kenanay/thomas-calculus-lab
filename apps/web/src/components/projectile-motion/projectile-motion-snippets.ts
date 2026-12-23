@@ -2,7 +2,7 @@ export type ProjectileSnippetLang = 'python' | 'typescript' | 'cpp' | 'rust';
 
 export const PROJECTILE_SNIPPETS: Record<ProjectileSnippetLang, string> = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
+# Project: Calculus Lab — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
 
 import math
 
@@ -28,7 +28,7 @@ if __name__ == "__main__":
     print(f"Cliff30 (t={t_val:.2f}): r=({r2[0]:.6f}, {r2[1]:.6f}, {r2[2]:.6f}), speed={s2:.6f}, zMax={z2:.6f}, tFlight={tf2:.6f}, range={rng2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
+// Project: Calculus Lab — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
 
 function evalProjectile(
   v0: number,
@@ -62,7 +62,7 @@ console.log(\`Ideal45 (t=\${tVal.toFixed(2)}): r=(\${p1.rx.toFixed(6)}, \${p1.ry
 console.log(\`Cliff30 (t=\${tVal.toFixed(2)}): r=(\${p2.rx.toFixed(6)}, \${p2.ry.toFixed(6)}, \${p2.rz.toFixed(6)}), speed=\${p2.speed.toFixed(6)}, zMax=\${p2.zMax.toFixed(6)}, tFlight=\${p2.tFlight.toFixed(6)}, range=\${p2.range.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
+// Project: Calculus Lab — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
 
 #include <cmath>
 #include <iomanip>
@@ -109,7 +109,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
+// Project: Calculus Lab — Interactive Lab (Section 13.2 Integrals of Vector Functions; Projectile Motion)
 
 fn eval_projectile(v0: f64, angle_deg: f64, z0: f64, ay: f64, g: f64, t: f64) -> (f64, f64, f64, f64, f64, f64, f64) {
     let rad = angle_deg.to_radians();

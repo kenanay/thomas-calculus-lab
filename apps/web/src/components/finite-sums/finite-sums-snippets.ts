@@ -17,15 +17,15 @@ export const FINITE_SUMS_SNIPPETS: Readonly<Record<SupportedLanguage, CodeSnippe
   python: {
     language: 'python',
     title: {
-      tr: 'Python: Thomas 5.1 Sonlu Toplamlar (LRAM, RRAM, MRAM, Yamuk)',
-      en: 'Python: Thomas 5.1 Finite Sums (LRAM, RRAM, MRAM, Trapezoid)',
+      tr: 'Python: §5.1 Sonlu Toplamlar (LRAM, RRAM, MRAM, Yamuk)',
+      en: 'Python: §5.1 Finite Sums (LRAM, RRAM, MRAM, Trapezoid)',
     },
     explanation: {
       tr: 'f(x) = 1 - x² fonksiyonunun [0, 1] aralığında n = 4 dikdörtgenle LRAM (0.78125), RRAM (0.53125), MRAM (0.671875) ve Yamuk (0.65625) yaklaşımlarını hesaplar; R₄ < 2/3 < L₄ sıkıştırmasını doğrular.',
       en: 'Evaluates LRAM (0.78125), RRAM (0.53125), MRAM (0.671875), and Trapezoid (0.65625) for f(x) = 1 - x² on [0, 1] with n = 4, verifying the sandwich bounds R₄ < 2/3 < L₄.',
     },
     code: `def f(x: float) -> float:
-    """Thomas 5.1 kanonik ters parabol: f(x) = 1 - x^2"""
+    """§5.1 kanonik ters parabol: f(x) = 1 - x^2"""
     return 1.0 - x * x
 
 def finite_sums(a: float, b: float, n: int):
@@ -44,7 +44,7 @@ def finite_sums(a: float, b: float, n: int):
         "exact": exact
     }
 
-# Thomas 5.1 Altın Doğrulama: [0, 1], n = 4
+# §5.1 Altın Doğrulama: [0, 1], n = 4
 res = finite_sums(0.0, 1.0, 4)
 print(f"LRAM (Üst Toplam): {res['lram']:.5f}")      # 0.78125
 print(f"RRAM (Alt Toplam): {res['rram']:.5f}")      # 0.53125

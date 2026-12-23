@@ -6,7 +6,7 @@ import {
   polarToCartesian
 } from './polar-coordinates';
 
-describe('polar-coordinates math-core (Thomas 11.3)', () => {
+describe('polar-coordinates math-core (§11.3)', () => {
   it('lists all 4 canonical Polar Coordinates models', () => {
     const models = listPolarCoordinatesModels();
     expect(models.map((m) => m.id)).toEqual([

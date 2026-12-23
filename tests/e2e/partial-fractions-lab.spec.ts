@@ -9,7 +9,7 @@ test.describe('Thomas 8.5 Basit Kesirler Yöntemi Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('8.5 Basit Kesirler Yöntemiyle Rasyonel Fonksiyonların İntegrasyonu');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §8.5 (s. 480–489)');
+    await expect(page.locator('body')).toContainText('§8.5');
     await expect(page.locator('body')).toContainText('KÖPRÜ: State-Space AI Modelleri (S4, Mamba), Transfer Fonksiyonları ve Kutup Ayrışımı');
 
     // Studio Heading

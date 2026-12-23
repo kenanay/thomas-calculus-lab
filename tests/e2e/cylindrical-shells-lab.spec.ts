@@ -11,7 +11,7 @@ test.describe('Thomas 6.2 Silindirik Kabuklarla Hacim Hesabı Laboratuvarı', ()
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §6.2 (s. 376–383)');
+    await expect(page.locator('body')).toContainText('§6.2');
     await expect(page.locator('body')).toContainText('KÖPRÜ: 3D LiDAR Radyal Voksel Izgarası & CUDA');
 
     // Studio Heading
@@ -146,7 +146,7 @@ test.describe('Thomas 6.2 Silindirik Kabuklarla Hacim Hesabı Laboratuvarı', ()
 
     // Developer attribution
     await expect(page.locator('body')).toContainText('Kenan AY');
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e');
+    await expect(page.locator('body')).toContainText('Calculus Lab');
 
     // Axe-core accessibility scan: must have 0 violations
     const accessibilityScanResults = await new AxeBuilder({ page })

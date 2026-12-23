@@ -61,8 +61,8 @@ export function LinearizationCodeTabs({ locale }: LinearizationCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Her kod örneği, Thomas 13e Bölüm 3.11 altın değerlerini hesaplar: f(x) = √(1+x) için (a=0, x=0.2 => L(0.2)=1.1, f(0.2)≈1.0954, Hata≈0.004555) ve Küre için (r=10, dr=0.1 => Bağıl Hata %3.00).'
-              : 'Each snippet evaluates canonical Thomas 13e Section 3.11 golden values: f(x) = √(1+x) (a=0, x=0.2 => L(0.2)=1.1, f(0.2)≈1.0954, Error≈0.004555) and Sphere (r=10, dr=0.1 => Relative Error 3.00%).'}
+              ? 'Her kod örneği, Bölüm 3.11 altın değerlerini hesaplar: f(x) = √(1+x) için (a=0, x=0.2 => L(0.2)=1.1, f(0.2)≈1.0954, Hata≈0.004555) ve Küre için (r=10, dr=0.1 => Bağıl Hata %3.00).'
+              : 'Each snippet evaluates canonical Section 3.11 golden values: f(x) = √(1+x) (a=0, x=0.2 => L(0.2)=1.1, f(0.2)≈1.0954, Error≈0.004555) and Sphere (r=10, dr=0.1 => Relative Error 3.00%).'}
           </p>
         </div>
       </header>

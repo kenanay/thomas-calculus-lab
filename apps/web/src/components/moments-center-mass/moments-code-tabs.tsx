@@ -44,8 +44,8 @@ export function MomentsCodeTabs({ locale }: MomentsCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? 'Thomas 6.6 Örnek 3: Parabolik levha (y = 4 - x², [-2, 2]) için alan A = 32/3 ≈ 10.666667, momentler My = 0, Mx = 256/15 ve kütle merkezi (0.000000, 1.600000), Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonucu üretir.'
-              : 'Thomas 6.6 Example 3: Parabolic lamina (y = 4 - x^2, [-2, 2]) area A = 32/3 ≈ 10.666667, moments My = 0, Mx = 256/15 and centroid (0.000000, 1.600000) evaluated across Python, TypeScript, C++17, and Rust.'}
+              ? '§6.6 Örnek 3: Parabolik levha (y = 4 - x², [-2, 2]) için alan A = 32/3 ≈ 10.666667, momentler My = 0, Mx = 256/15 ve kütle merkezi (0.000000, 1.600000), Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonucu üretir.'
+              : '§6.6 Example 3: Parabolic lamina (y = 4 - x^2, [-2, 2]) area A = 32/3 ≈ 10.666667, moments My = 0, Mx = 256/15 and centroid (0.000000, 1.600000) evaluated across Python, TypeScript, C++17, and Rust.'}
           </p>
         </div>
 
@@ -121,8 +121,8 @@ export function MomentsCodeTabs({ locale }: MomentsCodeTabsProps) {
         <span className="badge-check">✓</span>
         <span>
           {isTr
-            ? 'Doğrulanan Altın Durum: Kütle Merkezi (x̄, ȳ) = (0.000000, 1.600000) (Thomas 6.6 Örnek 3) · Geliştirici: Kenan AY'
-            : 'Verified Golden Case: Centroid (x̄, ȳ) = (0.000000, 1.600000) (Thomas 6.6 Example 3) · Developer: Kenan AY'}
+            ? 'Doğrulanan Altın Durum: Kütle Merkezi (x̄, ȳ) = (0.000000, 1.600000) (§6.6 Örnek 3) · Geliştirici: Kenan AY'
+            : 'Verified Golden Case: Centroid (x̄, ȳ) = (0.000000, 1.600000) (§6.6 Example 3) · Developer: Kenan AY'}
         </span>
       </div>
     </section>

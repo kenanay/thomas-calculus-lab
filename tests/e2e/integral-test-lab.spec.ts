@@ -10,7 +10,7 @@ test.describe('Thomas 10.3 İntegral Testi (The Integral Test) Laboratuvarı', (
     await expect(
       page.getByRole('heading', { level: 1, name: 'İntegral Testi' })
     ).toBeVisible();
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.3');
+    await expect(page.locator('body')).toContainText('§10.3');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Golden values for p-Series (p = 2.0, n = 10 — Thomas Example 6)

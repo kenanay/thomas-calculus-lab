@@ -7,7 +7,7 @@ import {
   analyzeCubicMonotonicity,
 } from './monotonicity-snippets';
 
-describe('Thomas 4.3 Monotonicity Polyglot Snippets', () => {
+describe('§4.3 Monotonicity Polyglot Snippets', () => {
   it('tüm 4 dili (python, typescript, cpp, rust) eksiksiz sağlar', () => {
     expect(MONOTONICITY_SNIPPETS).toHaveLength(4);
     const py = getMonotonicitySnippet('python');

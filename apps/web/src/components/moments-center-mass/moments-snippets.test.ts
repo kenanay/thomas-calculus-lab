@@ -4,7 +4,7 @@ import {
   MOMENTS_SNIPPET_GOLDEN_CASE,
 } from './moments-snippets';
 
-describe('Moments and Centers of Mass Polyglot Snippets (Thomas 6.6)', () => {
+describe('Moments and Centers of Mass Polyglot Snippets (§6.6)', () => {
   it('verifies all 4 language snippets exist and contain golden case values', () => {
     const languages = ['python', 'typescript', 'cpp', 'rust'] as const;
 

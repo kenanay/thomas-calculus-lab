@@ -11,7 +11,7 @@ export const CONSTRAINED_PARTIAL_SNIPPETS: Record<
   ConstrainedPartialSnippetLang,
   string
 > = {
-  python: `# Kenan AY - Thomas' Calculus 13e §14.10 Partial Derivatives with Constrained Variables
+  python: `# Kenan AY - §14.10 Partial Derivatives with Constrained Variables
 def report(name: str, fx: float, fy: float, fz: float, gx: float, gy: float, gz: float):
     dz_dx_y = -gx / gz
     dy_dx_z = -gx / gy
@@ -23,12 +23,12 @@ def report(name: str, fx: float, fy: float, fz: float, gx: float, gy: float, gz:
     print(f"{name}: fx={fx:.6f}, (dw/dx)_y={dw_dx_y:.6f}, (dw/dx)_z={dw_dx_z:.6f}, cyclic={cyclic:.6f}")
 
 if __name__ == "__main__":
-    # Thomas §14.10 Example 1: w = x^2 + y^2 + z^2, g = x^2 + y^2 - z = 0 at (2, 1, 5)
+    # §14.10 Example 1: w = x^2 + y^2 + z^2, g = x^2 + y^2 - z = 0 at (2, 1, 5)
     report("Paraboloid(2,1,5)", 4.0, 2.0, 10.0, 4.0, 2.0, -1.0)
     # AI Implicit Sensitivity: w = (z-1)^2 + 0.1x^2 + 0.2y^2, g = (1+x)z - y = 0 at (1, 3, 1.5)
     report("ImplicitAI(1,3,1.5)", 0.2, 1.2, 1.0, 1.5, -1.0, 2.0)`,
 
-  typescript: `// Kenan AY - Thomas' Calculus 13e §14.10 Partial Derivatives with Constrained Variables
+  typescript: `// Kenan AY - §14.10 Partial Derivatives with Constrained Variables
 function report(
   name: string,
   fx: number,
@@ -52,7 +52,7 @@ function report(
 report('Paraboloid(2,1,5)', 4.0, 2.0, 10.0, 4.0, 2.0, -1.0);
 report('ImplicitAI(1,3,1.5)', 0.2, 1.2, 1.0, 1.5, -1.0, 2.0);`,
 
-  cpp: `// Kenan AY - Thomas' Calculus 13e §14.10 Partial Derivatives with Constrained Variables
+  cpp: `// Kenan AY - §14.10 Partial Derivatives with Constrained Variables
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -76,7 +76,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Kenan AY - Thomas' Calculus 13e §14.10 Partial Derivatives with Constrained Variables
+  rust: `// Kenan AY - §14.10 Partial Derivatives with Constrained Variables
 fn report(name: &str, fx: f64, fy: f64, fz: f64, gx: f64, gy: f64, gz: f64) {
     let dz_dx_y = -gx / gz;
     let dy_dx_z = -gx / gy;

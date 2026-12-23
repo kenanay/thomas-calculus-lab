@@ -83,7 +83,7 @@ export function TangentPlanesLesson() {
           <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/50">
             <MathBlock
               tex="dz = f_x\,dx + f_y\,dy, \qquad |E| = |\Delta z - dz| \le \tfrac{1}{2}M(|dx| + |dy|)^2"
-              ariaLabel="Total differential and Thomas quadratic error upper bound"
+              ariaLabel="Total differential and Calculus quadratic error upper bound"
             />
           </div>
         </div>

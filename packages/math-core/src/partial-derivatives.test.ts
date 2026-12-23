@@ -5,8 +5,8 @@ import {
   listPartialDerivativeModels
 } from './partial-derivatives';
 
-describe('partial-derivatives math-core (Thomas 14.3)', () => {
-  it('lists all 4 canonical Thomas 14.3 partial derivative models', () => {
+describe('partial-derivatives math-core (§14.3)', () => {
+  it('lists all 4 canonical §14.3 partial derivative models', () => {
     const models = listPartialDerivativeModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -17,7 +17,7 @@ describe('partial-derivatives math-core (Thomas 14.3)', () => {
     ]);
   });
 
-  it('evaluates Thomas Example 1 at (1, 2) and textbook point (4, -5) with Clairaut symmetry', () => {
+  it('evaluates Example 1 at (1, 2) and textbook point (4, -5) with Clairaut symmetry', () => {
     const def = evaluatePartialDerivatives({
       modelId: 'thomas-cubic-paraboloid',
       x: 1,

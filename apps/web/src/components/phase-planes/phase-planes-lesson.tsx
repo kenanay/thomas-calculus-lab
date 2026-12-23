@@ -107,7 +107,7 @@ export function PhasePlanesLesson({ locale }: LessonProps) {
             : 'Systems of Equations and Phase Planes: Nullclines, Equilibria & Predator-Prey Dynamics'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          Thomas’ Calculus 13e, Chapter 9.5, s. 563–570 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
+          Chapter 9.5 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
         </p>
       </div>
 
@@ -165,8 +165,8 @@ export function PhasePlanesLesson({ locale }: LessonProps) {
           </h3>
           <p>
             {isTr
-              ? 'Thomas Bölüm 9.5 iki temel ekolojik etkileşimi karşılaştırır: (1) Av–Avcı (Tavşan x, Tilki y) modelinde dx/dt = (a - by)x ve dy/dt = (-c + dx)y denklemleri (c/d, a/b) iç denge noktası etrafında saat yönünün tersine kapalı periyodik döngüler üretir. (2) Rekabetçi Türler modelinde ise aynı besini tüketen iki tür birbirini frenler: dx/dt = x(a₁ - b₁x - c₁y), dy/dt = y(a₂ - c₂x - b₂y). Tür içi rekabet türler arası rekabetten büyükse (b₁b₂ > c₁c₂) iki tür kararlı bir iç çekicide birlikte yaşar.'
-              : 'Thomas Section 9.5 contrasts two classic ecological systems: (1) In the Lotka–Volterra Predator-Prey system dx/dt = (a - by)x, dy/dt = (-c + dx)y, populations oscillate in closed counterclockwise periodic cycles around (c/d, a/b). (2) In the Competitive Species system, both species inhibit each other: when intraspecific self-limitation outweighs interspecific competition, trajectories converge to a stable coexistence sink.'}
+              ? 'Bölüm 9.5 iki temel ekolojik etkileşimi karşılaştırır: (1) Av–Avcı (Tavşan x, Tilki y) modelinde dx/dt = (a - by)x ve dy/dt = (-c + dx)y denklemleri (c/d, a/b) iç denge noktası etrafında saat yönünün tersine kapalı periyodik döngüler üretir. (2) Rekabetçi Türler modelinde ise aynı besini tüketen iki tür birbirini frenler: dx/dt = x(a₁ - b₁x - c₁y), dy/dt = y(a₂ - c₂x - b₂y). Tür içi rekabet türler arası rekabetten büyükse (b₁b₂ > c₁c₂) iki tür kararlı bir iç çekicide birlikte yaşar.'
+              : 'Section 9.5 contrasts two classic ecological systems: (1) In the Lotka–Volterra Predator-Prey system dx/dt = (a - by)x, dy/dt = (-c + dx)y, populations oscillate in closed counterclockwise periodic cycles around (c/d, a/b). (2) In the Competitive Species system, both species inhibit each other: when intraspecific self-limitation outweighs interspecific competition, trajectories converge to a stable coexistence sink.'}
           </p>
         </div>
 

@@ -50,7 +50,7 @@ export function InfinityAsymptotesLab({locale}: InfinityAsymptotesLabProps) {
     <main id="main-content" tabIndex={-1} className="function-lab-layout">
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §2.6 (s. 104)</span>
+          <span className="source-tag">§2.6</span>
           <span className="source-tag bridge-tag">
             {isTr ? 'KÖPRÜ: Overflow ve Max-Shift Normalization' : 'BRIDGE: Overflow & Max-Shift Normalization'}
           </span>

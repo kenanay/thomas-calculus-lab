@@ -11,7 +11,7 @@ test.describe('Thomas 9.1 Çözümler, Eğim Alanları ve Euler Yöntemi Laborat
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §9.1 (s. 536–543)');
+    await expect(page.locator('body')).toContainText('§9.1');
     await expect(page.locator('body')).toContainText('Sürekli Dinamik Sistemler & Sayısal Simülasyon');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

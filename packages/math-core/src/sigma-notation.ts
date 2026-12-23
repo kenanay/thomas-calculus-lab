@@ -1,6 +1,6 @@
 /**
- * Pure mathematical engine for Thomas' Calculus 13e Chapter 5.2
- * "Sigma Notation and Limits of Finite Sums" (s. 309–316)
+ * Pure mathematical engine for Chapter 5.2
+ * "Sigma Notation and Limits of Finite Sums"
  *
  * Implements canonical closed-form summation formulas, step-by-step
  * term decompositions, algebraic limits of Riemann sums (n -> infinity),
@@ -108,8 +108,8 @@ export const SIGMA_SERIES_MODELS: readonly SigmaSeriesMeta[] = [
     nameEn: 'Sum of Squares: ∑ k²',
     formulaLatex: '\\sum_{k=1}^n k^2',
     closedFormLatex: '\\frac{n(n+1)(2n+1)}{6}',
-    descriptionTr: "Thomas 5.2'de parabolik alan hesabının belkemiği olan formül. Piramit bloklarının hacmini verir.",
-    descriptionEn: "The structural foundation of parabolic area calculations in Thomas 5.2. Computes pyramidal stacked blocks.",
+    descriptionTr: "§5.2'de parabolik alan hesabının belkemiği olan formül. Piramit bloklarının hacmini verir.",
+    descriptionEn: "The structural foundation of parabolic area calculations in §5.2. Computes pyramidal stacked blocks.",
     defaultN: 8,
   },
   {
@@ -137,16 +137,16 @@ export const SIGMA_SERIES_MODELS: readonly SigmaSeriesMeta[] = [
 export const RIEMANN_LIMIT_MODELS: readonly RiemannLimitMeta[] = [
   {
     id: 'riemann-parabola',
-    nameTr: 'Thomas Kanonik Parabolü: f(x) = x², [0, 1]',
-    nameEn: 'Thomas Canonical Parabola: f(x) = x², [0, 1]',
+    nameTr: 'Kalkülüs Kanonik Parabolü: f(x) = x², [0, 1]',
+    nameEn: 'Calculus Canonical Parabola: f(x) = x², [0, 1]',
     functionLatex: 'f(x) = x^2',
     intervalLatex: '[0, 1]',
     a: 0.0,
     b: 1.0,
     rationalSumLatex: 'R_n = \\frac{1}{3} + \\frac{1}{2n} + \\frac{1}{6n^2}',
     exactArea: 1.0 / 3.0,
-    descriptionTr: "Thomas s. 313'te cebirsel limiti incelenen kanonik problem: 1/(2n) ve 1/(6n²) terimleri n sonsuza giderken sıfıra erir.",
-    descriptionEn: 'Canonical problem from Thomas p. 313: terms 1/(2n) and 1/(6n²) evaporate as n tends to infinity, leaving 1/3.',
+    descriptionTr: "Kalkülüs cebirsel limiti incelenen kanonik problem: 1/(2n) ve 1/(6n²) terimleri n sonsuza giderken sıfıra erir.",
+    descriptionEn: 'Canonical problem from Calculus: terms 1/(2n) and 1/(6n²) evaporate as n tends to infinity, leaving 1/3.',
   },
   {
     id: 'riemann-linear',
@@ -171,7 +171,7 @@ export const RIEMANN_LIMIT_MODELS: readonly RiemannLimitMeta[] = [
     b: 1.0,
     rationalSumLatex: 'R_n = \\frac{2}{3} - \\frac{1}{2n} - \\frac{1}{6n^2}',
     exactArea: 2.0 / 3.0,
-    descriptionTr: "Thomas 5.1'deki ters parabolün cebirsel sağ uç limiti: R_n alt toplam olup n büyüdükçe 2/3 değerine alttan tırmanır.",
+    descriptionTr: "§5.1'deki ters parabolün cebirsel sağ uç limiti: R_n alt toplam olup n büyüdükçe 2/3 değerine alttan tırmanır.",
     descriptionEn: 'Algebraic limit of the inverted arch: R_n is a lower sum ascending to 2/3 as n approaches infinity.',
   },
   {
@@ -184,8 +184,8 @@ export const RIEMANN_LIMIT_MODELS: readonly RiemannLimitMeta[] = [
     b: 2.0,
     rationalSumLatex: 'R_n = 8 + \\frac{12}{n} + \\frac{4}{n^2}',
     exactArea: 8.0,
-    descriptionTr: "Thomas Ch. 5 Örnek 4: [0, 2] aralığında 3x² eğrisinin alanı, R_n = 8 + 12/n + 4/n² olup limit 8.0'dır.",
-    descriptionEn: 'Thomas Ch. 5 Example 4: Area under 3x² on [0, 2], with R_n = 8 + 12/n + 4/n² converging strictly to 8.0.',
+    descriptionTr: "Bölüm 5 Örnek 4: [0, 2] aralığında 3x² eğrisinin alanı, R_n = 8 + 12/n + 4/n² olup limit 8.0'dır.",
+    descriptionEn: 'Ch. 5 Example 4: Area under 3x² on [0, 2], with R_n = 8 + 12/n + 4/n² converging strictly to 8.0.',
   },
 ];
 

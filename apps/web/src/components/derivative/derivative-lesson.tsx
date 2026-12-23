@@ -20,7 +20,7 @@ export function DerivativeLesson({locale}: DerivativeLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Teğetler ve Bir Noktada Türev'
             : '📚 15-Layer Pedagogy: Tangents & Derivative at a Point'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §3.1 (s. 123)</span>
+        <span className="source-tag">§3.1</span>
       </div>
 
       {/* Tabs */}
@@ -101,8 +101,8 @@ export function DerivativeLesson({locale}: DerivativeLessonProps) {
             </h3>
             <p>
               {isTr
-                ? 'Ön koşullar: Bölüm 2.1 ortalama değişim oranları, Bölüm 2.2 limit yasaları ve Bölüm 2.4 tek taraflı limitler. Thomas’ Calculus 13e Tanım 1 uyarınca:'
-                : 'Prerequisites: Section 2.1 rates of change, Section 2.2 limit laws, and Section 2.4 one-sided limits. Under Thomas’ Calculus 13e Definition 1:'}
+                ? 'Ön koşullar: Bölüm 2.1 ortalama değişim oranları, Bölüm 2.2 limit yasaları ve Bölüm 2.4 tek taraflı limitler. Calculus Lab Tanım 1 uyarınca:'
+                : 'Prerequisites: Section 2.1 rates of change, Section 2.2 limit laws, and Section 2.4 one-sided limits. Under Calculus Lab Definition 1:'}
             </p>
             <div className="formula-highlight">
               {'f\'(a) = lim_{h → 0} [f(a + h) - f(a)] / h = lim_{x → a} [f(x) - f(a)] / (x - a)'}
@@ -257,8 +257,8 @@ export function DerivativeLesson({locale}: DerivativeLessonProps) {
             </p>
             <p style={{marginTop: '8px', fontSize: '13px', color: '#94a3b8'}}>
               {isTr
-                ? 'Kaynak: Thomas’ Calculus 13e, Bölüm 3.1 (s. 123–128). Bu açık eğitim laboratuvarı Kenan AY tarafından bağımsız olarak geliştirilmiştir. Hiçbir kullanıcı veya izleme verisi toplanmaz.'
-                : 'Source: Thomas’ Calculus 13e, Section 3.1 (pp. 123–128). This open learning lab is independently developed by Kenan AY. No tracking or user data is collected.'}
+                ? 'Kaynak: Bölüm 3.1. Bu açık eğitim laboratuvarı Kenan AY tarafından bağımsız olarak geliştirilmiştir. Hiçbir kullanıcı veya izleme verisi toplanmaz.'
+                : 'Source: Section 3.1. This open learning lab is independently developed by Kenan AY. No tracking or user data is collected.'}
             </p>
           </section>
         </div>

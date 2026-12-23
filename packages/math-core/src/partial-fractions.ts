@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 8.5: Integration of Rational Functions by Partial Fractions
+ * Section 8.5: Integration of Rational Functions by Partial Fractions
  * (Basit Kesirler Yöntemiyle Rasyonel Fonksiyonların İntegrasyonu)
  *
  * Core mathematical engine providing:
@@ -75,8 +75,8 @@ export const PARTIAL_FRACTION_MODELS: Record<PartialFractionModelId, PartialFrac
     xMin: 1.2,
     xMax: 4.5,
     poles: [1, -2],
-    descriptionTr: 'Thomas 8.5 Örnek 1: [2, 3] aralığında kesin integral ln(16/5) = ln(3.2) ≈ 1.163151.',
-    descriptionEn: 'Thomas 8.5 Example 1: Definite integral on [2, 3] is ln(16/5) = ln(3.2) ≈ 1.163151.',
+    descriptionTr: '§8.5 Örnek 1: [2, 3] aralığında kesin integral ln(16/5) = ln(3.2) ≈ 1.163151.',
+    descriptionEn: '§8.5 Example 1: Definite integral on [2, 3] is ln(16/5) = ln(3.2) ≈ 1.163151.',
     components: [
       {
         labelTr: 'Kesir 1: 2 / (x - 1)',
@@ -111,8 +111,8 @@ export const PARTIAL_FRACTION_MODELS: Record<PartialFractionModelId, PartialFrac
     xMin: -0.2,
     xMax: 3.0,
     poles: [-1],
-    descriptionTr: 'Thomas 8.5 Örnek 2: [0, 1] aralığında kesin integral ln(2) + 0.5 ≈ 1.193147.',
-    descriptionEn: 'Thomas 8.5 Example 2: Definite integral on [0, 1] is ln(2) + 0.5 ≈ 1.193147.',
+    descriptionTr: '§8.5 Örnek 2: [0, 1] aralığında kesin integral ln(2) + 0.5 ≈ 1.193147.',
+    descriptionEn: '§8.5 Example 2: Definite integral on [0, 1] is ln(2) + 0.5 ≈ 1.193147.',
     components: [
       {
         labelTr: 'Basit Payda: 1 / (x + 1)',
@@ -147,8 +147,8 @@ export const PARTIAL_FRACTION_MODELS: Record<PartialFractionModelId, PartialFrac
     xMin: -0.2,
     xMax: 2.5,
     poles: [-1],
-    descriptionTr: 'Thomas 8.5 Örnek 4: [0, 1] aralığında kesin integral (17/4)ln(2) - (5π/8) ≈ 0.982381.',
-    descriptionEn: 'Thomas 8.5 Example 4: Definite integral on [0, 1] is (17/4)ln(2) - (5π/8) ≈ 0.982381.',
+    descriptionTr: '§8.5 Örnek 4: [0, 1] aralığında kesin integral (17/4)ln(2) - (5π/8) ≈ 0.982381.',
+    descriptionEn: '§8.5 Example 4: Definite integral on [0, 1] is (17/4)ln(2) - (5π/8) ≈ 0.982381.',
     components: [
       {
         labelTr: 'Doğrusal Terim: 4.5 / (x + 1)',
@@ -183,8 +183,8 @@ export const PARTIAL_FRACTION_MODELS: Record<PartialFractionModelId, PartialFrac
     xMin: -0.5,
     xMax: 2.5,
     poles: [], // No real poles
-    descriptionTr: 'Thomas 8.5 Örnek 5: [0, 1] aralığında kesin integral 1.5 - 0.5 ln(2) ≈ 1.153426.',
-    descriptionEn: 'Thomas 8.5 Example 5: Definite integral on [0, 1] is 1.5 - 0.5 ln(2) ≈ 1.153426.',
+    descriptionTr: '§8.5 Örnek 5: [0, 1] aralığında kesin integral 1.5 - 0.5 ln(2) ≈ 1.153426.',
+    descriptionEn: '§8.5 Example 5: Definite integral on [0, 1] is 1.5 - 0.5 ln(2) ≈ 1.153426.',
     components: [
       {
         labelTr: 'Polinom Bölümü: x + 1',

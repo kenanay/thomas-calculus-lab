@@ -6,7 +6,7 @@ export const CROSS_PRODUCT_EXPECTED_OUTPUT = [
 ].join('\n');
 
 export const CROSS_PRODUCT_SNIPPETS: Record<CrossProductCodeLanguage, string> = {
-  python: `# Developer: Kenan AY - Thomas' Calculus 13e §12.4 The Cross Product Solver
+  python: `# Developer: Kenan AY - §12.4 The Cross Product Solver
 import math
 
 def solve_cross(
@@ -29,7 +29,7 @@ def solve_cross(
 print(solve_cross("SurfaceNormal (t=1.00)", (2.0, 1.0, 1.0), (-4.0, 3.0, 1.0), (1.0, 2.0, 3.0)))
 print(solve_cross("BoxProduct (t=1.00)", (1.0, 2.0, 1.0), (-2.0, 0.0, -3.0), (0.0, 7.0, 4.0)))`,
 
-  typescript: `// Developer: Kenan AY - Thomas' Calculus 13e §12.4 The Cross Product Solver
+  typescript: `// Developer: Kenan AY - §12.4 The Cross Product Solver
 type Vec3 = readonly [number, number, number];
 
 function solveCross(label: string, u: Vec3, v: Vec3, w: Vec3): string {
@@ -45,7 +45,7 @@ function solveCross(label: string, u: Vec3, v: Vec3, w: Vec3): string {
 console.log(solveCross("SurfaceNormal (t=1.00)", [2.0, 1.0, 1.0], [-4.0, 3.0, 1.0], [1.0, 2.0, 3.0]));
 console.log(solveCross("BoxProduct (t=1.00)", [1.0, 2.0, 1.0], [-2.0, 0.0, -3.0], [0.0, 7.0, 4.0]));`,
 
-  cpp: `// Developer: Kenan AY - Thomas' Calculus 13e §12.4 The Cross Product Solver
+  cpp: `// Developer: Kenan AY - §12.4 The Cross Product Solver
 #include <cmath>
 #include <cstdio>
 
@@ -72,7 +72,7 @@ int main() {
     return 0;
 }`,
 
-  rust: `// Developer: Kenan AY - Thomas' Calculus 13e §12.4 The Cross Product Solver
+  rust: `// Developer: Kenan AY - §12.4 The Cross Product Solver
 fn solve_cross(label: &str, u: (f64, f64, f64), v: (f64, f64, f64), w: (f64, f64, f64)) {
     let cx = u.1 * v.2 - u.2 * v.1;
     let cy = -(u.0 * v.2 - u.2 * v.0);

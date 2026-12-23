@@ -9,7 +9,7 @@ test.describe('Thomas 8.7 Sayısal İntegrasyon Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sayısal İntegrasyon: Trapez ve Simpson Yöntemleri');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §8.7 (s. 494–504)');
+    await expect(page.locator('body')).toContainText('§8.7');
     await expect(page.locator('body')).toContainText('O(h²) Trapez & O(h⁴) Simpson 1/3');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

@@ -19,7 +19,7 @@ export function LinearizationLab({ locale }: LinearizationLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.11 (s. 202–211)"}</span>
+          <span className="source-tag">{"§3.11"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: 1. Mertebe Taylor & Gradyan İnişi Güven Bölgesi'

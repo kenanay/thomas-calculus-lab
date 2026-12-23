@@ -235,7 +235,7 @@ export function PreciseLimitStudio({
       {leftRightDeltas && (
         <div className="callout-box" style={{margin: '0', padding: '12px'}} id="asymmetric-delta-info">
           <h3 style={{fontSize: '12px', margin: '0 0 6px 0', color: '#10b981'}}>
-            {isTr ? 'Asimetrik δ Ayrımı (Thomas s. 79):' : 'Asymmetric δ Resolution (Thomas p. 79):'}
+            {isTr ? 'Asimetrik δ Ayrımı (Kalkülüs):' : 'Asymmetric δ Resolution (Kalkülüs):'}
           </h3>
           <div style={{display: 'flex', gap: '16px', fontSize: '12px', flexWrap: 'wrap'}}>
             <div>

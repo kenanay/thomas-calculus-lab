@@ -19,7 +19,7 @@ export function DifferentialLab({ locale }: DifferentialLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §7.2 (s. 429–438)"}</span>
+          <span className="source-tag">{"§7.2"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Öğrenme Oranı Azalımı, Ağırlık Çürümesi (Weight Decay) ve Gradyan Akışı'

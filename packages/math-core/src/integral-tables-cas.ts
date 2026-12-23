@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 8.6: Integral Tables and Computer Algebra Systems
+ * Section 8.6: Integral Tables and Computer Algebra Systems
  * (İntegral Tabloları ve Bilgisayarlı Cebir Sistemleri)
  *
  * Core mathematical engine providing:
@@ -66,8 +66,8 @@ export const INTEGRAL_TABLES_CAS_MODELS: Record<
     defaultUpper: 1,
     xMin: -0.2,
     xMax: 1.5,
-    descriptionTr: 'Thomas 8.6 Örnek 1: İki kademeli indirgeme formülü ile [0, 1] aralığında kesin integral (e² - 1)/4 ≈ 1.597264.',
-    descriptionEn: 'Thomas 8.6 Example 1: Two-step reduction formula on [0, 1] yields (e² - 1)/4 ≈ 1.597264.',
+    descriptionTr: '§8.6 Örnek 1: İki kademeli indirgeme formülü ile [0, 1] aralığında kesin integral (e² - 1)/4 ≈ 1.597264.',
+    descriptionEn: '§8.6 Example 1: Two-step reduction formula on [0, 1] yields (e² - 1)/4 ≈ 1.597264.',
     casEngineComparisonTr: 'SymPy ve Mathematica terimleri çarpanlarına ayrılmış e^(2x)(2x² - 2x + 1)/4 formunda döndürür.',
     casEngineComparisonEn: 'SymPy and Mathematica return the factored form e^(2x)(2x² - 2x + 1)/4.'
   },
@@ -87,8 +87,8 @@ export const INTEGRAL_TABLES_CAS_MODELS: Record<
     defaultUpper: 2,
     xMin: 0,
     xMax: 3.0,
-    descriptionTr: 'Thomas 8.6 Örnek 2: u = x² dönüşümü ile standart tabloya indirgenir. [0, 2] aralığında 0.5 ln(2 + √5) ≈ 0.721818.',
-    descriptionEn: 'Thomas 8.6 Example 2: With u = x², matches table 26. On [0, 2], yields 0.5 ln(2 + √5) ≈ 0.721818.',
+    descriptionTr: '§8.6 Örnek 2: u = x² dönüşümü ile standart tabloya indirgenir. [0, 2] aralığında 0.5 ln(2 + √5) ≈ 0.721818.',
+    descriptionEn: '§8.6 Example 2: With u = x², matches table 26. On [0, 2], yields 0.5 ln(2 + √5) ≈ 0.721818.',
     casEngineComparisonTr: 'Bazı CAS sistemleri asinh(x²/2) / 2 hiperbolik formunu üretir; logaritma formuna cebirsel olarak özdeştir.',
     casEngineComparisonEn: 'Some CAS engines yield asinh(x²/2) / 2, which is algebraically equivalent to the logarithmic form.'
   },
@@ -108,8 +108,8 @@ export const INTEGRAL_TABLES_CAS_MODELS: Record<
     defaultUpper: 0.6,
     xMin: -0.85,
     xMax: 0.85,
-    descriptionTr: 'Thomas 8.6 Örnek 4: Maple ve Maxima logaritmik form verirken SymPy ve Mathematica artanh(x) verir. [0, 0.6] aralığında ln 2 ≈ 0.693147.',
-    descriptionEn: 'Thomas 8.6 Example 4: Maple returns log quotient while SymPy returns artanh(x). On [0, 0.6], integral is ln 2 ≈ 0.693147.',
+    descriptionTr: '§8.6 Örnek 4: Maple ve Maxima logaritmik form verirken SymPy ve Mathematica artanh(x) verir. [0, 0.6] aralığında ln 2 ≈ 0.693147.',
+    descriptionEn: '§8.6 Example 4: Maple returns log quotient while SymPy returns artanh(x). On [0, 0.6], integral is ln 2 ≈ 0.693147.',
     casEngineComparisonTr: 'F_A(x) - F_B(x) = 0 doğrulaması ile iki farklı sembolik çıktının aynı fonksiyon olduğu kanıtlanır.',
     casEngineComparisonEn: 'Verifying F_A(x) - F_B(x) = 0 formally proves both outputs represent the identical antiderivative.'
   },
@@ -129,8 +129,8 @@ export const INTEGRAL_TABLES_CAS_MODELS: Record<
     defaultUpper: Math.PI,
     xMin: 0,
     xMax: 2 * Math.PI,
-    descriptionTr: 'Thomas 8.6 s. 493: Naive CAS x = π noktasında süreksizlik atlaması yapar. Düzeltilmiş sürekli F(x) ile [0, π] için π/√3 ≈ 1.813799; [0, 2π] için 2π/√3 ≈ 3.627599.',
-    descriptionEn: 'Thomas 8.6 p. 493: Naive CAS jumps at x = π. Continuous F(x) yields π/√3 ≈ 1.813799 on [0, π] and 2π/√3 ≈ 3.627599 on [0, 2π].',
+    descriptionTr: '§8.6: Naive CAS x = π noktasında süreksizlik atlaması yapar. Düzeltilmiş sürekli F(x) ile [0, π] için π/√3 ≈ 1.813799; [0, 2π] için 2π/√3 ≈ 3.627599.',
+    descriptionEn: '§8.6: Naive CAS jumps at x = π. Continuous F(x) yields π/√3 ≈ 1.813799 on [0, π] and 2π/√3 ≈ 3.627599 on [0, 2π].',
     casEngineComparisonTr: 'Düzeltme yapılmazsa naive CAS [0, 2π] aralığında pozitif fonksiyonun integralini hatalı biçimde 0 bulur.',
     casEngineComparisonEn: 'Without branch cut correction, naive CAS incorrectly evaluates this strictly positive integral as 0 on [0, 2π].'
   }

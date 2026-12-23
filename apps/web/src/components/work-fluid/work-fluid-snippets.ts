@@ -1,5 +1,5 @@
 /**
- * Polyglot Code Snippets for Thomas 6.5 - Work and Fluid Forces (İş ve Akışkan Kuvvetleri)
+ * Polyglot Code Snippets for §6.5 - Work and Fluid Forces (İş ve Akışkan Kuvvetleri)
  *
  * Evaluates the Golden Case:
  * Hooke's law spring with k = 800 N/m stretched from x = 0.05 m to x = 0.08 m.
@@ -37,7 +37,7 @@ export const WORK_FLUID_POLYGLOT_SNIPPETS: Record<
     descriptionEn:
       'Python 3 script calculating spring work for F(x) = 800x stretched from 0.05 m to 0.08 m via exact antiderivative W = 400(b^2 - a^2) and composite Simpson quadrature evaluating to 1.560000 J.',
     code: `"""
-Thomas' Calculus 13e Section 6.5 - Work and Fluid Forces
+Section 6.5 - Work and Fluid Forces
 Spring work under Hooke's Law: F(x) = 800x on [0.05, 0.08] meters.
 W = int_{0.05}^{0.08} 800x dx = 400 * (0.08^2 - 0.05^2) = 1.560000 J
 
@@ -67,7 +67,7 @@ if __name__ == "__main__":
     w_exact = exact_spring_work(a, b, 800.0)
     w_num = simpson_work(a, b, 100, 800.0)
 
-    print("Thomas 6.5 Spring Work (Golden Case)")
+    print("§6.5 Spring Work (Golden Case)")
     print(f"Exact Work Joules : {w_exact:.6f} J")
     print(f"Simpson Quadrature: {w_num:.6f} J")
     print(f"Absolute Error    : {abs(w_num - w_exact):.2e}")
@@ -82,7 +82,7 @@ if __name__ == "__main__":
     descriptionEn:
       'TypeScript implementation of variable force work integral under Hooke\'s law evaluating to 1.560000 J.',
     code: `/**
- * Thomas' Calculus 13e Section 6.5 - Work and Fluid Forces
+ * Section 6.5 - Work and Fluid Forces
  * Spring: F(x) = 800x on [0.05, 0.08] m.
  * Exact Work: 400 * (0.08^2 - 0.05^2) = 1.560000 J
  *
@@ -116,7 +116,7 @@ const b = 0.08;
 const exact = exactSpringWork(a, b, 800);
 const num = simpsonWork(a, b, 100, 800);
 
-console.log('Thomas 6.5 Spring Work (TypeScript)');
+console.log('§6.5 Spring Work (TypeScript)');
 console.log(\`Exact Work : \${exact.toFixed(6)} J\`);
 console.log(\`Simpson    : \${num.toFixed(6)} J\`);
 console.log(\`Abs Error  : \${Math.abs(num - exact).toExponential(2)}\`);
@@ -131,7 +131,7 @@ console.log(\`Abs Error  : \${Math.abs(num - exact).toExponential(2)}\`);
     descriptionEn:
       'C++17 high-performance double precision variable force work integration evaluating to 1.560000 J.',
     code: `/**
- * Thomas' Calculus 13e Section 6.5 - Work and Fluid Forces
+ * Section 6.5 - Work and Fluid Forces
  * Spring: F(x) = 800x on [0.05, 0.08] m.
  * Exact Work: 400 * (0.08^2 - 0.05^2) = 1.560000 J
  *
@@ -166,7 +166,7 @@ int main() {
     double num = simpson_work(a, b, 100, 800.0);
 
     std::cout << std::fixed << std::setprecision(6);
-    std::cout << "Thomas 6.5 Spring Work (C++17)\\n";
+    std::cout << "§6.5 Spring Work (C++17)\\n";
     std::cout << "Exact Work Joules : " << exact << " J\\n";
     std::cout << "Simpson Work      : " << num << " J\\n";
     std::cout << "Abs Error         : " << std::abs(num - exact) << "\\n";
@@ -182,7 +182,7 @@ int main() {
       'Rust ile bellek güvenliği ve sıfır maliyetli soyutlama sağlayan Hooke yasası iş integrali; 1.560000 J verir.',
     descriptionEn:
       'Rust implementation of Hooke\'s law mechanical work integration with zero overhead evaluating to 1.560000 J.',
-    code: `//! Thomas' Calculus 13e Section 6.5 - Work and Fluid Forces
+    code: `//! Section 6.5 - Work and Fluid Forces
 //! Spring: F(x) = 800x on [0.05, 0.08] m.
 //! Exact Work: 400 * (0.08^2 - 0.05^2) = 1.560000 J
 //!
@@ -213,7 +213,7 @@ fn main() {
     let exact = exact_spring_work(a, b, 800.0);
     let num = simpson_work(a, b, 100, 800.0);
 
-    println!("Thomas 6.5 Spring Work (Rust)");
+    println!("§6.5 Spring Work (Rust)");
     println!("Exact Work Joules : {:.6} J", exact);
     println!("Simpson Work      : {:.6} J", num);
     println!("Abs Error         : {:.2e}", (num - exact).abs());

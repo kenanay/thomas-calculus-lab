@@ -33,7 +33,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-01-line-integrals',
         code: '§16.1',
-        sourceBadge: 'Thomas Ch. 16 (s. 950)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Uzamsal Modellerde Yol Maliyeti (Path Cost in Spatial Models)',
         titleTr: 'Eğrisel İntegraller',
         titleEn: 'Line Integrals',
@@ -43,7 +43,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-02-vector-fields-work-circulation-and-flux',
         code: '§16.2',
-        sourceBadge: 'Thomas Ch. 16 (s. 957)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Vektör Alanı Simülasyonu (Vector Field Simulation)',
         titleTr: 'Vektör Alanları ve Eğrisel İntegraller: İş, Dolaşım ve Akı',
         titleEn: 'Vector Fields and Line Integrals: Work, Circulation, and Flux',
@@ -53,7 +53,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-03-path-independence-and-potential-functions',
         code: '§16.3',
-        sourceBadge: 'Thomas Ch. 16 (s. 969)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Potansiyel Alanları & Enerji Peyzajları (Potential Fields & Energy Landscapes)',
         titleTr: 'Yoldan Bağımsızlık, Korunumlu Alanlar ve Potansiyel Fonksiyonlar',
         titleEn: 'Path Independence, Conservative Fields, and Potential Functions',
@@ -63,7 +63,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-04-greens-theorem-in-the-plane',
         code: '§16.4',
-        sourceBadge: 'Thomas Ch. 16 (s. 980)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Akış ve Alan Dolaşımı (Flow and Field Circulation)',
         titleTr: 'Düzlemde Green Teoremi',
         titleEn: 'Green’s Theorem in the Plane',
@@ -73,7 +73,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-05-surfaces-and-area',
         code: '§16.5',
-        sourceBadge: 'Thomas Ch. 16 (s. 992)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Yüzey Ağı Geometrisi (Surface Mesh Geometry)',
         titleTr: 'Parametrik Yüzeyler ve Yüzey Alanı',
         titleEn: 'Surfaces and Area',
@@ -83,7 +83,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-06-surface-integrals',
         code: '§16.6',
-        sourceBadge: 'Thomas Ch. 16 (s. 1004)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Akışkan ve Fiziksel Alan İntegrasyonu (Fluid & Field Flux)',
         titleTr: 'Yüzey İntegralleri',
         titleEn: 'Surface Integrals',
@@ -93,7 +93,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-07-stokes-theorem',
         code: '§16.7',
-        sourceBadge: 'Thomas Ch. 16 (s. 1014)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: 3B Alan Diferansiyel İlişkileri (3D Field Differential Relations)',
         titleTr: 'Stokes Teoremi',
         titleEn: 'Stokes’ Theorem',
@@ -103,11 +103,11 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-16-08-the-divergence-theorem-and-a-unified-theory',
         code: '§16.8',
-        sourceBadge: 'Thomas Ch. 16 (s. 1026)',
+        sourceBadge: 'Calculus · Ch. 16',
         bridgeBadge: 'KÖPRÜ: Korunum ve Diferansiyel Fiziksel Modelleme (Conservation Laws)',
         titleTr: 'Diverjans Teoremi ve Birleşik Teori',
         titleEn: 'The Divergence Theorem and a Unified Theory',
-        descTr: 'Kapalı 3B yüzey akısı ∬_∂D F·n dσ ile hacim diverjans integralini ∭_D (∇·F) dV küp, küre, kapalı silindir ve korunum kontrol hacmi üzerinde canlı eşitle; FTC–Green–Stokes–Gauss Birleşik Teorisi ile Thomas 13e müfredatını tamamla.',
+        descTr: 'Kapalı 3B yüzey akısı ∬_∂D F·n dσ ile hacim diverjans integralini ∭_D (∇·F) dV küp, küre, kapalı silindir ve korunum kontrol hacmi üzerinde canlı eşitle; FTC–Green–Stokes–Gauss Birleşik Teorisi ile kalkülüs müfredatını tamamla.',
         descEn: 'Verify closed 3D surface flux ∬_∂D F·n dσ against volume divergence ∭_D (∇·F) dV across cubic box, sphere, closed cylinder, and conservation control volume—completing the Unified Theory (FTC–Green–Stokes–Gauss).'
       }
     ]
@@ -122,7 +122,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-01-double-and-iterated-integrals-over-rectangles',
         code: '§15.1',
-        sourceBadge: 'Thomas Ch. 15 (s. 882)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: 2B Olasılık Yoğunluğu İntegrali (Integrating 2D Density)',
         titleTr: 'Dikdörtgenler Üzerinde Çift ve Tekrarlı İntegraller',
         titleEn: 'Double and Iterated Integrals over Rectangles',
@@ -132,7 +132,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-02-double-integrals-over-general-regions',
         code: '§15.2',
-        sourceBadge: 'Thomas Ch. 15 (s. 887)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: Düzensiz Bölge Olasılığı (Irregular-Domain Probability)',
         titleTr: 'Genel Bölgeler Üzerinde Çift İntegraller',
         titleEn: 'Double Integrals over General Regions',
@@ -142,7 +142,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-03-area-by-double-integration',
         code: '§15.3',
-        sourceBadge: 'Thomas Ch. 15 (s. 896)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: Alan Tabanlı Normalizasyon (Area-Based Normalization)',
         titleTr: 'Çift İntegralle Alan Hesabı',
         titleEn: 'Area by Double Integration',
@@ -152,7 +152,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-04-double-integrals-in-polar-form',
         code: '§15.4',
-        sourceBadge: 'Thomas Ch. 15 (s. 900)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: Radyal Olasılık Yoğunlukları (Radial Probability Densities)',
         titleTr: 'Kutupsal Biçimde Çift İntegraller',
         titleEn: 'Double Integrals in Polar Form',
@@ -162,7 +162,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-05-triple-integrals-in-rectangular-coordinates',
         code: '§15.5',
-        sourceBadge: 'Thomas Ch. 15 (s. 906)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: 3B Doluluk ve Alan Hacmi (3D Occupancy & Field Volume)',
         titleTr: 'Dikdörtgen Koordinatlarda Üç Katlı İntegraller',
         titleEn: 'Triple Integrals in Rectangular Coordinates',
@@ -172,7 +172,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-06-moments-and-centers-of-mass-3d',
         code: '§15.6',
-        sourceBadge: 'Thomas Ch. 15 (s. 915)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: Ağırlıklı Uzamsal Dağılımlar (Weighted Spatial Distributions)',
         titleTr: '3B Momentler ve Kütle Merkezleri',
         titleEn: 'Moments and Centers of Mass (3D)',
@@ -182,7 +182,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-07-triple-integrals-in-cylindrical-and-spherical-coordinates',
         code: '§15.7',
-        sourceBadge: 'Thomas Ch. 15 (s. 922)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: Küresel Veri İntegrasyonu (Spherical Coordinate Data Integration)',
         titleTr: 'Silindirik ve Küresel Koordinatlarda Üç Katlı İntegraller',
         titleEn: 'Triple Integrals in Cylindrical and Spherical Coordinates',
@@ -192,7 +192,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-15-08-substitutions-in-multiple-integrals',
         code: '§15.8',
-        sourceBadge: 'Thomas Ch. 15 (s. 934)',
+        sourceBadge: 'Calculus · Ch. 15',
         bridgeBadge: 'KÖPRÜ: Olasılıkta Değişken Değiştirme (Change of Variables in Probability)',
         titleTr: 'Çok Katlı İntegrallerde Değişken Değiştirme',
         titleEn: 'Substitutions in Multiple Integrals',
@@ -211,7 +211,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-01-functions-of-several-variables',
         code: '§14.1',
-        sourceBadge: 'Thomas Ch. 14 (s. 793)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: İki Parametreli Kayıp Yüzeyi (Loss Landscape)',
         titleTr: 'Çok Değişkenli Fonksiyonlar',
         titleEn: 'Functions of Several Variables',
@@ -221,7 +221,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-02-limits-and-continuity-in-higher-dimensions',
         code: '§14.2',
-        sourceBadge: 'Thomas Ch. 14 (s. 801)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Çok Boyutlu Model Sürekliliği & Lipschitz Dayanıklılığı',
         titleTr: 'Yüksek Boyutlarda Limitler ve Süreklilik',
         titleEn: 'Limits and Continuity in Higher Dimensions',
@@ -231,7 +231,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-03-partial-derivatives',
         code: '§14.3',
-        sourceBadge: 'Thomas Ch. 14 (s. 810)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Ağırlık Başına Duyarlılık (Per-Weight Sensitivity) & Hessian',
         titleTr: 'Kısmi Türevler',
         titleEn: 'Partial Derivatives',
@@ -241,7 +241,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-04-the-chain-rule',
         code: '§14.4',
-        sourceBadge: 'Thomas Ch. 14 (s. 821)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Geriye Yayılım (Backpropagation) ve Hesaplama Çizgeleri',
         titleTr: 'Çok Değişkenli Zincir Kuralı',
         titleEn: 'The Chain Rule (Multivariable)',
@@ -251,7 +251,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-05-directional-derivatives-and-gradient-vectors',
         code: '§14.5',
-        sourceBadge: 'Thomas Ch. 14 (s. 830)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: En Dik İniş Yönü (Steepest Descent / Gradient Descent)',
         titleTr: 'Yönlü Türevler ve Gradyan Vektörleri',
         titleEn: 'Directional Derivatives and Gradient Vectors',
@@ -261,7 +261,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-06-tangent-planes-and-differentials',
         code: '§14.6',
-        sourceBadge: 'Thomas Ch. 14 (s. 839)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Yerel Doğrusal Modeller (Local Linear Models) ve Jakobiyenler',
         titleTr: 'Teğet Düzlemler ve Diferansiyeller',
         titleEn: 'Tangent Planes and Differentials',
@@ -271,7 +271,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-07-extreme-values-and-saddle-points',
         code: '§14.7',
-        sourceBadge: 'Thomas Ch. 14 (s. 848)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Kayıp Yüzeyi Eyer Noktaları (Loss Landscape Saddle Points)',
         titleTr: 'Ekstremum Değerler ve Eyer Noktaları',
         titleEn: 'Extreme Values and Saddle Points',
@@ -281,7 +281,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-08-lagrange-multipliers',
         code: '§14.8',
-        sourceBadge: 'Thomas Ch. 14 (s. 857)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Kısıtlı Optimizasyon (Constrained Optimization), Ridge L2 & KKT',
         titleTr: 'Lagrange Çarpanları',
         titleEn: 'Lagrange Multipliers',
@@ -291,7 +291,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-09-taylors-formula-for-two-variables',
         code: '§14.9',
-        sourceBadge: 'Thomas Ch. 14 (s. 866)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: İkinci Mertebe Optimizasyon (Newton, L-BFGS) ve Hessian Köprüsü',
         titleTr: 'İki Değişkenli Taylor Formülü',
         titleEn: 'Taylor’s Formula for Two Variables',
@@ -301,7 +301,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-14-10-partial-derivatives-with-constrained-variables',
         code: '§14.10',
-        sourceBadge: 'Thomas Ch. 14 (s. 870)',
+        sourceBadge: 'Calculus · Ch. 14',
         bridgeBadge: 'KÖPRÜ: Kısıt Altında Kapalı Duyarlılık (Implicit Sensitivity / DEQ)',
         titleTr: 'Kısıtlı Değişkenlerle Kısmi Türevler',
         titleEn: 'Partial Derivatives with Constrained Variables',
@@ -320,7 +320,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-13-01-curves-in-space-and-their-tangents',
         code: '§13.1',
-        sourceBadge: 'Thomas Ch. 13 (s. 751)',
+        sourceBadge: 'Calculus · Ch. 13',
         bridgeBadge: 'KÖPRÜ: Otonom Drone Yörünge Planlama, Kinematik Kalman Filtresi ve SO(3)',
         titleTr: 'Uzayda Eğriler ve Teğetleri',
         titleEn: 'Curves in Space and Their Tangents',
@@ -330,7 +330,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-13-02-integrals-of-vector-functions-projectile-motion',
         code: '§13.2',
-        sourceBadge: 'Thomas Ch. 13 (s. 759)',
+        sourceBadge: 'Calculus · Ch. 13',
         bridgeBadge: 'KÖPRÜ: Fizik Motorları, Sayısal İntegrasyon ve IMU Ölü Hesaplama',
         titleTr: 'Vektör Fonksiyonlarının İntegralleri ve Eğik Atış Hareketi',
         titleEn: 'Integrals of Vector Functions; Projectile Motion',
@@ -340,7 +340,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-13-03-arc-length-in-space',
         code: '§13.3',
-        sourceBadge: 'Thomas Ch. 13 (s. 768)',
+        sourceBadge: 'Calculus · Ch. 13',
         bridgeBadge: 'KÖPRÜ: Robot Rota Maliyeti (Path Cost) ve Eşit Yay Adımlı Spline Örnekleme',
         titleTr: 'Uzayda Yay Uzunluğu',
         titleEn: 'Arc Length in Space',
@@ -350,7 +350,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-13-04-curvature-and-normal-vectors',
         code: '§13.4',
-        sourceBadge: 'Thomas Ch. 13 (s. 774)',
+        sourceBadge: 'Calculus · Ch. 13',
         bridgeBadge: 'KÖPRÜ: Pürüzsüz Yol Planlama (Smooth Path Planning) ve Eğrilik Cezası',
         titleTr: 'Eğrinin Eğriliği ve Normal Vektörleri',
         titleEn: 'Curvature and Normal Vectors of a Curve',
@@ -360,7 +360,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-13-05-tangential-and-normal-components-of-acceleration',
         code: '§13.5',
-        sourceBadge: 'Thomas Ch. 13 (s. 778)',
+        sourceBadge: 'Calculus · Ch. 13',
         bridgeBadge: 'KÖPRÜ: Sürtünme Çemberi (Kamm Friction Circle) ve Viraj/Hızlanma Kontrolü',
         titleTr: 'İvmenin Teğetsel ve Normal Bileşenleri',
         titleEn: 'Tangential and Normal Components of Acceleration',
@@ -370,7 +370,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-13-06-velocity-and-acceleration-in-polar-coordinates',
         code: '§13.6',
-        sourceBadge: 'Thomas Ch. 13 (s. 784)',
+        sourceBadge: 'Calculus · Ch. 13',
         bridgeBadge: 'KÖPRÜ: Radar/LiDAR Kutupsal EKF, Coriolis Telafisi ve Yörünge Kontrolü',
         titleTr: 'Kutupsal Koordinatlarda Hız ve İvme',
         titleEn: 'Velocity and Acceleration in Polar Coordinates',
@@ -389,7 +389,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-12-01-three-dimensional-coordinate-systems',
         code: '§12.1',
-        sourceBadge: 'Thomas Ch. 12 (s. 704)',
+        sourceBadge: 'Calculus · Ch. 12',
         bridgeBadge: 'KÖPRÜ: 3B Nokta Bulutları (Point Clouds) ve Küresel Komşuluk Sorguları',
         titleTr: 'Üç Boyutlu Koordinat Sistemleri',
         titleEn: 'Three-Dimensional Coordinate Systems',
@@ -399,7 +399,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-12-02-vectors',
         code: '§12.2',
-        sourceBadge: 'Thomas Ch. 12 (s. 709)',
+        sourceBadge: 'Calculus · Ch. 12',
         bridgeBadge: 'KÖPRÜ: Öznitelik Vektörleri (Feature Embeddings) ve ℓ₂-Normalizasyonu',
         titleTr: 'Vektörler',
         titleEn: 'Vectors',
@@ -409,7 +409,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-12-03-the-dot-product',
         code: '§12.3',
-        sourceBadge: 'Thomas Ch. 12 (s. 718)',
+        sourceBadge: 'Calculus · Ch. 12',
         bridgeBadge: 'KÖPRÜ: Kosinüs Benzerliği (Cosine Similarity) ve Öz-Dikkat (Attention) Öncülü',
         titleTr: 'Nokta Çarpımı',
         titleEn: 'The Dot Product',
@@ -419,7 +419,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-12-04-the-cross-product',
         code: '§12.4',
-        sourceBadge: 'Thomas Ch. 12 (s. 726)',
+        sourceBadge: 'Calculus · Ch. 12',
         bridgeBadge: 'KÖPRÜ: 3B Üçgen Ağ (Mesh) Yüzey Normalleri ve Bilgisayar Grafiği',
         titleTr: 'Vektörel Çarpım',
         titleEn: 'The Cross Product',
@@ -429,7 +429,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-12-05-lines-and-planes-in-space',
         code: '§12.5',
-        sourceBadge: 'Thomas Ch. 12 (s. 732)',
+        sourceBadge: 'Calculus · Ch. 12',
         bridgeBadge: 'KÖPRÜ: 3B Işın İzleme (Ray Tracing) ve SVM Karar Hiperdüzlemi Marjı',
         titleTr: 'Uzayda Doğrular ve Düzlemler',
         titleEn: 'Lines and Planes in Space',
@@ -439,7 +439,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-12-06-cylinders-and-quadric-surfaces',
         code: '§12.6',
-        sourceBadge: 'Thomas Ch. 12 (s. 740)',
+        sourceBadge: 'Calculus · Ch. 12',
         bridgeBadge: 'KÖPRÜ: Kuadratik Kayıp Yüzeyleri (Loss Landscapes) ve Eyer Noktası Geometrisi',
         titleTr: 'Silindirler ve Kuadrik Yüzeyler',
         titleEn: 'Cylinders and Quadric Surfaces',
@@ -458,7 +458,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-01-parametrizations-of-plane-curves',
         code: '§11.1',
-        sourceBadge: 'Thomas Ch. 11 (s. 653)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Hareket Planlama ve Parametrik Yörüngeler',
         titleTr: 'Düzlem Eğrilerinin Parametrelendirilmesi',
         titleEn: 'Parametrizations of Plane Curves',
@@ -468,7 +468,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-02-calculus-with-parametric-curves',
         code: '§11.2',
-        sourceBadge: 'Thomas Ch. 11 (s. 661)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Otonom Yörünge Eğriliği ve Yay Uzunluğu',
         titleTr: 'Parametrik Eğrilerle Kalkülüs',
         titleEn: 'Calculus with Parametric Curves',
@@ -478,7 +478,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-03-polar-coordinates',
         code: '§11.3',
-        sourceBadge: 'Thomas Ch. 11 (s. 671)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Sensörlerde Açı/Mesafe Öznitelikleri (LiDAR & Radar)',
         titleTr: 'Kutupsal Koordinatlar',
         titleEn: 'Polar Coordinates',
@@ -488,7 +488,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-04-graphing-polar-coordinate-equations',
         code: '§11.4',
-        sourceBadge: 'Thomas Ch. 11 (s. 675)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Radyal Örüntüler ve Algılama Geometrisi',
         titleTr: 'Kutupsal Koordinat Denklemlerinin Grafikleri',
         titleEn: 'Graphing Polar Coordinate Equations',
@@ -498,7 +498,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-05-areas-and-lengths-in-polar-coordinates',
         code: '§11.5',
-        sourceBadge: 'Thomas Ch. 11 (s. 679)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Kutupsal Koordinat İntegrasyonu ve LiDAR Serbest Alan İzi',
         titleTr: 'Kutupsal Koordinatlarda Alan ve Uzunluklar',
         titleEn: 'Areas and Lengths in Polar Coordinates',
@@ -508,7 +508,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-06-conic-sections',
         code: '§11.6',
-        sourceBadge: 'Thomas Ch. 11 (s. 683)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Bilgisayarla Görme Konik Modelleri ve Gauss Elipsoidleri',
         titleTr: 'Konik Kesitler',
         titleEn: 'Conic Sections',
@@ -518,7 +518,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-11-07-conics-in-polar-coordinates',
         code: '§11.7',
-        sourceBadge: 'Thomas Ch. 11 (s. 692)',
+        sourceBadge: 'Calculus · Ch. 11',
         bridgeBadge: 'KÖPRÜ: Kepler Yörünge Dinamiği ve Fizik-Bilgili Sinir Ağları',
         titleTr: 'Kutupsal Koordinatlarda Konikler',
         titleEn: 'Conics in Polar Coordinates',
@@ -537,7 +537,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-01-sequences',
         code: '§10.1',
-        sourceBadge: 'Thomas Ch. 10 (s. 572)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: İteratif Optimizasyon & Teorem 6',
         titleTr: 'Diziler',
         titleEn: 'Sequences',
@@ -547,7 +547,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-02-infinite-series',
         code: '§10.2',
-        sourceBadge: 'Thomas Ch. 10 (s. 584)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: RL İndirgenmiş Ödül & Kesme Hatası',
         titleTr: 'Sonsuz Seriler',
         titleEn: 'Infinite Series',
@@ -557,7 +557,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-03-the-integral-test',
         code: '§10.3',
-        sourceBadge: 'Thomas Ch. 10 (s. 593)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Robbins–Monro SGD & Power-Law Kuyruk',
         titleTr: 'İntegral Testi',
         titleEn: 'The Integral Test',
@@ -567,7 +567,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-04-comparison-tests',
         code: '§10.4',
-        sourceBadge: 'Thomas Ch. 10 (s. 600)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Kesme Hatası Üst Sınırı & Θ(b_n)',
         titleTr: 'Karşılaştırma Testleri',
         titleEn: 'Comparison Tests',
@@ -577,7 +577,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-05-ratio-and-root-tests',
         code: '§10.5',
-        sourceBadge: 'Thomas Ch. 10 (s. 604)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Spektral Yarıçap ρ(W) & Seri Kararlılığı',
         titleTr: 'Mutlak Yakınsama; Oran ve Kök Testleri',
         titleEn: 'Absolute Convergence; The Ratio and Root Tests',
@@ -587,7 +587,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-06-alternating-series-conditional-convergence',
         code: '§10.6',
-        sourceBadge: 'Thomas Ch. 10 (s. 610)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Alternanslı Sayısal Yaklaşım & Teorem 16',
         titleTr: 'Alternanslı Seriler ve Koşullu Yakınsama',
         titleEn: 'Alternating Series and Conditional Convergence',
@@ -597,7 +597,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-07-power-series',
         code: '§10.7',
-        sourceBadge: 'Thomas Ch. 10 (s. 616)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Yerel Fonksiyon Temsilleri & Yakınsama Yarıçapı',
         titleTr: 'Kuvvet Serileri',
         titleEn: 'Power Series',
@@ -607,7 +607,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-08-taylor-and-maclaurin-series',
         code: '§10.8',
-        sourceBadge: 'Thomas Ch. 10 (s. 626)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Yapay Zekâ Hesaplamasında Fonksiyon Yaklaşımları',
         titleTr: 'Taylor ve Maclaurin Serileri',
         titleEn: 'Taylor and Maclaurin Series',
@@ -617,7 +617,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-09-convergence-of-taylor-series',
         code: '§10.9',
-        sourceBadge: 'Thomas Ch. 10 (s. 631)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Yaklaşım Geçerliliği ve Kararlılığı',
         titleTr: 'Taylor Serilerinin Yakınsaklığı',
         titleEn: 'Convergence of Taylor Series',
@@ -627,7 +627,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-10-10-the-binomial-series-and-applications-of-taylor-series',
         code: '§10.10',
-        sourceBadge: 'Thomas Ch. 10 (s. 638)',
+        sourceBadge: 'Calculus · Ch. 10',
         bridgeBadge: 'KÖPRÜ: Sayısal Çekirdeklerde Yaklaşımlar',
         titleTr: 'Binom Serisi ve Taylor Serilerinin Uygulamaları',
         titleEn: 'The Binomial Series and Applications of Taylor Series',
@@ -646,7 +646,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-09-01-solutions-slope-fields-eulers-method',
         code: '§9.1',
-        sourceBadge: 'Thomas Ch. 9 (s. 536)',
+        sourceBadge: 'Calculus · Ch. 9',
         bridgeBadge: 'KÖPRÜ: Neural ODEs & Simülasyon',
         titleTr: 'Çözümler, Eğim Alanları ve Euler Yöntemi',
         titleEn: 'Solutions, Slope Fields, and Euler’s Method',
@@ -656,7 +656,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-09-02-first-order-linear-equations',
         code: '§9.2',
-        sourceBadge: 'Thomas Ch. 9 (s. 544)',
+        sourceBadge: 'Calculus · Ch. 9',
         bridgeBadge: 'KÖPRÜ: State-Space & SSM (Mamba)',
         titleTr: 'Birinci Derece Lineer Denklemler',
         titleEn: 'First-Order Linear Equations',
@@ -666,7 +666,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-09-03-differential-equation-applications',
         code: '§9.3',
-        sourceBadge: 'Thomas Ch. 9 (s. 550)',
+        sourceBadge: 'Calculus · Ch. 9',
         bridgeBadge: 'KÖPRÜ: PINNs & Sistem Tanılama',
         titleTr: 'Diferansiyel Denklem Uygulamaları',
         titleEn: 'Differential Equation Applications',
@@ -676,7 +676,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-09-04-graphical-solutions-autonomous-equations',
         code: '§9.4',
-        sourceBadge: 'Thomas Ch. 9 (s. 556)',
+        sourceBadge: 'Calculus · Ch. 9',
         bridgeBadge: 'KÖPRÜ: Gradient Flow & Attractors',
         titleTr: 'Otonom Denklemlerin Grafik Çözümleri',
         titleEn: 'Graphical Solutions of Autonomous Equations',
@@ -686,7 +686,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-09-05-systems-of-equations-phase-planes',
         code: '§9.5',
-        sourceBadge: 'Thomas Ch. 9 (s. 563)',
+        sourceBadge: 'Calculus · Ch. 9',
         bridgeBadge: 'KÖPRÜ: Min-Max GAN & Faz Akışı',
         titleTr: 'Denklem Sistemleri ve Faz Düzlemleri',
         titleEn: 'Systems of Equations and Phase Planes',
@@ -705,7 +705,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-01-using-basic-integration-formulas',
         code: '§8.1',
-        sourceBadge: 'Thomas Ch. 8 (s. 456)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: CAS & Nöro-Sembolik AI',
         titleTr: 'Temel İntegral Formüllerinin Kullanımı',
         titleEn: 'Using Basic Integration Formulas',
@@ -715,7 +715,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-02-integration-by-parts',
         code: '§8.2',
-        sourceBadge: 'Thomas Ch. 8 (s. 461)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: Neural ODE Adjoint State',
         titleTr: 'Kısmi İntegrasyon',
         titleEn: 'Integration by Parts',
@@ -725,7 +725,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-03-trigonometric-integrals',
         code: '§8.3',
-        sourceBadge: 'Thomas Ch. 8 (s. 469)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: Fourier Neural Operators (FNO)',
         titleTr: 'Trigonometrik İntegraller',
         titleEn: 'Trigonometric Integrals',
@@ -735,7 +735,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-04-trigonometric-substitutions',
         code: '§8.4',
-        sourceBadge: 'Thomas Ch. 8 (s. 475)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: Normalizing Flows & Jacobian',
         titleTr: 'Trigonometrik Değişken Değiştirme',
         titleEn: 'Trigonometric Substitutions',
@@ -745,7 +745,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-05-partial-fractions',
         code: '§8.5',
-        sourceBadge: 'Thomas Ch. 8 (s. 480)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: State-Space Modelleri & Kutup Ayrışımı',
         titleTr: 'Basit Kesirler Yöntemiyle Rasyonel Fonksiyonların İntegrasyonu',
         titleEn: 'Integration of Rational Functions by Partial Fractions',
@@ -755,7 +755,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-06-integral-tables-and-cas',
         code: '§8.6',
-        sourceBadge: 'Thomas Ch. 8 (s. 489)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: Nöro-Sembolik AI & Lean 4',
         titleTr: 'İntegral Tabloları ve Bilgisayarlı Cebir Sistemleri',
         titleEn: 'Integral Tables and Computer Algebra Systems',
@@ -765,7 +765,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-07-numerical-integration',
         code: '§8.7',
-        sourceBadge: 'Thomas Ch. 8 (s. 494)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: PINNs & Neural ODE Kuadratür',
         titleTr: 'Sayısal İntegrasyon: Trapez ve Simpson Yöntemleri',
         titleEn: 'Numerical Integration: Trapezoidal & Simpson\'s Rules',
@@ -775,7 +775,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-08-improper-integrals',
         code: '§8.8',
-        sourceBadge: 'Thomas Ch. 8 (s. 504)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: Kalın Kuyruklu Olasılık & Kırpma',
         titleTr: 'Has Olmayan İntegraller: Sonsuz Sınırlar ve Düşey Asimptotlar',
         titleEn: 'Improper Integrals: Infinite Limits and Vertical Asymptotes',
@@ -785,7 +785,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-08-09-probability',
         code: '§8.9',
-        sourceBadge: 'Thomas Ch. 8 (s. 515)',
+        sourceBadge: 'Calculus · Ch. 8',
         bridgeBadge: 'KÖPRÜ: MLE & Varyans Çöküşü',
         titleTr: 'Olasılık: Sürekli Rastgele Değişkenler ve Yoğunluk Fonksiyonları',
         titleEn: 'Probability: Continuous Random Variables & Density Functions',
@@ -804,7 +804,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-07-01-the-logarithm-defined-as-an-integral',
         code: '§7.1',
-        sourceBadge: 'Thomas Ch. 7 (s. 420)',
+        sourceBadge: 'Calculus · Ch. 7',
         bridgeBadge: 'KÖPRÜ: Log-Likelihood & Log-Sum-Exp',
         titleTr: 'İntegral Olarak Tanımlanan Logaritma',
         titleEn: 'The Logarithm Defined as an Integral',
@@ -814,7 +814,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-07-02-exponential-change-separable-equations',
         code: '§7.2',
-        sourceBadge: 'Thomas Ch. 7 (s. 429)',
+        sourceBadge: 'Calculus · Ch. 7',
         bridgeBadge: 'KÖPRÜ: LR Azalımı & Ağırlık Çürümesi ODE',
         titleTr: 'Üstel Değişim ve Ayrılabilir Diferansiyel Denklemler',
         titleEn: 'Exponential Change and Separable Differential Equations',
@@ -824,7 +824,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-07-03-hyperbolic-functions',
         code: '§7.3',
-        sourceBadge: 'Thomas Ch. 7 (s. 439)',
+        sourceBadge: 'Calculus · Ch. 7',
         bridgeBadge: 'KÖPRÜ: Tanh Aktivasyonu & Doyum',
         titleTr: 'Hiperbolik Fonksiyonlar',
         titleEn: 'Hyperbolic Functions',
@@ -834,7 +834,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-07-04-relative-rates-of-growth',
         code: '§7.4',
-        sourceBadge: 'Thomas Ch. 7 (s. 449)',
+        sourceBadge: 'Calculus · Ch. 7',
         bridgeBadge: 'KÖPRÜ: Transformer Dikkat O(N²)',
         titleTr: 'Bağıl Büyüme Oranları',
         titleEn: 'Relative Rates of Growth',
@@ -853,7 +853,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-06-01-volumes-using-cross-sections',
         code: '§6.1',
-        sourceBadge: 'Thomas Ch. 6 (s. 365)',
+        sourceBadge: 'Calculus · Ch. 6',
         bridgeBadge: 'KÖPRÜ: BT/MRI Dilimleme & NeRF',
         titleTr: 'Kesitlerle Hacim Hesabı',
         titleEn: 'Volumes Using Cross-Sections',
@@ -863,7 +863,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-06-02-volumes-using-cylindrical-shells',
         code: '§6.2',
-        sourceBadge: 'Thomas Ch. 6 (s. 376)',
+        sourceBadge: 'Calculus · Ch. 6',
         bridgeBadge: 'KÖPRÜ: 3D LiDAR & CUDA',
         titleTr: 'Silindirik Kabuklarla Hacim Hesabı',
         titleEn: 'Volumes Using Cylindrical Shells',
@@ -873,7 +873,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-06-03-arc-length',
         code: '§6.3',
-        sourceBadge: 'Thomas Ch. 6 (s. 384)',
+        sourceBadge: 'Calculus · Ch. 6',
         bridgeBadge: 'KÖPRÜ: Robotik Yörünge & Sabit Hız',
         titleTr: 'Yay Uzunluğu',
         titleEn: 'Arc Length',
@@ -883,7 +883,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-06-04-areas-of-surfaces-of-revolution',
         code: '§6.4',
-        sourceBadge: 'Thomas Ch. 6 (s. 390)',
+        sourceBadge: 'Calculus · Ch. 6',
         bridgeBadge: 'KÖPRÜ: 3B Mesh Alanı & Fotometri',
         titleTr: 'Dönel Yüzeylerin Alanları',
         titleEn: 'Areas of Surfaces of Revolution',
@@ -893,7 +893,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-06-05-work-and-fluid-forces',
         code: '§6.5',
-        sourceBadge: 'Thomas Ch. 6 (s. 395)',
+        sourceBadge: 'Calculus · Ch. 6',
         bridgeBadge: 'KÖPRÜ: PINN & İş-Enerji',
         titleTr: 'İş ve Akışkan Kuvvetleri',
         titleEn: 'Work and Fluid Forces',
@@ -903,7 +903,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-06-06-moments-and-centers-of-mass',
         code: '§6.6',
-        sourceBadge: 'Thomas Ch. 6 (s. 404)',
+        sourceBadge: 'Calculus · Ch. 6',
         bridgeBadge: 'KÖPRÜ: Robotik ZMP & CoM Denge',
         titleTr: 'Momentler ve Kütle Merkezleri',
         titleEn: 'Moments and Centers of Mass',
@@ -922,7 +922,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-05-01-area-and-estimating-with-finite-sums',
         code: '§5.1',
-        sourceBadge: 'Thomas Ch. 5 (s. 299)',
+        sourceBadge: 'Calculus · Ch. 5',
         bridgeBadge: 'KÖPRÜ: AUC-ROC & Ayrık Toplam',
         titleTr: 'Alan ve Sonlu Toplamlarla Tahmin',
         titleEn: 'Area and Estimating with Finite Sums',
@@ -932,7 +932,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-05-02-sigma-notation-and-limits-of-finite-sums',
         code: '§5.2',
-        sourceBadge: 'Thomas Ch. 5 (s. 309)',
+        sourceBadge: 'Calculus · Ch. 5',
         bridgeBadge: 'KÖPRÜ: Vektörel İndirgeme & Kahan',
         titleTr: 'Sigma Gösterimi ve Sonlu Toplamların Limitleri',
         titleEn: 'Sigma Notation & Limits of Finite Sums',
@@ -942,7 +942,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-05-03-the-definite-integral',
         code: '§5.3',
-        sourceBadge: 'Thomas Ch. 5 (s. 316)',
+        sourceBadge: 'Calculus · Ch. 5',
         bridgeBadge: 'KÖPRÜ: Sürekli Beklenti & Monte Carlo',
         titleTr: 'Belirli İntegral',
         titleEn: 'The Definite Integral',
@@ -952,7 +952,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-05-04-the-fundamental-theorem-of-calculus',
         code: '§5.4',
-        sourceBadge: 'Thomas Ch. 5 (s. 328)',
+        sourceBadge: 'Calculus · Ch. 5',
         bridgeBadge: 'KÖPRÜ: Nöral ODE & Sürekli Akışlar',
         titleTr: 'Kalkülüsün Temel Teoremi',
         titleEn: 'The Fundamental Theorem of Calculus',
@@ -962,7 +962,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-05-05-indefinite-integrals-and-the-substitution-method',
         code: '§5.5',
-        sourceBadge: 'Thomas Ch. 5 (s. 339)',
+        sourceBadge: 'Calculus · Ch. 5',
         bridgeBadge: 'KÖPRÜ: Normalizing Flows & Jacobi',
         titleTr: 'Belirsiz İntegraller ve Değişken Değiştirme Yöntemi',
         titleEn: 'Indefinite Integrals and the Substitution Method',
@@ -972,7 +972,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-05-06-definite-substitutions-and-area-between-curves',
         code: '§5.6',
-        sourceBadge: 'Thomas Ch. 5 (s. 347)',
+        sourceBadge: 'Calculus · Ch. 5',
         bridgeBadge: 'KÖPRÜ: Wasserstein & TV Mesafesi',
         titleTr: 'Belirli İntegralde Değişken Değiştirme ve Eğriler Arasındaki Alan',
         titleEn: 'Definite Substitutions & Area Between Curves',
@@ -991,17 +991,17 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-04-01-extreme-values',
         code: '§4.1',
-        sourceBadge: 'Thomas Ch. 4 (s. 223)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Kutu Kısıtlı Optimizasyon',
         titleTr: 'Fonksiyonların Ekstremum Değerleri',
         titleEn: 'Extreme Values of Functions',
-        descTr: 'Ekstremum Değer Teoremi (EVT), Fermat Teoremi (f\'(c)=0), sivri uçlar (cusp/corner), Thomas 3-adım prosedürü ve yapay zekâda kutu kısıtlı optimizasyon (aktif sınırlar).',
-        descEn: 'Extreme Value Theorem (EVT), Fermat’s Theorem (f\'(c)=0), cusps and corners, Thomas 3-step procedure, and box-constrained optimization with active boundaries in machine learning.'
+        descTr: 'Ekstremum Değer Teoremi (EVT), Fermat Teoremi (f\'(c)=0), sivri uçlar (cusp/corner), 3-adım prosedürü ve yapay zekâda kutu kısıtlı optimizasyon (aktif sınırlar).',
+        descEn: 'Extreme Value Theorem (EVT), Fermat’s Theorem (f\'(c)=0), cusps and corners, 3-step procedure, and box-constrained optimization with active boundaries in machine learning.'
       },
       {
         id: 'thomas-04-02-mean-value-theorem',
         code: '§4.2',
-        sourceBadge: 'Thomas Ch. 4 (s. 232)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Lipschitz İniş Lemması',
         titleTr: 'Ortalama Değer Teoremi',
         titleEn: 'The Mean Value Theorem',
@@ -1011,17 +1011,17 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-04-03-monotonicity-and-first-derivative-test',
         code: '§4.3',
-        sourceBadge: 'Thomas Ch. 4 (s. 242)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Gradyan Yönü & Momentum',
         titleTr: 'Monoton Fonksiyonlar ve Birinci Türev Testi',
         titleEn: 'Monotonic Functions & First Derivative Test',
-        descTr: 'Türev işaretiyle artan/azalan aralıklar, Thomas 4 adımlı işaret tablosu, yerel tepe/çukur tespiti ve yapay zekâda eyer noktalarında momentum kurtarması.',
-        descEn: 'Increasing/decreasing intervals via derivative signs, Thomas 4-step sign chart, local extrema detection, and momentum escaping saddle plateaus in AI.'
+        descTr: 'Türev işaretiyle artan/azalan aralıklar, 4 adımlı işaret tablosu, yerel tepe/çukur tespiti ve yapay zekâda eyer noktalarında momentum kurtarması.',
+        descEn: 'Increasing/decreasing intervals via derivative signs, 4-step sign chart, local extrema detection, and momentum escaping saddle plateaus in AI.'
       },
       {
         id: 'thomas-04-04-concavity-curve-sketching',
         code: '§4.4',
-        sourceBadge: 'Thomas Ch. 4 (s. 248)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Hessian & Newton-Raphson',
         titleTr: 'Dışbükeylik ve Eğri Çizimi',
         titleEn: 'Concavity & Curve Sketching',
@@ -1031,7 +1031,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-04-05-indeterminate-forms-lhopitals-rule',
         code: '§4.5',
-        sourceBadge: 'Thomas Ch. 4 (s. 258)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Log-Sum-Exp & Softmax',
         titleTr: "Belirsiz Şekiller ve L'Hôpital Kuralı",
         titleEn: "Indeterminate Forms & L'Hôpital's Rule",
@@ -1041,27 +1041,27 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-04-06-applied-optimization',
         code: '§4.6',
-        sourceBadge: 'Thomas Ch. 4 (s. 264)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Kısıtlı PGD & Tasarım',
         titleTr: 'Uygulamalı Optimizasyon',
         titleEn: 'Applied Optimization',
-        descTr: 'Thomas 6 adımlı prosedür, kutu katlama (x=L/6), silindirik teneke kutu maliyet minimizasyonu (h=2r), Fermat en kısa zaman (Snell yasası) ve derin öğrenmede Projected Gradient Descent.',
-        descEn: 'Thomas 6-step procedure, box folding (x=L/6), can cost minimization (h=2r), Fermat least-time Snell law, and Projected Gradient Descent in AI.'
+        descTr: '6 adımlı optimizasyon prosedürü, kutu katlama (x=L/6), silindirik teneke kutu maliyet minimizasyonu (h=2r), Fermat en kısa zaman (Snell yasası) ve derin öğrenmede Projected Gradient Descent.',
+        descEn: '6-step optimization procedure, box folding (x=L/6), can cost minimization (h=2r), Fermat least-time Snell law, and Projected Gradient Descent in AI.'
       },
       {
         id: 'thomas-04-07-newtons-method',
         code: '§4.7',
-        sourceBadge: 'Thomas Ch. 4 (s. 276)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: 2. Mertebe Newton & Hessian',
         titleTr: 'Newton Yöntemi',
         titleEn: "Newton's Method",
-        descTr: 'Teğet doğrusu ile lineerleştirme, karesel yakınsama, Thomas kübik örneği, yatay teğet/patolojik döngüler ve 2. mertebe Newton optimizasyonu.',
-        descEn: "Tangent line linearization, quadratic convergence, Thomas cubic example, horizontal tangent/pathological cycle traps, and 2nd-order Newton optimization in AI."
+        descTr: 'Teğet doğrusu ile lineerleştirme, karesel yakınsama, kübik kök örneği, yatay teğet/patolojik döngüler ve 2. mertebe Newton optimizasyonu.',
+        descEn: "Tangent line linearization, quadratic convergence, cubic root example, horizontal tangent/pathological cycle traps, and 2nd-order Newton optimization in AI."
       },
       {
         id: 'thomas-04-08-antiderivatives',
         code: '§4.8',
-        sourceBadge: 'Thomas Ch. 4 (s. 281)',
+        sourceBadge: 'Calculus · Ch. 4',
         bridgeBadge: 'KÖPRÜ: Neural ODE & Birikim',
         titleTr: 'Ters Türevler (Belirsiz İntegral)',
         titleEn: 'Antiderivatives',
@@ -1080,7 +1080,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-01-tangents-and-derivative-at-a-point',
         code: '§3.1',
-        sourceBadge: 'Thomas Ch. 3 (s. 123)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Loss Gradyanı',
         titleTr: 'Teğetler ve Bir Noktada Türev',
         titleEn: 'Tangents & the Derivative at a Point',
@@ -1090,7 +1090,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-02-the-derivative-as-a-function',
         code: '§3.2',
-        sourceBadge: 'Thomas Ch. 3 (s. 128)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Dual Number Autodiff',
         titleTr: 'Bir Fonksiyon Olarak Türev',
         titleEn: 'The Derivative as a Function',
@@ -1100,7 +1100,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-03-differentiation-rules',
         code: '§3.3',
-        sourceBadge: 'Thomas Ch. 3 (s. 136)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Sembolik Türevleme',
         titleTr: 'Türev Kuralları',
         titleEn: 'Differentiation Rules',
@@ -1110,7 +1110,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-04-rate-of-change',
         code: '§3.4',
-        sourceBadge: 'Thomas Ch. 3 (s. 146)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Momentum Optimizasyonu',
         titleTr: 'Değişim Oranı Olarak Türev',
         titleEn: 'The Derivative as a Rate of Change',
@@ -1120,7 +1120,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-05-trigonometric-derivatives',
         code: '§3.5',
-        sourceBadge: 'Thomas Ch. 3 (s. 156)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Transformer Pozisyon Kodlama',
         titleTr: 'Trigonometrik Fonksiyonların Türevleri',
         titleEn: 'Derivatives of Trigonometric Functions',
@@ -1130,7 +1130,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-06-the-chain-rule',
         code: '§3.6',
-        sourceBadge: 'Thomas Ch. 3 (s. 163)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Backpropagation',
         titleTr: 'Zincir Kuralı',
         titleEn: 'The Chain Rule',
@@ -1140,7 +1140,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-07-implicit-differentiation',
         code: '§3.7',
-        sourceBadge: 'Thomas Ch. 3 (s. 171)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Implicit Neural / SDF',
         titleTr: 'Kapalı Fonksiyon Türevi',
         titleEn: 'Implicit Differentiation',
@@ -1150,7 +1150,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-08-derivatives-of-inverse-functions-and-logarithms',
         code: '§3.8',
-        sourceBadge: 'Thomas Ch. 3 (s. 177)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Cross-Entropy & Flows',
         titleTr: 'Ters Fonksiyonlar ve Logaritma Türevleri',
         titleEn: 'Derivatives of Inverse Functions and Logarithms',
@@ -1160,7 +1160,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-09-inverse-trigonometric-functions',
         code: '§3.9',
-        sourceBadge: 'Thomas Ch. 3 (s. 187)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: Robotik Açı / atan2',
         titleTr: 'Ters Trigonometrik Fonksiyonlar',
         titleEn: 'Inverse Trigonometric Functions',
@@ -1170,7 +1170,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-10-related-rates',
         code: '§3.10',
-        sourceBadge: 'Thomas Ch. 3 (s. 193)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: PINN Diferansiyel Kısıtı',
         titleTr: 'İlişkili Değişim Oranları',
         titleEn: 'Related Rates',
@@ -1180,7 +1180,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-03-11-linearization-differentials',
         code: '§3.11',
-        sourceBadge: 'Thomas Ch. 3 (s. 202)',
+        sourceBadge: 'Calculus · Ch. 3',
         bridgeBadge: 'KÖPRÜ: 1. Mertebe Taylor',
         titleTr: 'Lineerleştirme ve Diferansiyeller',
         titleEn: 'Linearization and Differentials',
@@ -1199,7 +1199,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-02-01-rates-of-change-tangents',
         code: '§2.1',
-        sourceBadge: 'Thomas Ch. 2 (s. 59)',
+        sourceBadge: 'Calculus · Ch. 2',
         bridgeBadge: 'KÖPRÜ: Sayısal Gradyan',
         titleTr: 'Değişim Oranları ve Eğrilere Teğetler',
         titleEn: 'Rates of Change & Tangents',
@@ -1209,7 +1209,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-02-02-limit-of-a-function-limit-laws',
         code: '§2.2',
-        sourceBadge: 'Thomas Ch. 2 (s. 67)',
+        sourceBadge: 'Calculus · Ch. 2',
         bridgeBadge: 'KÖPRÜ: Floating Point',
         titleTr: 'Bir Fonksiyonun Limiti ve Limit Yasaları',
         titleEn: 'Limit of a Function & Limit Laws',
@@ -1219,7 +1219,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-02-03-precise-definition-limit',
         code: '§2.3',
-        sourceBadge: 'Thomas Ch. 2 (s. 78)',
+        sourceBadge: 'Calculus · Ch. 2',
         bridgeBadge: 'KÖPRÜ: Adversarial Robustness',
         titleTr: 'Bir Limitin Kesin Tanımı (ε-δ)',
         titleEn: 'The Precise Definition of a Limit',
@@ -1229,7 +1229,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-02-04-one-sided-limits',
         code: '§2.4',
-        sourceBadge: 'Thomas Ch. 2 (s. 88)',
+        sourceBadge: 'Calculus · Ch. 2',
         bridgeBadge: 'KÖPRÜ: ReLU Subgradient',
         titleTr: 'Tek Taraflı Limitler ve Parçalı Modeller',
         titleEn: 'One-Sided Limits & Piecewise Models',
@@ -1239,7 +1239,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-02-05-continuity',
         code: '§2.5',
-        sourceBadge: 'Thomas Ch. 2 (s. 95)',
+        sourceBadge: 'Calculus · Ch. 2',
         bridgeBadge: 'KÖPRÜ: Sürekli Optimizasyon',
         titleTr: 'Süreklilik ve Ara Değer Teoremi (IVT)',
         titleEn: 'Continuity & Intermediate Value Theorem',
@@ -1249,7 +1249,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-02-06-limits-involving-infinity-asymptotes',
         code: '§2.6',
-        sourceBadge: 'Thomas Ch. 2 (s. 104)',
+        sourceBadge: 'Calculus · Ch. 2',
         bridgeBadge: 'KÖPRÜ: Overflow Normalization',
         titleTr: 'Sonsuzluk İçeren Limitler ve Asimptotlar',
         titleEn: 'Limits Involving Infinity & Asymptotes',
@@ -1268,7 +1268,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-01-01-functions',
         code: '§1.1',
-        sourceBadge: 'Thomas Ch. 1 (s. 1)',
+        sourceBadge: 'Calculus · Ch. 1',
         titleTr: 'Fonksiyonlar ve Grafikleri',
         titleEn: 'Functions and Their Graphs',
         descTr: 'Tanım kümesi, görüntü kümesi, dikey doğru testi ve parça parça tanımlı modeller.',
@@ -1277,7 +1277,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-01-02-combining-functions',
         code: '§1.2',
-        sourceBadge: 'Thomas Ch. 1 (s. 15)',
+        sourceBadge: 'Calculus · Ch. 1',
         titleTr: 'Fonksiyonların Birleştirilmesi',
         titleEn: 'Combining Functions',
         descTr: 'Cebirsel işlemler, bileşke (f∘g)(x), yatay-dikey ötelemeler ve simetri dönüşümleri.',
@@ -1286,7 +1286,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-01-03-trigonometric-functions',
         code: '§1.3',
-        sourceBadge: 'Thomas Ch. 1 (s. 24)',
+        sourceBadge: 'Calculus · Ch. 1',
         bridgeBadge: 'KÖPRÜ: Transformer Encoding',
         titleTr: 'Trigonometrik Fonksiyonlar',
         titleEn: 'Trigonometric Functions',
@@ -1296,7 +1296,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-01-04-graphing-software',
         code: '§1.4',
-        sourceBadge: 'Thomas Ch. 1 (s. 35)',
+        sourceBadge: 'Calculus · Ch. 1',
         titleTr: 'Grafik Çizim Yazılımları',
         titleEn: 'Graphing Software',
         descTr: 'Gözlem pencereleri, örnekleme sıklığı, piksel çözünürlüğü ve grafik aldatmacaları.',
@@ -1305,7 +1305,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-01-05-exponential-functions',
         code: '§1.5',
-        sourceBadge: 'Thomas Ch. 1 (s. 41)',
+        sourceBadge: 'Calculus · Ch. 1',
         titleTr: 'Üstel Fonksiyonlar',
         titleEn: 'Exponential Functions',
         descTr: 'Üstel büyüme, Euler sayısı e, yarılanma ömrü ve bileşik faiz dinamikleri.',
@@ -1314,7 +1314,7 @@ const CHAPTERS: readonly CurriculumChapter[] = [
       {
         id: 'thomas-01-06-inverse-functions-logarithms',
         code: '§1.6',
-        sourceBadge: 'Thomas Ch. 1 (s. 48)',
+        sourceBadge: 'Calculus · Ch. 1',
         titleTr: 'Ters Fonksiyonlar ve Logaritma',
         titleEn: 'Inverse Functions & Logarithms',
         descTr: 'Birebirlik, yatay doğru testi, y=x simetri yansıması ve doğal logaritma ln(x).',
@@ -1360,8 +1360,8 @@ export function CurriculumDirectory({locale}: CurriculumDirectoryProps) {
 
       <p className="curriculum-lead">
         {isTr
-          ? `Thomas’ Calculus 13e sırasına bağlı, matematik motoru görselleştirmeden ayrılmış ${CHAPTERS.reduce((sum, ch) => sum + ch.topics.length, 0)} tam işlevli laboratuvar. İlgilendiğiniz konuyu seçerek doğrudan çalışmaya başlayabilirsiniz.`
-          : `${CHAPTERS.reduce((sum, ch) => sum + ch.topics.length, 0)} fully functioning laboratories aligned with Thomas’ Calculus 13e, decoupled into pure mathematics and presentations. Choose any topic below to open its laboratory.`}
+          ? `Matematik motoru görselleştirmeden ayrılmış ${CHAPTERS.reduce((sum, ch) => sum + ch.topics.length, 0)} tam işlevli laboratuvar. İlgilendiğiniz konuyu seçerek doğrudan çalışmaya başlayabilirsiniz.`
+          : `${CHAPTERS.reduce((sum, ch) => sum + ch.topics.length, 0)} fully functioning laboratories decoupled into pure mathematics and interactive presentations. Choose any topic below to open its laboratory.`}
       </p>
 
       <div className="chapters-container">

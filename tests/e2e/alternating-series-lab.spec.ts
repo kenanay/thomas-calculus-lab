@@ -6,7 +6,7 @@ test.describe('SEQ-006: Alternating Series and Conditional Convergence Lab (/tr/
     await page.goto('/tr/konular/alternansli-seriler-ve-kosullu-yakinsama');
 
     await expect(page.locator('h1')).toContainText('Alternanslı Seriler ve Koşullu Yakınsama');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.6');
+    await expect(page.locator('body')).toContainText('§10.6');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Default model: alt-harmonic at k = 1, N = 10 -> s_10 = 0.6456, L = 0.6931, |R_10| = 0.0475 <= u_11 = 0.0909
@@ -88,7 +88,7 @@ test.describe('SEQ-006: Alternating Series and Conditional Convergence Lab (/tr/
     await page.goto('/en/topics/alternating-series-and-conditional-convergence');
 
     await expect(page.locator('h1')).toContainText('Alternating Series and Conditional Convergence');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.6');
+    await expect(page.locator('body')).toContainText('§10.6');
     await expect(page.locator('body')).toContainText('0.6456');
     await expect(page.locator('body')).toContainText('0.0909');
 

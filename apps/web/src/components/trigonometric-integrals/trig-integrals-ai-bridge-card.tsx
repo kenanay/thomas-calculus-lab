@@ -43,8 +43,8 @@ export function TrigIntegralsAiBridgeCard({ locale }: TrigIntegralsAiBridgeCardP
           </h2>
           <p className="text-xs text-slate-400 mt-1 max-w-3xl">
             {isTr
-              ? 'Kısmi diferansiyel denklemleri (Navier-Stokes akışkanlar mekaniği, dalga yayılımı) çözmek için geliştirilen Fourier Neural Operators (Li vd., ICLR 2021), uzamsal konvolüsyonlar yerine trigonometrik baz fonksiyonları kullanır. Thomas 8.3’te incelenen trigonometrik integrallerin ortogonallik ilkesi (∫₋ₚᵢᵖⁱ cos(kx)cos(mx) dx = π δₖₘ), frekans domenindeki modların birbirine karışmadan bağımsız nöral ağırlıklarla filtrelenmesini garanti eder.'
-              : 'Developed to solve partial differential equations (Navier-Stokes fluid mechanics, seismic wave propagation), Fourier Neural Operators (Li et al., ICLR 2021) replace costly spatial convolutions with trigonometric basis projections. The orthogonality principle studied in Thomas 8.3 (∫₋ₚᵢᵖⁱ cos(kx)cos(mx) dx = π δₖₘ) mathematically guarantees that frequency modes decouple without interference, allowing mesh-independent zero-shot super-resolution.'}
+              ? 'Kısmi diferansiyel denklemleri (Navier-Stokes akışkanlar mekaniği, dalga yayılımı) çözmek için geliştirilen Fourier Neural Operators (Li vd., ICLR 2021), uzamsal konvolüsyonlar yerine trigonometrik baz fonksiyonları kullanır. §8.3’te incelenen trigonometrik integrallerin ortogonallik ilkesi (∫₋ₚᵢᵖⁱ cos(kx)cos(mx) dx = π δₖₘ), frekans domenindeki modların birbirine karışmadan bağımsız nöral ağırlıklarla filtrelenmesini garanti eder.'
+              : 'Developed to solve partial differential equations (Navier-Stokes fluid mechanics, seismic wave propagation), Fourier Neural Operators (Li et al., ICLR 2021) replace costly spatial convolutions with trigonometric basis projections. The orthogonality principle studied in §8.3 (∫₋ₚᵢᵖⁱ cos(kx)cos(mx) dx = π δₖₘ) mathematically guarantees that frequency modes decouple without interference, allowing mesh-independent zero-shot super-resolution.'}
           </p>
         </div>
       </div>

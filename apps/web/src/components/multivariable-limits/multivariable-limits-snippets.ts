@@ -9,7 +9,7 @@ export const MULTIVARIABLE_LIMITS_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
+# Project: Calculus Lab — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
 
 import math
 
@@ -30,7 +30,7 @@ if __name__ == "__main__":
     print(f"RadialSinc (t={t:.2f}): f(t,t)={s_lin:.6f} (lim=1.000000), f(t,t^2)={s_par:.6f} (lim=1.000000), exists=true")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
+// Project: Calculus Lab — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
 
 function parabolicTrap(x: number, y: number): number {
   return (2.0 * x * x * y) / (x * x * x * x + y * y);
@@ -51,7 +51,7 @@ console.log(\`ParabolicTrap (t=\${t.toFixed(2)}): f(t,t)=\${pLin.toFixed(6)} (li
 console.log(\`RadialSinc (t=\${t.toFixed(2)}): f(t,t)=\${sLin.toFixed(6)} (lim=1.000000), f(t,t^2)=\${sPar.toFixed(6)} (lim=1.000000), exists=true\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
+// Project: Calculus Lab — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
 
 #include <cmath>
 #include <iomanip>
@@ -85,7 +85,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
+// Project: Calculus Lab — Interactive Lab (Section 14.2 Limits and Continuity in Higher Dimensions)
 
 fn parabolic_trap(x: f64, y: f64) -> f64 {
     (2.0 * x * x * y) / (x.powi(4) + y * y)

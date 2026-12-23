@@ -8,7 +8,7 @@ import {
   SURFACE_AREA_MODELS,
 } from './surface-area';
 
-describe('Surface Area Math Engine (Thomas 6.4)', () => {
+describe('Surface Area Math Engine (§6.4)', () => {
   it('Golden Case: evaluates y = 2√x on [1, 2] rotated about x-axis to exact analytical value', () => {
     const model = SURFACE_AREA_MODELS['surface-sqrt-x-axis'];
     const exact = model.exactSurfaceAnalytical(1, 2);

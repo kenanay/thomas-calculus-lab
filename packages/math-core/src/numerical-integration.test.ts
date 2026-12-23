@@ -10,16 +10,16 @@ import {
   calculateNumericalIntegrationState
 } from './numerical-integration';
 
-describe('Thomas 8.7 Numerical Integration Math Core', () => {
-  it('Model 1: Reciprocal function 1/x on [1, 2] matches Thomas Example 1 golden values', () => {
+describe('§8.7 Numerical Integration Math Core', () => {
+  it('Model 1: Reciprocal function 1/x on [1, 2] matches Example 1 golden values', () => {
     const model = NUMERICAL_INTEGRATION_MODELS['reciprocal-function'];
     expect(model.exactValue).toBeCloseTo(0.693147, 5);
 
     const t4 = computeTrapezoidalRule('reciprocal-function', 1, 2, 4);
-    expect(t4.value).toBeCloseTo(0.697025, 5); // Thomas s. 496: 0.6970
+    expect(t4.value).toBeCloseTo(0.697025, 5); // Kalkülüs: 0.6970
 
     const s4 = computeSimpsonsRule('reciprocal-function', 1, 2, 4);
-    expect(s4.value).toBeCloseTo(0.693254, 5); // Thomas s. 501: 0.69325
+    expect(s4.value).toBeCloseTo(0.693254, 5); // Kalkülüs: 0.69325
 
     const m4 = computeMidpointRule('reciprocal-function', 1, 2, 4);
     expect(m4.value).toBeCloseTo(0.691220, 5);

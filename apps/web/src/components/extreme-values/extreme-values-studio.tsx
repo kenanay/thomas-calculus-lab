@@ -125,16 +125,16 @@ export function ExtremeValuesStudio({ locale }: ExtremeValuesStudioProps) {
     >
       <header className="studio-header">
         <div>
-          <span className="source-tag">THOMAS’ CALCULUS 13E §4.1 (s. 223–231)</span>
+          <span className="source-tag">§4.1</span>
           <h2 id="extreme-values-studio-title" className="studio-title">
             {isTr
-              ? 'Fonksiyonların Ekstremum Değerleri & Thomas 3-Adım Stüdyosu'
-              : 'Extreme Values of Functions & Thomas 3-Step Studio'}
+              ? 'Fonksiyonların Ekstremum Değerleri & Kalkülüs 3-Adım Stüdyosu'
+              : 'Extreme Values of Functions & Calculus 3-Step Studio'}
           </h2>
           <p className="studio-desc">
             {isTr
-              ? 'Kapalı ve sınırlı [a, b] aralığında sürekli fonksiyonların mutlak (global) ve yerel ekstremum değerlerini keşfedin. Fermat Teoremi (f\'(c)=0), türevin tanımlı olmadığı sivri uçlar (cusp/corner) ve uç nokta adaylarını Thomas 3-adım prosedürüyle karşılaştırın.'
-              : 'Explore absolute (global) and local extrema on a closed, bounded interval [a, b]. Test Fermat’s Theorem (f\'(c)=0), non-differentiable cusps/corners, and boundary endpoints using the canonical Thomas 3-step candidate procedure.'}
+              ? 'Kapalı ve sınırlı [a, b] aralığında sürekli fonksiyonların mutlak (global) ve yerel ekstremum değerlerini keşfedin. Fermat Teoremi (f\'(c)=0), türevin tanımlı olmadığı sivri uçlar (cusp/corner) ve uç nokta adaylarını Kalkülüs 3-adım prosedürüyle karşılaştırın.'
+              : 'Explore absolute (global) and local extrema on a closed, bounded interval [a, b]. Test Fermat’s Theorem (f\'(c)=0), non-differentiable cusps/corners, and boundary endpoints using the canonical Calculus 3-step candidate procedure.'}
           </p>
         </div>
 
@@ -507,12 +507,12 @@ export function ExtremeValuesStudio({ locale }: ExtremeValuesStudioProps) {
             </svg>
           </div>
 
-          {/* Thomas 3-Step Candidate Points Table */}
+          {/* Calculus 3-Step Candidate Points Table */}
           <div className="table-responsive-wrapper">
             <h3 className="candidate-table-title">
               {isTr
-                ? 'Thomas 3-Adım Ekstremum Adayları Değerlendirme Tablosu'
-                : 'Thomas 3-Step Candidate Points Evaluation Table'}
+                ? 'Kalkülüs 3-Adım Ekstremum Adayları Değerlendirme Tablosu'
+                : 'Calculus 3-Step Candidate Points Evaluation Table'}
             </h3>
             <table className="candidate-table" aria-label={isTr ? 'Ekstremum aday tablosu' : 'Candidate extrema table'}>
               <thead>

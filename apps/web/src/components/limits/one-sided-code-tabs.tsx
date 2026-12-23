@@ -69,7 +69,7 @@ export function OneSidedCodeTabs({locale}: OneSidedCodeTabsProps) {
 
       <p className="code-description">
         {isTr
-          ? 'Thomas §2.4 Teorem 6 iki taraflı limit varlık denetimi (sol limit ile sağ limit eşitliği), Heaviside sıçrama analizi ve yapay zekâ ReLU alt-gradyan yaklaşımı aynı sayısal test vakasıyla 5 dilde eşdeğer biçimde derlenir ve doğrulanır.'
+          ? '§2.4 Teorem 6 iki taraflı limit varlık denetimi (sol limit ile sağ limit eşitliği), Heaviside sıçrama analizi ve yapay zekâ ReLU alt-gradyan yaklaşımı aynı sayısal test vakasıyla 5 dilde eşdeğer biçimde derlenir ve doğrulanır.'
           : 'Theorem 6 two-sided limit existence verification (left vs right limit equality), Heaviside jump analysis, and deep learning ReLU subgradient evaluation are verified identically across 5 programming languages.'}
       </p>
 

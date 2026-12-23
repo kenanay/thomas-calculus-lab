@@ -9,7 +9,7 @@ export const POLAR_COORDINATES_SNIPPETS: Record<
   string
 > = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.3: Polar Coordinates
+# Section 11.3: Polar Coordinates
 
 import math
 
@@ -36,7 +36,7 @@ print(
 )`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.3: Polar Coordinates
+// Section 11.3: Polar Coordinates
 
 const r = 2.0;
 const theta = 1.0;
@@ -61,7 +61,7 @@ console.log(
 );`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.3: Polar Coordinates
+// Section 11.3: Polar Coordinates
 
 #include <cmath>
 #include <iomanip>
@@ -95,7 +95,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.3: Polar Coordinates
+// Section 11.3: Polar Coordinates
 
 fn main() {
     let r = 2.0_f64;

@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 3.2: The Derivative as a Function.
+ * Section 3.2: The Derivative as a Function.
  *
  * Core mathematical engine for evaluating f(x) and its derived function f'(x),
  * tracking domain relations (dom(f') ⊆ dom(f)), singular points (corners, vertical tangents),

@@ -1,5 +1,5 @@
 /**
- * Polyglot computational code examples for Thomas 8.6: Integral Tables & CAS
+ * Polyglot computational code examples for §8.6: Integral Tables & CAS
  * Demonstrates exact analytical formulas, reduction methods, table lookups, and CAS validation.
  *
  * Languages: Python, TypeScript, C++17, Rust
@@ -20,7 +20,7 @@ export const INTEGRAL_TABLES_CAS_SNIPPETS: Record<
     language: 'Python',
     filename: 'integral_tables_and_cas.py',
     code: `"""
-Thomas' Calculus 13e Section 8.6 - Integral Tables and Computer Algebra Systems
+Section 8.6 - Integral Tables and Computer Algebra Systems
 Golden Cases:
 1. Reduction Formula:       int_0^1 x^2 * exp(2x) dx = (e^2 - 1)/4 ≈ 1.597264
 2. Table Radical Match:     int_0^2 x / sqrt(4 + x^4) dx = 0.5*ln(2 + sqrt(5)) ≈ 0.721818
@@ -84,7 +84,7 @@ if __name__ == "__main__":
     language: 'TypeScript',
     filename: 'integral-tables-and-cas.ts',
     code: `/**
- * Thomas' Calculus 13e Section 8.6 - Integral Tables & CAS
+ * Section 8.6 - Integral Tables & CAS
  * Developer: Kenan AY
  */
 
@@ -126,7 +126,7 @@ export function verifyFTC(x = 0.5, delta = 1e-6): { fVal: number; numDeriv: numb
     language: 'C++17',
     filename: 'integral_tables_and_cas.cpp',
     code: `/**
- * Thomas' Calculus 13e Section 8.6 - Integral Tables & CAS
+ * Section 8.6 - Integral Tables & CAS
  * Developer: Kenan AY
  */
 
@@ -180,7 +180,7 @@ int main() {
     language: 'Rust',
     filename: 'integral_tables_and_cas.rs',
     code: `/**
- * Thomas' Calculus 13e Section 8.6 - Integral Tables & CAS
+ * Section 8.6 - Integral Tables & CAS
  * Developer: Kenan AY
  */
 

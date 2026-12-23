@@ -44,8 +44,8 @@ export function DifferentialCodeTabs({ locale }: DifferentialCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? 'Thomas 7.2 Altın Durum: Karbon-14 radyoaktif yarılanma ömrü (t₁/₂ = 5730 yıl), Newton soğuma modeli, Euler sayısal basamağı ve sinir ağlarında Weight Decay sürekli akışı, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir.'
-              : 'Thomas 7.2 Golden Case: Carbon-14 radioactive decay (half-life 5730 years), Newton’s law of cooling, Euler numerical steps, and continuous weight decay in neural networks evaluated across Python, TypeScript, C++17, and Rust.'}
+              ? '§7.2 Altın Durum: Karbon-14 radyoaktif yarılanma ömrü (t₁/₂ = 5730 yıl), Newton soğuma modeli, Euler sayısal basamağı ve sinir ağlarında Weight Decay sürekli akışı, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir.'
+              : '§7.2 Golden Case: Carbon-14 radioactive decay (half-life 5730 years), Newton’s law of cooling, Euler numerical steps, and continuous weight decay in neural networks evaluated across Python, TypeScript, C++17, and Rust.'}
           </p>
         </div>
 

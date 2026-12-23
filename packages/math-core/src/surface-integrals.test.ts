@@ -4,7 +4,7 @@ import {
   getSurfIntModels
 } from './surface-integrals';
 
-describe('VCA-006 · Thomas §16.6 Surface Integrals', () => {
+describe('VCA-006 · §16.6 Surface Integrals', () => {
   it('exposes 4 canonical surface integral models', () => {
     const models = getSurfIntModels();
     expect(models).toHaveLength(4);

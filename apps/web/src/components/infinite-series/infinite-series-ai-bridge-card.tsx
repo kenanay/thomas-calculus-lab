@@ -41,7 +41,7 @@ export function InfiniteSeriesAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-5">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.2’deki <strong>Geometrik Seri</strong> ve{' '}
+            10.2’deki <strong>Geometrik Seri</strong> ve{' '}
             <strong>Kısmi Toplamlar Dizisi</strong>, modern yapay zekâda doğrudan iki temel direği
             oluşturur: <strong>Reinforcement Learning (Pekiştirmeli Öğrenme)</strong> içindeki{' '}
             <em>Bellman İndirgenmiş Getiri (Discounted Return)</em> toplamı ve{' '}
@@ -54,7 +54,7 @@ export function InfiniteSeriesAiBridgeCard({
         ) : (
           <>
             The <strong>Geometric Series</strong> and <strong>Sequence of Partial Sums</strong> in
-            Thomas’ Calculus 10.2 directly underpin two core pillars in modern AI:{' '}
+            10.2 directly underpin two core pillars in modern AI:{' '}
             <em>Bellman Discounted Return</em> in <strong>Reinforcement Learning (RL)</strong> and{' '}
             <em>Exponential Moving Average (EMA)</em> weight normalization in{' '}
             <strong>Adam / RMSProp / Momentum</strong> optimizers. Truncating an infinite horizon

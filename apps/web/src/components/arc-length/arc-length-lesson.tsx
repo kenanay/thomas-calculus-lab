@@ -166,8 +166,8 @@ export function ArcLengthLesson({ locale }: ArcLengthLessonProps) {
           <section className="bg-slate-950 p-4 rounded-xl border border-slate-800">
             <h3 className="text-sm font-bold text-slate-100 mb-2">
               {isTr
-                ? '3. Thomas 6.3 Yay Uzunluğu Temel Formülü & Diferansiyel Gösterim'
-                : '3. Thomas 6.3 Fundamental Arc Length Formula & Differential Form'}
+                ? '3. §6.3 Yay Uzunluğu Temel Formülü & Diferansiyel Gösterim'
+                : '3. §6.3 Fundamental Arc Length Formula & Differential Form'}
             </h3>
             <p className="mb-2">
               {isTr
@@ -191,8 +191,8 @@ export function ArcLengthLesson({ locale }: ArcLengthLessonProps) {
           <section className="bg-slate-950 p-4 rounded-xl border border-slate-800">
             <h3 className="text-sm font-bold text-slate-100 mb-2">
               {isTr
-                ? '4. Thomas 6.3 Örnek 1 Altın Durum Çözümü: L = 13/6'
-                : '4. Thomas 6.3 Example 1 Golden Case: L = 13/6'}
+                ? '4. §6.3 Örnek 1 Altın Durum Çözümü: L = 13/6'
+                : '4. §6.3 Example 1 Golden Case: L = 13/6'}
             </h3>
             <p className="mb-2">
               {isTr
@@ -291,7 +291,7 @@ export function ArcLengthLesson({ locale }: ArcLengthLessonProps) {
           <div className="flex justify-between items-center bg-slate-950 p-4 rounded-xl border border-slate-800">
             <div>
               <h3 className="text-sm font-bold text-slate-100">
-                {isTr ? 'Thomas 6.3 Yay Uzunluğu Kavrama Değerlendirmesi' : 'Thomas 6.3 Arc Length Assessment'}
+                {isTr ? '§6.3 Yay Uzunluğu Kavrama Değerlendirmesi' : '§6.3 Arc Length Assessment'}
               </h3>
               <p className="text-xs text-slate-400">
                 {isTr ? 'Tüm soruları yanıtlayıp sonucunuzu kontrol edin.' : 'Answer all questions and evaluate your mastery.'}
@@ -379,7 +379,7 @@ export function ArcLengthLesson({ locale }: ArcLengthLessonProps) {
       <div className="mt-8 pt-3 border-t border-slate-800 flex justify-between items-center text-[11px] text-slate-300">
         <div>
           <span>{isTr ? 'Müfredat: ' : 'Curriculum: '}</span>
-          <span className="font-semibold text-slate-200">Thomas&apos; Calculus 13e Bölüm 6.3</span>
+          <span className="font-semibold text-slate-200">Kalkülüs&apos; Calculus Bölüm 6.3</span>
         </div>
         <div>
           <span>{isTr ? 'Geliştirici: ' : 'Developer: '}</span>

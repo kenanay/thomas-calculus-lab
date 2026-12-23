@@ -19,7 +19,7 @@ export function ArcLengthLab({ locale }: ArcLengthLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §6.3 (s. 384–391)"}</span>
+          <span className="source-tag">{"§6.3"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Robotik Yörünge Parametrelendirmesi & Sarsıntı (Jerk) Yok Etme'

@@ -56,7 +56,7 @@ export function AreaCodeTabs({ locale }: AreaCodeTabsProps) {
             ? '💻 Poliglot Kod Laboratuvarı: Dört Dilde Eğriler Arasındaki Alan Hesabı'
             : '💻 Polyglot Code Lab: Area Between Curves in 4 Languages'}
         </h2>
-        <span className="source-tag">Thomas 13e §5.6</span>
+        <span className="source-tag">§5.6</span>
       </div>
 
       <p className="text-xs text-slate-400 mt-2 mb-4 leading-relaxed">

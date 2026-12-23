@@ -1,6 +1,6 @@
 /**
- * Math Core for Thomas' Calculus 13e Section 4.5:
- * Indeterminate Forms and L'Hôpital's Rule (pp. 258–266)
+ * Math Core for Section 4.5:
+ * Indeterminate Forms and L'Hôpital's Rule
  *
  * Mathematical Invariants:
  * 1. Theorem 6 (L'Hôpital's Rule - First Form 0/0):

@@ -10,7 +10,7 @@ import {
   verifyFTCDerivative
 } from './basic-integration-formulas';
 
-describe('Basic Integration Formulas - Thomas 8.1 Pure Math Engine', () => {
+describe('Basic Integration Formulas - §8.1 Pure Math Engine', () => {
   it('Model 1 (Standard Arctan): verifies integrand and definite integral golden case pi/4', () => {
     // f(x) = 1 / (1 + x^2), F(x) = arctan(x)
     const y0 = evaluateIntegrand('standard-arctan-form', 0, 1.0);

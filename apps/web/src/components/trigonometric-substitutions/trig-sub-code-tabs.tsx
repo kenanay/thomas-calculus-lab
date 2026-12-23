@@ -44,8 +44,8 @@ export function TrigSubCodeTabs({ locale }: TrigSubCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? 'Thomas 8.4 Altın Durumlar: Sinüs dönüşümü (π ≈ 3.141593), tanjant dönüşümü (1/√2 ≈ 0.707107), sekant dönüşümü (π/6 ≈ 0.523599) ve tam kare ötelemesi (ln(1+√2) ≈ 0.881374), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal FTC türev doğrulaması ile çalışır.'
-              : 'Thomas 8.4 Golden Cases: Sine substitution (π ≈ 3.141593), tangent substitution (1/√2 ≈ 0.707107), secant substitution (π/6 ≈ 0.523599), and shifted square (ln(1+√2) ≈ 0.881374) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks.'}
+              ? '§8.4 Altın Durumlar: Sinüs dönüşümü (π ≈ 3.141593), tanjant dönüşümü (1/√2 ≈ 0.707107), sekant dönüşümü (π/6 ≈ 0.523599) ve tam kare ötelemesi (ln(1+√2) ≈ 0.881374), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal FTC türev doğrulaması ile çalışır.'
+              : '§8.4 Golden Cases: Sine substitution (π ≈ 3.141593), tangent substitution (1/√2 ≈ 0.707107), secant substitution (π/6 ≈ 0.523599), and shifted square (ln(1+√2) ≈ 0.881374) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks.'}
           </p>
         </div>
 

@@ -9,7 +9,7 @@ export const QUADRIC_SURFACES_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
+# Project: Calculus Lab — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
 
 import math
 
@@ -36,7 +36,7 @@ if __name__ == "__main__":
     print(f"Saddle (s={s_param:.2f}): z={z2:.6f}, aTrace={a2:.6f}, bTrace={b2:.6f}, area={area2:.6f}, K={kg2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
+// Project: Calculus Lab — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
 
 function evalEllipsoidTrace(a: number, b: number, c: number, s: number) {
   const k = 1.0 - (s * s) / (c * c);
@@ -65,7 +65,7 @@ console.log(\`Ellipsoid (s=\${sParam.toFixed(2)}): k=\${r1.k.toFixed(6)}, aTrace
 console.log(\`Saddle (s=\${sParam.toFixed(2)}): z=\${r2.z.toFixed(6)}, aTrace=\${r2.aTrace.toFixed(6)}, bTrace=\${r2.bTrace.toFixed(6)}, area=\${r2.area.toFixed(6)}, K=\${r2.kGauss.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
+// Project: Calculus Lab — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
 
 #include <cmath>
 #include <iomanip>
@@ -100,7 +100,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
+// Project: Calculus Lab — Interactive Lab (Section 12.6 Cylinders and Quadric Surfaces)
 
 use std::f64::consts::PI;
 

@@ -9,7 +9,7 @@ export const POLAR_KINEMATICS_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
+# Project: Calculus Lab — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
 
 import math
 from typing import Tuple
@@ -35,7 +35,7 @@ if __name__ == "__main__":
     print(f"LogSpiral (t={t:.2f}): speed={s2:.6f}, a_r={ar2:.6f}, a_theta={ath2:.6f}, |a|={an2:.6f}, dA/dt={da2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
+// Project: Calculus Lab — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
 
 function analyzePolar(
   r: number,
@@ -63,7 +63,7 @@ console.log(\`Archimedean (t=\${t.toFixed(2)}): speed=\${m1.speed.toFixed(6)}, a
 console.log(\`LogSpiral (t=\${t.toFixed(2)}): speed=\${m2.speed.toFixed(6)}, a_r=\${m2.aR.toFixed(6)}, a_theta=\${m2.aTheta.toFixed(6)}, |a|=\${m2.aNorm.toFixed(6)}, dA/dt=\${m2.daDt.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
+// Project: Calculus Lab — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
 
 #include <cmath>
 #include <iomanip>
@@ -102,7 +102,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
+// Project: Calculus Lab — Interactive Lab (Section 13.6 Velocity and Acceleration in Polar Coordinates)
 
 fn analyze_polar(
     r: f64,

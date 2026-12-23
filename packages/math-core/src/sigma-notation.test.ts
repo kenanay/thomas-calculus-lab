@@ -13,7 +13,7 @@ import {
   simulateKahanSummation,
 } from './sigma-notation';
 
-describe('Sigma Notation & Limits of Finite Sums (Thomas 13e §5.2)', () => {
+describe('Sigma Notation & Limits of Finite Sums (§5.2)', () => {
   describe('Metadata and Models', () => {
     it('defines 4 canonical Sigma series models', () => {
       expect(SIGMA_SERIES_MODELS).toHaveLength(4);
@@ -114,7 +114,7 @@ describe('Sigma Notation & Limits of Finite Sums (Thomas 13e §5.2)', () => {
   });
 
   describe('Riemann Limits as n -> infinity', () => {
-    it('evaluates Thomas canonical parabola R_n = 1/3 + 1/(2n) + 1/(6n²)', () => {
+    it('evaluates Calculus canonical parabola R_n = 1/3 + 1/(2n) + 1/(6n²)', () => {
       // n = 1 -> 1/3 + 1/2 + 1/6 = 1.0
       expect(evaluateRationalRiemannSum('riemann-parabola', 1)).toBeCloseTo(1.0);
       // n = 2 -> 1/3 + 1/4 + 1/24 = 15/24 = 0.625
@@ -125,8 +125,8 @@ describe('Sigma Notation & Limits of Finite Sums (Thomas 13e §5.2)', () => {
       expect(evaluateRationalRiemannSum('riemann-parabola', 10000)).toBeCloseTo(1 / 3, 3);
     });
 
-    it('evaluates Thomas inverted parabola R_n = 2/3 - 1/(2n) - 1/(6n²)', () => {
-      // n = 4 matches Thomas 5.1 golden R_4 = 0.53125
+    it('evaluates Calculus inverted parabola R_n = 2/3 - 1/(2n) - 1/(6n²)', () => {
+      // n = 4 matches §5.1 golden R_4 = 0.53125
       expect(evaluateRationalRiemannSum('riemann-inverted-parabola', 4)).toBeCloseTo(0.53125);
       // n = 10000 -> 2/3
       expect(evaluateRationalRiemannSum('riemann-inverted-parabola', 10000)).toBeCloseTo(2 / 3, 3);

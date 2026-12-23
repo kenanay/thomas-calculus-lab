@@ -4,7 +4,7 @@ import {
   listPolarConicModels
 } from './polar-conics';
 
-describe('polar-conics math engine (Thomas 11.7)', () => {
+describe('polar-conics math engine (§11.7)', () => {
   it('lists all 4 canonical polar conic orbit models', () => {
     const models = listPolarConicModels();
     expect(models.map((m) => m.id)).toEqual([

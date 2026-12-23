@@ -4,7 +4,7 @@ import {
   DIFFERENTIAL_SNIPPET_GOLDEN_CASE,
 } from './differential-snippets';
 
-describe('Thomas 7.2 Polyglot Code Snippets', () => {
+describe('§7.2 Polyglot Code Snippets', () => {
   it('contains valid code snippets for Python, TypeScript, C++, and Rust', () => {
     const languages = ['python', 'typescript', 'cpp', 'rust'] as const;
 
@@ -21,7 +21,7 @@ describe('Thomas 7.2 Polyglot Code Snippets', () => {
     }
   });
 
-  it('defines golden case matching Thomas 7.2 analytical results', () => {
+  it('defines golden case matching §7.2 analytical results', () => {
     expect(DIFFERENTIAL_SNIPPET_GOLDEN_CASE.modelName).toBe('diff-carbon-dating');
     expect(DIFFERENTIAL_SNIPPET_GOLDEN_CASE.halfLife).toBe(5730);
     expect(DIFFERENTIAL_SNIPPET_GOLDEN_CASE.yAt1HalfLife).toBe(50.0);

@@ -1,6 +1,6 @@
 /**
  * @file inverse-logarithm.ts
- * Pure TypeScript mathematics engine for Thomas' Calculus 13e Section 1.6:
+ * Pure TypeScript mathematics engine for Section 1.6:
  * "Inverse Functions and Logarithms" (Ters Fonksiyonlar ve Logaritma, s. 41).
  *
  * Covers:

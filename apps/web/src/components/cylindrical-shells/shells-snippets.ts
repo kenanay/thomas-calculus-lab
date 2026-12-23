@@ -1,5 +1,5 @@
 /**
- * Polyglot Code Snippets for Thomas 6.2 - Volumes Using Cylindrical Shells
+ * Polyglot Code Snippets for §6.2 - Volumes Using Cylindrical Shells
  *
  * Evaluates the Golden Case:
  * Region under y = 2x^2 - x^3 above y = 0 on [0, 2] revolved about the y-axis.
@@ -38,7 +38,7 @@ export const SHELLS_POLYGLOT_SNIPPETS: Record<
     descriptionEn:
       'Python 3 script calculating the volume of revolution for y = 2x² - x³ about the y-axis via exact analytical antiderivative and composite Simpson numerical integration to 16π/5 ≈ 10.053096.',
     code: `"""
-Thomas' Calculus 13e Section 6.2 - Volumes Using Cylindrical Shells
+Section 6.2 - Volumes Using Cylindrical Shells
 Solid formed by revolving y = 2x^2 - x^3 on [0, 2] about the y-axis (x = 0).
 V = int_0^2 2*pi * x * (2*x^2 - x^3) dx = 16*pi / 5 = 10.05309649...
 
@@ -74,7 +74,7 @@ if __name__ == "__main__":
     v_exact = exact_volume(a, b)
     v_num = simpson_shells_volume(a, b, 200)
 
-    print(f"Thomas 6.2 Cylindrical Shells (Golden Case)")
+    print(f"§6.2 Cylindrical Shells (Golden Case)")
     print(f"Exact Volume    : {v_exact:.6f} (16*pi/5 = {(16*math.pi/5):.6f})")
     print(f"Numerical Simpson: {v_num:.6f}")
     print(f"Absolute Error   : {abs(v_num - v_exact):.2e}")
@@ -89,7 +89,7 @@ if __name__ == "__main__":
     descriptionEn:
       'TypeScript implementation of cylindrical shells with type-safe radius/height access and composite Simpson quadrature evaluating to 16π/5.',
     code: `/**
- * Thomas' Calculus 13e Section 6.2 - Volumes Using Cylindrical Shells
+ * Section 6.2 - Volumes Using Cylindrical Shells
  * Solid formed by revolving y = 2x^2 - x^3 on [0, 2] about the y-axis.
  * Exact volume: 16*pi / 5 = 10.05309649...
  *
@@ -142,7 +142,7 @@ console.log(\`Exact: \${exact.toFixed(6)}, Num: \${num.toFixed(6)}\`);
     descriptionEn:
       'C++17 high-performance double precision cylindrical shells integration verifying the 16π/5 analytical result.',
     code: `/**
- * Thomas' Calculus 13e Section 6.2 - Volumes Using Cylindrical Shells
+ * Section 6.2 - Volumes Using Cylindrical Shells
  * Solid: y = 2x^2 - x^3 on [0, 2] revolved about y-axis (x = 0).
  *
  * Compile: g++ -O3 -std=c++17 cylindrical_shells.cpp -o shells
@@ -186,7 +186,7 @@ int main() {
     double num = simpson_shells_volume(a, b, 200);
 
     std::cout << std::fixed << std::setprecision(6);
-    std::cout << "Thomas 6.2 Cylindrical Shells (C++17)\\n";
+    std::cout << "§6.2 Cylindrical Shells (C++17)\\n";
     std::cout << "Exact Volume   : " << exact << " (16*pi/5)\\n";
     std::cout << "Simpson Volume : " << num << "\\n";
     std::cout << "Abs Error      : " << std::abs(num - exact) << "\\n";
@@ -202,7 +202,7 @@ int main() {
       'Rust ile sıfır maliyetli soyutlama ve bellek güvenliği sağlayan silindirik kabuk integrali.',
     descriptionEn:
       'Rust implementation of cylindrical shells volume computation with memory safety and zero runtime overhead.',
-    code: `//! Thomas' Calculus 13e Section 6.2 - Volumes Using Cylindrical Shells
+    code: `//! Section 6.2 - Volumes Using Cylindrical Shells
 //! Solid: y = 2x^2 - x^3 on [0, 2] revolved about y-axis (x = 0).
 //!
 //! Developer: Kenan AY
@@ -240,7 +240,7 @@ fn main() {
     let exact = exact_volume(a, b);
     let num = simpson_shells_volume(a, b, 200);
 
-    println!("Thomas 6.2 Cylindrical Shells (Rust)");
+    println!("§6.2 Cylindrical Shells (Rust)");
     println!("Exact Volume   : {:.6} (16*pi/5)", exact);
     println!("Simpson Volume : {:.6}", num);
     println!("Abs Error      : {:.2e}", (num - exact).abs());

@@ -1,13 +1,13 @@
 /**
  * curvature.test.ts
- * Tests for Thomas §13.4 Curvature and Normal Vectors
+ * Tests for §13.4 Curvature and Normal Vectors
  * Developer: Kenan AY
  */
 
 import { describe, it, expect } from 'vitest';
 import { getCurvatureModel, listCurvatureModels, evaluateCurvature } from './curvature';
 
-describe('curvature (Thomas §13.4)', () => {
+describe('curvature (§13.4)', () => {
   it('lists all models', () => {
     const models = listCurvatureModels();
     expect(models.length).toBe(4);

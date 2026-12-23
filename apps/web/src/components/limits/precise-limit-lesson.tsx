@@ -18,7 +18,7 @@ export function PreciseLimitLesson({locale}: PreciseLimitLessonProps) {
         <h2 id="precise-limit-lesson-heading" className="panel-title">
           {isTr ? '📚 15 Katmanlı Pedagojik Ders: Bir Limitin Kesin Tanımı' : '📚 15-Layer Pedagogy: The Precise Definition of a Limit'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §2.3 (s. 77)</span>
+        <span className="source-tag">§2.3</span>
       </div>
 
       {/* Tabs */}
@@ -82,7 +82,7 @@ export function PreciseLimitLesson({locale}: PreciseLimitLessonProps) {
             </h3>
             <p>
               {isTr
-                ? 'Thomas Calculus 13e Bölüm 2.2’de limiti gayriresmi olarak "x, c’ye yaklaştıkça f(x) değerlerinin yöneldiği L sayısı" olarak tanımlamıştık. Ancak modern bilim ve mühendislikte "yaklaşmak" (approaching) sözcüğü muğlaktır. Bir mikrometre ile bir nanometre arasındaki fark uzay roketinde facia ile başarı arasındaki farkı belirler!'
+                ? 'Bölüm 2.2’de limiti gayriresmi olarak "x, c’ye yaklaştıkça f(x) değerlerinin yöneldiği L sayısı" olarak tanımlamıştık. Ancak modern bilim ve mühendislikte "yaklaşmak" (approaching) sözcüğü muğlaktır. Bir mikrometre ile bir nanometre arasındaki fark uzay roketinde facia ile başarı arasındaki farkı belirler!'
                 : 'In Section 2.2, we informally described a limit as the value L that f(x) approaches as x approaches c. In rigorous mathematics and aerospace engineering, "approaching" is dangerously vague without a quantitative guarantee.'}
             </p>
             <p style={{marginTop: '8px'}}>
@@ -126,7 +126,7 @@ export function PreciseLimitLesson({locale}: PreciseLimitLessonProps) {
           <section className="lesson-card">
             <h3 className="card-heading">
               <span className="layer-num">05–06</span>{' '}
-              {isTr ? 'Tanım: Bir Limitin Kesin (Formal) ε-δ Tanımı (Thomas s. 78)' : 'Definition: Precise ε-δ Definition of a Limit (Thomas p. 78)'}
+              {isTr ? 'Tanım: Bir Limitin Kesin (Formal) ε-δ Tanımı (Kalkülüs)' : 'Definition: Precise ε-δ Definition of a Limit (Kalkülüs)'}
             </h3>
             <p>
               {isTr
@@ -183,7 +183,7 @@ export function PreciseLimitLesson({locale}: PreciseLimitLessonProps) {
           <section className="lesson-card">
             <h3 className="card-heading">
               <span className="layer-num">09–10</span>{' '}
-              {isTr ? 'Thomas s. 79 Örnek 2: Asimetrik Eğriler ve min(δ₁, δ₂) Kuralı' : 'Thomas p. 79 Example 2: Asymmetric Curves & min(δ₁, δ₂) Rule'}
+              {isTr ? 'Örnek 2: Asimetrik Eğriler ve min(δ₁, δ₂) Kuralı' : 'Örnek 2: Asymmetric Curves & min(δ₁, δ₂) Rule'}
             </h3>
             <p>
               {isTr

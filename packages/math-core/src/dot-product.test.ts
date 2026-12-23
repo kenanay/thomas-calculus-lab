@@ -5,7 +5,7 @@ import {
   listDotProductModels
 } from './dot-product';
 
-describe('dot-product math-core (Thomas 12.3)', () => {
+describe('dot-product math-core (§12.3)', () => {
   it('lists all 4 canonical 3D dot product & projection models', () => {
     const models = listDotProductModels();
     expect(models.map((m) => m.id)).toEqual([

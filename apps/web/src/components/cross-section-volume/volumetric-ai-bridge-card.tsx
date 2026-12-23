@@ -28,7 +28,7 @@ export function VolumetricAiBridgeCard({ locale }: VolumetricAiBridgeCardProps) 
           </h2>
         </div>
         <div className="text-right text-xs text-slate-400">
-          <span>Thomas Ch. 6.1 Köprüsü</span>
+          <span>Bölüm 6.1 Köprüsü</span>
         </div>
       </div>
 

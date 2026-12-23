@@ -42,7 +42,7 @@ export function RatioRootTestsAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-4">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.5’teki <strong>Oran Testi (Teorem 13)</strong> ve{' '}
+            10.5’teki <strong>Oran Testi (Teorem 13)</strong> ve{' '}
             <strong>Kök Testi (Teorem 14)</strong>, tekrarlayan sinir ağları (RNN), durum
             uzayı modelleri (SSM / Mamba) ve sonsuz ufuklu doğrusal dinamik sistemlerde{' '}
             <strong>Seri Kararlılığının (Series Stability)</strong> matematiksel temelidir.
@@ -57,7 +57,7 @@ export function RatioRootTestsAiBridgeCard({
         ) : (
           <>
             The <strong>Ratio Test (Theorem 13)</strong> and{' '}
-            <strong>Root Test (Theorem 14)</strong> in Thomas’ Calculus 10.5 form the
+            <strong>Root Test (Theorem 14)</strong> in 10.5 form the
             mathematical foundation of <strong>Series Stability</strong> in Recurrent
             Neural Networks (RNNs), State-Space Models (SSMs), and infinite-horizon
             dynamical systems. When backpropagating through{' '}

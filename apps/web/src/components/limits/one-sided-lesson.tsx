@@ -20,7 +20,7 @@ export function OneSidedLesson({locale}: OneSidedLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Tek Taraflı Limitler ve Süreksizlikler'
             : '📚 15-Layer Pedagogy: One-Sided Limits & Discontinuities'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §2.4 (s. 86)</span>
+        <span className="source-tag">§2.4</span>
       </div>
 
       {/* Tabs */}
@@ -140,7 +140,7 @@ export function OneSidedLesson({locale}: OneSidedLessonProps) {
             </div>
 
             <div className="proof-step-card" style={{marginTop: '16px', borderLeft: '4px solid #10b981'}}>
-              <h4 style={{color: '#10b981'}}>{isTr ? '⭐️ Thomas 13e Teorem 6: İki Taraflı Limit Varlık Teoremi' : '⭐️ Thomas 13e Theorem 6: Two-Sided Limit Existence'}</h4>
+              <h4 style={{color: '#10b981'}}>{isTr ? '⭐️ Kalkülüs Teorem 6: İki Taraflı Limit Varlık Teoremi' : '⭐️ Kalkülüs Theorem 6: Two-Sided Limit Existence'}</h4>
               <p>
                 {isTr
                   ? 'Bir f(x) fonksiyonunun bir c noktasında iki taraflı limitinin var olması için GEREK VE YETER şart, o noktada hem sol hem de sağ limitin var olması ve bu iki limitin birbirine eşit olmasıdır:'
@@ -191,7 +191,7 @@ export function OneSidedLesson({locale}: OneSidedLessonProps) {
             <div className="breakdown-item">
               <span className="step-num">3</span>
               <div>
-                <h4>{isTr ? 'Thomas 13e Teorem 7: lim_{θ→0} (sin θ)/θ = 1 Geometrik Temeli' : 'Thomas 13e Theorem 7: Geometric Foundation of lim_{θ→0} (sin θ)/θ = 1'}</h4>
+                <h4>{isTr ? 'Calculus Teorem 7: lim_{θ→0} (sin θ)/θ = 1 Geometrik Temeli' : 'Calculus Theorem 7: Geometric Foundation of lim_{θ→0} (sin θ)/θ = 1'}</h4>
                 <p>
                   {isTr
                     ? 'Birim çember üzerindeki alan karşılaştırmasıyla cos θ < (sin θ)/θ < 1 eşitsizliği önce sağdan yaklaşım için (0 < θ < π/2) kanıtlanır. Ardından fonksiyon çift olduğu için (f(-θ) = f(θ)) sol yaklaşım da 1\'e eşit olur. Her iki tek taraflı limit 1 olduğundan iki taraflı limit 1 çıkar!'

@@ -9,7 +9,7 @@ test.describe('Thomas 7.4 Bağıl Büyüme Oranları Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('7.4 Bağıl Büyüme Oranları');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §7.4 (s. 449–455)');
+    await expect(page.locator('body')).toContainText('§7.4');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Büyük Dil Modellerinde (LLM) Transformer Dikkat Matrisi O(N²) Karmaşıklığı');
 
     // Studio Heading

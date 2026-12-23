@@ -5,7 +5,7 @@ import {
   SPACE_COORDINATES_SNIPPETS
 } from './space-coordinates-snippets';
 
-describe('space-coordinates polyglot snippets (Thomas 12.1)', () => {
+describe('space-coordinates polyglot snippets (§12.1)', () => {
   it('includes Kenan AY developer attribution across all 4 languages', () => {
     for (const lang of ['python', 'typescript', 'cpp', 'rust'] as const) {
       expect(SPACE_COORDINATES_SNIPPETS[lang]).toContain('Kenan AY');

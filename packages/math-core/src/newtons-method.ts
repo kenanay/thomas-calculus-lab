@@ -4,7 +4,7 @@ export type Result<T> =
 
 export type NewtonModelId =
   | 'square-root-two'
-  | 'cubic-thomas'
+  | 'cubic-Calculus'
   | 'cosine-crossing'
   | 'pathological-cycle';
 
@@ -39,13 +39,13 @@ export const NEWTON_MODELS: readonly NewtonModelMeta[] = [
     recommendedSteps: 5,
   },
   {
-    id: 'cubic-thomas',
-    nameTr: 'Thomas Kübik Polinom Örneği',
-    nameEn: 'Thomas Cubic Polynomial Example',
+    id: 'cubic-Calculus',
+    nameTr: 'Kalkülüs Kübik Polinom Örneği',
+    nameEn: 'Calculus Cubic Polynomial Example',
     equationLatex: 'x^3 - x - 1 = 0',
     formulaLatex: 'x_{n+1} = x_n - \\frac{x_n^3 - x_n - 1}{3x_n^2 - 1}',
-    descriptionTr: "Thomas' Calculus 13e Bölüm 4.7 sayfa 277'deki kanonik örnek. x₀ = 1.0 veya 1.5 ile hızla köke (≈ 1.3247) yakınsar.",
-    descriptionEn: "The canonical example from Thomas' Calculus 13e §4.7 p. 277. Converges swiftly to root ≈ 1.3247.",
+    descriptionTr: "Bölüm 4.7 sayfa 277'deki kanonik örnek. x₀ = 1.0 veya 1.5 ile hızla köke (≈ 1.3247) yakınsar.",
+    descriptionEn: "The canonical example from §4.7. Converges swiftly to root ≈ 1.3247.",
     defaultX0: 1.0,
     domainMin: 0.0,
     domainMax: 2.5,
@@ -129,7 +129,7 @@ export function evaluateModelFunction(
         fPrime: 2 * x,
         fDoublePrime: 2,
       };
-    case 'cubic-thomas':
+    case 'cubic-Calculus':
       return {
         f: x * x * x - x - 1,
         fPrime: 3 * x * x - 1,

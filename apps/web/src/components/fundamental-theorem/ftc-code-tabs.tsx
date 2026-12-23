@@ -56,7 +56,7 @@ export function FTCCodeTabs({ locale }: FTCCodeTabsProps) {
             ? '💻 Poliglot Kod Laboratuvarı: Dört Dilde Kalkülüsün Temel Teoremi'
             : '💻 Polyglot Code Lab: The Fundamental Theorem of Calculus in 4 Languages'}
         </h2>
-        <span className="source-tag">Thomas 13e §5.4</span>
+        <span className="source-tag">§5.4</span>
       </div>
 
       <p className="mb-4 text-xs text-slate-300">

@@ -28,7 +28,7 @@ export const DERIVATIVE_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §3.1 - Tangents and the Derivative at a Point
+    code: `// §3.1 - Tangents and the Derivative at a Point
 // Golden Case: f(x) = x^2 at a = 1.0, f'(1) = 2.0; Tangent: y = 2x - 1
 
 function f(x: number): number {
@@ -79,7 +79,7 @@ console.log(\`Loss at w=5: \${loss.toFixed(2)}, Grad: \${grad.toFixed(2)} -> Nex
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.11+ / PyPy',
-    code: `# Thomas' Calculus 13e §3.1 - Tangents and the Derivative at a Point
+    code: `# §3.1 - Tangents and the Derivative at a Point
 # Golden Case: f(x) = x^2 at a = 1.0, f'(1) = 2.0; Tangent: y = 2x - 1
 from typing import Callable, Optional
 
@@ -124,7 +124,7 @@ print(f"Loss at w=5: {loss:.2f}, Grad: {grad:.2f} -> Next w: {next_w:.2f}, Next 
     language: 'rust',
     label: 'Rust',
     compiler: 'Rust 1.92+ (rustc --edition=2021)',
-    code: `// Thomas' Calculus 13e §3.1 - Tangents and the Derivative at a Point
+    code: `// §3.1 - Tangents and the Derivative at a Point
 // Golden Case: f(x) = x^2 at a = 1.0, f'(1) = 2.0; Tangent: y = 2x - 1
 
 fn f(x: f64) -> f64 {
@@ -175,7 +175,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'C++20 (clang++ / g++)',
-    code: `// Thomas' Calculus 13e §3.1 - Tangents and the Derivative at a Point
+    code: `// §3.1 - Tangents and the Derivative at a Point
 // Golden Case: f(x) = x^2 at a = 1.0, f'(1) = 2.0; Tangent: y = 2x - 1
 #include <iostream>
 #include <iomanip>
@@ -234,7 +234,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'C11 (clang / gcc -lm)',
-    code: `// Thomas' Calculus 13e §3.1 - Tangents and the Derivative at a Point
+    code: `// §3.1 - Tangents and the Derivative at a Point
 // Golden Case: f(x) = x^2 at a = 1.0, f'(1) = 2.0; Tangent: y = 2x - 1
 #include <stdio.h>
 #include <math.h>

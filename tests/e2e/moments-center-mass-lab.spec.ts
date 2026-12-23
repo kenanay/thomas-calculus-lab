@@ -9,7 +9,7 @@ test.describe('Thomas 6.6 Momentler ve Kütle Merkezleri Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('6.6 Momentler ve Kütle Merkezleri');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §6.6 (s. 404–416)');
+    await expect(page.locator('body')).toContainText('§6.6');
     await expect(page.locator('body')).toContainText('KÖPRÜ: İnsansı Robotik, ZMP & Kütle Merkezi (CoM) Denge Kontrolü');
 
     // Studio Heading
@@ -103,7 +103,7 @@ test.describe('Thomas 6.6 Momentler ve Kütle Merkezleri Laboratuvarı', () => {
 
     // Switch to Quiz tab
     await page.getByRole('button', { name: /Kavrama Quizi/ }).click();
-    await expect(page.locator('body')).toContainText('Thomas 6.6 Momentler ve Kütle Merkezleri Değerlendirmesi');
+    await expect(page.locator('body')).toContainText('§6.6 Momentler ve Kütle Merkezleri Değerlendirmesi');
 
     // Answer Q1 with correct option
     await page.getByRole('button', { name: /Dikey şeridin ağırlık merkezi ortalama yükseklik/i }).click();
@@ -152,7 +152,7 @@ test.describe('Thomas 6.6 Momentler ve Kütle Merkezleri Laboratuvarı', () => {
 
     // Developer attribution
     await expect(page.locator('body')).toContainText('Kenan AY');
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e');
+    await expect(page.locator('body')).toContainText('Calculus Lab');
 
     // Axe-core accessibility scan: must have 0 violations
     const accessibilityScanResults = await new AxeBuilder({ page })

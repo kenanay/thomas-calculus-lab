@@ -77,7 +77,7 @@ const DIRECTIONAL_GRADIENT_MODELS: Record<
   },
   'thomas-ex3-ellipse-normal': {
     id: 'thomas-ex3-ellipse-normal',
-    formulaLatex: 'f(x, y) = x^2 + 4y^2 \\qquad (\\text{Thomas 14.5 Ex. 3–4})',
+    formulaLatex: 'f(x, y) = x^2 + 4y^2 \\qquad (\\text{§14.5 Ex. 3–4})',
     gradientLatex:
       '\\nabla f = \\langle 2x,\\; 8y \\rangle \\perp \\text{Level Ellipse } x^2 + 4y^2 = c',
     minCoord: -4,

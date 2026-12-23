@@ -9,7 +9,7 @@ test.describe('Thomas 7.3 Hiperbolik Fonksiyonlar Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('7.3 Hiperbolik Fonksiyonlar');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §7.3 (s. 439–448)');
+    await expect(page.locator('body')).toContainText('§7.3');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Derin Öğrenmede Tanh Aktivasyonu, Sıfır-Merkezlilik ve Gradyan Doyumu');
 
     // Studio Heading

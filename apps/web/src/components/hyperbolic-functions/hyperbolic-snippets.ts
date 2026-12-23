@@ -1,5 +1,5 @@
 /**
- * Polyglot code snippets for Thomas' Calculus 13e Section 7.3
+ * Polyglot code snippets for Section 7.3
  * Hyperbolic Functions (Hiperbolik Fonksiyonlar)
  *
  * Golden Case:
@@ -27,7 +27,7 @@ export const HYPERBOLIC_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'rust
     descriptionTr: 'Python 3 ile ln(2) altın durumu, katenar asılı kablo eğrisi ve Tanh aktivasyon türevi hesabı.',
     descriptionEn: 'Python 3 evaluation of ln(2) golden case, catenary hanging cable, and Tanh activation derivative.',
     code: `"""
-Thomas' Calculus 13e Section 7.3 - Hyperbolic Functions
+Section 7.3 - Hyperbolic Functions
 Golden Case:
 1. t = ln(2) -> cosh = 1.25, sinh = 0.75, tanh = 0.60, cosh^2 - sinh^2 = 1.0
 2. Catenary (a = 10, L = 15) -> Sag ~ 13.5241, Arc Length ~ 42.5862
@@ -69,7 +69,7 @@ if __name__ == "__main__":
     th_1, deriv_1 = tanh_activation(1.0)
     th_3, deriv_3 = tanh_activation(3.0)
 
-    print("--- Thomas 7.3 Hyperbolic Functions ---")
+    print("--- §7.3 Hyperbolic Functions ---")
     print(f"t = ln(2): cosh={c:.4f}, sinh={s:.4f}, tanh={th:.4f}")
     print(f"Identity: cosh^2 - sinh^2 = {identity:.6f} (Exact: 1.0)")
     print(f"Catenary Cable: Sag={sag:.4f}, Arc Length={arc_len:.4f}")
@@ -84,7 +84,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tam tip korumalı hiperbolik özdeşlikler, katenar profil ve Tanh doyum metriği.',
     descriptionEn: 'Type-safe TypeScript evaluation of hyperbolic identities, catenary profile, and Tanh saturation.',
     code: `/**
- * Thomas' Calculus 13e Section 7.3 - Hyperbolic Functions
+ * Section 7.3 - Hyperbolic Functions
  * Golden Case: t = ln(2) -> cosh = 1.25, sinh = 0.75, tanh = 0.60
  * Developer: Kenan AY
  */
@@ -133,7 +133,7 @@ console.log(\`Tanh(1)=\${aiActive.tanhVal.toFixed(4)}, Tanh'(1)=\${aiActive.deri
     filename: 'hyperbolic_functions.cpp',
     descriptionTr: 'Modern C++17 <cmath> standart kütüphanesi ile hiperbolik altın durum ve katenar hesaplaması.',
     descriptionEn: 'Modern C++17 std::cosh and std::sinh golden case and catenary geometry.',
-    code: `// Thomas' Calculus 13e Section 7.3 - Hyperbolic Functions
+    code: `// Section 7.3 - Hyperbolic Functions
 // Developer: Kenan AY
 
 #include <iostream>
@@ -166,7 +166,7 @@ int main() {
     double deriv_1 = 1.0 - (th_1 * th_1);
 
     std::cout << std::fixed << std::setprecision(4);
-    std::cout << "--- Thomas 7.3 Hyperbolic Functions (C++17) ---" << std::endl;
+    std::cout << "--- §7.3 Hyperbolic Functions (C++17) ---" << std::endl;
     std::cout << "cosh(ln 2) = " << c << " (Exact: 1.25)" << std::endl;
     std::cout << "sinh(ln 2) = " << s << " (Exact: 0.75)" << std::endl;
     std::cout << "tanh(ln 2) = " << th << " (Exact: 0.60)" << std::endl;
@@ -185,7 +185,7 @@ int main() {
     filename: 'hyperbolic_functions.rs',
     descriptionTr: 'Rust sıfır maliyetli soyutlama ile f64::cosh, f64::sinh ve Tanh aktivasyon türevi.',
     descriptionEn: 'Zero-cost Rust f64::cosh and f64::sinh implementation of catenary and Tanh dynamics.',
-    code: `// Thomas' Calculus 13e Section 7.3 - Hyperbolic Functions
+    code: `// Section 7.3 - Hyperbolic Functions
 // Developer: Kenan AY
 
 pub struct CatenaryMetrics {
@@ -218,7 +218,7 @@ fn main() {
     let cat = catenary(10.0, 15.0);
     let (th_1, deriv_1) = tanh_activation(1.0);
 
-    println!("--- Thomas 7.3 Hyperbolic Functions (Rust) ---");
+    println!("--- §7.3 Hyperbolic Functions (Rust) ---");
     println!("cosh(ln 2) = {:.4} (Exact: 1.25)", c);
     println!("sinh(ln 2) = {:.4} (Exact: 0.75)", s);
     println!("tanh(ln 2) = {:.4} (Exact: 0.60)", th);

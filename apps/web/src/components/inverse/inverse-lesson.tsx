@@ -16,7 +16,7 @@ export function InverseLesson({locale}: InverseLessonProps) {
     <article className="function-lesson-panel" aria-labelledby="lesson-inv-title">
       <header className="lesson-header">
         <div className="lesson-source-tag">
-          <span className="source-pill thomas-pill">Thomas’ Calculus 13e §1.6 (s. 41)</span>
+          <span className="source-pill thomas-pill">§1.6</span>
           <span className="source-pill ai-pill">
             {isTr ? 'KÖPRÜ: Log-Likelihood & Cross-Entropy' : 'BRIDGE: Log-Likelihood & Cross-Entropy'}
           </span>
@@ -95,7 +95,7 @@ export function InverseLesson({locale}: InverseLessonProps) {
                 : 'Imagine an encryption function f. If two distinct plaintexts mapped to the exact same ciphertext (f(x₁) = f(x₂)), decryption would be ambiguous! An inverse function f⁻¹ exists if and only if each output originates from a unique input.'}
             </p>
             <div className="callout-box">
-              <strong>{isTr ? 'Birebir Fonksiyon Tanımı (Thomas 1.6):' : 'One-to-One Definition (Thomas 1.6):'}</strong>
+              <strong>{isTr ? 'Birebir Fonksiyon Tanımı (§1.6):' : 'One-to-One Definition (§1.6):'}</strong>
               <p style={{margin: '6px 0 0'}}>
                 {isTr
                   ? 'Tanım kümesindeki her x₁ ≠ x₂ için f(x₁) ≠ f(x₂) oluyorsa (veya denk olarak f(x₁) = f(x₂) iken x₁ = x₂ ise) f fonksiyonuna birebir (one-to-one) denir.'

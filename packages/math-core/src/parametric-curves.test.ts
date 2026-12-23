@@ -5,7 +5,7 @@ import {
   listParametricCurveModels
 } from './parametric-curves';
 
-describe('parametric-curves math-core (Thomas 11.1)', () => {
+describe('parametric-curves math-core (§11.1)', () => {
   it('lists all 4 canonical Parametrizations of Plane Curves models', () => {
     const models = listParametricCurveModels();
     expect(models.map((m) => m.id)).toEqual([

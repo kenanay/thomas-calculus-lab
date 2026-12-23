@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e - Section 9.5: Systems of Equations and Phase Planes
+ * Section 9.5: Systems of Equations and Phase Planes
  * Pure TypeScript Mathematical Engine
  *
  * Implements:
@@ -14,9 +14,9 @@
  * - Nullcline curves (dx/dt = 0 and dy/dt = 0)
  * - 4th-Order Runge-Kutta (RK4) 2D system solver
  * - 4 Canonical Models:
- *   1. Lotka–Volterra Predator-Prey System (Thomas 9.5 Ex. 2, pp. 565–567)
- *   2. Competitive Species Coexistence Model (Thomas 9.5 pp. 567–569)
- *   3. Damped Nonlinear Pendulum Phase Portrait (Thomas 9.5 Ex. 1, pp. 563–565)
+ * 1. Lotka–Volterra Predator-Prey System (§9.5 Ex. 2)
+ * 2. Competitive Species Coexistence Model (§9.5)
+ * 3. Damped Nonlinear Pendulum Phase Portrait (§9.5 Ex. 1)
  *   4. Linear Spiral Focus & Saddle Portrait
  * - Synchronized 2D Phase Plane (x, y) & Time-Series (t, x(t), y(t)) visual geometry
  *
@@ -163,8 +163,8 @@ export interface TimeSeriesVisualGeometry {
 export const PHASE_PLANE_MODELS: Record<PhasePlaneModelId, PhasePlaneModelDefinition> = {
   'lotka-volterra': {
     id: 'lotka-volterra',
-    titleTr: 'Lotka–Volterra Av–Avcı Sistemi (Thomas 9.5 Örnek 2)',
-    titleEn: 'Lotka–Volterra Predator-Prey System (Thomas 9.5 Ex. 2)',
+    titleTr: 'Lotka–Volterra Av–Avcı Sistemi (§9.5 Örnek 2)',
+    titleEn: 'Lotka–Volterra Predator-Prey System (§9.5 Ex. 2)',
     categoryTr: 'Ekolojik Dinamik / Periyodik Salınım',
     categoryEn: 'Ecological Dynamics / Periodic Cycles',
     governingSystemLatex: '\\frac{dx}{dt} = (a - b y)x, \\quad \\frac{dy}{dt} = (-c + d x)y',
@@ -275,8 +275,8 @@ export const PHASE_PLANE_MODELS: Record<PhasePlaneModelId, PhasePlaneModelDefini
 
   'competitive-species': {
     id: 'competitive-species',
-    titleTr: 'Rekabetçi Türler ve Birlikte Yaşam (Thomas 9.5 s. 567–569)',
-    titleEn: 'Competitive Species & Coexistence (Thomas 9.5 pp. 567–569)',
+    titleTr: 'Rekabetçi Türler ve Birlikte Yaşam (§9.5)',
+    titleEn: 'Competitive Species & Coexistence (§9.5)',
     categoryTr: 'Nüfus Ekolojisi / Çekim Havzası',
     categoryEn: 'Population Ecology / Coexistence Basin',
     governingSystemLatex: '\\frac{dx}{dt} = x(14 - 2x - y), \\quad \\frac{dy}{dt} = y(16 - x - 2y)',
@@ -393,8 +393,8 @@ export const PHASE_PLANE_MODELS: Record<PhasePlaneModelId, PhasePlaneModelDefini
 
   'damped-pendulum': {
     id: 'damped-pendulum',
-    titleTr: 'Sönümlü Doğrusal Olmayan Sarkaç (Thomas 9.5 Örnek 1)',
-    titleEn: 'Damped Nonlinear Pendulum (Thomas 9.5 Ex. 1)',
+    titleTr: 'Sönümlü Doğrusal Olmayan Sarkaç (§9.5 Örnek 1)',
+    titleEn: 'Damped Nonlinear Pendulum (§9.5 Ex. 1)',
     categoryTr: 'Klasik Mekanik / Sarmal Çekici & Eyer',
     categoryEn: 'Classical Mechanics / Spiral Sink & Saddle',
     governingSystemLatex: '\\frac{dx}{dt} = y, \\quad \\frac{dy}{dt} = -\\omega^2 \\sin x - \\gamma y',
@@ -473,9 +473,9 @@ export const PHASE_PLANE_MODELS: Record<PhasePlaneModelId, PhasePlaneModelDefini
       return 0.5 * y * y + w2 * (1 - Math.cos(x));
     },
     descriptionTr:
-      'İkinci mertebeden sarkaç denklemi d²θ/dt² + γ dθ/dt + ω² sin(θ) = 0, konum x = θ ve açısal hız y = dθ/dt tanımlanarak 2B birinci mertebe sisteme dönüştürülür (Thomas 9.5 Örnek 1). Sürtünme γ > 0 iken yörüngeler (0,0) alt denge noktasına sarmal çizerek çöker.',
+      'İkinci mertebeden sarkaç denklemi d²θ/dt² + γ dθ/dt + ω² sin(θ) = 0, konum x = θ ve açısal hız y = dθ/dt tanımlanarak 2B birinci mertebe sisteme dönüştürülür (§9.5 Örnek 1). Sürtünme γ > 0 iken yörüngeler (0,0) alt denge noktasına sarmal çizerek çöker.',
     descriptionEn:
-      'Converting the 2nd-order pendulum ODE into a 2D first-order system via position x = θ and velocity y = dθ/dt (Thomas 9.5 Ex. 1). Under damping γ > 0, mechanical energy decays monotonically and orbits spiral into (0, 0).',
+      'Converting the 2nd-order pendulum ODE into a 2D first-order system via position x = θ and velocity y = dθ/dt (§9.5 Ex. 1). Under damping γ > 0, mechanical energy decays monotonically and orbits spiral into (0, 0).',
   },
 
   'linear-spiral': {

@@ -7,7 +7,7 @@ export const LINE_INT_GOLDEN_OUTPUT = [
 ].join('\n');
 
 export const LINE_INT_SNIPPETS: Record<LineIntSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §16.1 — Line Integrals (Scalar Fields)
+  python: `# §16.1 — Line Integrals (Scalar Fields)
 # Author: Kenan AY | Verified 6-decimal golden parity (Python 3)
 import math
 
@@ -41,7 +41,7 @@ if __name__ == "__main__":
     ai_with, ai_omit = line_integral_midpoint(lambda t: 1.0 + math.sin(t) + math.cos(t) ** 2, lambda t: 2.0, 0.0, math.pi, 20, 0.0)
     print(f"AISpatialCost20: exact={ai_exact:.6f}, withDs={ai_with:.6f}, omitDs={ai_omit:.6f}, err={abs(ai_with - ai_exact):.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §16.1 — Line Integrals (Scalar Fields)
+  typescript: `// §16.1 — Line Integrals (Scalar Fields)
 // Author: Kenan AY | Verified 6-decimal golden parity
 function lineIntegralMidpoint(
   fieldFn: (t: number) => number,
@@ -75,7 +75,7 @@ const aiExact = 3 * Math.PI + 4;
 const [aiWith, aiOmit] = lineIntegralMidpoint((t) => 1 + Math.sin(t) + Math.cos(t) ** 2, () => 2, 0, Math.PI, 20, 0);
 console.log(\`AISpatialCost20: exact=\${aiExact.toFixed(6)}, withDs=\${aiWith.toFixed(6)}, omitDs=\${aiOmit.toFixed(6)}, err=\${Math.abs(aiWith - aiExact).toFixed(6)}\`);`,
 
-  cpp: `// Thomas' Calculus 13e §16.1 — Line Integrals (Scalar Fields)
+  cpp: `// §16.1 — Line Integrals (Scalar Fields)
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -O2 -std=c++17)
 #include <cmath>
 #include <iomanip>
@@ -122,7 +122,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §16.1 — Line Integrals (Scalar Fields)
+  rust: `// §16.1 — Line Integrals (Scalar Fields)
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

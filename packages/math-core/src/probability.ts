@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 8.9
+ * Chapter 8.9
  * Probability: Continuous Random Variables, Density Functions, and Expected Value
  *
  * Implements pure mathematical functions for:

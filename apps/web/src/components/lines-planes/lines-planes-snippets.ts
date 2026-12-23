@@ -2,7 +2,7 @@ export type LinesPlanesSnippetLang = 'python' | 'typescript' | 'cpp' | 'rust';
 
 export const LINES_PLANES_SNIPPETS: Record<LinesPlanesSnippetLang, string> = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 12.5 Lines and Planes in Space)
+# Project: Calculus Lab — Interactive Lab (Section 12.5 Lines and Planes in Space)
 
 import math
 from typing import Tuple
@@ -46,7 +46,7 @@ if __name__ == "__main__":
     print(f"Dihedral (t={t_param:.2f}): r(t)=({rt2[0]:.2f}, {rt2[1]:.2f}, {rt2[2]:.2f}), dLine={dl2:.6f}, angle={angle_deg:.6f} deg, dPlane={dp2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 12.5 Lines and Planes in Space)
+// Project: Calculus Lab — Interactive Lab (Section 12.5 Lines and Planes in Space)
 
 type Vec3 = readonly [number, number, number];
 
@@ -89,7 +89,7 @@ console.log(\`RayPlane (t=\${tParam.toFixed(2)}): r(t)=(\${r1.rt[0].toFixed(2)},
 console.log(\`Dihedral (t=\${tParam.toFixed(2)}): r(t)=(\${r2.rt[0].toFixed(2)}, \${r2.rt[1].toFixed(2)}, \${r2.rt[2].toFixed(2)}), dLine=\${r2.dLine.toFixed(6)}, angle=\${angleDeg.toFixed(6)} deg, dPlane=\${r2.dPlane.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 12.5 Lines and Planes in Space)
+// Project: Calculus Lab — Interactive Lab (Section 12.5 Lines and Planes in Space)
 
 #include <cmath>
 #include <iomanip>
@@ -146,7 +146,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 12.5 Lines and Planes in Space)
+// Project: Calculus Lab — Interactive Lab (Section 12.5 Lines and Planes in Space)
 
 type Vec3 = (f64, f64, f64);
 

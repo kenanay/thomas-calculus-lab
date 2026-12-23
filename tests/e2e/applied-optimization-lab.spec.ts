@@ -21,7 +21,7 @@ test.describe('Thomas 4.6 Uygulamalı Optimizasyon Laboratuvarı', () => {
     await expect(studio).toContainText('Taban: 16.0 cm');
 
     // Thomas 6-step summary
-    await expect(studio).toContainText('Thomas 6-Adım Optimizasyon Çözüm Özeti');
+    await expect(studio).toContainText('Kalkülüs 6-Adım Optimizasyon Çözüm Özeti');
     await expect(studio).toContainText('Optimum Kritik Noktadasınız');
   });
 
@@ -127,7 +127,7 @@ test.describe('Thomas 4.6 Uygulamalı Optimizasyon Laboratuvarı', () => {
 
     // Default tab: 1. Thomas 6-Adım & Kutu Problemi
     await expect(lesson.getByRole('tab', { name: /1\. Thomas 6-Adım & Kutu Problemi/ })).toHaveAttribute('aria-selected', 'true');
-    await expect(lesson).toContainText('Thomas 6-Adımlı Uygulamalı Optimizasyon Prosedürü');
+    await expect(lesson).toContainText('Kalkülüs 6-Adımlı Uygulamalı Optimizasyon Prosedürü');
     await expect(lesson).toContainText('Kare Levha Kutu Probleminin Analitik İspatı');
 
     // Switch to Tab 2

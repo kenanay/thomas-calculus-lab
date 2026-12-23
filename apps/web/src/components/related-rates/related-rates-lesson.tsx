@@ -20,7 +20,7 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: İlişkili Değişim Oranları (Related Rates)'
             : '📚 15-Layer Pedagogy: Related Rates'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.10 (s. 193–201)"}</span>
+        <span className="source-tag">{"§3.10"}</span>
       </div>
 
       {/* Tabs */}
@@ -97,10 +97,10 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
             <span className="layer-badge">Katman 03 · Prerequisites / Ön Koşullar</span>
             <ul>
               <li>
-                <strong>{"Thomas §3.6 (Zincir Kuralı)"}:</strong> Zaman parametresine göre bileşke türev: <code>{"d/dt[x²] = 2x · (dx/dt)"}</code>.
+                <strong>{"§3.6 (Zincir Kuralı)"}:</strong> Zaman parametresine göre bileşke türev: <code>{"d/dt[x²] = 2x · (dx/dt)"}</code>.
               </li>
               <li>
-                <strong>{"Thomas §3.7 (Kapalı Diferansiyel)"}:</strong> <code>{"F(x, y) = 0"}</code> kapalı denkleminde zamana göre türev alma.
+                <strong>{"§3.7 (Kapalı Diferansiyel)"}:</strong> <code>{"F(x, y) = 0"}</code> kapalı denkleminde zamana göre türev alma.
               </li>
               <li>
                 <strong>Pisagor Teoremi ve Benzer Üçgenler:</strong> Geometrik bağıntıları cebirsel denkleme dökme.
@@ -108,9 +108,9 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
             </ul>
           </article>
 
-          {/* Layer 4: Thomas 6-Step Strategy */}
+          {/* Layer 4: Calculus 6-Step Strategy */}
           <article className="layer-card">
-            <span className="layer-badge">Katman 04 · Thomas 6 Adımlı Çözüm Stratejisi (s. 194)</span>
+            <span className="layer-badge">Katman 04 · Kalkülüs 6 Adımlı Çözüm Stratejisi</span>
             <ol className="strategy-list">
               <li>
                 <strong>1. Şema Çiz ve Değişkenleri Adlandır:</strong> Zamanla değişen büyüklüklere x, y, h, V gibi harfler, sabit kalanlara sayısal değer verin.
@@ -135,7 +135,7 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
 
           {/* Layer 5: Formal Proof for Ladder */}
           <article className="layer-card">
-            <span className="layer-badge">Katman 05 · İspat: Kayan Merdiven (Thomas Örnek 2)</span>
+            <span className="layer-badge">Katman 05 · İspat: Kayan Merdiven (Örnek 2)</span>
             <div className="math-proof-box">
               <div className="math-step">
                 <span className="step-badge">1</span>
@@ -181,7 +181,7 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
         >
           {/* Layer 6: Conical Tank */}
           <article className="layer-card">
-            <span className="layer-badge">Katman 06 · Dolan/Boşalan Konik Depo (Thomas Örnek 3)</span>
+            <span className="layer-badge">Katman 06 · Dolan/Boşalan Konik Depo (Örnek 3)</span>
             <h3>{isTr ? 'Benzer Üçgenlerle Değişken İndirgeme' : 'Variable Reduction via Similar Triangles'}</h3>
             <p>
               {isTr
@@ -224,7 +224,7 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
 
           {/* Layer 8: Radar Tracking Station */}
           <article className="layer-card">
-            <span className="layer-badge">Katman 08 · Radar Takip İstasyonu (Thomas Örnek 5)</span>
+            <span className="layer-badge">Katman 08 · Radar Takip İstasyonu (Örnek 5)</span>
             <p>
               {isTr
                 ? 'Sabit 3 km irtifada 800 km/h hızla uçan bir uçak doğrudan radar istasyonunun üzerinden geçip uzaklaşmaktadır. Yatay uzaklık x = 4 km olduğunda doğrudan mesafe s = √(4² + 3²) = 5 km olur. s (ds/dt) = x (dx/dt) => ds/dt = (4/5)(800) = 640 km/h. Uçak tam tepedeyken (x = 0) radar mesafe hızı ds/dt = 0 olur!'
@@ -324,7 +324,7 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
             <p>
               {isTr
                 ? 'Aşağıdaki kod sekmelerinde Python, TypeScript, C++ ve Rust dilleri aynı matematiksel durumları çözümler. Tüm dillerde kayan merdiven dy/dt = -0.75 m/s ve konik depo dh/dt = 2/π ≈ 0.6366 m/dk altın değerleri tam eşitlikle test edilmiştir.'
-                : 'The polyglot code tabs below implement equivalent numerical evaluations across Python, TypeScript, C++, and Rust, guaranteeing cross-language numerical parity for canonical Thomas golden points.'}
+                : 'The polyglot code tabs below implement equivalent numerical evaluations across Python, TypeScript, C++, and Rust, guaranteeing cross-language numerical parity for canonical Calculus golden points.'}
             </p>
           </article>
 
@@ -349,8 +349,8 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
             <span className="layer-badge">Katman 13 · AI Köprüsü: PINN ve Diferansiyel Kısıtlar</span>
             <p>
               {isTr
-                ? 'Fizik Bilgili Sinir Ağları (Physics-Informed Neural Networks - PINN), Thomas 3.10 ilişkili diferansiyel denklemini ağın kayıp fonksiyonuna ekler (ℒ_PINN = || 2x dx/dt + 2y dy/dt ||²). Bu sayede yapay zekâ, eksik veya gürültülü sensör verilerinde bile fizik kanunlarına aykırı halüsinasyonlar üretmez.'
-                : 'Physics-Informed Neural Networks (PINNs) enforce Thomas 3.10 differential rate constraints as regularizing loss terms (ℒ_PINN = || 2x dx/dt + 2y dy/dt ||²), preventing AI models from hallucinating unphysical dynamics.'}
+                ? 'Fizik Bilgili Sinir Ağları (Physics-Informed Neural Networks - PINN), §3.10 ilişkili diferansiyel denklemini ağın kayıp fonksiyonuna ekler (ℒ_PINN = || 2x dx/dt + 2y dy/dt ||²). Bu sayede yapay zekâ, eksik veya gürültülü sensör verilerinde bile fizik kanunlarına aykırı halüsinasyonlar üretmez.'
+                : 'Physics-Informed Neural Networks (PINNs) enforce §3.10 differential rate constraints as regularizing loss terms (ℒ_PINN = || 2x dx/dt + 2y dy/dt ||²), preventing AI models from hallucinating unphysical dynamics.'}
             </p>
           </article>
 
@@ -359,8 +359,8 @@ export function RelatedRatesLesson({ locale }: RelatedRatesLessonProps) {
             <span className="layer-badge">Katman 14 · Tarihsel Bağlam (Fluxions & Differentials)</span>
             <p>
               {isTr
-                ? 'Isaac Newton 1671 yılında türevi "fluxion" (akış hızı) olarak adlandırmış ve doğrudan zamanla değişen geometrik büyüklükler üzerinden kalkülüsü kurmuştur. Thomas 13e Bölüm 3.10, Newton\'un bu orijinal mekanik ve geometrik sezgisini modern Zincir Kuralı ile mükemmel birleştirir.'
-                : 'In 1671, Isaac Newton formulated calculus through "fluxions" (rates of flow) of flowing quantities (fluents). Thomas Chapter 3.10 honors this foundational mechanic-geometric insight using modern Chain Rule calculus.'}
+                ? 'Isaac Newton 1671 yılında türevi "fluxion" (akış hızı) olarak adlandırmış ve doğrudan zamanla değişen geometrik büyüklükler üzerinden kalkülüsü kurmuştur. Bölüm 3.10, Newton\'un bu orijinal mekanik ve geometrik sezgisini modern Zincir Kuralı ile mükemmel birleştirir.'
+                : 'In 1671, Isaac Newton formulated calculus through "fluxions" (rates of flow) of flowing quantities (fluents). Chapter 3.10 honors this foundational mechanic-geometric insight using modern Chain Rule calculus.'}
             </p>
           </article>
 

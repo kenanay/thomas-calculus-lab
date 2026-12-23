@@ -66,14 +66,14 @@ export function ArcLengthAiBridgeCard({ locale }: ArcLengthAiBridgeCardProps) {
             ile {'r(u) = (x(u), y(u))'} biçiminde planlanır. Ancak parametre {'u ∈ [0, 1]'} zamanda doğrusal artırılırsa {'(u = t/T)'},
             robotun teğetsel fiziksel hızı {'||r\'(u)|| = √((x\')² + (y\')²)'} virajlarda ve düzlüklerde şiddetle dalgalanır!
             Bu durum kontrol motorlarında mekanik aşınmaya ve araç yolcularında mide bulandıran sarsıntılara (jerk: da/dt) neden olur.
-            Çözüm: <strong>Thomas 6.3 Yay Uzunluğu İntegrali</strong> {'s(u) = ∫ ||r\'(τ)|| dτ'} hesaplanır ve
+            Çözüm: <strong>§6.3 Yay Uzunluğu İntegrali</strong> {'s(u) = ∫ ||r\'(τ)|| dτ'} hesaplanır ve
             {' u(s)'} ters fonksiyonu ile eğri yay uzunluğuna göre yeniden ölçeklenir. Böylece robot rotada tam sabit {'v₀'} hızında kayar.
           </>
         ) : (
           <>
             Autonomous ground vehicles and industrial manipulator arms plan motion along spline curves {'r(u) = (x(u), y(u))'}.
             Advancing the raw spline parameter u linearly in time causes severe physical speed fluctuations {'||r\'(u)|| = √((x\')² + (y\')²)'},
-            inducing dangerous mechanical jerk (da/dt). The solution is <strong>Thomas 6.3 Arc Length Parameterization</strong>:
+            inducing dangerous mechanical jerk (da/dt). The solution is <strong>§6.3 Arc Length Parameterization</strong>:
             integrating {'s(u) = ∫ ||r\'(τ)|| dτ'} and inverting {'u = s⁻¹(v₀ t)'} guarantees perfect constant tangential velocity {'v₀'}
             and zero tangential jerk.
           </>

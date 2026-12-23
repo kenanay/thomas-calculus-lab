@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 4.2
+ * Pure TypeScript Math Engine for Chapter 4.2
  * The Mean Value Theorem (Ortalama Değer Teoremi)
  *
  * Core Concepts:

@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.5: Absolute Convergence; The Ratio and Root Tests
+ * Chapter 10.5: Absolute Convergence; The Ratio and Root Tests
  * (Mutlak Yakınsama; Oran ve Kök Testleri, pp. 604–609)
  *
  * Pure mathematical engine separated from presentation.
@@ -136,9 +136,9 @@ export const RATIO_ROOT_MODELS: Record<RatioRootModelId, RatioRootModelMeta> = {
     maxParamX: 4.0,
     stepParamX: 0.25,
     theoremNoteTr:
-      'Thomas 10.5 Teorem 13: a_n = x^n / n! serisinde ardışık terim oranı r_n = |a_{n+1}/a_n| = x/(n+1) olduğundan, x ne kadar büyük seçilirse seçilsin n → ∞ iken ρ = 0 < 1 bulunur. Seri her x için e^x - 1 değerine mutlak yakınsar.',
+      '§10.5 Teorem 13: a_n = x^n / n! serisinde ardışık terim oranı r_n = |a_{n+1}/a_n| = x/(n+1) olduğundan, x ne kadar büyük seçilirse seçilsin n → ∞ iken ρ = 0 < 1 bulunur. Seri her x için e^x - 1 değerine mutlak yakınsar.',
     theoremNoteEn:
-      'Thomas 10.5 Theorem 13: For a_n = x^n / n!, the consecutive ratio r_n = |a_{n+1}/a_n| = x/(n+1) → ρ = 0 < 1 as n → ∞ regardless of how large x is. The series converges absolutely to e^x - 1 for all x.',
+      '§10.5 Theorem 13: For a_n = x^n / n!, the consecutive ratio r_n = |a_{n+1}/a_n| = x/(n+1) → ρ = 0 < 1 as n → ∞ regardless of how large x is. The series converges absolutely to e^x - 1 for all x.',
   },
   'ratio-poly-exp': {
     id: 'ratio-poly-exp',
@@ -157,9 +157,9 @@ export const RATIO_ROOT_MODELS: Record<RatioRootModelId, RatioRootModelMeta> = {
     maxParamX: 1.4,
     stepParamX: 0.1,
     theoremNoteTr:
-      'Thomas 10.5 Teorem 12 & 13: İşaret değiştiren bu seride |a_n| = n² x^n mutlak terimlerine Oran Testi uygulandığında r_n = ((n+1)/n)² x → ρ = x bulunur. x < 1 için ∑ |a_n| yakınsar ve Teorem 12 uyarınca ∑ a_n mutlak yakınsaktır; x > 1 için terimler büyür ve seri ıraksar.',
+      '§10.5 Teorem 12 & 13: İşaret değiştiren bu seride |a_n| = n² x^n mutlak terimlerine Oran Testi uygulandığında r_n = ((n+1)/n)² x → ρ = x bulunur. x < 1 için ∑ |a_n| yakınsar ve Teorem 12 uyarınca ∑ a_n mutlak yakınsaktır; x > 1 için terimler büyür ve seri ıraksar.',
     theoremNoteEn:
-      'Thomas 10.5 Theorems 12 & 13: Applying the Ratio Test to the absolute terms |a_n| = n² x^n yields r_n = ((n+1)/n)² x → ρ = x. For x < 1, ∑ |a_n| converges so ∑ a_n converges absolutely by Theorem 12; for x > 1, the series diverges.',
+      '§10.5 Theorems 12 & 13: Applying the Ratio Test to the absolute terms |a_n| = n² x^n yields r_n = ((n+1)/n)² x → ρ = x. For x < 1, ∑ |a_n| converges so ∑ a_n converges absolutely by Theorem 12; for x > 1, the series diverges.',
   },
   'root-nth-power': {
     id: 'root-nth-power',
@@ -178,9 +178,9 @@ export const RATIO_ROOT_MODELS: Record<RatioRootModelId, RatioRootModelMeta> = {
     maxParamX: 2.5,
     stepParamX: 0.25,
     theoremNoteTr:
-      'Thomas 10.5 Örnek 4 (Teorem 14): Genel terim n. kuvvet içerdiğinde n. dereceden kök q_n = |a_n|^(1/n) = x·n/(2n+1) alınır ve n → ∞ iken ρ = x/2 bulunur. x < 2 (ρ < 1) iken seri mutlak yakınsak, x > 2 (ρ > 1) iken ıraksaktır.',
+      '§10.5 Örnek 4 (Teorem 14): Genel terim n. kuvvet içerdiğinde n. dereceden kök q_n = |a_n|^(1/n) = x·n/(2n+1) alınır ve n → ∞ iken ρ = x/2 bulunur. x < 2 (ρ < 1) iken seri mutlak yakınsak, x > 2 (ρ > 1) iken ıraksaktır.',
     theoremNoteEn:
-      'Thomas 10.5 Example 4 (Theorem 14): Because the n-th term is raised to the n-th power, taking the n-th root gives q_n = |a_n|^(1/n) = x·n/(2n+1) → ρ = x/2. The series converges absolutely for x < 2 (ρ < 1) and diverges for x > 2 (ρ > 1).',
+      '§10.5 Example 4 (Theorem 14): Because the n-th term is raised to the n-th power, taking the n-th root gives q_n = |a_n|^(1/n) = x·n/(2n+1) → ρ = x/2. The series converges absolutely for x < 2 (ρ < 1) and diverges for x > 2 (ρ > 1).',
   },
   'inconclusive-p-series': {
     id: 'inconclusive-p-series',
@@ -199,9 +199,9 @@ export const RATIO_ROOT_MODELS: Record<RatioRootModelId, RatioRootModelMeta> = {
     maxParamX: 3.0,
     stepParamX: 0.5,
     theoremNoteTr:
-      'Thomas 10.5 s. 608: Her p > 0 için lim (n/(n+1))^p = 1 ve lim (1/n^p)^(1/n) = 1 olduğundan hem Oran hem Kök Testi ρ = 1 verir ve KARARSIZ kalır! Gerçek yakınsaklık §10.3 İntegral Testiyle belirlenir: p > 1 iken yakınsak, p ≤ 1 iken ıraksak.',
+      '§10.5: Her p > 0 için lim (n/(n+1))^p = 1 ve lim (1/n^p)^(1/n) = 1 olduğundan hem Oran hem Kök Testi ρ = 1 verir ve KARARSIZ kalır! Gerçek yakınsaklık §10.3 İntegral Testiyle belirlenir: p > 1 iken yakınsak, p ≤ 1 iken ıraksak.',
     theoremNoteEn:
-      'Thomas 10.5 p. 608: For any p > 0, both lim (n/(n+1))^p = 1 and lim (1/n^p)^(1/n) = 1 yield ρ = 1, so both Ratio and Root Tests are INCONCLUSIVE! True convergence is decided by §10.3 Integral Test: convergent for p > 1, divergent for p ≤ 1.',
+      '§10.5: For any p > 0, both lim (n/(n+1))^p = 1 and lim (1/n^p)^(1/n) = 1 yield ρ = 1, so both Ratio and Root Tests are INCONCLUSIVE! True convergence is decided by §10.3 Integral Test: convergent for p > 1, divergent for p ≤ 1.',
   },
 };
 
@@ -238,7 +238,7 @@ function evaluateTerm(modelId: RatioRootModelId, n: number, paramX: number): num
 }
 
 /**
- * Pure simulation of Thomas 10.5 Absolute Convergence, Ratio Test, and Root Test.
+ * Pure simulation of §10.5 Absolute Convergence, Ratio Test, and Root Test.
  */
 export function simulateRatioRootTest(
   input: RatioRootSimulationInput

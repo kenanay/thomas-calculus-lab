@@ -5,7 +5,7 @@ import {
   simulateIntegralTest,
 } from './integral-test';
 
-describe('Thomas 10.3 The Integral Test Math Engine', () => {
+describe('§10.3 The Integral Test Math Engine', () => {
   it('exposes all 4 canonical Integral Test models', () => {
     expect(Object.keys(INTEGRAL_TEST_MODELS)).toEqual([
       'p-series',
@@ -15,7 +15,7 @@ describe('Thomas 10.3 The Integral Test Math Engine', () => {
     ]);
   });
 
-  it('computes the Golden Case for p-Series (p = 2.0, n = 10 — Thomas Example 6)', () => {
+  it('computes the Golden Case for p-Series (p = 2.0, n = 10 — Example 6)', () => {
     const res = simulateIntegralTest({
       modelId: 'p-series',
       paramP: 2.0,
@@ -51,7 +51,7 @@ describe('Thomas 10.3 The Integral Test Math Engine', () => {
     expect(res.sumUpperBound).toBeNull();
   });
 
-  it('computes Arctangent Series ∑ 1/(n^2 + 1) tail integral bounds (Thomas Ex. 4)', () => {
+  it('computes Arctangent Series ∑ 1/(n^2 + 1) tail integral bounds (Ex. 4)', () => {
     const res = simulateIntegralTest({
       modelId: 'atan-cauchy',
       paramP: 1.0,
@@ -76,7 +76,7 @@ describe('Thomas 10.3 The Integral Test Math Engine', () => {
     expect(res.improperIntegralFrom1).toBeNull();
   });
 
-  it('computes Exponentially Damped Series ∑ n*e^(-n) convergence (Thomas Ex. 5)', () => {
+  it('computes Exponentially Damped Series ∑ n*e^(-n) convergence (Ex. 5)', () => {
     const res = simulateIntegralTest({
       modelId: 'exp-damped',
       paramP: 1.0,

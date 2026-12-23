@@ -127,7 +127,7 @@ export function MeanValueStudio({ locale }: MeanValueStudioProps) {
     >
       <header className="studio-header">
         <div>
-          <span className="source-tag">THOMAS’ CALCULUS 13E §4.2 (s. 232–241)</span>
+          <span className="source-tag">§4.2</span>
           <h2 id="mean-value-studio-title" className="studio-title">
             {isTr
               ? 'Ortalama Değer Teoremi (MVT) & Rolle Stüdyosu'

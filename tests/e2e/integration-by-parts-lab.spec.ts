@@ -9,7 +9,7 @@ test.describe('Thomas 8.2 Kısmi İntegrasyon Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('8.2 Kısmi İntegrasyon');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §8.2 (s. 461–468)');
+    await expect(page.locator('body')).toContainText('§8.2');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Neural ODE Adjoint Yöntemi');
 
     // Studio Heading

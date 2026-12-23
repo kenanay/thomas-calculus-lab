@@ -152,13 +152,13 @@ export function AutodiffDualNumberBridgeCard({locale}: AutodiffDualNumberBridgeC
         <div className="bridge-insight-box">
           <h3>
             {isTr
-              ? '💡 Thomas §3.2 ve Derin Öğrenme Arasındaki Köprü'
-              : '💡 The Bridge between Thomas §3.2 and Deep Learning'}
+              ? '💡 §3.2 ve Derin Öğrenme Arasındaki Köprü'
+              : '💡 The Bridge between §3.2 and Deep Learning'}
           </h3>
           <p>
             {isTr
-              ? "Thomas 3.2'de türevin tek bir noktadaki teğet eğimi olmaktan çıkıp, tüm girdi uzayında değer üreten yeni bir fonksiyona dönüştüğünü gördük. Yapay zekâda gradyan tabanlı optimizasyon (SGD, Adam) tam da bu ilkeye dayanır: Ağın ağırlıkları güncellenirken her katmanın çıktısıyla eşzamanlı olarak yerel türev fonksiyonu değerleri hesaplanır."
-              : 'In Thomas 3.2 we see how derivative transitions from a single tangent slope into a functional mapping across the entire domain. Gradient-based AI optimization (SGD, Adam) relies precisely on this: as neural weights update, local derivative evaluations are propagated side-by-side with tensor values.'}
+              ? "§3.2'de türevin tek bir noktadaki teğet eğimi olmaktan çıkıp, tüm girdi uzayında değer üreten yeni bir fonksiyona dönüştüğünü gördük. Yapay zekâda gradyan tabanlı optimizasyon (SGD, Adam) tam da bu ilkeye dayanır: Ağın ağırlıkları güncellenirken her katmanın çıktısıyla eşzamanlı olarak yerel türev fonksiyonu değerleri hesaplanır."
+              : 'In §3.2 we see how derivative transitions from a single tangent slope into a functional mapping across the entire domain. Gradient-based AI optimization (SGD, Adam) relies precisely on this: as neural weights update, local derivative evaluations are propagated side-by-side with tensor values.'}
           </p>
         </div>
       </div>

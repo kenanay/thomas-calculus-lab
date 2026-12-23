@@ -55,7 +55,7 @@ export function OneSidedLab({locale}: OneSidedLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §2.4 (s. 86)</span>
+          <span className="source-tag">§2.4</span>
           <span className="source-tag bridge-tag">
             {isTr ? 'Yapay Zekâ Köprüsü: ReLU & Subgradient Calculus' : 'AI Bridge: ReLU & Subgradient Calculus'}
           </span>
@@ -65,8 +65,8 @@ export function OneSidedLab({locale}: OneSidedLabProps) {
         </h1>
         <p className="topic-lead">
           {isTr
-            ? 'Bir noktaya soldan (x → c⁻) ve sağdan (x → c⁺) yaklaşımın bağımsız limitleri, Thomas Teorem 6 iki taraflı limit varlık kriteri, sıçrama süreksizlikleri, uç nokta sınırları ve modern yapay zekâda ReLU aktivasyonunun alt-gradyan hesabı.'
-            : 'Independent left-hand (x → c⁻) and right-hand (x → c⁺) limits, Thomas Theorem 6 two-sided limit existence criteria, jump discontinuities, domain endpoints, and subgradient calculus for deep learning ReLU activations.'}
+            ? 'Bir noktaya soldan (x → c⁻) ve sağdan (x → c⁺) yaklaşımın bağımsız limitleri, Teorem 6 iki taraflı limit varlık kriteri, sıçrama süreksizlikleri, uç nokta sınırları ve modern yapay zekâda ReLU aktivasyonunun alt-gradyan hesabı.'
+            : 'Independent left-hand (x → c⁻) and right-hand (x → c⁺) limits, Theorem 6 two-sided limit existence criteria, jump discontinuities, domain endpoints, and subgradient calculus for deep learning ReLU activations.'}
         </p>
       </header>
 

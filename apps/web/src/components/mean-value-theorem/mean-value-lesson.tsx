@@ -20,7 +20,7 @@ export function MeanValueLesson({ locale }: MeanValueLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Ortalama Değer Teoremi (The Mean Value Theorem)'
             : '📚 15-Layer Pedagogy: The Mean Value Theorem'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.2 (s. 232–241)"}</span>
+        <span className="source-tag">{"§4.2"}</span>
       </div>
 
       {/* Tabs */}
@@ -277,8 +277,8 @@ export function MeanValueLesson({ locale }: MeanValueLessonProps) {
             <h3>{"f(x) = x²  üzerinde  [0, 2]"}</h3>
             <p>
               {isTr
-                ? 'Thomas 13e Örnek 3\'ün adım adım çözümü:'
-                : 'Step-by-step resolution of Thomas 13e Example 3:'}
+                ? 'Kalkülüs Örnek 3\'ün adım adım çözümü:'
+                : 'Step-by-step resolution of Calculus Example 3:'}
             </p>
             <ul className="lesson-list">
               <li><code>{"a = 0, b = 2 ⟹ f(0) = 0, f(2) = 4"}</code></li>
@@ -298,8 +298,8 @@ export function MeanValueLesson({ locale }: MeanValueLessonProps) {
             <h3>{"f(x) = √x  üzerinde  [1, 4]"}</h3>
             <p>
               {isTr
-                ? 'Thomas 13e Örnek 4\'ün adım adım analitik çözümü:'
-                : 'Analytical solution of Thomas 13e Example 4:'}
+                ? 'Kalkülüs Örnek 4\'ün adım adım analitik çözümü:'
+                : 'Analytical solution of Calculus Example 4:'}
             </p>
             <ul className="lesson-list">
               <li><code>{"a = 1, b = 4 ⟹ f(1) = 1, f(4) = 2"}</code></li>

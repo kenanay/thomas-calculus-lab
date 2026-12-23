@@ -1,7 +1,7 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.3: The Integral Test
+ * Chapter 10.3: The Integral Test
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
- * Computing the Golden Case: p-Series ∑_{n=1}^∞ 1 / n^p (Thomas Ex. 6)
+ * Computing the Golden Case: p-Series ∑_{n=1}^∞ 1 / n^p (Ex. 6)
  * with p = 2.0, n = 10 -> s_10 = 1.5498, R_10 in [0.0909, 0.1000],
  * S in [1.6407, 1.6498].
  *
@@ -30,7 +30,7 @@ export const INTEGRAL_TEST_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'integral_test_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.3 The Integral Test
+    code: `# Developer: Kenan AY — §10.3 The Integral Test
 def solve_p_series_bounds(p: float = 2.0, n: int = 10) -> None:
     s_n = sum(1.0 / (k ** p) for k in range(1, n + 1))
     rem_low = 1.0 / ((p - 1.0) * ((n + 1) ** (p - 1.0)))
@@ -51,7 +51,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'integralTestSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.3 The Integral Test
+    code: `// Developer: Kenan AY — §10.3 The Integral Test
 export function solvePSeriesBounds(p = 2.0, n = 10): string {
   let sN = 0;
   for (let k = 1; k <= n; k++) {
@@ -78,7 +78,7 @@ console.log(solvePSeriesBounds(2.0, 10));
     label: 'C++17',
     filename: 'integral_test_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.3 The Integral Test
+    code: `// Developer: Kenan AY — §10.3 The Integral Test
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -115,7 +115,7 @@ int main() {
     label: 'Rust',
     filename: 'integral_test_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.3 The Integral Test
+    code: `// Developer: Kenan AY — §10.3 The Integral Test
 fn main() {
     let p: f64 = 2.0;
     let n: usize = 10;

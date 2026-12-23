@@ -5,7 +5,7 @@ import {
   DOT_PRODUCT_SNIPPETS
 } from './dot-product-snippets';
 
-describe('dot-product polyglot snippets (Thomas 12.3)', () => {
+describe('dot-product polyglot snippets (§12.3)', () => {
   it('includes Kenan AY attribution and identical golden cases in all 4 languages', () => {
     for (const lang of ['python', 'typescript', 'cpp', 'rust'] as const) {
       const code = DOT_PRODUCT_SNIPPETS[lang];

@@ -1,5 +1,5 @@
 /**
- * Code snippets for Rate of Change - Thomas 3.4
+ * Code snippets for Rate of Change - §3.4
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate cubic motion s(t) = t³ - 6t² + 9t at t = 2.0.
  */

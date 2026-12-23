@@ -34,8 +34,8 @@ export type ImplicitModelMeta = Readonly<{
 export const IMPLICIT_MODELS: Record<ImplicitModelId, ImplicitModelMeta> = {
   circle: {
     id: 'circle',
-    nameTr: 'Çember (Thomas Örnek 1)',
-    nameEn: 'Circle (Thomas Ex. 1)',
+    nameTr: 'Çember (Örnek 1)',
+    nameEn: 'Circle (Ex. 1)',
     equationLatex: 'x^2 + y^2 = 25',
     derivativeFormulaLatex: '\\frac{dy}{dx} = -\\frac{x}{y}',
     descriptionTr: 'Yarıçapı 5 olan çember. (3, 4) noktasında teğet eğimi m = -3/4 = -0.75, normal eğimi ise merkezden geçen m_norm = 4/3 doğrusudur.',
@@ -52,12 +52,12 @@ export const IMPLICIT_MODELS: Record<ImplicitModelId, ImplicitModelMeta> = {
   },
   'folium-of-descartes': {
     id: 'folium-of-descartes',
-    nameTr: 'Descartes Yaprağı (Thomas Örnek 2)',
-    nameEn: 'Folium of Descartes (Thomas Ex. 2)',
+    nameTr: 'Descartes Yaprağı (Örnek 2)',
+    nameEn: 'Folium of Descartes (Ex. 2)',
     equationLatex: 'x^3 + y^3 - 9xy = 0',
     derivativeFormulaLatex: '\\frac{dy}{dx} = \\frac{3y - x^2}{y^2 - 3x}',
-    descriptionTr: 'Thomas s. 172 Örnek 2: Tekil düğüm noktası ve asimptotu olan klasik cebirsel eğri. (4, 2) noktasında teğet eğimi 5/4 = 1.25’tir.',
-    descriptionEn: 'Thomas p. 172 Ex. 2: Classic nodal algebraic curve. At (4, 2), tangent slope is 5/4 = 1.25, with normal slope -0.80.',
+    descriptionTr: 'Örnek 2: Tekil düğüm noktası ve asimptotu olan klasik cebirsel eğri. (4, 2) noktasında teğet eğimi 5/4 = 1.25’tir.',
+    descriptionEn: 'Ex. 2: Classic nodal algebraic curve. At (4, 2), tangent slope is 5/4 = 1.25, with normal slope -0.80.',
     defaultPoint: { label: '(4, 2)', x: 4, y: 2 },
     presetPoints: [
       { label: '(4, 2)', x: 4, y: 2 },

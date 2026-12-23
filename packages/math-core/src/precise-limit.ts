@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 2.3
+ * Chapter 2.3
  * The Precise Definition of a Limit (Bir Limitin Kesin Tanımı)
  *
  * Core mathematical engine for:
@@ -61,8 +61,8 @@ export const PRECISE_LIMIT_CATALOG: Readonly<Record<PreciseLimitModelId, Precise
   },
   'sqrt-asymmetric': {
     id: 'sqrt-asymmetric',
-    nameTr: 'Asimetrik Karekök (Thomas s. 79): f(x) = √x (x → 4, L = 2)',
-    nameEn: 'Asymmetric Square Root (Thomas p. 79): f(x) = √x (x → 4, L = 2)',
+    nameTr: 'Asimetrik Karekök (Kalkülüs): f(x) = √x (x → 4, L = 2)',
+    nameEn: 'Asymmetric Square Root (Calculus): f(x) = √x (x → 4, L = 2)',
     formulaLatex: 'f(x) = \\sqrt{x}, \\quad c = 4, \\quad L = 2',
     c: 4.0,
     L: 2.0,

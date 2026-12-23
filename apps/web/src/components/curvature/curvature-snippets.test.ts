@@ -37,7 +37,7 @@ describe('curvature code snippets', () => {
     expect(curvatureSnippetsRust).toContain('Kenan AY');
   });
 
-  it('all snippets reference Thomas §13.4', () => {
+  it('all snippets reference §13.4', () => {
     expect(curvatureSnippetsPython).toContain('13.4');
     expect(curvatureSnippetsTypeScript).toContain('13.4');
     expect(curvatureSnippetsCpp).toContain('13.4');

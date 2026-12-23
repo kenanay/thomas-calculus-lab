@@ -109,7 +109,7 @@ export function InverseTrigStudio({ locale }: InverseTrigStudioProps) {
     >
       <header className="studio-header">
         <span className="source-tag">
-          {isTr ? "THOMAS' CALCULUS 13E · BÖLÜM 3.9" : "THOMAS' CALCULUS 13E · SECTION 3.9"}
+          {isTr ? "BÖLÜM 3.9" : "SECTION 3.9"}
         </span>
         <h2 id="inverse-trig-studio-title" className="studio-title">
           {isTr

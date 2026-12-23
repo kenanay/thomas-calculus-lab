@@ -62,7 +62,7 @@ export function ExponentialLab({locale}: ExponentialLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §1.5 (s. 36)</span>
+          <span className="source-tag">§1.5</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Softmax, Entropi & Olasılık Dağılımları'

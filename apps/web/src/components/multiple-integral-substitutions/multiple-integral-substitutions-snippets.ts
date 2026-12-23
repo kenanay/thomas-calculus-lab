@@ -7,7 +7,7 @@ export const MULTI_SUB_GOLDEN_OUTPUT = [
 ].join('\n');
 
 export const MULTI_SUB_SNIPPETS: Record<MultiSubSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.8 — Substitutions in Multiple Integrals
+  python: `# §15.8 — Substitutions in Multiple Integrals
 # Author: Kenan AY | Verified 6-decimal golden parity (Python 3)
 import math
 
@@ -44,7 +44,7 @@ if __name__ == "__main__":
     ai_omit = integrate_sub(ai_f, ai_j, 0.0, 1.0, 0.0, 1.0, 10, False)
     print(f"AIRealNVPFlow10: exact={ai_exact:.6f}, withJ={ai_with:.6f}, omitJ={ai_omit:.6f}, err={abs(ai_with - ai_exact):.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §15.8 — Substitutions in Multiple Integrals
+  typescript: `// §15.8 — Substitutions in Multiple Integrals
 // Author: Kenan AY | Verified 6-decimal golden parity
 function integrateSub(
   f: (u: number, v: number) => number,
@@ -81,7 +81,7 @@ const aiWith = integrateSub(aiF, aiJ, 0, 1, 0, 1, 10, true);
 const aiOmit = integrateSub(aiF, aiJ, 0, 1, 0, 1, 10, false);
 console.log(\`AIRealNVPFlow10: exact=\${aiExact.toFixed(6)}, withJ=\${aiWith.toFixed(6)}, omitJ=\${aiOmit.toFixed(6)}, err=\${Math.abs(aiWith - aiExact).toFixed(6)}\`);`,
 
-  cpp: `// Thomas' Calculus 13e §15.8 — Substitutions in Multiple Integrals
+  cpp: `// §15.8 — Substitutions in Multiple Integrals
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -O2 -std=c++17)
 #include <cmath>
 #include <iomanip>
@@ -126,7 +126,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.8 — Substitutions in Multiple Integrals
+  rust: `// §15.8 — Substitutions in Multiple Integrals
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 fn integrate_sub<F, J>(
     f: F, abs_j: J, u_min: f64, u_max: f64, v_min: f64, v_max: f64, n: usize, use_j: bool,

@@ -8,7 +8,7 @@ import {
   calculateProbabilityState
 } from './probability';
 
-describe('Thomas 8.9 Probability & Continuous Random Variables', () => {
+describe('§8.9 Probability & Continuous Random Variables', () => {
   it('verifies erf(z) accuracy against Abramowitz & Stegun benchmark values', () => {
     // erf(0) = 0
     expect(evaluateErf(0)).toBeCloseTo(0.0, 6);

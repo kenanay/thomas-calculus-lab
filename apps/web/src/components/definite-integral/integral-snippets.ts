@@ -1,7 +1,7 @@
 /**
  * @file integral-snippets.ts
  * @description Polyglot code examples (Python, TypeScript, C++17, Rust)
- * calculating the golden case for Thomas' Calculus 13e Section 5.3:
+ * calculating the golden case for Section 5.3:
  * Function: f(x) = x^2 - 1 on interval [a, b] = [0, 2]
  * 
  * Target golden outputs:
@@ -38,7 +38,7 @@ export const INTEGRAL_POLYGLOT_SNIPPETS: Record<'python' | 'typescript' | 'cpp' 
     descriptionTr: 'Python 3 ile analitik karşılaştırma, 10 dilimli orta nokta Riemann toplamı ve scipy.integrate.quad doğrulaması.',
     descriptionEn: 'Python 3 analytical verification, 10-slice midpoint Riemann sum, and scipy.integrate.quad comparison.',
     code: `"""
-Thomas' Calculus 13e Section 5.3 - The Definite Integral
+Section 5.3 - The Definite Integral
 Model: f(x) = x^2 - 1 on [a, b] = [0, 2]
 Developer: Kenan AY
 """
@@ -94,7 +94,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli belirli integral hesabı, net/toplam alan ayrımı ve Riemann orta nokta toplamı.',
     descriptionEn: 'TypeScript type-safe definite integral calculation, net/total area distinction, and midpoint Riemann sum.',
     code: `/**
- * Thomas' Calculus 13e Section 5.3 - The Definite Integral
+ * Section 5.3 - The Definite Integral
  * Model: f(x) = x^2 - 1 on [a, b] = [0, 2]
  * Developer: Kenan AY
  */
@@ -164,7 +164,7 @@ runVerification();
     descriptionTr: 'Modern C++17 ile constexpr lambdalar, analitik ilkel fonksiyon hesabı ve Riemann integrali.',
     descriptionEn: 'Modern C++17 with constexpr lambdas, analytical antiderivative, and Riemann integration.',
     code: `/**
- * Thomas' Calculus 13e Section 5.3 - The Definite Integral
+ * Section 5.3 - The Definite Integral
  * Model: f(x) = x^2 - 1 on [a, b] = [0, 2]
  * Developer: Kenan AY
  */
@@ -230,7 +230,7 @@ int main() {
     descriptionTr: 'Rust ile güvenli kayan nokta aritmetiği, fonksiyonel iteratörler ve analitik integral kontrolü.',
     descriptionEn: 'Rust safe floating-point arithmetic, functional iterators, and analytical integral verification.',
     code: `/**
- * Thomas' Calculus 13e Section 5.3 - The Definite Integral
+ * Section 5.3 - The Definite Integral
  * Model: f(x) = x^2 - 1 on [a, b] = [0, 2]
  * Developer: Kenan AY
  */

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { ODE_APPLICATIONS_SNIPPETS } from './ode-applications-snippets';
 
-describe('ODE Applications Snippets (Thomas 9.3)', () => {
+describe('ODE Applications Snippets (§9.3)', () => {
   it('contains snippets for all 4 languages with developer attribution', () => {
     const languages = ['python', 'typescript', 'cpp', 'rust'] as const;
 
@@ -10,7 +10,7 @@ describe('ODE Applications Snippets (Thomas 9.3)', () => {
       expect(snippet).toBeDefined();
       expect(snippet.language).toBe(lang);
       expect(snippet.code).toContain('Kenan AY');
-      expect(snippet.code).toContain('Thomas');
+      expect(snippet.code).toContain('9.3');
       expect(snippet.code).toContain('16.3212');
     });
   });

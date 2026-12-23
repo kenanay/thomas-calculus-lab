@@ -42,7 +42,7 @@ export function TaylorConvergenceAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-4">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.9’daki{' '}
+            10.9’daki{' '}
             <strong>Taylor Teoremi (Teorem 23)</strong> ve{' '}
             <strong>Kalan Kestirimi Teoremi (Teorem 24)</strong>, yapay zekâ hızlandırıcılarında
             (FP16 / BF16 / FP32 çekirdekleri) ve pekiştirmeli öğrenmede (TRPO / PPO güven
@@ -52,7 +52,7 @@ export function TaylorConvergenceAiBridgeCard({
         ) : (
           <>
             <strong>Taylor’s Theorem (Theorem 23)</strong> and the{' '}
-            <strong>Remainder Estimation Theorem (Theorem 24)</strong> in Thomas’ Calculus 10.9
+            <strong>Remainder Estimation Theorem (Theorem 24)</strong> in 10.9
             provide the rigorous <strong>validity and stability guarantees</strong> for hardware
             FP16/BF16/FP32 polynomial kernels and Trust-Region optimization (TRPO/PPO) in modern AI.
           </>

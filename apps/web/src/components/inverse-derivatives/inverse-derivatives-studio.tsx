@@ -140,7 +140,7 @@ export function InverseDerivativesStudio({ locale }: InverseStudioProps) {
     >
       <header className="studio-header">
         <span className="source-tag">
-          {isTr ? "THOMAS' CALCULUS 13E · BÖLÜM 3.8" : "THOMAS' CALCULUS 13E · SECTION 3.8"}
+          {isTr ? "BÖLÜM 3.8" : "SECTION 3.8"}
         </span>
         <h2 id="inverse-studio-title" className="studio-title">
           {isTr
@@ -410,7 +410,7 @@ export function InverseDerivativesStudio({ locale }: InverseStudioProps) {
                 <div className="reciprocal-badge-card">
                   <div className="reciprocal-header">
                     <span className="theorem-tag">
-                      {isTr ? 'THOMAS TEOREM 1 (s. 178)' : 'THOMAS THEOREM 1 (p. 178)'}
+                      {isTr ? 'Teorem 1' : 'Theorem 1'}
                     </span>
                     <span className="check-badge">✓ {isTr ? 'DOĞRULANDI' : 'VERIFIED'}</span>
                   </div>

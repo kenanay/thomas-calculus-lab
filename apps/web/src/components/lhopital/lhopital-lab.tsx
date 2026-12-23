@@ -19,7 +19,7 @@ export function LHopitalLab({ locale }: LHopitalLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.5 (s. 258–266)"}</span>
+          <span className="source-tag">{"§4.5"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Softmax, Log-Sum-Exp & Sayısal Kararlılık'

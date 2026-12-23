@@ -19,7 +19,7 @@ export function IntegralTablesCasLab({ locale }: IntegralTablesCasLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §8.6 (s. 489–494)"}</span>
+          <span className="source-tag">{"§8.6"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Nöro-Sembolik Yapay Zekâ, Lean 4 / AlphaProof ve Otomatik CAS Denetimi'

@@ -1,7 +1,7 @@
 /**
  * @file definite-substitution-area.ts
- * @description Pure TypeScript mathematical engine for Thomas' Calculus 13e Chapter 5.6:
- * "Definite Integral Substitutions and the Area Between Curves" (s. 347–356).
+ * @description Pure TypeScript mathematical engine for Chapter 5.6:
+ * "Definite Integral Substitutions and the Area Between Curves".
  *
  * Core mathematical competencies:
  * 1. Substitution in Definite Integrals:
@@ -90,9 +90,9 @@ export const DEFINITE_AREA_MODELS: Record<DefiniteAreaModelId, DefiniteAreaModel
     category: 'substitution',
     formulaLatex: '\\int_0^1 x \\sqrt{1 + x^2} \\, dx = \\frac{1}{2} \\int_1^2 \\sqrt{u} \\, du',
     descriptionTr:
-      'Thomas 5.6 Teorem 6: u = 1 + x² ikamesinde alt sınır u(0) = 1, üst sınır u(1) = 2 olur. Orijinal x değişkenine geri dönmeden doğrudan u uzayında (2√2 - 1)/3 ≈ 0.609476 hesaplanır.',
+      '§5.6 Teorem 6: u = 1 + x² ikamesinde alt sınır u(0) = 1, üst sınır u(1) = 2 olur. Orijinal x değişkenine geri dönmeden doğrudan u uzayında (2√2 - 1)/3 ≈ 0.609476 hesaplanır.',
     descriptionEn:
-      'Thomas 5.6 Theorem 6: Setting u = 1 + x² converts limits to u(0) = 1 and u(1) = 2. Evaluating directly in u-space yields (2√2 - 1)/3 ≈ 0.609476 without back-substitution.',
+      '§5.6 Theorem 6: Setting u = 1 + x² converts limits to u(0) = 1 and u(1) = 2. Evaluating directly in u-space yields (2√2 - 1)/3 ≈ 0.609476 without back-substitution.',
     defaultA: 0.0,
     defaultB: 1.0,
     evaluateF: (x: number) => x * Math.sqrt(1 + x * x),
@@ -109,9 +109,9 @@ export const DEFINITE_AREA_MODELS: Record<DefiniteAreaModelId, DefiniteAreaModel
     category: 'area-dx',
     formulaLatex: 'A = \\int_{-1}^2 [(2 - x^2) - (-x)] \\, dx = \\frac{9}{2} = 4.5',
     descriptionTr:
-      'Thomas 5.6 Örnek 5: Parabol y = 2 - x² ile doğru y = -x, x = -1 ve x = 2 noktalarında kesişir. [-1, 2] aralığında parabol daima üstte kaldığından integral farkı 4.5 verir.',
+      '§5.6 Örnek 5: Parabol y = 2 - x² ile doğru y = -x, x = -1 ve x = 2 noktalarında kesişir. [-1, 2] aralığında parabol daima üstte kaldığından integral farkı 4.5 verir.',
     descriptionEn:
-      'Thomas 5.6 Example 5: The parabola y = 2 - x² and line y = -x intersect at x = -1 and x = 2. The upper curve minus lower curve integral evaluates to exactly 4.5.',
+      '§5.6 Example 5: The parabola y = 2 - x² and line y = -x intersect at x = -1 and x = 2. The upper curve minus lower curve integral evaluates to exactly 4.5.',
     defaultA: -1.0,
     defaultB: 2.0,
     evaluateF: (x: number) => 2 - x * x, // Upper curve
@@ -127,9 +127,9 @@ export const DEFINITE_AREA_MODELS: Record<DefiniteAreaModelId, DefiniteAreaModel
     category: 'area-split',
     formulaLatex: 'A = \\int_0^{\\pi/4} (\\cos x - \\sin x) dx + \\int_{\\pi/4}^{\\pi/2} (\\sin x - \\cos x) dx = 2(\\sqrt{2}-1)',
     descriptionTr:
-      'Thomas 5.6 Örnek 6: x = π/4 noktasında eğriler birbirini keserek üst/alt rollerini değiştirir. Toplam alan mutlak fark entegrasyonuyla 2(√2 - 1) ≈ 0.828427 olarak iki parçada toplanır.',
+      '§5.6 Örnek 6: x = π/4 noktasında eğriler birbirini keserek üst/alt rollerini değiştirir. Toplam alan mutlak fark entegrasyonuyla 2(√2 - 1) ≈ 0.828427 olarak iki parçada toplanır.',
     descriptionEn:
-      'Thomas 5.6 Example 6: Curves cross at x = π/4, swapping upper/lower positions. The total area is partitioned into two regions summing to 2(√2 - 1) ≈ 0.828427.',
+      '§5.6 Example 6: Curves cross at x = π/4, swapping upper/lower positions. The total area is partitioned into two regions summing to 2(√2 - 1) ≈ 0.828427.',
     defaultA: 0.0,
     defaultB: Math.PI / 2,
     evaluateF: (x: number) => Math.sin(x),
@@ -145,9 +145,9 @@ export const DEFINITE_AREA_MODELS: Record<DefiniteAreaModelId, DefiniteAreaModel
     category: 'area-dy',
     formulaLatex: 'A = \\int_{-1}^2 [(y + 2) - y^2] \\, dy = \\frac{9}{2} = 4.5',
     descriptionTr:
-      'Thomas 5.6 Örnek 7: x = y² parabolü ile x = y + 2 doğrusu y = -1 ve y = 2 noktalarında kesişir. Yatay dilimlerle (dy) hesaplamak iki parçalı x-entegrasyonunu tek bir zarif integrale dönüştürür.',
+      '§5.6 Örnek 7: x = y² parabolü ile x = y + 2 doğrusu y = -1 ve y = 2 noktalarında kesişir. Yatay dilimlerle (dy) hesaplamak iki parçalı x-entegrasyonunu tek bir zarif integrale dönüştürür.',
     descriptionEn:
-      'Thomas 5.6 Example 7: Integrating horizontal strips (dy) between x = y + 2 and x = y² simplifies two piecewise x-integrals into a single unified integral evaluating to 4.5.',
+      '§5.6 Example 7: Integrating horizontal strips (dy) between x = y + 2 and x = y² simplifies two piecewise x-integrals into a single unified integral evaluating to 4.5.',
     defaultA: -1.0,
     defaultB: 2.0,
     evaluateF: (y: number) => y + 2, // Right curve x_right

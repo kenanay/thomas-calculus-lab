@@ -20,7 +20,7 @@ export function InverseDerivativesLesson({ locale }: InverseLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Ters Fonksiyonlar ve Logaritma Türevleri'
             : '📚 15-Layer Pedagogy: Derivatives of Inverse Functions and Logarithms'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.8 (s. 177–187)"}</span>
+        <span className="source-tag">{"§3.8"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -121,11 +121,11 @@ export function InverseDerivativesLesson({ locale }: InverseLessonProps) {
             </ul>
           </article>
 
-          {/* Katman 3: Tanım ve Thomas Teorem 1 */}
+          {/* Katman 3: Tanım ve Teorem 1 */}
           <article className="layer-card">
             <h3 className="layer-title">
               <span className="layer-num">3</span>
-              {isTr ? "Thomas Teorem 1 (s. 178): Ters Fonksiyonun Türev Kuralı" : "Thomas Theorem 1 (p. 178): The Derivative Rule for Inverses"}
+              {isTr ? "Teorem 1: Ters Fonksiyonun Türev Kuralı" : "Theorem 1: The Derivative Rule for Inverses"}
             </h3>
             <div className="math-proof-box">
               <p className="theorem-quote">
@@ -362,7 +362,7 @@ export function InverseDerivativesLesson({ locale }: InverseLessonProps) {
           <article className="layer-card">
             <h3 className="layer-title">
               <span className="layer-num">11</span>
-              {isTr ? "Thomas Örnek 1 (s. 178): f(x) = x³ ve a = 2 Altın Örneği" : "Thomas Example 1 (p. 178): f(x) = x³ and a = 2 Golden Case"}
+              {isTr ? "Örnek 1: f(x) = x³ ve a = 2 Altın Örneği" : "Örnek 1: f(x) = x³ and a = 2 Golden Case"}
             </h3>
             <p>
               {isTr ? (

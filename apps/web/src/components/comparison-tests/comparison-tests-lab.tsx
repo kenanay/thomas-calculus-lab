@@ -52,7 +52,7 @@ export function ComparisonTestsLab({ locale }: ComparisonTestsLabProps) {
       <header className="border-b border-slate-300 pb-8 mb-8">
         <div className="flex flex-wrap items-center gap-3 mb-3">
           <span className="px-2.5 py-1 text-xs font-semibold rounded-md bg-emerald-950 text-emerald-300 border border-emerald-800">
-            Thomas 13e §10.4 (s. 600–604)
+            §10.4
           </span>
           <span className="px-2.5 py-1 text-xs font-semibold rounded-md bg-indigo-950 text-indigo-300 border border-indigo-800 font-mono">
             {isTr
@@ -88,7 +88,7 @@ export function ComparisonTestsLab({ locale }: ComparisonTestsLabProps) {
       <footer className="mt-12 pt-6 border-t border-slate-300 text-xs text-slate-600 flex flex-wrap justify-between items-center gap-4">
         <div>
           <span className="font-semibold text-slate-800">
-            Thomas’ Calculus 13th Edition — §10.4 Comparison Tests
+            13th Edition — §10.4 Comparison Tests
           </span>{' '}
           · {isTr ? 'Geliştirici: Kenan AY' : 'Developer: Kenan AY'}
         </div>

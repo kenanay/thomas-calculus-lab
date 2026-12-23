@@ -1,6 +1,6 @@
 /**
  * curvature.ts
- * Thomas' Calculus 13e §13.4: Curvature and Normal Vectors of a Curve
+ * §13.4: Curvature and Normal Vectors of a Curve
  * Developer: Kenan AY
  */
 

@@ -9,7 +9,7 @@ test.describe('Thomas 8.8 Has Olmayan İntegraller Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Has Olmayan İntegraller: Sonsuz Sınırlar ve Düşey Asimptotlar');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §8.8 (s. 504–515)');
+    await expect(page.locator('body')).toContainText('§8.8');
     await expect(page.locator('body')).toContainText('Tip I Sonsuz Sınırlar & Tip II Düşey Asimptotlar');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

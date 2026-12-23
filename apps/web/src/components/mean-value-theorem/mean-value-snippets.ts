@@ -1,5 +1,5 @@
 /**
- * Polyglot code snippets for The Mean Value Theorem - Thomas' Calculus 13e Section 4.2
+ * Polyglot code snippets for The Mean Value Theorem - Section 4.2
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate canonical golden cases:
  *   1. Parabola f(x) = x^2 on [0.0, 2.0]:

@@ -11,7 +11,7 @@ import {
   verifyByPartsFTC
 } from './integration-by-parts';
 
-describe('Integration by Parts - Thomas 8.2 Pure Math Engine', () => {
+describe('Integration by Parts - §8.2 Pure Math Engine', () => {
   it('Model 1 (Linear Poly × Exponential): evaluates golden case int_0^1 x e^x dx = 1.000000', () => {
     // f(x) = x e^x, F(x) = (x - 1)e^x
     const y0 = evaluateByPartsIntegrand('linear-poly-exponential', 0);

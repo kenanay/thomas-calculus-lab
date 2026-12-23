@@ -9,7 +9,7 @@ test.describe('Thomas 8.6 İntegral Tabloları ve CAS Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('8.6 İntegral Tabloları ve Bilgisayarlı Cebir Sistemleri');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §8.6 (s. 489–494)');
+    await expect(page.locator('body')).toContainText('§8.6');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Nöro-Sembolik Yapay Zekâ, Lean 4 / AlphaProof ve Otomatik CAS Denetimi');
 
     // Studio Heading

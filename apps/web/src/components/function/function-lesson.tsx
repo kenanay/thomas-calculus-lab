@@ -14,7 +14,7 @@ export function FunctionLesson({locale}: FunctionLessonProps) {
     <article className="function-lesson-panel" role="region" aria-label={isTr ? '15 Katmanlı Ders Anlatımı' : '15-Layer Lesson Architecture'}>
       <header className="lesson-header">
         <div className="lesson-source-tag">
-          <span className="source-pill thomas-pill">Thomas’ Calculus 13e §1.1</span>
+          <span className="source-pill thomas-pill">§1.1</span>
           <span className="source-pill ai-pill">{isTr ? 'AI Köprüsü' : 'AI Bridge'}</span>
         </div>
         <h2 className="lesson-title">

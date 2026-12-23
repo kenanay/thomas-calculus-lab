@@ -55,8 +55,8 @@ export function BackpropComputationalGraphBridgeCard({ locale }: BackpropBridgeC
         </h2>
         <p className="card-subtitle">
           {isTr
-            ? 'Milyarlarca parametreli derin yapay sinir ağları (GPT-4, Claude, Gemini) ağırlıklarını Thomas 3.6 Zincir Kuralı\'nın yönlendirilmiş hesaplama çizgesi (DAG) üzerinde tersten işletilmesiyle (Reverse-Mode Automatic Differentiation) eğitir.'
-            : 'Modern deep neural networks (GPT-4, Claude, Gemini) update billions of parameters via Thomas 3.6 Chain Rule applied backwards along a directed acyclic graph (Reverse-Mode Automatic Differentiation).'}
+            ? 'Milyarlarca parametreli derin yapay sinir ağları (GPT-4, Claude, Gemini) ağırlıklarını §3.6 Zincir Kuralı\'nın yönlendirilmiş hesaplama çizgesi (DAG) üzerinde tersten işletilmesiyle (Reverse-Mode Automatic Differentiation) eğitir.'
+            : 'Modern deep neural networks (GPT-4, Claude, Gemini) update billions of parameters via §3.6 Chain Rule applied backwards along a directed acyclic graph (Reverse-Mode Automatic Differentiation).'}
         </p>
       </header>
 
@@ -95,7 +95,7 @@ export function BackpropComputationalGraphBridgeCard({ locale }: BackpropBridgeC
             {isTr ? (
               <>
                 Optimizasyon algoritması (SGD/Adam), ağın ağırlıklarını hatayı azaltacak yönde güncellemek için ağırlığa göre kısmi türevi (<code>∂ℒ/∂w</code>) arar.
-                Thomas 3.6 çok kademeli zincir kuralı gereğince:
+                §3.6 çok kademeli zincir kuralı gereğince:
                 <br />
                 <strong>{'\\frac{\\partial \\mathcal{L}}{\\partial w} = \\frac{\\partial \\mathcal{L}}{\\partial a} \\cdot \\frac{\\partial a}{\\partial z} \\cdot \\frac{\\partial z}{\\partial w}'}</strong>
                 <br />
@@ -104,7 +104,7 @@ export function BackpropComputationalGraphBridgeCard({ locale }: BackpropBridgeC
             ) : (
               <>
                 Optimizers (SGD/Adam) require the loss gradient with respect to weights (<code>∂ℒ/∂w</code>) to adjust parameters.
-                By Thomas 3.6 multi-stage chain rule:
+                By §3.6 multi-stage chain rule:
                 <br />
                 <strong>{'\\frac{\\partial \\mathcal{L}}{\\partial w} = \\frac{\\partial \\mathcal{L}}{\\partial a} \\cdot \\frac{\\partial a}{\\partial z} \\cdot \\frac{\\partial z}{\\partial w}'}</strong>
                 <br />

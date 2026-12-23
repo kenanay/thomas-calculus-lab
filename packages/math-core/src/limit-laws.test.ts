@@ -8,7 +8,7 @@ import {
   sampleLimitModelPoints
 } from './limit-laws';
 
-describe('Thomas 2.2 Limit of a Function and Limit Laws', () => {
+describe('§2.2 Limit of a Function and Limit Laws', () => {
   describe('Rational Function with Hole: f(x) = (x^2 - 1) / (x - 1)', () => {
     it('is undefined at x = 1 (removable discontinuity) but approaching values converge to 2', () => {
       const model = LIMIT_CATALOG['rational-hole'];
@@ -29,7 +29,7 @@ describe('Thomas 2.2 Limit of a Function and Limit Laws', () => {
     });
   });
 
-  describe('Conjugate and Catastrophic Cancellation (Thomas p. 69)', () => {
+  describe('Conjugate and Catastrophic Cancellation (Calculus)', () => {
     it('computes exact analytic limit 0.05 (1/20) at x -> 0', () => {
       const compModerate = compareNumericalStability(0.1);
       expect(compModerate.analyticLimit).toBeCloseTo(0.05, 6);

@@ -5,7 +5,7 @@ TetraDensity: MExact=2.666667, xBarExact=0.450000, zBarExact=0.650000, zBarVox=0
 AISpatialAttn: M=4.500000, xBar=0.537037, yBar=0.518519, zBar=0.574074, zBarVox=0.572917`;
 
 export const MOMENTS_3D_SNIPPETS: Record<Moments3DSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.6 — 3D Moments and Centers of Mass
+  python: `# §15.6 — 3D Moments and Centers of Mass
 # Author: Kenan AY | Verified 6-decimal golden parity
 EPS = 1e-12
 
@@ -55,7 +55,7 @@ if __name__ == "__main__":
     )
     print(f"AISpatialAttn: M={am:.6f}, xBar={29.0/54.0:.6f}, yBar={14.0/27.0:.6f}, zBar={31.0/54.0:.6f}, zBarVox={azb:.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §15.6 — 3D Moments and Centers of Mass
+  typescript: `// §15.6 — 3D Moments and Centers of Mass
 // Author: Kenan AY | Verified 6-decimal golden parity
 const EPS = 1e-12;
 
@@ -110,7 +110,7 @@ console.log(
   \`AISpatialAttn: M=\${a.mass.toFixed(6)}, xBar=\${(29 / 54).toFixed(6)}, yBar=\${(14 / 27).toFixed(6)}, zBar=\${(31 / 54).toFixed(6)}, zBarVox=\${a.zBar.toFixed(6)}\`
 );`,
 
-  cpp: `// Thomas' Calculus 13e §15.6 — 3D Moments and Centers of Mass
+  cpp: `// §15.6 — 3D Moments and Centers of Mass
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -std=c++17 -O2)
 #include <iomanip>
 #include <iostream>
@@ -180,7 +180,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.6 — 3D Moments and Centers of Mass
+  rust: `// §15.6 — 3D Moments and Centers of Mass
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 const EPS: f64 = 1e-12;
 

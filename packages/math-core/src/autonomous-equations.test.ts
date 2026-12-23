@@ -5,7 +5,7 @@ import {
   generateAutonomousGeometries,
 } from './autonomous-equations';
 
-describe('Thomas 9.4 Autonomous Differential Equations Math Engine', () => {
+describe('§9.4 Autonomous Differential Equations Math Engine', () => {
   it('Model 1 (Verhulst Logistic): correctly identifies equilibria, stability, inflection and golden value', () => {
     const result = solveAutonomousEquation('verhulst-logistic', 20);
 

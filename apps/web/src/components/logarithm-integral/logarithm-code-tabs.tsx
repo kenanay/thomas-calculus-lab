@@ -44,8 +44,8 @@ export function LogarithmCodeTabs({ locale }: LogarithmCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? 'Thomas 7.1 Altın Durum: ln(2) = ∫₁² (1/t) dt ≈ 0.69314718 integrali, d/dx ln(x)|_{x=2} = 0.5 türevi, Newton-Raphson ile e sayısı kök çözümü ve makine öğrenmesinde Log-Sum-Exp kararlılık hilesi, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir.'
-              : 'Thomas 7.1 Golden Case: ln(2) = ∫₁² (1/t) dt ≈ 0.69314718 integral, derivative d/dx ln(x)|_{x=2} = 0.5, Newton-Raphson root finding for Euler e, and the AI Log-Sum-Exp numerical stabilization trick implemented across Python, TypeScript, C++17, and Rust.'}
+              ? '§7.1 Altın Durum: ln(2) = ∫₁² (1/t) dt ≈ 0.69314718 integrali, d/dx ln(x)|_{x=2} = 0.5 türevi, Newton-Raphson ile e sayısı kök çözümü ve makine öğrenmesinde Log-Sum-Exp kararlılık hilesi, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir.'
+              : '§7.1 Golden Case: ln(2) = ∫₁² (1/t) dt ≈ 0.69314718 integral, derivative d/dx ln(x)|_{x=2} = 0.5, Newton-Raphson root finding for Euler e, and the AI Log-Sum-Exp numerical stabilization trick implemented across Python, TypeScript, C++17, and Rust.'}
           </p>
         </div>
 

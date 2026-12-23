@@ -1,5 +1,5 @@
 /**
- * Code snippets for Differentiation Rules - Thomas 3.3
+ * Code snippets for Differentiation Rules - §3.3
  * Python, TypeScript, C++, Rust examples
  */
 

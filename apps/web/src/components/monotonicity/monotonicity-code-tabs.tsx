@@ -61,8 +61,8 @@ export function MonotonicityCodeTabs({ locale }: MonotonicityCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Her kod örneği, Thomas 13e Bölüm 4.3 altın durumunu hesaplar: f(x) = x³ - 3x² - 9x + 5 polinomunda kritik noktalar (-1 ve 3), türevin işaret değişimi ve x = -1 için yerel maksimum (y = 10), x = 3 için yerel minimum (y = -22).'
-              : 'Each snippet evaluates canonical Thomas 13e Section 4.3 golden cases: for f(x) = x³ - 3x² - 9x + 5 with critical points (-1 and 3), derivative sign changes, local maximum at x = -1 (y = 10), and local minimum at x = 3 (y = -22).'}
+              ? 'Her kod örneği, Bölüm 4.3 altın durumunu hesaplar: f(x) = x³ - 3x² - 9x + 5 polinomunda kritik noktalar (-1 ve 3), türevin işaret değişimi ve x = -1 için yerel maksimum (y = 10), x = 3 için yerel minimum (y = -22).'
+              : 'Each snippet evaluates canonical Section 4.3 golden cases: for f(x) = x³ - 3x² - 9x + 5 with critical points (-1 and 3), derivative sign changes, local maximum at x = -1 (y = 10), and local minimum at x = 3 (y = -22).'}
           </p>
         </div>
       </header>

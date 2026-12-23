@@ -59,7 +59,7 @@ export function GraphingLab({locale}: GraphingLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §1.4 (s. 29)</span>
+          <span className="source-tag">§1.4</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Kayıp Yüzeyi (Loss Surface) & Model Hata Ayıklama'

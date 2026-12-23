@@ -5,7 +5,7 @@ export const POLAR_GRAPHING_SNIPPETS: Record<
   string
 > = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.4: Graphing Polar Coordinate Equations
+# Section 11.4: Graphing Polar Coordinate Equations
 
 import math
 
@@ -37,7 +37,7 @@ print(
 )`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.4: Graphing Polar Coordinate Equations
+// Section 11.4: Graphing Polar Coordinate Equations
 
 const theta = 0.50;
 
@@ -65,7 +65,7 @@ console.log(
 );`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.4: Graphing Polar Coordinate Equations
+// Section 11.4: Graphing Polar Coordinate Equations
 
 #include <cmath>
 #include <iomanip>
@@ -99,7 +99,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.4: Graphing Polar Coordinate Equations
+// Section 11.4: Graphing Polar Coordinate Equations
 
 fn main() {
     let theta = 0.50_f64;

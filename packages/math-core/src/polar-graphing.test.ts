@@ -5,7 +5,7 @@ import {
   listPolarGraphingModels
 } from './polar-graphing';
 
-describe('polar-graphing math-core (Thomas 11.4)', () => {
+describe('polar-graphing math-core (§11.4)', () => {
   it('lists all 4 canonical Graphing Polar Coordinate Equations models', () => {
     const models = listPolarGraphingModels();
     expect(models.map((m) => m.id)).toEqual([

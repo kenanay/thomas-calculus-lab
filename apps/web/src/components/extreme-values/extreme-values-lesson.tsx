@@ -20,7 +20,7 @@ export function ExtremeValuesLesson({ locale }: ExtremeValuesLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Fonksiyonların Ekstremum Değerleri (Extreme Values of Functions)'
             : '📚 15-Layer Pedagogy: Extreme Values of Functions'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.1 (s. 223–231)"}</span>
+        <span className="source-tag">{"§4.1"}</span>
       </div>
 
       {/* Tabs */}
@@ -46,7 +46,7 @@ export function ExtremeValuesLesson({ locale }: ExtremeValuesLessonProps) {
           className={`tab-btn ${activeTab === 'fermat-and-critical-points' ? 'active' : ''}`}
           onClick={() => setActiveTab('fermat-and-critical-points')}
         >
-          {isTr ? '2. Fermat Teoremi & Thomas 3-Adım' : '2. Fermat Theorem & Thomas 3-Step'}
+          {isTr ? '2. Fermat Teoremi & Kalkülüs 3-Adım' : '2. Fermat Theorem & Kalkülüs 3-Step'}
         </button>
 
         <button
@@ -118,8 +118,8 @@ export function ExtremeValuesLesson({ locale }: ExtremeValuesLessonProps) {
             </div>
             <p>
               {isTr
-                ? 'Yerel ekstremumlar yalnızca tanım kümesinin İÇ NOKTALARINDA (interior points) tanımlanır. Uç noktalar geleneksel olarak Thomas 13e\'de yerel ekstremum sayılmaz (ancak mutlak ekstremum olabilirler).'
-                : 'Local extrema are defined at INTERIOR points of the domain. In Thomas 13e convention, endpoints are not called local extrema, but can be absolute extrema.'}
+                ? 'Yerel ekstremumlar yalnızca tanım kümesinin İÇ NOKTALARINDA (interior points) tanımlanır. Uç noktalar geleneksel olarak Kalkülüs\'de yerel ekstremum sayılmaz (ancak mutlak ekstremum olabilirler).'
+                : 'Local extrema are defined at INTERIOR points of the domain. In Calculus convention, endpoints are not called local extrema, but can be absolute extrema.'}
             </p>
           </article>
 
@@ -267,14 +267,14 @@ export function ExtremeValuesLesson({ locale }: ExtremeValuesLessonProps) {
             </p>
           </article>
 
-          {/* Layer 10: Thomas 3-Step Procedure */}
+          {/* Layer 10: Calculus 3-Step Procedure */}
           <article className="layer-card">
-            <span className="layer-badge">{isTr ? 'Katman 10 · Thomas 3-Adım Algoritması' : 'Layer 10 · Thomas 3-Step Algorithm'}</span>
+            <span className="layer-badge">{isTr ? 'Katman 10 · Kalkülüs 3-Adım Algoritması' : 'Layer 10 · Kalkülüs 3-Step Algorithm'}</span>
             <h3>{isTr ? 'Kapalı [a, b] Aralığında Mutlak Ekstremumları Bulma' : 'Finding Absolute Extrema on Closed [a, b]'}</h3>
             <p>
               {isTr
-                ? 'Thomas’ Calculus 13e Bölüm 4.1 sayfa 227\'deki standart 3-adım prosedürü:'
-                : 'The canonical 3-step procedure from Thomas’ Calculus 13e Section 4.1 p. 227:'}
+                ? 'Bölüm 4.1 sayfa 227\'deki standart 3-adım prosedürü:'
+                : 'The canonical 3-step procedure from Section 4.1:'}
             </p>
             <ol className="lesson-numbered-list">
               <li>
@@ -314,8 +314,8 @@ export function ExtremeValuesLesson({ locale }: ExtremeValuesLessonProps) {
             <h3>{"f(x) = x³ - 3x² + 1  üzerinde  [-0.5, 4.0]"}</h3>
             <p>
               {isTr
-                ? 'Thomas 13e Örnek 3\'ün adım adım çözümü:'
-                : 'Step-by-step resolution of Thomas 13e Example 3:'}
+                ? 'Kalkülüs Örnek 3\'ün adım adım çözümü:'
+                : 'Step-by-step resolution of Calculus Example 3:'}
             </p>
             <ul className="lesson-list">
               <li>
@@ -342,8 +342,8 @@ export function ExtremeValuesLesson({ locale }: ExtremeValuesLessonProps) {
             <h3>{"f(x) = x^(2/3)  üzerinde  [-1.0, 8.0]"}</h3>
             <p>
               {isTr
-                ? 'Thomas 13e Örnek 4\'ün adım adım çözümü:'
-                : 'Step-by-step resolution of Thomas 13e Example 4:'}
+                ? 'Kalkülüs Örnek 4\'ün adım adım çözümü:'
+                : 'Step-by-step resolution of Calculus Example 4:'}
             </p>
             <ul className="lesson-list">
               <li>

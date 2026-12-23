@@ -1,7 +1,7 @@
 /**
- * Polyglot Code Snippets for Thomas 6.6 - Moments and Centers of Mass (Momentler ve Kütle Merkezleri)
+ * Polyglot Code Snippets for §6.6 - Moments and Centers of Mass (Momentler ve Kütle Merkezleri)
  *
- * Evaluates the Golden Case (Thomas 6.6 Example 3):
+ * Evaluates the Golden Case (§6.6 Example 3):
  * Parabolic lamina bounded by y = 4 - x^2 and y = 0 on [-2, 2].
  *
  * Area: A = \int_{-2}^2 (4 - x^2)\,dx = 32/3 = 10.666667
@@ -43,7 +43,7 @@ export const MOMENTS_POLYGLOT_SNIPPETS: Record<
     descriptionEn:
       'Python 3 script computing the planar lamina area, moments My, Mx and centroid (0.000000, 1.600000) for y = 4 - x^2 via analytical calculus and Simpson quadrature.',
     code: `"""
-Thomas' Calculus 13e Section 6.6 - Moments and Centers of Mass
+Section 6.6 - Moments and Centers of Mass
 Parabolic Lamina: y = 4 - x^2 on [-2, 2]
 Area = 32/3 ~ 10.666667
 My = 0 => x_bar = 0.000000
@@ -95,7 +95,7 @@ if __name__ == "__main__":
     area, my, mx, xb, yb, vol = exact_parabolic_centroid(-2.0, 2.0)
     num_a, num_xb, num_yb = simpson_centroid(-2.0, 2.0, 100)
 
-    print("Thomas 6.6 Parabolic Centroid (Golden Case)")
+    print("§6.6 Parabolic Centroid (Golden Case)")
     print(f"Area     : {area:.6f} (Simpson: {num_a:.6f})")
     print(f"Centroid : ({xb:.6f}, {yb:.6f})")
     print(f"Simpson  : ({num_xb:.6f}, {num_yb:.6f})")
@@ -111,7 +111,7 @@ if __name__ == "__main__":
     descriptionEn:
       'TypeScript implementation of planar lamina moments, centroid (0.000000, 1.600000), and Pappus revolved volume evaluating the canonical golden case.',
     code: `/**
- * Thomas' Calculus 13e Section 6.6 - Moments and Centers of Mass
+ * Section 6.6 - Moments and Centers of Mass
  * Parabolic Lamina: y = 4 - x^2 on [-2, 2]
  * Area = 32/3, Centroid = (0.000000, 1.600000)
  *
@@ -169,7 +169,7 @@ export function simpsonCentroid(a = -2.0, b = 2.0, intervals = 100) {
 const exact = exactParabolicCentroid(-2, 2);
 const num = simpsonCentroid(-2, 2, 100);
 
-console.log('Thomas 6.6 Moments & Centroid (TypeScript)');
+console.log('§6.6 Moments & Centroid (TypeScript)');
 console.log(\`Exact Area     : \${exact.area.toFixed(6)}\`);
 console.log(\`Exact Centroid : (\${exact.xBar.toFixed(6)}, \${exact.yBar.toFixed(6)})\`);
 console.log(\`Simpson Centroid: (\${num.xBar.toFixed(6)}, \${num.yBar.toFixed(6)})\`);
@@ -185,7 +185,7 @@ console.log(\`Pappus Volume  : \${exact.pappusVolume.toFixed(6)}\`);
     descriptionEn:
       'C++17 high-performance double precision lamina moment and centroid computation evaluating to (0.000000, 1.600000).',
     code: `/**
- * Thomas' Calculus 13e Section 6.6 - Moments and Centers of Mass
+ * Section 6.6 - Moments and Centers of Mass
  * Parabolic Lamina: y = 4 - x^2 on [-2, 2]
  * Centroid = (0.000000, 1.600000), Area = 10.666667
  *
@@ -228,7 +228,7 @@ int main() {
     auto res = exact_parabolic_centroid(-2.0, 2.0);
 
     std::cout << std::fixed << std::setprecision(6);
-    std::cout << "Thomas 6.6 Moments & Centroid (C++17)\\n";
+    std::cout << "§6.6 Moments & Centroid (C++17)\\n";
     std::cout << "Area     : " << res.area << "\\n";
     std::cout << "Centroid : (" << res.xBar << ", " << res.yBar << ")\\n";
     std::cout << "Pappus V : " << res.pappusVolume << "\\n";
@@ -244,7 +244,7 @@ int main() {
       'Rust ile bellek güvenliği ve sıfır maliyetli soyutlama sağlayan moment ve ağırlık merkezi hesabı; (0.000000, 1.600000) altın sonucunu üretir.',
     descriptionEn:
       'Rust implementation of planar lamina centroid and Pappus theorem integration evaluating to (0.000000, 1.600000).',
-    code: `//! Thomas' Calculus 13e Section 6.6 - Moments and Centers of Mass
+    code: `//! Section 6.6 - Moments and Centers of Mass
 //! Parabolic Lamina: y = 4 - x^2 on [-2, 2]
 //! Area = 32/3 ~ 10.666667, Centroid = (0.000000, 1.600000)
 //!
@@ -288,7 +288,7 @@ pub fn exact_parabolic_centroid(a: f64, b: f64) -> CentroidResult {
 fn main() {
     let res = exact_parabolic_centroid(-2.0, 2.0);
 
-    println!("Thomas 6.6 Moments & Centroid (Rust)");
+    println!("§6.6 Moments & Centroid (Rust)");
     println!("Area     : {:.6}", res.area);
     println!("Centroid : ({:.6}, {:.6})", res.x_bar, res.y_bar);
     println!("Pappus V : {:.6}", res.pappus_volume);

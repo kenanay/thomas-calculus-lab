@@ -100,8 +100,8 @@ export function AlternatingSeriesLesson({ locale }: AlternatingSeriesLessonProps
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.6'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.6'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.6'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.6'}
         </span>
         <h2
           id="alternating-series-lesson-heading"
@@ -178,12 +178,12 @@ export function AlternatingSeriesLesson({ locale }: AlternatingSeriesLessonProps
         </div>
       </div>
 
-      {/* Layers 9-10: Summary Decision Procedure for Infinite Series (Thomas p. 613 Table) */}
+      {/* Layers 9-10: Summary Decision Procedure for Infinite Series (Calculus Table) */}
       <div className="bg-slate-950/60 border border-slate-800 rounded-lg p-5">
         <h3 className="text-sm font-bold text-indigo-300 uppercase tracking-wider mb-2">
           {isTr
-            ? 'Katman 9–10 · Thomas 10.6 Özeti: Sonsuz Serilerde 7 Adımlı Yakınsaklık Karar Rehberi (s. 613)'
-            : 'Layer 9–10 · Thomas 10.6 Summary: 7-Step Strategy for Testing Series (p. 613)'}
+            ? 'Katman 9–10 · §10.6 Özeti: Sonsuz Serilerde 7 Adımlı Yakınsaklık Karar Rehberi'
+            : 'Layer 9–10 · §10.6 Summary: 7-Step Strategy for Testing Series'}
         </h3>
         <p className="text-xs text-slate-300 leading-relaxed">
           {isTr
@@ -208,8 +208,8 @@ export function AlternatingSeriesLesson({ locale }: AlternatingSeriesLessonProps
             </div>
             <p className="text-slate-300 leading-relaxed">
               {isTr
-                ? 'Yalnızca işaretlerin değişmesi ve u_n → 0 olması yakınsama için YETERLİ DEĞİLDİR! Thomas Örnek 2’deki 1 - 1/2 + 1/2 - 1/4 + 1/3 - 1/8 + ... serisinde u_n → 0 olduğu halde u_n azalan değildir ve seri ıraksar!'
-                : 'Alternating signs and u_n → 0 are NOT enough! In Thomas Example 2 (1 - 1/2 + 1/2 - 1/4 + 1/3 - 1/8 + ...), u_n → 0 but u_n is not decreasing and the series diverges!'}
+                ? 'Yalnızca işaretlerin değişmesi ve u_n → 0 olması yakınsama için YETERLİ DEĞİLDİR! Örnek 2’deki 1 - 1/2 + 1/2 - 1/4 + 1/3 - 1/8 + ... serisinde u_n → 0 olduğu halde u_n azalan değildir ve seri ıraksar!'
+                : 'Alternating signs and u_n → 0 are NOT enough! In Example 2 (1 - 1/2 + 1/2 - 1/4 + 1/3 - 1/8 + ...), u_n → 0 but u_n is not decreasing and the series diverges!'}
             </p>
           </div>
 
@@ -234,8 +234,8 @@ export function AlternatingSeriesLesson({ locale }: AlternatingSeriesLessonProps
             </div>
             <p className="text-slate-300 leading-relaxed">
               {isTr
-                ? 'Thomas s. 613’te gösterildiği gibi 1 - 1/2 + 1/3 - 1/4 + ... = ln 2 serisinin terimlerini yeniden sıralayıp sadeleştirerek (1/2) ln 2 elde etmek klasik bir yanılgıdır; koşullu yakınsak serilerde sıra değiştirilemez!'
-                : 'As shown on Thomas p. 613, rearranging 1 - 1/2 + 1/3 - 1/4 + ... = ln 2 to cancel terms and get (1/2) ln 2 is invalid because conditionally convergent series cannot be rearranged without changing their sum!'}
+                ? 'Kalkülüs gösterildiği gibi 1 - 1/2 + 1/3 - 1/4 + ... = ln 2 serisinin terimlerini yeniden sıralayıp sadeleştirerek (1/2) ln 2 elde etmek klasik bir yanılgıdır; koşullu yakınsak serilerde sıra değiştirilemez!'
+                : 'As shown on Calculus, rearranging 1 - 1/2 + 1/3 - 1/4 + ... = ln 2 to cancel terms and get (1/2) ln 2 is invalid because conditionally convergent series cannot be rearranged without changing their sum!'}
             </p>
           </div>
         </div>

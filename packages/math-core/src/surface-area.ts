@@ -1,5 +1,5 @@
 /**
- * Math Core - Thomas 6.4 Areas of Surfaces of Revolution (Dönel Yüzeylerin Alanları)
+ * Math Core - §6.4 Areas of Surfaces of Revolution (Dönel Yüzeylerin Alanları)
  *
  * Implements:
  * 1. Surface Area Differential Form:
@@ -12,13 +12,13 @@
  *      dS = 2\pi x dL = 2\pi x \sqrt{1 + [f'(x)]^2} dx
  *      S = \int_a^b 2\pi x \sqrt{1 + [f'(x)]^2} dx
  * 2. Four Canonical Models:
- *    - Model 1 ('surface-sqrt-x-axis'): y = 2\sqrt{x} on [1, 2] rotated about x-axis (Thomas 6.4 Example 1 - Golden Case).
+ * - Model 1 ('surface-sqrt-x-axis'): y = 2\sqrt{x} on [1, 2] rotated about x-axis (§6.4 Example 1 - Golden Case).
  *      y' = 1/\sqrt{x}, \sqrt{1 + (y')^2} = \sqrt{(x+1)/x}.
  *      S = \int_1^2 2\pi (2\sqrt{x}) \sqrt{(x+1)/x} dx = 4\pi \int_1^2 \sqrt{x+1} dx
  *        = (8\pi/3)(3\sqrt{3} - 2\sqrt{2}) \approx 19.83707718.
  *    - Model 2 ('surface-line-cone'): y = x on [0, 2] rotated about x-axis (Cone lateral area \pi R L).
  *      y' = 1, \sqrt{1 + 1} = \sqrt{2}. S = 4\sqrt{2}\pi \approx 17.77153175.
- *    - Model 3 ('surface-parabola-y-axis'): y = x^2 on [0, 1] rotated about y-axis (Thomas 6.4 Example 3).
+ * - Model 3 ('surface-parabola-y-axis'): y = x^2 on [0, 1] rotated about y-axis (§6.4 Example 3).
  *      r = x, y' = 2x. S = \int_0^1 2\pi x \sqrt{1 + 4x^2} dx = (\pi/6)(5\sqrt{5} - 1) \approx 5.33041382.
  *    - Model 4 ('surface-gabriel-horn'): y = 1/x on [1, 4] rotated about x-axis (Torricelli's Trumpet Paradox).
  *      Finite volume V = \pi(1 - 1/M) vs divergent surface area S > 2\pi ln(M).
@@ -111,8 +111,8 @@ export const SURFACE_AREA_GOLDEN_CASE = {
 export const SURFACE_AREA_MODELS: Record<SurfaceAreaModelId, SurfaceAreaModelConfig> = {
   'surface-sqrt-x-axis': {
     id: 'surface-sqrt-x-axis',
-    nameTr: 'y = 2√x [1, 2] (x-Ekseni, Thomas 6.4 Örnek 1 - Altın Durum)',
-    nameEn: 'y = 2√x [1, 2] (x-Axis, Thomas 6.4 Example 1 - Golden Case)',
+    nameTr: 'y = 2√x [1, 2] (x-Ekseni, §6.4 Örnek 1 - Altın Durum)',
+    nameEn: 'y = 2√x [1, 2] (x-Axis, §6.4 Example 1 - Golden Case)',
     shortLabelTr: '1. y = 2√x [1, 2] (x-ekseni)',
     shortLabelEn: '1. y = 2√x [1, 2] (x-axis)',
     formulaLatex: 'y = 2\\sqrt{x}',
@@ -159,8 +159,8 @@ export const SURFACE_AREA_MODELS: Record<SurfaceAreaModelId, SurfaceAreaModelCon
 
   'surface-parabola-y-axis': {
     id: 'surface-parabola-y-axis',
-    nameTr: 'y = x² [0, 1] (y-Ekseni Etrafında Dönme, Thomas 6.4 Örnek 3)',
-    nameEn: 'y = x² [0, 1] (y-Axis Revolution, Thomas 6.4 Example 3)',
+    nameTr: 'y = x² [0, 1] (y-Ekseni Etrafında Dönme, §6.4 Örnek 3)',
+    nameEn: 'y = x² [0, 1] (y-Axis Revolution, §6.4 Example 3)',
     shortLabelTr: '3. y = x² [0, 1] (y-ekseni)',
     shortLabelEn: '3. y = x² [0, 1] (y-axis)',
     formulaLatex: 'y = x^2',

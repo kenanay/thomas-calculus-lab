@@ -8,7 +8,7 @@ import {
   simulateLogSumExpStability,
 } from './lhopital';
 
-describe("Thomas 4.5 Indeterminate Forms and L'Hôpital's Rule Math Core", () => {
+describe("§4.5 Indeterminate Forms and L'Hôpital's Rule Math Core", () => {
   it('tüm 4 modelin üstverilerini eksiksiz sağlar', () => {
     expect(LHOPITAL_MODELS).toHaveLength(4);
     const m1 = getLHopitalModelMeta('sine-over-x');

@@ -4,7 +4,7 @@ import {
   LOGARITHM_SNIPPET_GOLDEN_CASE,
 } from './logarithm-snippets';
 
-describe('Thomas 7.1 Polyglot Code Snippets', () => {
+describe('§7.1 Polyglot Code Snippets', () => {
   it('contains valid code snippets for Python, TypeScript, C++, and Rust', () => {
     const languages = ['python', 'typescript', 'cpp', 'rust'] as const;
 
@@ -22,7 +22,7 @@ describe('Thomas 7.1 Polyglot Code Snippets', () => {
     }
   });
 
-  it('defines golden case matching Thomas 7.1 analytical results', () => {
+  it('defines golden case matching §7.1 analytical results', () => {
     expect(LOGARITHM_SNIPPET_GOLDEN_CASE.modelName).toBe('log-integral-ln2');
     expect(LOGARITHM_SNIPPET_GOLDEN_CASE.exactLn2).toBeCloseTo(0.69314718, 6);
     expect(LOGARITHM_SNIPPET_GOLDEN_CASE.derivativeAt2).toBe(0.5);

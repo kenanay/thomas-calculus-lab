@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { IMPROPER_INTEGRALS_SNIPPETS } from './improper-integrals-snippets';
 
-describe('Thomas 8.8 Polyglot Snippets', () => {
+describe('§8.8 Polyglot Snippets', () => {
   it('contains Python, TypeScript, C++, and Rust implementations', () => {
     const keys = Object.keys(IMPROPER_INTEGRALS_SNIPPETS);
     expect(keys).toContain('python');

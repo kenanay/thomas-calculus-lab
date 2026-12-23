@@ -12,7 +12,7 @@ export const RATES_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §2.1 - Rates of Change & Tangents
+    code: `// §2.1 - Rates of Change & Tangents
 // Galileo Free Fall s(t) = 4.9 * t^2 at t = 2.0 s
 
 function freeFall(t: number): number {
@@ -46,7 +46,7 @@ console.log("h = 0.10 -> Central Diff: ", vCentral.toFixed(4), "m/s (O(h^2) Erro
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.11+ / PyPy',
-    code: `# Thomas' Calculus 13e §2.1 - Rates of Change & Tangents
+    code: `# §2.1 - Rates of Change & Tangents
 # Galileo Free Fall s(t) = 4.9 * t^2 at t = 2.0 s
 
 def free_fall(t: float) -> float:
@@ -75,7 +75,7 @@ print(f"h = 0.10 -> Central Diff:  {v_central:.4f} m/s (O(h^2) Error: 0.0000)")
     language: 'rust',
     label: 'Rust',
     compiler: 'Rust 1.92+ (rustc --edition=2021)',
-    code: `// Thomas' Calculus 13e §2.1 - Rates of Change & Tangents
+    code: `// §2.1 - Rates of Change & Tangents
 // Galileo Free Fall s(t) = 4.9 * t^2 at t = 2.0 s
 
 fn free_fall(t: f64) -> f64 {
@@ -110,7 +110,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'GCC 14 / Clang 19 (-std=c++20 -O3)',
-    code: `// Thomas' Calculus 13e §2.1 - Rates of Change & Tangents
+    code: `// §2.1 - Rates of Change & Tangents
 // Galileo Free Fall s(t) = 4.9 * t^2 at t = 2.0 s
 #include <iostream>
 #include <iomanip>
@@ -156,7 +156,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'GCC 14 / Clang 19 (-std=c11 -O3 -lm)',
-    code: `// Thomas' Calculus 13e §2.1 - Rates of Change & Tangents
+    code: `// §2.1 - Rates of Change & Tangents
 // Galileo Free Fall s(t) = 4.9 * t^2 at t = 2.0 s
 #include <stdio.h>
 #include <math.h>

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { FIRST_ORDER_LINEAR_SNIPPETS } from './first-order-linear-snippets';
 
-describe('First-Order Linear Snippets (Thomas 9.2)', () => {
+describe('First-Order Linear Snippets (§9.2)', () => {
   it('contains snippets for all 4 languages with developer attribution', () => {
     const languages = ['python', 'typescript', 'cpp', 'rust'] as const;
 
@@ -10,7 +10,7 @@ describe('First-Order Linear Snippets (Thomas 9.2)', () => {
       expect(snippet).toBeDefined();
       expect(snippet.language).toBe(lang);
       expect(snippet.code).toContain('Kenan AY');
-      expect(snippet.code).toContain('Thomas');
+      expect(snippet.code).toContain('9.2');
       expect(snippet.code).toContain('12.0');
     });
   });

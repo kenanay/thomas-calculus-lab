@@ -19,7 +19,7 @@ export function SigmaLab({ locale }: SigmaLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §5.2 (s. 309–316)"}</span>
+          <span className="source-tag">{"§5.2"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Vektörel İndirgeme & Kahan Toplamı'

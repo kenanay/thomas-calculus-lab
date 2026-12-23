@@ -4,7 +4,7 @@ import {
   listSpaceCoordinateModels
 } from './space-coordinates';
 
-describe('space-coordinates math-core (Thomas 12.1)', () => {
+describe('space-coordinates math-core (§12.1)', () => {
   it('lists all 4 canonical 3D space and sphere models', () => {
     const models = listSpaceCoordinateModels();
     expect(models.map((m) => m.id)).toEqual([
@@ -15,7 +15,7 @@ describe('space-coordinates math-core (Thomas 12.1)', () => {
     ]);
   });
 
-  it('evaluates canonical Space Distance Box P1(2,1,5) and P2(-2,3,2) at z = 2.00 (Thomas Example 3)', () => {
+  it('evaluates canonical Space Distance Box P1(2,1,5) and P2(-2,3,2) at z = 2.00 (Example 3)', () => {
     const result = evaluateSpaceCoordinateLab({
       modelId: 'space-distance-box',
       z: 2.0
@@ -46,7 +46,7 @@ describe('space-coordinates math-core (Thomas 12.1)', () => {
     expect(result.isInsideSphere).toBe(true);
   });
 
-  it('evaluates Completed-Square Sphere x^2+y^2+z^2+3x-4z+1=0 at z = 2.00 (Thomas Example 5)', () => {
+  it('evaluates Completed-Square Sphere x^2+y^2+z^2+3x-4z+1=0 at z = 2.00 (Example 5)', () => {
     const result = evaluateSpaceCoordinateLab({
       modelId: 'completed-square-sphere',
       z: 2.0

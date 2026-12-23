@@ -5,7 +5,7 @@ import {
   listTangentPlaneModels
 } from './tangent-planes';
 
-describe('tangent-planes pure math engine (Thomas 14.6)', () => {
+describe('tangent-planes pure math engine (§14.6)', () => {
   it('lists 4 canonical tangent plane and differential models', () => {
     const models = listTangentPlaneModels();
     expect(models).toHaveLength(4);
@@ -40,7 +40,7 @@ describe('tangent-planes pure math engine (Thomas 14.6)', () => {
     expect(res.finiteDiffFyError).toBeLessThan(1e-8);
   });
 
-  it('reproduces Thomas §14.6 Example 3 linearization L(x, y) = 4x - y - 2 at (3, 2)', () => {
+  it('reproduces §14.6 Example 3 linearization L(x, y) = 4x - y - 2 at (3, 2)', () => {
     const res = evaluateTangentPlane({
       modelId: 'thomas-ex3-quadratic-surface',
       x0: 3.0,
@@ -83,7 +83,7 @@ describe('tangent-planes pure math engine (Thomas 14.6)', () => {
     expect(diag.approxError).toBeCloseTo(0, 12);
   });
 
-  it('verifies quadratic error shrinkage and Thomas upper bound for Softplus AI Loss', () => {
+  it('verifies quadratic error shrinkage and Calculus upper bound for Softplus AI Loss', () => {
     const spec = getTangentPlaneModel('softplus-loss-linearization');
     const res = evaluateTangentPlane({
       modelId: spec.id,

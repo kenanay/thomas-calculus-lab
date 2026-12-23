@@ -1,6 +1,6 @@
 /**
  * @file inverse-derivatives.ts
- * Pure TypeScript mathematics engine for Thomas' Calculus 13e Section 3.8:
+ * Pure TypeScript mathematics engine for Section 3.8:
  * "Derivatives of Inverse Functions and Logarithms" (Ters Fonksiyonlar ve Logaritma Türevleri, s. 177–187).
  *
  * Covers:
@@ -89,15 +89,15 @@ export type InverseDerivativeModelMeta = Readonly<{
 export const INVERSE_DERIVATIVE_MODELS: Record<InverseDerivativeModelId, InverseDerivativeModelMeta> = {
   'cubic-cbrt': {
     id: 'cubic-cbrt',
-    nameTr: 'Küp ve Küpkök (Thomas Örnek 1)',
-    nameEn: 'Cubic and Cube Root (Thomas Ex. 1)',
+    nameTr: 'Küp ve Küpkök (Örnek 1)',
+    nameEn: 'Cubic and Cube Root (Ex. 1)',
     fLatex: 'f(x) = x^3',
     fPrimeLatex: "f'(x) = 3x^2",
     fInvLatex: 'f^{-1}(y) = y^{1/3}',
     fInvPrimeLatex: "(f^{-1})'(y) = \\frac{1}{3y^{2/3}}",
     reciprocalFormulaLatex: "(f^{-1})'(b) = \\frac{1}{f'(a)} = \\frac{1}{3a^2}",
-    descriptionTr: "Thomas s. 178 Örnek 1: a=2 noktasında f(2)=8, f'(2)=12. Ters fonksiyon b=8 noktasında (f⁻¹)'(8) = 1/12 eğimine sahiptir.",
-    descriptionEn: "Thomas p. 178 Example 1: At a=2, f(2)=8 and f'(2)=12. The inverse at b=8 has slope (f⁻¹)'(8) = 1/12.",
+    descriptionTr: "Örnek 1: a=2 noktasında f(2)=8, f'(2)=12. Ters fonksiyon b=8 noktasında (f⁻¹)'(8) = 1/12 eğimine sahiptir.",
+    descriptionEn: "Example 1: At a=2, f(2)=8 and f'(2)=12. The inverse at b=8 has slope (f⁻¹)'(8) = 1/12.",
     domainF: [-2.5, 2.5],
     defaultA: 2.0,
     minA: 0.5,

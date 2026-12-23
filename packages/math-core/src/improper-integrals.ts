@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 8.8
+ * Chapter 8.8
  * Improper Integrals: Infinite Limits of Integration and Vertical Asymptotes
  *
  * Implements pure mathematical functions for:

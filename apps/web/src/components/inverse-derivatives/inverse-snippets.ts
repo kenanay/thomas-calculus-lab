@@ -1,8 +1,8 @@
 /**
- * Code snippets for Inverse Functions and Logarithms Derivatives - Thomas' Calculus 13e Section 3.8
+ * Code snippets for Inverse Functions and Logarithms Derivatives - Section 3.8
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate the cubic function f(x) = x^3 and its inverse f^-1(y) = y^(1/3)
- * at the golden point (Thomas Ex. 1, p. 178):
+ * at the golden point (Ex. 1):
  *   a = 2.0, b = f(2) = 8.0
  *   f'(2) = 3 * 2^2 = 12.0
  *   (f^-1)'(8) = 1 / f'(2) = 1 / 12 = 0.08333333333333333
@@ -33,7 +33,7 @@ const pythonSnippet: CodeSnippet = {
     if abs(df_da) < 1e-12:
         raise ValueError("f'(a) sıfır olamaz (yatay teğet, tersi düşey teğettir)")
 
-    # Teorem 1 (Thomas s. 178): (f^-1)'(b) = 1 / f'(a)
+    # Teorem 1 (Kalkülüs): (f^-1)'(b) = 1 / f'(a)
     dfinv_db = 1.0 / df_da
     
     # Karşılıklı eğimler çarpımı: m * (1/m) = 1
@@ -53,15 +53,15 @@ const pythonSnippet: CodeSnippet = {
         "tangent_finv": f"y = {dfinv_db:.4f}x + {tangent_finv_c:.4f}",
     }
 
-# Thomas Örnek 1 altın noktası: a = 2.0 -> b = 8.0
+# Örnek 1 altın noktası: a = 2.0 -> b = 8.0
 res = evaluate_inverse_derivative(2.0)
 print(f"Orijinal Nokta: ({res['a']:.2f}, {res['b']:.2f}) -> f'(a) = {res['df_da']:.4f}")
 print(f"Ters Nokta:     ({res['b']:.2f}, {res['a']:.2f}) -> (f^-1)'(b) = {res['dfinv_db']:.6f}")
 print(f"Eğimler Çarpımı: {res['slope_product']:.1f}")
 `,
   explanation: {
-    tr: "Python örneği, Thomas s. 178'deki Teorem 1'i doğrudan uygular. f(2)=8 noktasındaki teğet eğimi 12.0 iken, y=x simetriğinde ters fonksiyonun eğimi 1/12 = 0.083333'tür.",
-    en: "The Python example implements Theorem 1 from Thomas p. 178. While the tangent slope at f(2)=8 is 12.0, reflection across y=x gives the inverse slope 1/12 = 0.083333.",
+    tr: "Python örneği, Kalkülüsdeki Teorem 1'i doğrudan uygular. f(2)=8 noktasındaki teğet eğimi 12.0 iken, y=x simetriğinde ters fonksiyonun eğimi 1/12 = 0.083333'tür.",
+    en: "The Python example implements Theorem 1 from Calculus. While the tangent slope at f(2)=8 is 12.0, reflection across y=x gives the inverse slope 1/12 = 0.083333.",
   },
 };
 
@@ -89,7 +89,7 @@ export function evaluateInverseCubic(a: number): InverseDerivativeEval {
     throw new Error("f'(a) is zero; inverse has a vertical tangent.");
   }
 
-  // Thomas 13e Theorem 1: (f^-1)'(b) = 1 / f'(a)
+  // Calculus Theorem 1: (f^-1)'(b) = 1 / f'(a)
   const dfinvDb = 1 / dfda;
   const slopeProduct = dfda * dfinvDb;
 

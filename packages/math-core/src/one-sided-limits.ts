@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 2.4
+ * Chapter 2.4
  * One-Sided Limits (Tek Taraflı Limitler)
  *
  * Core mathematical engine for:

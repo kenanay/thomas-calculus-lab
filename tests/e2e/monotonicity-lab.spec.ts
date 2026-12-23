@@ -21,7 +21,7 @@ test.describe('Thomas 4.3 Monoton Fonksiyonlar ve Birinci Türev Testi Laboratuv
     await expect(studio).toContainText('Yerel Minimum');
 
     // Sign Chart table check
-    await expect(studio).toContainText('Thomas 4 Adımlı İşaret Tablosu');
+    await expect(studio).toContainText('Kalkülüs 4 Adımlı İşaret Tablosu');
     await expect(studio).toContainText('Artan');
     await expect(studio).toContainText('Azalan');
   });

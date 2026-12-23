@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 8.7
+ * Chapter 8.7
  * Numerical Integration: Trapezoidal and Simpson's Rules
  *
  * Implements pure mathematical functions for:
@@ -40,8 +40,8 @@ export interface NumericalIntegrationModel {
 export const NUMERICAL_INTEGRATION_MODELS: Record<NumericalIntegrationModelId, NumericalIntegrationModel> = {
   'reciprocal-function': {
     id: 'reciprocal-function',
-    nameTr: 'Ters Orantı Fonksiyonu: 1/x (Thomas Örnek 1)',
-    nameEn: 'Reciprocal Function: 1/x (Thomas Example 1)',
+    nameTr: 'Ters Orantı Fonksiyonu: 1/x (Örnek 1)',
+    nameEn: 'Reciprocal Function: 1/x (Example 1)',
     formulaLatex: '\\int_1^2 \\frac{1}{x} \\, dx = \\ln 2 \\approx 0.693147',
     defaultA: 1,
     defaultB: 2,
@@ -52,8 +52,8 @@ export const NUMERICAL_INTEGRATION_MODELS: Record<NumericalIntegrationModelId, N
     hasExactClosedForm: true,
     m2Bound: 2, // |f''(1)| = 2/1^3 = 2
     m4Bound: 24, // |f^(4)(1)| = 24/1^5 = 24
-    descriptionTr: 'Thomas s. 495 Örnek 1. n=4 için Trapez T_4 ≈ 0.697025 ve Simpson S_4 ≈ 0.693254 hesaplanır.',
-    descriptionEn: 'Thomas p. 495 Example 1. For n=4, Trapezoidal T_4 ≈ 0.697025 and Simpson S_4 ≈ 0.693254.'
+    descriptionTr: 'Örnek 1. n=4 için Trapez T_4 ≈ 0.697025 ve Simpson S_4 ≈ 0.693254 hesaplanır.',
+    descriptionEn: 'Example 1. For n=4, Trapezoidal T_4 ≈ 0.697025 and Simpson S_4 ≈ 0.693254.'
   },
   'trigonometric-sine': {
     id: 'trigonometric-sine',
@@ -227,7 +227,7 @@ export function computeMidpointRule(
 }
 
 /**
- * Theoretical Error Bounds according to Thomas 8.7:
+ * Theoretical Error Bounds according to §8.7:
  * |E_T| <= (b - a)^3 / (12 * n^2) * M_2
  * |E_S| <= (b - a)^5 / (180 * n^4) * M_4
  * |E_M| <= (b - a)^3 / (24 * n^2) * M_2

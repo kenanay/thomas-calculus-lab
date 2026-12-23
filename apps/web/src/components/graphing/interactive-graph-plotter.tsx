@@ -265,7 +265,7 @@ export function InteractiveGraphPlotter({
       {/* Insight Explainer Card */}
       <div className="plotter-insight-card">
         <div className="insight-header">
-          <span className="insight-pill">{isTr ? 'Thomas 1.4 Gözlemi' : 'Thomas 1.4 Observation'}</span>
+          <span className="insight-pill">{isTr ? '§1.4 Gözlemi' : '§1.4 Observation'}</span>
           <h3 className="insight-title">{info.nameTr}</h3>
         </div>
         <p className="insight-body">{isTr ? info.descriptionTr : info.descriptionEn}</p>

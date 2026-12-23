@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.4: Comparison Tests
+ * Chapter 10.4: Comparison Tests
  * Pure Mathematical Engine for Direct Comparison Test (Theorem 10),
  * Limit Comparison Test (Theorem 11), Benchmark p-Series / Geometric Series,
  * and AI Truncation Error Upper Bounds / Asymptotic Equivalence.
@@ -112,9 +112,9 @@ export const COMPARISON_TEST_MODELS: Record<
     isConvergent: true,
     limitRatioC: 1.0,
     descriptionTr:
-      'Thomas 10.4 Teorem 10(a): cos(n) terimi [-1, 1] arasında salındığı için İntegral Testi doğrudan uygulanamaz; ancak her n ≥ 1 için 0 < (2 + cos n)/n² ≤ 3/n² eşitsizliği geçerlidir. Üstteki ∑ 3/n² = 3(π²/6) serisi yakınsak bir p-serisi (p = 2 > 1) olduğundan ∑ a_n serisi de kesinlikle yakınsaktır.',
+      '§10.4 Teorem 10(a): cos(n) terimi [-1, 1] arasında salındığı için İntegral Testi doğrudan uygulanamaz; ancak her n ≥ 1 için 0 < (2 + cos n)/n² ≤ 3/n² eşitsizliği geçerlidir. Üstteki ∑ 3/n² = 3(π²/6) serisi yakınsak bir p-serisi (p = 2 > 1) olduğundan ∑ a_n serisi de kesinlikle yakınsaktır.',
     descriptionEn:
-      'Thomas 10.4 Theorem 10(a): Because cos(n) oscillates in [-1, 1], we bound 0 < (2 + cos n)/n² ≤ 3/n² for all n ≥ 1. Since the dominating benchmark ∑ 3/n² converges (p = 2 > 1), the target series ∑ a_n converges by Direct Comparison.',
+      '§10.4 Theorem 10(a): Because cos(n) oscillates in [-1, 1], we bound 0 < (2 + cos n)/n² ≤ 3/n² for all n ≥ 1. Since the dominating benchmark ∑ 3/n² converges (p = 2 > 1), the target series ∑ a_n converges by Direct Comparison.',
     evaluateAn: (n: number, k: number) => (k * (2 + Math.cos(n))) / (n * n),
     evaluateBn: (n: number, k: number) => (3 * k) / (n * n),
     // By Integral Remainder Estimate on ∑ 3k/n^2: R_n^(a) <= R_n^(b) <= ∫_n^∞ (3k/x^2) dx = 3k / n
@@ -139,9 +139,9 @@ export const COMPARISON_TEST_MODELS: Record<
     isConvergent: true,
     limitRatioC: 2.0,
     descriptionTr:
-      'Thomas 10.4 Teorem 11(1) & Örnek 3: Rasyonel bir seri teriminde n büyüdükçe en yüksek dereceli kuvvetler baskındır: (2n)/(n³) = 2/n². Kıyaslama serisi b_n = k/n² seçildiğinde lim (a_n / b_n) = 2 > 0 bulunur. ∑ b_n yakınsak olduğundan ∑ a_n serisi de yakınsaktır.',
+      '§10.4 Teorem 11(1) & Örnek 3: Rasyonel bir seri teriminde n büyüdükçe en yüksek dereceli kuvvetler baskındır: (2n)/(n³) = 2/n². Kıyaslama serisi b_n = k/n² seçildiğinde lim (a_n / b_n) = 2 > 0 bulunur. ∑ b_n yakınsak olduğundan ∑ a_n serisi de yakınsaktır.',
     descriptionEn:
-      'Thomas 10.4 Theorem 11(1) & Example 3: For rational terms, keeping leading powers gives (2n)/(n³) = 2/n². Choosing benchmark b_n = k/n² yields lim (a_n / b_n) = 2 > 0. Since ∑ b_n converges (p = 2 > 1), ∑ a_n also converges.',
+      '§10.4 Theorem 11(1) & Example 3: For rational terms, keeping leading powers gives (2n)/(n³) = 2/n². Choosing benchmark b_n = k/n² yields lim (a_n / b_n) = 2 > 0. Since ∑ b_n converges (p = 2 > 1), ∑ a_n also converges.',
     evaluateAn: (n: number, k: number) => (k * (2 * n + 1)) / (n * n * n + n + 1),
     evaluateBn: (n: number, k: number) => k / (n * n),
     // Since a_n = k(2n+1)/(n^3+n+1) <= 3k/n^2 for n >= 1, tail is bounded by 3k/n (or asymptotically 2k/n)
@@ -165,9 +165,9 @@ export const COMPARISON_TEST_MODELS: Record<
     isConvergent: false,
     limitRatioC: Infinity,
     descriptionTr:
-      'Thomas 10.4 Teorem 10(b): Her n ≥ 1 için ln n ≥ 0 olduğundan a_n = k(1 + ln n)/n ≥ k/n eşitsizliği sağlanır. Altta kalan ∑ k/n harmonik serisi ıraksak olduğundan, ondan daha büyük terimlere sahip olan ∑ a_n serisi de kesinlikle ıraksar.',
+      '§10.4 Teorem 10(b): Her n ≥ 1 için ln n ≥ 0 olduğundan a_n = k(1 + ln n)/n ≥ k/n eşitsizliği sağlanır. Altta kalan ∑ k/n harmonik serisi ıraksak olduğundan, ondan daha büyük terimlere sahip olan ∑ a_n serisi de kesinlikle ıraksar.',
     descriptionEn:
-      'Thomas 10.4 Theorem 10(b): Since ln n ≥ 0 for all n ≥ 1, we have a_n = k(1 + ln n)/n ≥ k/n. Because the smaller harmonic series ∑ k/n diverges, the larger series ∑ a_n must also diverge.',
+      '§10.4 Theorem 10(b): Since ln n ≥ 0 for all n ≥ 1, we have a_n = k(1 + ln n)/n ≥ k/n. Because the smaller harmonic series ∑ k/n diverges, the larger series ∑ a_n must also diverge.',
     evaluateAn: (n: number, k: number) => (k * (1 + Math.log(n))) / n,
     evaluateBn: (n: number, k: number) => k / n,
     evaluateBenchmarkTailBound: () => null,
@@ -191,9 +191,9 @@ export const COMPARISON_TEST_MODELS: Record<
     isConvergent: true,
     limitRatioC: 0.0,
     descriptionTr:
-      'Thomas 10.4 Örnek 4(a): ln(n) fonksiyonu n’nin her pozitif kuvvetinden yavaş büyür. p = 3/2 = 1.5 ile 1 arasında p = 5/4 = 1.25 seçilerek b_n = k/n^(5/4) yakınsak p-serisiyle karşılaştırıldığında lim (a_n / b_n) = lim (ln n / n^(1/4)) = 0 bulunur ve Teorem 11(2) uyarınca ∑ a_n yakınsar.',
+      '§10.4 Örnek 4(a): ln(n) fonksiyonu n’nin her pozitif kuvvetinden yavaş büyür. p = 3/2 = 1.5 ile 1 arasında p = 5/4 = 1.25 seçilerek b_n = k/n^(5/4) yakınsak p-serisiyle karşılaştırıldığında lim (a_n / b_n) = lim (ln n / n^(1/4)) = 0 bulunur ve Teorem 11(2) uyarınca ∑ a_n yakınsar.',
     descriptionEn:
-      'Thomas 10.4 Example 4(a): Because ln(n) grows slower than any positive power of n, choosing p = 5/4 = 1.25 ∈ (1, 3/2) gives a convergent p-series b_n = k/n^(5/4) with lim (a_n / b_n) = lim (ln n / n^(1/4)) = 0. By Theorem 11(2), ∑ a_n converges.',
+      '§10.4 Example 4(a): Because ln(n) grows slower than any positive power of n, choosing p = 5/4 = 1.25 ∈ (1, 3/2) gives a convergent p-series b_n = k/n^(5/4) with lim (a_n / b_n) = lim (ln n / n^(1/4)) = 0. By Theorem 11(2), ∑ a_n converges.',
     evaluateAn: (n: number, k: number) => (k * Math.log(n)) / Math.pow(n, 1.5),
     evaluateBn: (n: number, k: number) => k / Math.pow(n, 1.25),
     // Tail of ∑ k/n^(1.25) is ∫_n^∞ k x^(-1.25) dx = 4k / n^(0.25)

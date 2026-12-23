@@ -13,7 +13,7 @@ export const SPACE_COORDINATES_SNIPPETS: Record<
   SpaceCoordinatesSnippetLanguage,
   string
 > = {
-  python: `# Developer: Kenan AY | Thomas' Calculus 13e §12.1 Three-Dimensional Coordinate Systems
+  python: `# Developer: Kenan AY | §12.1 Three-Dimensional Coordinate Systems
 import math
 
 def solve_space_distance(p1: tuple[float, float, float], p2: tuple[float, float, float]):
@@ -36,7 +36,7 @@ cq, r_sl, a_val = solve_sphere_slice((-1.5, 0.0, 2.0), math.sqrt(21.0) / 2.0, (0
 print(f"SpaceDistance (z=2.00): |P1P2|={d3d:.6f}, d_xy={dxy:.6f}, d_zAxis={dz_ax:.6f}, mid=({mid[0]:.6f}, {mid[1]:.6f}, {mid[2]:.6f})")
 print(f"SphereSlice (z=2.00): |CQ|={cq:.6f}, r_slice={r_sl:.6f}, a={a_val:.6f}")`,
 
-  typescript: `// Developer: Kenan AY | Thomas' Calculus 13e §12.1 Three-Dimensional Coordinate Systems
+  typescript: `// Developer: Kenan AY | §12.1 Three-Dimensional Coordinate Systems
 import { evaluateSpaceCoordinateLab } from '@calculus/math-core';
 
 const box = evaluateSpaceCoordinateLab({ modelId: 'space-distance-box', z: 2.0 });
@@ -49,7 +49,7 @@ console.log(
   \`SphereSlice (z=2.00): |CQ|=\${sph.distance3D.toFixed(6)}, r_slice=\${sph.sliceRadius.toFixed(6)}, a=\${sph.sphereRadiusA.toFixed(6)}\`
 );`,
 
-  cpp: `// Developer: Kenan AY | Thomas' Calculus 13e §12.1 Three-Dimensional Coordinate Systems
+  cpp: `// Developer: Kenan AY | §12.1 Three-Dimensional Coordinate Systems
 #include <cmath>
 #include <cstdio>
 
@@ -76,7 +76,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Developer: Kenan AY | Thomas' Calculus 13e §12.1 Three-Dimensional Coordinate Systems
+  rust: `// Developer: Kenan AY | §12.1 Three-Dimensional Coordinate Systems
 fn main() {
     let (p1x, p1y, p1z) = (2.0_f64, 1.0_f64, 5.0_f64);
     let (p2x, p2y, p2z) = (-2.0_f64, 3.0_f64, 2.0_f64);

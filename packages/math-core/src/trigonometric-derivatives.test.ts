@@ -8,7 +8,7 @@ import {
   TRIG_FUNCTIONS,
 } from './trigonometric-derivatives';
 
-describe('Trigonometric Derivatives Math Core (Thomas 3.5)', () => {
+describe('Trigonometric Derivatives Math Core (§3.5)', () => {
   it('d/dx[sin(x)] = cos(x) at key angles', () => {
     // x = 0: sin(0) = 0, sin'(0) = cos(0) = 1
     const res0 = evaluateTrigFunction('sin', 0);

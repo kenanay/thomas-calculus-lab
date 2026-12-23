@@ -20,7 +20,7 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Kapalı Fonksiyon Türevi (Implicit Differentiation)'
             : '📚 15-Layer Pedagogy: Implicit Differentiation'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.7 (s. 171–177)"}</span>
+        <span className="source-tag">{"§3.7"}</span>
       </div>
 
       {/* Tabs */}
@@ -91,11 +91,11 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
           </div>
 
           <div className="theory-block">
-            <h3>{isTr ? '2. Thomas 4 Aşamalı Kapalı Diferansiyel Protokolü' : '2. Thomas 4-Step Implicit Differentiation Protocol'}</h3>
+            <h3>{isTr ? '2. Kalkülüs 4 Aşamalı Kapalı Diferansiyel Protokolü' : '2. Kalkülüs 4-Step Implicit Differentiation Protocol'}</h3>
             <p>
               {isTr ? (
                 <>
-                  Thomas Calculus Bölüm 3.7 gereğince standart yöntem:
+                  Bölüm 3.7 gereğince standart yöntem:
                   <br />
                   <strong>Adım 1:</strong> Eşitliğin her iki tarafının x&apos;e göre türevini <code>d/dx</code> alın.
                   <br />
@@ -107,7 +107,7 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
                 </>
               ) : (
                 <>
-                  The standard method from Thomas Calculus Section 3.7:
+                  The standard method from Section 3.7:
                   <br />
                   <strong>Step 1:</strong> Differentiate both sides of the equation with respect to x (<code>d/dx</code>).
                   <br />
@@ -122,7 +122,7 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
           </div>
 
           <div className="theory-block">
-            <h3>{isTr ? '3. Çember Örneği (Thomas Örnek 1)' : '3. Circle Example (Thomas Example 1)'}</h3>
+            <h3>{isTr ? '3. Çember Örneği (Örnek 1)' : '3. Circle Example (Örnek 1)'}</h3>
             <p>
               {isTr ? (
                 <>
@@ -161,7 +161,7 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
           className="tab-content"
         >
           <div className="theory-block">
-            <h3>{isTr ? '4. Descartes Yaprağı İspatı (Thomas Örnek 2)' : '4. Folium of Descartes Proof (Thomas Example 2)'}</h3>
+            <h3>{isTr ? '4. Descartes Yaprağı İspatı (Örnek 2)' : '4. Folium of Descartes Proof (Örnek 2)'}</h3>
             <p>
               {isTr ? (
                 <>
@@ -176,7 +176,7 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
                     {"\\frac{dy}{dx} = \\frac{3y - x^2}{y^2 - 3x}"}
                   </strong>
                   <br />
-                  Thomas Örnek 2 altın noktası (4, 2):
+                  Örnek 2 altın noktası (4, 2):
                   <br />
                   <code>dy/dx = (3(2) - 16) / (4 - 12) = -10 / -8 = 5/4 = 1.25</code>.
                 </>
@@ -268,7 +268,7 @@ export function ImplicitLesson({ locale }: ImplicitLessonProps) {
           className="tab-content"
         >
           <div className="theory-block">
-            <h3>{isTr ? '7. İkinci Mertebeden Kapalı Türev (Thomas Örnek 4)' : '7. Second Derivative by Implicit Differentiation'}</h3>
+            <h3>{isTr ? '7. İkinci Mertebeden Kapalı Türev (Örnek 4)' : '7. Second Derivative by Implicit Differentiation'}</h3>
             <p>
               {isTr ? (
                 <>

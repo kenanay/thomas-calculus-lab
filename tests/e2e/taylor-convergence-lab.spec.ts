@@ -6,7 +6,7 @@ test.describe('SEQ-009: Convergence of Taylor Series Lab (/tr/konular/taylor-ser
     await page.goto('/tr/konular/taylor-serilerinin-yakinsakligi');
 
     await expect(page.locator('h1')).toContainText('Taylor Serilerinin Yakınsaklığı');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.9');
+    await expect(page.locator('body')).toContainText('§10.9');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Default model: remainder-exp at x = 1.00, n = 6 -> P_6 = 2.718056, |R_6| = 0.000226 <= Bound_6 = 0.000539
@@ -85,7 +85,7 @@ test.describe('SEQ-009: Convergence of Taylor Series Lab (/tr/konular/taylor-ser
     await page.goto('/en/topics/convergence-of-taylor-series');
 
     await expect(page.locator('h1')).toContainText('Convergence of Taylor Series');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.9');
+    await expect(page.locator('body')).toContainText('§10.9');
     await expect(page.locator('body')).toContainText('0.000226');
     await expect(page.locator('body')).toContainText('0.000539');
 

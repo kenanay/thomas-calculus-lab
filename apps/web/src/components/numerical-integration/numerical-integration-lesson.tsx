@@ -99,8 +99,8 @@ export function NumericalIntegrationLesson({ locale }: LessonProps) {
           </span>
           <h2 id="num-integ-lesson-title" className="text-2xl font-bold text-slate-100">
             {isTr
-              ? 'Sayısal Kuadratürün Kuramsal Temelleri (Thomas 8.7)'
-              : 'Theoretical Foundations of Numerical Quadrature (Thomas 8.7)'}
+              ? 'Sayısal Kuadratürün Kuramsal Temelleri (§8.7)'
+              : 'Theoretical Foundations of Numerical Quadrature (§8.7)'}
           </h2>
           <p className="text-xs text-slate-400 mt-1 max-w-3xl">
             {isTr

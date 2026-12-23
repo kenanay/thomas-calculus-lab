@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.4: Comparison Tests
+ * Chapter 10.4: Comparison Tests
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case:
  * 1) Direct Comparison: a_n = (2 + cos n)/n^2 <= b_n = 3/n^2 at N = 10
@@ -32,7 +32,7 @@ export const COMPARISON_TESTS_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'comparison_tests_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.4 Comparison Tests
+    code: `# Developer: Kenan AY — §10.4 Comparison Tests
 import math
 
 def solve_comparison_tests(n_terms: int = 10) -> None:
@@ -58,7 +58,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'comparisonTestsSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.4 Comparison Tests
+    code: `// Developer: Kenan AY — §10.4 Comparison Tests
 export function solveComparisonTests(nTerms = 10): string {
   let sDctA = 0;
   let sDctB = 0;
@@ -88,7 +88,7 @@ console.log(solveComparisonTests(10));
     label: 'C++17',
     filename: 'comparison_tests_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.4 Comparison Tests
+    code: `// Developer: Kenan AY — §10.4 Comparison Tests
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -127,7 +127,7 @@ int main() {
     label: 'Rust',
     filename: 'comparison_tests_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.4 Comparison Tests
+    code: `// Developer: Kenan AY — §10.4 Comparison Tests
 fn main() {
     let n_terms: usize = 10;
     let mut s_dct_a: f64 = 0.0;

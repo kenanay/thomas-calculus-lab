@@ -109,8 +109,8 @@ export function HyperbolicLesson({ locale }: HyperbolicLessonProps) {
           </span>
           <h2 id="hyp-lesson-title" className="text-xl font-bold text-slate-100">
             {isTr
-              ? 'Thomas 7.3: Hiperbolik Fonksiyonlar, Katenar Eğrileri ve Tanh Dinamiği'
-              : 'Thomas 7.3: Hyperbolic Functions, Catenary Curves & Tanh Dynamics'}
+              ? '§7.3: Hiperbolik Fonksiyonlar, Katenar Eğrileri ve Tanh Dinamiği'
+              : '§7.3: Hyperbolic Functions, Catenary Curves & Tanh Dynamics'}
           </h2>
         </div>
 
@@ -194,8 +194,8 @@ export function HyperbolicLesson({ locale }: HyperbolicLessonProps) {
               </div>
               <p>
                 {isTr
-                  ? 'Thomas 7.3 Altın Noktası t = ln(2): cosh(ln 2) = 1.25, sinh(ln 2) = 0.75, tanh(ln 2) = 0.60. Buradan 1.25² - 0.75² = 1.5625 - 0.5625 = 1.0000 kesin olarak doğrulanır.'
-                  : 'Thomas 7.3 Golden Case at t = ln(2): cosh(ln 2) = 1.25, sinh(ln 2) = 0.75, tanh(ln 2) = 0.60. Yielding 1.25² - 0.75² = 1.5625 - 0.5625 = 1.0000 exactly.'}
+                  ? '§7.3 Altın Noktası t = ln(2): cosh(ln 2) = 1.25, sinh(ln 2) = 0.75, tanh(ln 2) = 0.60. Buradan 1.25² - 0.75² = 1.5625 - 0.5625 = 1.0000 kesin olarak doğrulanır.'
+                  : '§7.3 Golden Case at t = ln(2): cosh(ln 2) = 1.25, sinh(ln 2) = 0.75, tanh(ln 2) = 0.60. Yielding 1.25² - 0.75² = 1.5625 - 0.5625 = 1.0000 exactly.'}
               </p>
             </div>
           </div>
@@ -354,7 +354,7 @@ export function HyperbolicLesson({ locale }: HyperbolicLessonProps) {
 
       {/* Developer Attribution */}
       <div className="mt-6 pt-4 border-t border-slate-800 text-center text-[11px] text-slate-500">
-        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Thomas’ Calculus 13e Bölüm 7.3 (s. 439–448)</span>
+        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Bölüm 7.3</span>
       </div>
     </section>
   );

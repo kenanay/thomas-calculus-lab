@@ -4,7 +4,7 @@ import {
   listMultivariableExtremaModels
 } from './multivariable-extrema';
 
-describe('multivariable-extrema pure math engine (Thomas 14.7)', () => {
+describe('multivariable-extrema pure math engine (§14.7)', () => {
   it('lists 4 canonical extreme value and saddle point models', () => {
     const models = listMultivariableExtremaModels();
     expect(models).toHaveLength(4);
@@ -42,7 +42,7 @@ describe('multivariable-extrema pure math engine (Thomas 14.7)', () => {
     expect(saddleRes.classification).toBe('saddle');
   });
 
-  it('reproduces Thomas §14.7 Example 3 local maximum at (-2, -2) with z = 8 and D = 3', () => {
+  it('reproduces §14.7 Example 3 local maximum at (-2, -2) with z = 8 and D = 3', () => {
     const res = evaluateMultivariableExtrema({
       modelId: 'thomas-ex3-elliptic-max',
       x: -2.0,

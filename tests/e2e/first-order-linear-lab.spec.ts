@@ -11,7 +11,7 @@ test.describe('Thomas 9.2 Birinci Derece Lineer Denklemler Laboratuvarı', () =>
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §9.2 (s. 544–550)');
+    await expect(page.locator('body')).toContainText('§9.2');
     await expect(page.locator('body')).toContainText('Lineer Dinamik Sistemler & İntegral Çarpanı');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

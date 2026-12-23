@@ -61,8 +61,8 @@ export function LHopitalCodeTabs({ locale }: LHopitalCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? "Her kod örneği, Thomas 13e Bölüm 4.5 altın durumunu hesaplar: lim_{x→0} (1 - cos x)/x² ifadesinde 0. adımda 0/0, 1. adımda sin(x)/(2x) -> 0/0 ve 2. adımda cos(0)/2 = 0.5 limitine ulaşan ardışık türev zinciri ve x = 0.0001 için sonlu fark sayısal doğrulaması."
-              : "Each snippet evaluates canonical Thomas 13e Section 4.5 golden cases: for lim_{x->0} (1 - cos x)/x^2 with step 0 (0/0), step 1 (sin(x)/2x -> 0/0), and step 2 determining the limit as cos(0)/2 = 0.5, alongside numerical evaluation at x = 0.0001."}
+              ? "Her kod örneği, Bölüm 4.5 altın durumunu hesaplar: lim_{x→0} (1 - cos x)/x² ifadesinde 0. adımda 0/0, 1. adımda sin(x)/(2x) -> 0/0 ve 2. adımda cos(0)/2 = 0.5 limitine ulaşan ardışık türev zinciri ve x = 0.0001 için sonlu fark sayısal doğrulaması."
+              : "Each snippet evaluates canonical Section 4.5 golden cases: for lim_{x->0} (1 - cos x)/x^2 with step 0 (0/0), step 1 (sin(x)/2x -> 0/0), and step 2 determining the limit as cos(0)/2 = 0.5, alongside numerical evaluation at x = 0.0001."}
           </p>
         </div>
       </header>

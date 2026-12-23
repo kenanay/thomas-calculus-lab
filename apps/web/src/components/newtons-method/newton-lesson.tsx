@@ -20,7 +20,7 @@ export function NewtonLesson({ locale }: NewtonLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Newton Yöntemi'
             : "📚 15-Layer Pedagogy: Newton's Method"}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.7 (s. 276–284)"}</span>
+        <span className="source-tag">{"§4.7"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -109,13 +109,13 @@ export function NewtonLesson({ locale }: NewtonLessonProps) {
             </div>
           </div>
 
-          {/* Layer 3: Thomas Canonical Cubic Example */}
+          {/* Layer 3: Calculus Canonical Cubic Example */}
           <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-5">
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 block mb-1">
-              {isTr ? 'KATMAN 3 · THOMAS 13E KANONİK KÜBİK ÖRNEĞİ' : 'LAYER 3 · THOMAS 13E CANONICAL CUBIC EXAMPLE'}
+              {isTr ? 'KATMAN 3 · Kalkülüs KANONİK KÜBİK ÖRNEĞİ' : 'LAYER 3 · Kalkülüs CANONICAL CUBIC EXAMPLE'}
             </span>
             <h3 className="text-base font-bold text-slate-100 mb-2">
-              {"Thomas Örnek 1 (s. 277): f(x) = x³ - x - 1 = 0"}
+              {"Örnek 1: f(x) = x³ - x - 1 = 0"}
             </h3>
             <p className="mb-2">
               {isTr
@@ -206,7 +206,7 @@ export function NewtonLesson({ locale }: NewtonLessonProps) {
               {isTr ? 'KATMAN 7 · PATOLOJİ 1: SONSUZ 2-DÖNGÜ TUZAĞI' : 'LAYER 7 · PATHOLOGY 1: INFINITE 2-CYCLE TRAP'}
             </span>
             <h3 className="text-base font-bold text-slate-100 mb-2">
-              {"Thomas Şekil 4.50 (s. 280): f(x) = x³ - 5x = 0 ve x₀ = 1 Tuzağı"}
+              {"Kalkülüs Şekil 4.50: f(x) = x³ - 5x = 0 ve x₀ = 1 Tuzağı"}
             </h3>
             <p className="mb-2">
               {isTr
@@ -369,8 +369,8 @@ export function NewtonLesson({ locale }: NewtonLessonProps) {
                 : "Newton's method combines tangent linearization with quadratic convergence to create the benchmark numerical solver for both nonlinear roots and second-order AI optimization."}
             </p>
             <div className="text-xs text-slate-400 space-y-1">
-              <p><strong>Kaynak Kitap:</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. Thomas’ Calculus, 13th Edition, Chapter 4.7 “Newton’s Method”, pp. 276–284.</p>
-              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Thomas’ Calculus Lab (2026).</p>
+              <p><strong>Kaynak Kitap:</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. 13th Edition, Chapter 4.7 “Newton’s Method”.</p>
+              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Calculus Lab (2026).</p>
             </div>
           </div>
         </div>

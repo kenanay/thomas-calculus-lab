@@ -10,7 +10,7 @@ import {
   verifyTrigFTC
 } from './trigonometric-integrals';
 
-describe('Thomas 8.3 Trigonometric Integrals Math Core', () => {
+describe('§8.3 Trigonometric Integrals Math Core', () => {
   it('Model 1 (sin-odd-power): evaluates golden integral ∫_0^{π/2} sin³(x) cos²(x) dx = 2/15 ≈ 0.133333', () => {
     const lower = 0;
     const upper = Math.PI / 2;

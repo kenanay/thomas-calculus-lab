@@ -93,14 +93,14 @@ export function SequencesAiBridgeCard({ result, locale }: AiBridgeCardProps) {
           <span>⚡</span>
           <span>
             {isTr
-              ? 'Thomas Teorem 6 (Monoton Dizi Teoremi) Neden Derin Öğrenmenin Temel Güvencesidir?'
-              : 'Why Thomas Theorem 6 (Monotonic Sequence Theorem) Guarantees Loss Convergence'}
+              ? 'Teorem 6 (Monoton Dizi Teoremi) Neden Derin Öğrenmenin Temel Güvencesidir?'
+              : 'Why Theorem 6 (Monotonic Sequence Theorem) Guarantees Loss Convergence'}
           </span>
         </h3>
         <p>
           {isTr
-            ? "Derin sinir ağlarında kayıp fonksiyonunun açık analitik limitini önceden bilmeyiz. Ancak Thomas Calculus Bölüm 10.1 Teorem 6 (Monoton Dizi Teoremi) çok güçlü bir varlık garantisi sunar: Bir gerçek sayı dizisi hem sınırlı (bounded) hem de monoton ise mutlaka bir sonlu limite yakınsar! MSE veya Cross-Entropy gibi kayıp fonksiyonları tanım gereği alttan sıfır ile sınırlıdır (L_n ≥ 0). Öğrenme oranı η ≤ 1/L_lip seçildiğinde her gradyan adımı kaybı azaltır (L_{n+1} ≤ L_n). Dolayısıyla kayıp dizisi {L_n} monoton azalan ve alttan sınırlı olduğundan yakınsaması matematiksel olarak garantilidir."
-            : "In deep neural networks, the exact analytical minimum L* of the loss function is unknown beforehand. However, Thomas' Calculus Section 10.1 Theorem 6 (Monotonic Sequence Theorem) provides a foundational guarantee: every bounded, monotonic sequence of real numbers converges! Because loss functions like MSE and Cross-Entropy are bounded below by zero (L_n ≥ 0) and proper step sizes ensure monotonic descent (L_{n+1} ≤ L_n), the loss sequence {L_n} is guaranteed to converge to a finite limit."}
+            ? "Derin sinir ağlarında kayıp fonksiyonunun açık analitik limitini önceden bilmeyiz. Ancak Bölüm 10.1 Teorem 6 (Monoton Dizi Teoremi) çok güçlü bir varlık garantisi sunar: Bir gerçek sayı dizisi hem sınırlı (bounded) hem de monoton ise mutlaka bir sonlu limite yakınsar! MSE veya Cross-Entropy gibi kayıp fonksiyonları tanım gereği alttan sıfır ile sınırlıdır (L_n ≥ 0). Öğrenme oranı η ≤ 1/L_lip seçildiğinde her gradyan adımı kaybı azaltır (L_{n+1} ≤ L_n). Dolayısıyla kayıp dizisi {L_n} monoton azalan ve alttan sınırlı olduğundan yakınsaması matematiksel olarak garantilidir."
+            : "In deep neural networks, the exact analytical minimum L* of the loss function is unknown beforehand. However, Section 10.1 Theorem 6 (Monotonic Sequence Theorem) provides a foundational guarantee: every bounded, monotonic sequence of real numbers converges! Because loss functions like MSE and Cross-Entropy are bounded below by zero (L_n ≥ 0) and proper step sizes ensure monotonic descent (L_{n+1} ≤ L_n), the loss sequence {L_n} is guaranteed to converge to a finite limit."}
         </p>
         <p>
           {isTr

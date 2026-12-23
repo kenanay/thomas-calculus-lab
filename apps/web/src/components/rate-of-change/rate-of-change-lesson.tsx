@@ -20,7 +20,7 @@ export function RateOfChangeLesson({ locale }: RateOfChangeLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Değişim Oranı Olarak Türev'
             : '📚 15-Layer Pedagogy: The Derivative as a Rate of Change'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.4 (s. 146)"}</span>
+        <span className="source-tag">{"§3.4"}</span>
       </div>
 
       {/* Tabs */}
@@ -58,7 +58,7 @@ export function RateOfChangeLesson({ locale }: RateOfChangeLessonProps) {
           className={`tab-btn ${activeTab === 'examples' ? 'active' : ''}`}
           onClick={() => setActiveTab('examples')}
         >
-          {isTr ? '3. Thomas Örnekleri' : '3. Thomas Examples'}
+          {isTr ? '3. Örnek leri' : '3. Örnek s'}
         </button>
       </div>
 
@@ -223,7 +223,7 @@ export function RateOfChangeLesson({ locale }: RateOfChangeLessonProps) {
           </div>
         )}
 
-        {/* Tab 3: Thomas Examples */}
+        {/* Tab 3: Example s */}
         {activeTab === 'examples' && (
           <div
             id="panel-roc-examples"
@@ -233,7 +233,7 @@ export function RateOfChangeLesson({ locale }: RateOfChangeLessonProps) {
           >
             <div className="concept-box">
               <h3 className="concept-title">
-                {isTr ? 'Thomas Örnek 2: s(t) = t³ − 6t² + 9t' : 'Thomas Example 2: s(t) = t³ − 6t² + 9t'}
+                {isTr ? 'Örnek 2: s(t) = t³ − 6t² + 9t' : 'Örnek 2: s(t) = t³ − 6t² + 9t'}
               </h3>
               <p className="concept-text">
                 {isTr

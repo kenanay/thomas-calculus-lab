@@ -131,7 +131,7 @@ export function MonotonicityStudio({ locale }: MonotonicityStudioProps) {
         <div>
           <div className="flex items-center gap-2">
             <span className="rounded-full bg-emerald-500/20 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-emerald-300">
-              {isTr ? 'THOMAS §4.3 ETKİLEŞİMLİ STÜDYO' : 'THOMAS §4.3 INTERACTIVE STUDIO'}
+              {isTr ? '§4.3 ETKİLEŞİMLİ STÜDYO' : '§4.3 INTERACTIVE STUDIO'}
             </span>
             <span className="rounded-full bg-slate-800 px-2.5 py-0.5 text-xs font-mono text-slate-300">
               {meta.formulaLatex}
@@ -349,7 +349,7 @@ export function MonotonicityStudio({ locale }: MonotonicityStudioProps) {
           {/* Interactive Sign Chart Table */}
           <div className="rounded-xl border border-slate-700/80 bg-slate-950 p-4">
             <h3 className="text-sm font-bold text-slate-200">
-              {isTr ? 'Thomas 4 Adımlı İşaret Tablosu (Sign Chart)' : 'Thomas 4-Step Sign Chart'}
+              {isTr ? 'Kalkülüs 4 Adımlı İşaret Tablosu (Sign Chart)' : 'Kalkülüs 4-Step Sign Chart'}
             </h3>
             <div className="mt-3 overflow-x-auto">
               <table className="w-full text-left text-xs font-mono text-slate-300">

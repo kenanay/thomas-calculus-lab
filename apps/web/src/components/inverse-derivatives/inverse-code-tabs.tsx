@@ -61,8 +61,8 @@ export function InverseCodeTabs({ locale }: InverseCodeTabsProps) {
           </h2>
           <p className="code-desc">
             {isTr
-              ? "Thomas s. 178 Örnek 1 altın durumunu hesaplar: a=2, b=8 noktasında f'(2) = 12.0 ve (f⁻¹)'(8) = 1/12 = 0.083333; eğimlerin çarpımı tam 1.0'dır."
-              : "Calculates Thomas p. 178 Example 1 golden case: at a=2, b=8, f'(2) = 12.0 and (f⁻¹)'(8) = 1/12 = 0.083333; slope product is exactly 1.0."}
+              ? "Örnek 1 altın durumunu hesaplar: a=2, b=8 noktasında f'(2) = 12.0 ve (f⁻¹)'(8) = 1/12 = 0.083333; eğimlerin çarpımı tam 1.0'dır."
+              : "Calculates Example 1 golden case: at a=2, b=8, f'(2) = 12.0 and (f⁻¹)'(8) = 1/12 = 0.083333; slope product is exactly 1.0."}
           </p>
         </div>
       </header>

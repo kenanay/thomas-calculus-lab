@@ -535,12 +535,12 @@ export function OptimizationStudio({ locale }: OptimizationStudioProps) {
         </div>
       </div>
 
-      {/* Thomas 6-Step Summary Card */}
+      {/* Calculus 6-Step Summary Card */}
       {currentEval && (
         <div className="mt-5 rounded-xl border border-slate-700/60 bg-slate-900/60 p-4">
           <div className="flex items-center justify-between border-b border-slate-800 pb-2">
             <h4 className="text-xs font-bold uppercase tracking-wider text-amber-400">
-              {isTr ? 'Thomas 6-Adım Optimizasyon Çözüm Özeti' : 'Thomas 6-Step Optimization Solution Summary'}
+              {isTr ? 'Kalkülüs 6-Adım Optimizasyon Çözüm Özeti' : 'Kalkülüs 6-Step Optimization Solution Summary'}
             </h4>
             <span
               className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${

@@ -118,7 +118,7 @@ export function GrowthStudio({ locale }: GrowthStudioProps) {
       {/* Canonical Model Selector Bar */}
       <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 shadow-lg">
         <label className="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-2">
-          {isTr ? 'KANONİK MODEL SEÇİMİ (THOMAS 7.4)' : 'CANONICAL MODEL SELECTOR (THOMAS 7.4)'}
+          {isTr ? 'KANONİK MODEL SEÇİMİ (§7.4)' : 'CANONICAL MODEL SELECTOR (§7.4)'}
         </label>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2" role="group" aria-label={isTr ? 'Model Seçenekleri' : 'Model Options'}>
           {(Object.keys(GROWTH_MODELS) as GrowthModelId[]).map((id) => {

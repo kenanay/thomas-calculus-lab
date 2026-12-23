@@ -1,12 +1,12 @@
 /**
- * Thomas' Calculus 13e - Section 10.1: Sequences
+ * Section 10.1: Sequences
  * Pure TypeScript Mathematical Engine
  *
  * Implements:
  * - Infinite sequences {a_n}_{n=1}^∞ (explicit and recursive definitions)
  * - Formal ε - N convergence analysis: |a_n - L| < ε for all n ≥ N
  * - Theorem 2: The Sandwich (Squeeze) Theorem for Sequences (l_n ≤ a_n ≤ u_n)
- * - Theorem 5: Six Fundamental Sequence Limits (Thomas p. 578)
+ * - Theorem 5: Six Fundamental Sequence Limits (Calculus)
  * - Theorem 6: Monotonic Sequence Theorem (Bounded + Monotonic ⟹ Convergent)
  * - 4 Canonical Models:
  *   1. Compound Euler Sequence: a_n = (1 + x/n)^n → e^x (Theorem 5.5)
@@ -104,8 +104,8 @@ export interface SequenceVisualGeometry {
 export const SEQUENCE_MODELS: Record<SequenceModelId, SequenceModelDefinition> = {
   'compound-euler': {
     id: 'compound-euler',
-    titleTr: 'Euler Bileşik Limit Dizisi (Thomas 10.1 Teorem 5.5)',
-    titleEn: 'Compound Euler Limit Sequence (Thomas 10.1 Theorem 5.5)',
+    titleTr: 'Euler Bileşik Limit Dizisi (§10.1 Teorem 5.5)',
+    titleEn: 'Compound Euler Limit Sequence (§10.1 Theorem 5.5)',
     categoryTr: 'Teorem 5 & 6 / Monoton Artan Yakınsama',
     categoryEn: 'Theorem 5 & 6 / Monotonic Increasing Convergence',
     formulaLatex: 'a_n = \\left(1 + \\frac{x}{n}\\right)^n',
@@ -134,15 +134,15 @@ export const SEQUENCE_MODELS: Record<SequenceModelId, SequenceModelDefinition> =
       return pts;
     },
     descriptionTr:
-      'Thomas 10.1 Teorem 5(5): a_n = (1 + x/n)^n dizisi her x reel sayısı için e^x limitine yakınsar. x = 1.0 için dizi a₁ = 2.0 değerinden başlayarak monoton artar ve üstten e ≈ 2.7183 ile sınırlıdır; Teorem 6 uyarınca yakınsaklığı garantilidir.',
+      '§10.1 Teorem 5(5): a_n = (1 + x/n)^n dizisi her x reel sayısı için e^x limitine yakınsar. x = 1.0 için dizi a₁ = 2.0 değerinden başlayarak monoton artar ve üstten e ≈ 2.7183 ile sınırlıdır; Teorem 6 uyarınca yakınsaklığı garantilidir.',
     descriptionEn:
-      'Thomas 10.1 Theorem 5(5): The sequence a_n = (1 + x/n)^n converges to e^x for any real x. For x = 1.0, it starts at a₁ = 2.0, increases monotonically, and is bounded above by e ≈ 2.7183, guaranteeing convergence by Theorem 6.',
+      '§10.1 Theorem 5(5): The sequence a_n = (1 + x/n)^n converges to e^x for any real x. For x = 1.0, it starts at a₁ = 2.0, increases monotonically, and is bounded above by e ≈ 2.7183, guaranteeing convergence by Theorem 6.',
   },
 
   'squeeze-damped': {
     id: 'squeeze-damped',
-    titleTr: 'Sıkıştırma (Sandwich) Teoremi: Sönümlü Kosinüs (Thomas 10.1 Örnek 5)',
-    titleEn: 'Sandwich (Squeeze) Theorem: Damped Cosine (Thomas 10.1 Ex. 5)',
+    titleTr: 'Sıkıştırma (Sandwich) Teoremi: Sönümlü Kosinüs (§10.1 Örnek 5)',
+    titleEn: 'Sandwich (Squeeze) Theorem: Damped Cosine (§10.1 Ex. 5)',
     categoryTr: 'Teorem 2 / Sıkıştırma Zarfları',
     categoryEn: 'Theorem 2 / Squeeze Envelopes',
     formulaLatex: 'a_n = \\frac{\\cos(k n)}{n}, \\quad -\\frac{1}{n} \\le a_n \\le \\frac{1}{n}',
@@ -173,15 +173,15 @@ export const SEQUENCE_MODELS: Record<SequenceModelId, SequenceModelDefinition> =
       return pts;
     },
     descriptionTr:
-      'Thomas 10.1 Örnek 5(a): cos(n) tek başına [-1, 1] arasında ıraksak salınım yapar; ancak n ile bölündüğünde -1/n ≤ cos(n)/n ≤ 1/n eşitsizliği sağlanır. Alt ve üst zarf dizileri 0 limitine gittiğinden Sıkıştırma Teoremi gereği a_n → 0 olur.',
+      '§10.1 Örnek 5(a): cos(n) tek başına [-1, 1] arasında ıraksak salınım yapar; ancak n ile bölündüğünde -1/n ≤ cos(n)/n ≤ 1/n eşitsizliği sağlanır. Alt ve üst zarf dizileri 0 limitine gittiğinden Sıkıştırma Teoremi gereği a_n → 0 olur.',
     descriptionEn:
-      'Thomas 10.1 Example 5(a): While cos(n) diverges by oscillation, dividing by n traps the terms between l_n = -1/n and u_n = +1/n. Since both bounding sequences converge to 0, the Sandwich Theorem forces a_n → 0.',
+      '§10.1 Example 5(a): While cos(n) diverges by oscillation, dividing by n traps the terms between l_n = -1/n and u_n = +1/n. Since both bounding sequences converge to 0, the Sandwich Theorem forces a_n → 0.',
   },
 
   'nth-root-n': {
     id: 'nth-root-n',
-    titleTr: 'n. Dereceden Kök Dizisi n^(1/n) (Thomas 10.1 Teorem 5.2)',
-    titleEn: 'N-th Root Sequence n^(1/n) (Thomas 10.1 Theorem 5.2)',
+    titleTr: 'n. Dereceden Kök Dizisi n^(1/n) (§10.1 Teorem 5.2)',
+    titleEn: 'N-th Root Sequence n^(1/n) (§10.1 Theorem 5.2)',
     categoryTr: 'Teorem 4 & 5.2 / L’Hôpital ve Logaritmik Limit',
     categoryEn: 'Theorem 4 & 5.2 / L’Hôpital & Log Limit',
     formulaLatex: 'a_n = (c n)^{1/n} = \\exp\\left(\\frac{\\ln(c n)}{n}\\right)',
@@ -210,15 +210,15 @@ export const SEQUENCE_MODELS: Record<SequenceModelId, SequenceModelDefinition> =
       return pts;
     },
     descriptionTr:
-      'Thomas 10.1 Teorem 5(2): a_n = n^(1/n) dizisinde taban sonsuza giderken üs sıfıra gider (∞⁰ belirsizliği). ln(a_n) = (ln n)/n alınıp L’Hôpital Kuralı (Teorem 4) uygulandığında (1/n)/1 → 0 bulunur; dolayısıyla a_n → e⁰ = 1 olur. Dizi n = 3 noktasında zirve (3^(1/3) ≈ 1.4422) yaptıktan sonra monoton azalır.',
+      '§10.1 Teorem 5(2): a_n = n^(1/n) dizisinde taban sonsuza giderken üs sıfıra gider (∞⁰ belirsizliği). ln(a_n) = (ln n)/n alınıp L’Hôpital Kuralı (Teorem 4) uygulandığında (1/n)/1 → 0 bulunur; dolayısıyla a_n → e⁰ = 1 olur. Dizi n = 3 noktasında zirve (3^(1/3) ≈ 1.4422) yaptıktan sonra monoton azalır.',
     descriptionEn:
-      'Thomas 10.1 Theorem 5(2): In a_n = n^(1/n), taking the natural log gives ln(a_n) = (ln n)/n → 0 via L’Hôpital’s Rule (Theorem 4). By the Continuous Function Theorem (Theorem 3), a_n = exp((ln n)/n) → e⁰ = 1. It peaks at n = 3 (≈ 1.4422) and decreases monotonically for n ≥ 3.',
+      '§10.1 Theorem 5(2): In a_n = n^(1/n), taking the natural log gives ln(a_n) = (ln n)/n → 0 via L’Hôpital’s Rule (Theorem 4). By the Continuous Function Theorem (Theorem 3), a_n = exp((ln n)/n) → e⁰ = 1. It peaks at n = 3 (≈ 1.4422) and decreases monotonically for n ≥ 3.',
   },
 
   'heron-recursive': {
     id: 'heron-recursive',
-    titleTr: 'Özyinelemeli Babil / Newton Karekök Dizisi (Thomas 10.1)',
-    titleEn: 'Recursive Babylonian / Newton Square Root Sequence (Thomas 10.1)',
+    titleTr: 'Özyinelemeli Babil / Newton Karekök Dizisi (§10.1)',
+    titleEn: 'Recursive Babylonian / Newton Square Root Sequence (§10.1)',
     categoryTr: 'Özyinelemeli Dizi / Kuadratik Yakınsama',
     categoryEn: 'Recursive Sequence / Quadratic Convergence',
     formulaLatex: 'a_1 = 2, \\quad a_{n+1} = \\frac{1}{2}\\left(a_n + \\frac{S}{a_n}\\right)',
@@ -321,9 +321,9 @@ export function solveSequenceModel(
         ? 'quadratic-O(log-log(1/eps))'
         : 'sublinear-O(1/n)',
     descriptionTr:
-      'Derin öğrenmede her eğitim adımı (epoch n) bir kayıp dizisi {L_n} üretir. Thomas 10.1 Teorem 6 (Monoton Dizi Teoremi), kayıp fonksiyonu alttan sınırlı (L_n ≥ 0) ve monoton azalan (L_{n+1} ≤ L_n) olduğunda yakınsamayı matematiksel olarak garanti eder. ε-N eşiği N(ε) ise erken durdurma (early stopping) iterasyon bütçesidir.',
+      'Derin öğrenmede her eğitim adımı (epoch n) bir kayıp dizisi {L_n} üretir. §10.1 Teorem 6 (Monoton Dizi Teoremi), kayıp fonksiyonu alttan sınırlı (L_n ≥ 0) ve monoton azalan (L_{n+1} ≤ L_n) olduğunda yakınsamayı matematiksel olarak garanti eder. ε-N eşiği N(ε) ise erken durdurma (early stopping) iterasyon bütçesidir.',
     descriptionEn:
-      'In machine learning, each training step n generates a loss sequence {L_n}. By Thomas 10.1 Theorem 6 (Monotonic Sequence Theorem), if loss is bounded below (L_n ≥ 0) and monotonically non-increasing (L_{n+1} ≤ L_n), convergence to a finite limit L* is mathematically guaranteed. The ε-N threshold N(ε) defines the exact early-stopping iteration budget.',
+      'In machine learning, each training step n generates a loss sequence {L_n}. By §10.1 Theorem 6 (Monotonic Sequence Theorem), if loss is bounded below (L_n ≥ 0) and monotonically non-increasing (L_{n+1} ≤ L_n), convergence to a finite limit L* is mathematically guaranteed. The ε-N threshold N(ε) defines the exact early-stopping iteration budget.',
   };
 
   return {

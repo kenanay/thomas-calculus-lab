@@ -5,7 +5,7 @@ OrderReversal: exact=0.229849, mid16x16=0.239226, err=0.009377
 AIProbCurved: exact=0.333333, mid16x16=0.326752, err=0.006582`;
 
 export const DOUBLE_GENERAL_SNIPPETS: Record<DoubleGeneralSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.2 — Double Integrals over General Regions
+  python: `# §15.2 — Double Integrals over General Regions
 # Author: Kenan AY | Verified 6-decimal golden parity
 import math
 
@@ -75,7 +75,7 @@ if __name__ == "__main__":
     a_exact = 1.0 / 3.0
     print(f"AIProbCurved: exact={a_exact:.6f}, mid16x16={a_mid:.6f}, err={abs(a_mid - a_exact):.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §15.2 — Double Integrals over General Regions
+  typescript: `// §15.2 — Double Integrals over General Regions
 // Author: Kenan AY | Verified 6-decimal golden parity
 const EPS = 1e-12;
 
@@ -156,7 +156,7 @@ console.log(
   \`AIProbCurved: exact=\${aExact.toFixed(6)}, mid16x16=\${a.mid.toFixed(6)}, err=\${Math.abs(a.mid - aExact).toFixed(6)}\`
 );`,
 
-  cpp: `// Thomas' Calculus 13e §15.2 — Double Integrals over General Regions
+  cpp: `// §15.2 — Double Integrals over General Regions
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -std=c++17 -O2)
 #include <cmath>
 #include <iomanip>
@@ -239,7 +239,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.2 — Double Integrals over General Regions
+  rust: `// §15.2 — Double Integrals over General Regions
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 const EPS: f64 = 1e-12;
 

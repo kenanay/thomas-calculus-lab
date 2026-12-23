@@ -6,7 +6,7 @@ import {
   listBinomialSeriesModels
 } from './binomial-series';
 
-describe('binomial-series math-core (Thomas 10.10)', () => {
+describe('binomial-series math-core (§10.10)', () => {
   it('lists all 4 canonical Binomial Series and Taylor Application models', () => {
     const models = listBinomialSeriesModels();
     expect(models.map((m) => m.id)).toEqual([

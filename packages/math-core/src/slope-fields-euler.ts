@@ -1,7 +1,7 @@
 /**
  * @file slope-fields-euler.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Section 9.1:
- * Solutions, Slope Fields, and Euler's Method (s. 536–543).
+ * @description Pure TypeScript math engine for Section 9.1:
+ * Solutions, Slope Fields, and Euler's Method.
  *
  * Provides:
  * - 4 canonical ODE models (dy/dx = f(x, y)) with analytic exact solutions:

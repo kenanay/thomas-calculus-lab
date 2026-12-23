@@ -1,4 +1,4 @@
-# Thomas’ Calculus Etkileşimli Öğrenme Atölyesi
+# Calculus Lab — Etkileşimli Öğrenme Atölyesi
 
 Türkçe varsayılan, İngilizce destekli; statik, kayıtsız ve izleme yapmayan etkileşimli matematik uygulaması. Geliştiren: **Kenan AY**.
 
@@ -22,6 +22,6 @@ npm run quality
 - Her görevde önce `docs/PROJECT_STATUS.md` ile aktif `tasks/<ID>.md`; sonra `docs/PLAN_INDEX.md` üzerinden yalnız ilgili ana plan bölümü ve görevde adı geçen tek skill okunur.
 - Otomatik araçlar commit, push, deploy, kapsam değişikliği veya kullanıcı verisi saklama yetkisi varsayamaz.
 
-Ana plan: `docs/MASTER_PLAN.md` v1.2. Kaynak kitap uygulamada kopyalanmaz; içerik özgün yazılır ve Thomas / `EK` / `KÖPRÜ` ayrımı korunur.
+Ana plan: `docs/MASTER_PLAN.md` v1.2. İçerik, simülasyonlar ve kod örnekleri özgün olarak yazılır; kalkülüs müfredatı ile `EK` / `KÖPRÜ` ayrımı korunur.
 
 SSD'yi başka işletim sistemine taşıdığınızda mevcut `node_modules` klasörünü kullanmayın; hedef platformda `npm ci` çalıştırın. Ayrıntılı destek ve mimari donma sözleşmesi: `docs/PORTABILITY.md`.

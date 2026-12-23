@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.9: Convergence of Taylor Series
+ * Chapter 10.9: Convergence of Taylor Series
  * (Taylor Serilerinin Yakınsaklığı, pp. 631–637)
  *
  * Pure mathematical engine separated from presentation.
@@ -11,7 +11,7 @@
  * - Theorem 24 (Remainder Estimation Theorem, p. 632):
  *   If |f^{(n+1)}(t)| <= M for all t between a and x, then
  *   |R_n(x)| <= M |x - a|^{n+1} / (n+1)!.
- * - Euler's Identity e^{iθ} = cos θ + i sin θ (pp. 635–636) and the Cauchy C^∞ non-analytic counterexample.
+ * - Euler's Identity e^{iθ} = cos θ + i sin θ and the Cauchy C^∞ non-analytic counterexample.
  *
  * @author Kenan AY
  */
@@ -127,9 +127,9 @@ export const TAYLOR_CONVERGENCE_MODELS: Record<
     stepX: 0.1,
     convergesToFunction: true,
     theoremNoteTr:
-      'Thomas 10.9 Örnek 1 & 4 (s. 632–634): f^(n+1)(t) = e^t artan olduğundan [0, x] aralığında |f^(n+1)(t)| ≤ M = e^max(0,x) olur. Teorem 24 uyarınca |R_n(x)| ≤ M |x|^(n+1)/(n+1)! → 0 olduğundan Maclaurin serisi her x ∈ ℝ için e^x fonksiyonuna yakınsar.',
+      '§10.9 Örnek 1 & 4: f^(n+1)(t) = e^t artan olduğundan [0, x] aralığında |f^(n+1)(t)| ≤ M = e^max(0,x) olur. Teorem 24 uyarınca |R_n(x)| ≤ M |x|^(n+1)/(n+1)! → 0 olduğundan Maclaurin serisi her x ∈ ℝ için e^x fonksiyonuna yakınsar.',
     theoremNoteEn:
-      'Thomas 10.9 Examples 1 & 4 (pp. 632–634): Since f^(n+1)(t) = e^t is increasing, |f^(n+1)(t)| ≤ M = e^max(0,x) between 0 and x. By Theorem 24, |R_n(x)| ≤ M |x|^(n+1)/(n+1)! → 0, proving the series converges to e^x for all real x.',
+      '§10.9 Examples 1 & 4: Since f^(n+1)(t) = e^t is increasing, |f^(n+1)(t)| ≤ M = e^max(0,x) between 0 and x. By Theorem 24, |R_n(x)| ≤ M |x|^(n+1)/(n+1)! → 0, proving the series converges to e^x for all real x.',
   },
   'remainder-sin': {
     id: 'remainder-sin',
@@ -148,9 +148,9 @@ export const TAYLOR_CONVERGENCE_MODELS: Record<
     stepX: 0.1,
     convergesToFunction: true,
     theoremNoteTr:
-      'Thomas 10.9 Örnek 2 (s. 633): sin x fonksiyonunun tüm türevleri ±sin t veya ±cos t olduğundan her gerçek t için |f^(n+1)(t)| ≤ M = 1 sağlanır. Teorem 24 ile |R_n(x)| ≤ |x|^(n+1)/(n+1)! → 0 elde edilir.',
+      '§10.9 Örnek 2: sin x fonksiyonunun tüm türevleri ±sin t veya ±cos t olduğundan her gerçek t için |f^(n+1)(t)| ≤ M = 1 sağlanır. Teorem 24 ile |R_n(x)| ≤ |x|^(n+1)/(n+1)! → 0 elde edilir.',
     theoremNoteEn:
-      'Thomas 10.9 Example 2 (p. 633): Because every derivative of sin x is ±sin t or ±cos t, |f^(n+1)(t)| ≤ M = 1 for all real t. Theorem 24 yields |R_n(x)| ≤ |x|^(n+1)/(n+1)! → 0.',
+      '§10.9 Example 2: Because every derivative of sin x is ±sin t or ±cos t, |f^(n+1)(t)| ≤ M = 1 for all real t. Theorem 24 yields |R_n(x)| ≤ |x|^(n+1)/(n+1)! → 0.',
   },
   'remainder-cos': {
     id: 'remainder-cos',
@@ -169,9 +169,9 @@ export const TAYLOR_CONVERGENCE_MODELS: Record<
     stepX: 0.1,
     convergesToFunction: true,
     theoremNoteTr:
-      'Thomas 10.9 Örnek 3 (s. 633–634): cos x için de her t ∈ ℝ noktasında |f^(n+1)(t)| ≤ M = 1 geçerlidir. Ayrıca P_{2m}(x) = P_{2m+1}(x) olduğundan 2m dereceli polinomun hatası (2m+1). mertebe kalan formülüyle çok daha keskin sınırlanır!',
+      '§10.9 Örnek 3: cos x için de her t ∈ ℝ noktasında |f^(n+1)(t)| ≤ M = 1 geçerlidir. Ayrıca P_{2m}(x) = P_{2m+1}(x) olduğundan 2m dereceli polinomun hatası (2m+1). mertebe kalan formülüyle çok daha keskin sınırlanır!',
     theoremNoteEn:
-      'Thomas 10.9 Example 3 (pp. 633–634): For cos x, |f^(n+1)(t)| ≤ M = 1 holds everywhere. Moreover, because P_{2m}(x) = P_{2m+1}(x), the error of the degree-2m polynomial is bounded even more tightly using order 2m+1!',
+      '§10.9 Example 3: For cos x, |f^(n+1)(t)| ≤ M = 1 holds everywhere. Moreover, because P_{2m}(x) = P_{2m+1}(x), the error of the degree-2m polynomial is bounded even more tightly using order 2m+1!',
   },
   'cauchy-nonanalytic-trap': {
     id: 'cauchy-nonanalytic-trap',
@@ -258,7 +258,7 @@ function evaluateTermAtOrder(
 }
 
 /**
- * Runs the pure mathematical simulation for Thomas 10.9 Convergence of Taylor Series.
+ * Runs the pure mathematical simulation for §10.9 Convergence of Taylor Series.
  */
 export function simulateTaylorConvergence(
   input: TaylorConvergenceSimulationInput

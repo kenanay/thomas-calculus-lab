@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 8.4 - Trigonometric Substitutions
+ * Chapter 8.4 - Trigonometric Substitutions
  *
  * Mathematical Foundations:
  * 1. Form \sqrt{a^2 - x^2}:
@@ -90,8 +90,8 @@ export const TRIG_SUB_MODELS: Record<TrigSubModelId, TrigSubModelMeta> = {
     antiderivativeLatex: 'F(x) = \\frac{a^2}{2}\\arcsin\\left(\\frac{x}{a}\\right) + \\frac{x}{2}\\sqrt{a^2 - x^2}',
     strategyTr: '√(a² - x²) terimi için x = a sin(θ) seçilerek 1 - sin²(θ) = cos²(θ) özdeşliğiyle karekök kaldırılır.',
     strategyEn: 'For √(a² - x²), substitute x = a sin(θ) to eliminate the radical via 1 - sin²(θ) = cos²(θ).',
-    descriptionTr: 'Thomas 8.4 Örnek 1 & Çeyrek Daire Alanı: [0, 2] aralığında kesin değer π ≈ 3.141593.',
-    descriptionEn: 'Thomas 8.4 Example 1 & Quarter-Circle Area: Exact value on [0, 2] is π ≈ 3.141593.',
+    descriptionTr: '§8.4 Örnek 1 & Çeyrek Daire Alanı: [0, 2] aralığında kesin değer π ≈ 3.141593.',
+    descriptionEn: '§8.4 Example 1 & Quarter-Circle Area: Exact value on [0, 2] is π ≈ 3.141593.',
     defaultA: 2,
     defaultH: 0,
     defaultLower: 0,
@@ -113,8 +113,8 @@ export const TRIG_SUB_MODELS: Record<TrigSubModelId, TrigSubModelMeta> = {
     antiderivativeLatex: 'F(x) = \\frac{x}{a^2\\sqrt{a^2 + x^2}}',
     strategyTr: '√(a² + x²) terimi için x = a tan(θ) seçilerek 1 + tan²(θ) = sec²(θ) özdeşliğiyle payda sadeleştirilir.',
     strategyEn: 'For √(a² + x²), substitute x = a tan(θ) to eliminate the radical via 1 + tan²(θ) = sec²(θ).',
-    descriptionTr: 'Thomas 8.4 Örnek 2: [0, 1] aralığında a=1 için kesin değer 1/√2 ≈ 0.707107.',
-    descriptionEn: 'Thomas 8.4 Example 2: Exact value on [0, 1] for a=1 is 1/√2 ≈ 0.707107.',
+    descriptionTr: '§8.4 Örnek 2: [0, 1] aralığında a=1 için kesin değer 1/√2 ≈ 0.707107.',
+    descriptionEn: '§8.4 Example 2: Exact value on [0, 1] for a=1 is 1/√2 ≈ 0.707107.',
     defaultA: 1,
     defaultH: 0,
     defaultLower: 0,
@@ -136,8 +136,8 @@ export const TRIG_SUB_MODELS: Record<TrigSubModelId, TrigSubModelMeta> = {
     antiderivativeLatex: 'F(x) = \\frac{1}{a}\\operatorname{arcsec}\\left(\\frac{x}{a}\\right) = \\frac{1}{a}\\arccos\\left(\\frac{a}{x}\\right)',
     strategyTr: '√(x² - a²) terimi için x = a sec(θ) seçilerek sec²(θ) - 1 = tan²(θ) özdeşliğiyle karekök basitleştirilir.',
     strategyEn: 'For √(x² - a²), substitute x = a sec(θ) to eliminate the radical via sec²(θ) - 1 = tan²(θ).',
-    descriptionTr: 'Thomas 8.4 Örnek 3: [2, 4] aralığında a=2 için kesin değer π/6 ≈ 0.523599.',
-    descriptionEn: 'Thomas 8.4 Example 3: Exact value on [2, 4] for a=2 is π/6 ≈ 0.523599.',
+    descriptionTr: '§8.4 Örnek 3: [2, 4] aralığında a=2 için kesin değer π/6 ≈ 0.523599.',
+    descriptionEn: '§8.4 Example 3: Exact value on [2, 4] for a=2 is π/6 ≈ 0.523599.',
     defaultA: 2,
     defaultH: 0,
     defaultLower: 2,
@@ -159,8 +159,8 @@ export const TRIG_SUB_MODELS: Record<TrigSubModelId, TrigSubModelMeta> = {
     antiderivativeLatex: 'F(x) = \\ln\\left((x - 1) + \\sqrt{(x - 1)^2 + 4}\\right)',
     strategyTr: 'Kök içi tam kareye tamamlanarak (x - 1)² + 4 biçimine getirilir, ardından u = x - 1 değişkenine tanjant dönüşümü uygulanır.',
     strategyEn: 'Complete the square inside the radical to form (x - 1)² + 4, then apply tangent substitution to u = x - 1.',
-    descriptionTr: 'Thomas 8.4 Örnek 4: [1, 3] aralığında kesin değer ln(1 + √2) ≈ 0.881374.',
-    descriptionEn: 'Thomas 8.4 Example 4: Exact value on [1, 3] is ln(1 + √2) ≈ 0.881374.',
+    descriptionTr: '§8.4 Örnek 4: [1, 3] aralığında kesin değer ln(1 + √2) ≈ 0.881374.',
+    descriptionEn: '§8.4 Example 4: Exact value on [1, 3] is ln(1 + √2) ≈ 0.881374.',
     defaultA: 2,
     defaultH: 1,
     defaultLower: 1,

@@ -70,7 +70,7 @@ export function InverseLab({locale}: InverseLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §1.6 (s. 41)</span>
+          <span className="source-tag">§1.6</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Log-Likelihood & Cross-Entropy Kaybı'

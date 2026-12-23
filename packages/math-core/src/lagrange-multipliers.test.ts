@@ -5,7 +5,7 @@ import {
   listLagrangeModels
 } from './lagrange-multipliers';
 
-describe('lagrange-multipliers pure math engine (Thomas 14.8)', () => {
+describe('lagrange-multipliers pure math engine (§14.8)', () => {
   it('lists 4 canonical Lagrange multiplier models', () => {
     const models = listLagrangeModels();
     expect(models).toHaveLength(4);
@@ -17,7 +17,7 @@ describe('lagrange-multipliers pure math engine (Thomas 14.8)', () => {
     ]);
   });
 
-  it('reproduces Thomas §14.8 Example 1 max (2, 1) with f = 2, λ = 2 and min (-2, 1) with f = -2, λ = -2', () => {
+  it('reproduces §14.8 Example 1 max (2, 1) with f = 2, λ = 2 and min (-2, 1) with f = -2, λ = -2', () => {
     const maxRes = evaluateLagrangeMultiplier({
       modelId: 'thomas-ex1-hyperbola-ellipse',
       angleDeg: 45

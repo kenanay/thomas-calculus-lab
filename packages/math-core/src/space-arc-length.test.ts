@@ -5,8 +5,8 @@ import {
   listSpaceArcLengthModels
 } from './space-arc-length';
 
-describe('space-arc-length math-core (Thomas 13.3)', () => {
-  it('lists all 4 canonical Thomas 13.3 space arc length models', () => {
+describe('space-arc-length math-core (§13.3)', () => {
+  it('lists all 4 canonical §13.3 space arc length models', () => {
     const models = listSpaceArcLengthModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -17,7 +17,7 @@ describe('space-arc-length math-core (Thomas 13.3)', () => {
     ]);
   });
 
-  it('evaluates helix-345 golden values at t = 1.00, n = 8 (Thomas Ex. 1 & 3)', () => {
+  it('evaluates helix-345 golden values at t = 1.00, n = 8 (Ex. 1 & 3)', () => {
     const res = evaluateSpaceArcLength({
       modelId: 'helix-345',
       parameterT: 1.0,

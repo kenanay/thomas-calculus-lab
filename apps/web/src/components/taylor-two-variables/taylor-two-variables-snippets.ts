@@ -4,7 +4,7 @@ export const TAYLOR_2D_GOLDEN_OUTPUT = `ExpCos: T1=1.400000, T2=1.460000, true=1
 LogisticNewton: T1=0.676521, T2=0.894691, true=0.899355, |E2|=0.004665, newton=(-0.912726, -0.706363)`;
 
 export const TAYLOR_2D_SNIPPETS: Record<Taylor2DSnippetLang, string> = {
-  python: `# Kenan AY - Thomas' Calculus 13e §14.9 Taylor's Formula for Two Variables
+  python: `# Kenan AY - §14.9 Taylor's Formula for Two Variables
 import math
 
 def sigmoid(u: float) -> float:
@@ -39,7 +39,7 @@ if __name__ == "__main__":
     eval_exp_cos(0.0, 0.0, 0.4, 0.2)
     eval_logistic(0.5, 0.5, -0.4, -0.3)`,
 
-  typescript: `// Kenan AY - Thomas' Calculus 13e §14.9 Taylor's Formula for Two Variables
+  typescript: `// Kenan AY - §14.9 Taylor's Formula for Two Variables
 const sigmoid = (u: number): number => 1 / (1 + Math.exp(-u));
 
 function evalExpCos(x0: number, y0: number, h: number, k: number): void {
@@ -76,7 +76,7 @@ function evalLogistic(x0: number, y0: number, h: number, k: number): void {
 evalExpCos(0.0, 0.0, 0.4, 0.2);
 evalLogistic(0.5, 0.5, -0.4, -0.3);`,
 
-  cpp: `// Kenan AY - Thomas' Calculus 13e §14.9 Taylor's Formula for Two Variables
+  cpp: `// Kenan AY - §14.9 Taylor's Formula for Two Variables
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -121,7 +121,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Kenan AY - Thomas' Calculus 13e §14.9 Taylor's Formula for Two Variables
+  rust: `// Kenan AY - §14.9 Taylor's Formula for Two Variables
 fn sigmoid(u: f64) -> f64 {
     1.0 / (1.0 + (-u).exp())
 }

@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 8.3 - Trigonometric Integrals
+ * Section 8.3 - Trigonometric Integrals
  * Polyglot code benchmarks in Python, TypeScript, C++17, and Rust.
  *
  * All implementations evaluate identical cases:
@@ -29,7 +29,7 @@ export const TRIG_INTEGRAL_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'r
     descriptionTr: 'Python 3 ile trigonometrik integraller, tek/çift kuvvet stratejileri, yarım açı ve ortogonallik hesabı.',
     descriptionEn: 'Python 3 evaluation of trigonometric integrals, odd/even strategies, half-angle formulas, and orthogonality.',
     code: `"""
-Thomas' Calculus 13e Section 8.3 - Trigonometric Integrals
+Section 8.3 - Trigonometric Integrals
 Golden Cases:
 1. Odd Sine: int_0^(pi/2) sin^3(x) cos^2(x) dx = 2/15 ≈ 0.133333
 2. Odd Cosine: int_0^(pi/2) cos^3(x) dx = 2/3 ≈ 0.666667
@@ -97,7 +97,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tam tipli analitik trigonometrik integrasyon ve türev doğrulaması.',
     descriptionEn: 'TypeScript strongly-typed analytical trigonometric integration and derivative validation.',
     code: `/**
- * Thomas' Calculus 13e Section 8.3 - Trigonometric Integrals
+ * Section 8.3 - Trigonometric Integrals
  * Developer: Kenan AY
  */
 
@@ -154,7 +154,7 @@ console.log('5. FTC Error:', verifyFTC().err.toExponential(2));
     descriptionTr: 'C++17 std::sin, std::cos ve lambda ifadeleriyle yüksek performanslı analitik hesaplama.',
     descriptionEn: 'High-performance analytical computation with C++17 std::sin, std::cos and lambdas.',
     code: `/**
- * Thomas' Calculus 13e Section 8.3 - Trigonometric Integrals
+ * Section 8.3 - Trigonometric Integrals
  * Developer: Kenan AY
  * Compile: g++ -O3 -std=c++17 trigonometric_integrals.cpp -o trig_integrals
  */
@@ -217,7 +217,7 @@ int main() {
     filename: 'trigonometric_integrals.rs',
     descriptionTr: 'Rust ile sıfır maliyetli soyutlama ve güvenli analitik trigonometrik integrasyon.',
     descriptionEn: 'Zero-cost abstractions and memory-safe analytical trigonometric integration in Rust.',
-    code: `//! Thomas' Calculus 13e Section 8.3 - Trigonometric Integrals
+    code: `//! Section 8.3 - Trigonometric Integrals
 //! Developer: Kenan AY
 //! Compile: rustc --opt-level=3 trigonometric_integrals.rs
 

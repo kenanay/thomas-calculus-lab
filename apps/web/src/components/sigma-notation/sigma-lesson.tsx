@@ -24,7 +24,7 @@ export function SigmaLesson({ locale }: SigmaLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Sigma Gösterimi ve Riemann Limitleri'
             : '📚 15-Layer Pedagogy: Sigma Notation & Limits of Finite Sums'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §5.2 (s. 309–316)"}</span>
+        <span className="source-tag">{"§5.2"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -148,7 +148,7 @@ export function SigmaLesson({ locale }: SigmaLessonProps) {
               {isTr ? 'KATMAN 5 · CEBİRSEL DOĞRUSALLIK KURALLARI' : 'LAYER 5 · ALGEBRA RULES FOR FINITE SUMS'}
             </span>
             <h3 className="text-base font-bold text-slate-100 mb-2">
-              {isTr ? 'Thomas Teorem 1: Toplamın 3 Temel Kuralı' : 'Thomas Theorem 1: 3 Basic Rules of Summation'}
+              {isTr ? 'Teorem 1: Toplamın 3 Temel Kuralı' : 'Theorem 1: 3 Basic Rules of Summation'}
             </h3>
             <ul className="list-disc pl-5 space-y-2 text-xs">
               <li>
@@ -220,10 +220,10 @@ export function SigmaLesson({ locale }: SigmaLessonProps) {
             </div>
           </div>
 
-          {/* Layer 9: Thomas Canonical Parabola Example (s. 313) */}
+          {/* Layer 9: Kalkülüs Canonical Parabola Example */}
           <div className="rounded-xl border border-slate-700 bg-slate-900/60 p-5">
             <span className="text-xs font-bold uppercase tracking-wider text-amber-400 block mb-1">
-              {isTr ? 'KATMAN 9 · THOMAS KANONİK PARABOL ÖRNEĞİ (s. 313)' : 'LAYER 9 · THOMAS CANONICAL PARABOLA (p. 313)'}
+              {isTr ? 'KATMAN 9 · Kalkülüs KANONİK PARABOL ÖRNEĞİ' : 'LAYER 9 · Kalkülüs CANONICAL PARABOLA'}
             </span>
             <h3 className="text-base font-bold text-slate-100 mb-2">
               {"f(x) = x^2, \\quad [0, 1] \\implies R_n = \\frac{1}{3} + \\frac{1}{2n} + \\frac{1}{6n^2}"}
@@ -380,8 +380,8 @@ export function SigmaLesson({ locale }: SigmaLessonProps) {
             </span>
             <p className="text-xs text-slate-400">
               {isTr
-                ? "Geliştirici: Kenan AY · Thomas' Calculus 13e Bölüm 5.2 (s. 309–316) referans alınarak bağımsız açık öğrenme laboratuvarı olarak üretilmiştir. Kullanıcı verisi tutulmaz, tüm durum sayfa belleğinde yaşar."
-                : "Developer: Kenan AY · Engineered as an independent open educational laboratory referencing Thomas' Calculus 13e Chapter 5.2 (pp. 309–316). Operates strictly in page memory without cookies or tracking."}
+                ? "Geliştirici: Kenan AY · Bölüm 5.2 referans alınarak bağımsız açık öğrenme laboratuvarı olarak üretilmiştir. Kullanıcı verisi tutulmaz, tüm durum sayfa belleğinde yaşar."
+                : "Developer: Kenan AY · Engineered as an independent open educational laboratory referencing Chapter 5.2. Operates strictly in page memory without cookies or tracking."}
             </p>
           </div>
         </div>

@@ -61,8 +61,8 @@ export function NewtonCodeTabs({ locale }: NewtonCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? "Her kod örneği Thomas 13e Bölüm 4.7 altın durumunu bağımsız olarak hesaplar: f(x) = x² - 2 fonksiyonunda x₀ = 1.0 başlangıç tahmini ile x_{n+1} = 0.5(x_n + 2/x_n) Babil karesel yakınsamasını işletir ve √2 kökünü 1e-12 toleransla 4 adımda doğrular."
-              : "Each code snippet independently computes the Thomas 13e Section 4.7 golden case: for f(x) = x² - 2 starting at x₀ = 1.0, executing Babylonian quadratic convergence x_{n+1} = 0.5(x_n + 2/x_n) and verifying root √2 within 1e-12 in 4 steps."}
+              ? "Her kod örneği Bölüm 4.7 altın durumunu bağımsız olarak hesaplar: f(x) = x² - 2 fonksiyonunda x₀ = 1.0 başlangıç tahmini ile x_{n+1} = 0.5(x_n + 2/x_n) Babil karesel yakınsamasını işletir ve √2 kökünü 1e-12 toleransla 4 adımda doğrular."
+              : "Each code snippet independently computes the Section 4.7 golden case: for f(x) = x² - 2 starting at x₀ = 1.0, executing Babylonian quadratic convergence x_{n+1} = 0.5(x_n + 2/x_n) and verifying root √2 within 1e-12 in 4 steps."}
           </p>
         </div>
       </header>

@@ -5,7 +5,7 @@ BoxQuadratic8: exact=32.000000, vox8=31.875000, occ=512, err=0.125000
 OccupancyDome16: exact=0.523599, vox16=0.526611, occ=2157, err=0.003013`;
 
 export const TRIPLE_RECT_SNIPPETS: Record<TripleRectSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.5 — Triple Integrals in Rectangular Coordinates
+  python: `# §15.5 — Triple Integrals in Rectangular Coordinates
 # Author: Kenan AY | Verified 6-decimal golden parity
 import math
 
@@ -57,7 +57,7 @@ if __name__ == "__main__":
     d_exact = math.pi / 6.0
     print(f"OccupancyDome16: exact={d_exact:.6f}, vox16={d_sum:.6f}, occ={d_occ}, err={abs(d_sum - d_exact):.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §15.5 — Triple Integrals in Rectangular Coordinates
+  typescript: `// §15.5 — Triple Integrals in Rectangular Coordinates
 // Author: Kenan AY | Verified 6-decimal golden parity
 const EPS = 1e-12;
 
@@ -120,7 +120,7 @@ console.log(
   \`OccupancyDome16: exact=\${dExact.toFixed(6)}, vox16=\${d.total.toFixed(6)}, occ=\${d.occ}, err=\${Math.abs(d.total - dExact).toFixed(6)}\`
 );`,
 
-  cpp: `// Thomas' Calculus 13e §15.5 — Triple Integrals in Rectangular Coordinates
+  cpp: `// §15.5 — Triple Integrals in Rectangular Coordinates
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -std=c++17 -O2)
 #include <cmath>
 #include <iomanip>
@@ -191,7 +191,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.5 — Triple Integrals in Rectangular Coordinates
+  rust: `// §15.5 — Triple Integrals in Rectangular Coordinates
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

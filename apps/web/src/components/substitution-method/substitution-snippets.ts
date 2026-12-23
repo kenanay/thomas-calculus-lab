@@ -1,7 +1,7 @@
 /**
  * @file substitution-snippets.ts
  * @description Polyglot code examples (Python, TypeScript, C++17, Rust)
- * calculating the golden case for Thomas' Calculus 13e Section 5.5:
+ * calculating the golden case for Section 5.5:
  * "Indefinite Integrals and the Substitution Method"
  * Model: \int 2x \sqrt{1 + x^2} dx, substitution u = 1 + x^2, du = 2x dx
  * Antiderivative: F(x) = (2/3)(1 + x^2)^{3/2} + C
@@ -39,7 +39,7 @@ export const SUBSTITUTION_POLYGLOT_SNIPPETS: Record<'python' | 'typescript' | 'c
     descriptionTr: 'Python 3 ile u-ikamesi dönüşümü, ters türev F(x) ve merkezi fark bölümüyle türev sağlama doğrulaması.',
     descriptionEn: 'Python 3 calculation of u-substitution, antiderivative F(x), and central difference derivative verification.',
     code: `"""
-Thomas' Calculus 13e Section 5.5 - Indefinite Integrals and the Substitution Method
+Section 5.5 - Indefinite Integrals and the Substitution Method
 Model: \\int 2x \\sqrt{1 + x^2} dx, u = 1 + x^2, du = 2x dx
 Developer: Kenan AY
 """
@@ -70,7 +70,7 @@ if __name__ == "__main__":
     num_deriv = numerical_derivative(F, x)
     def_integral = F(1.0) - F(0.0)
 
-    print("=== Thomas' Calculus 5.5: Substitution Golden Case ===")
+    print("=== 5.5: Substitution Golden Case ===")
     print(f"1. Transformed variable u(1.0) = {u_val:.6f} (Exact: 2.0)")
     print(f"2. Original Integrand f(1.0) = {exact_f:.6f} (Exact: 2*sqrt(2) ≈ 2.828427)")
     print(f"3. Antiderivative F(1.0) = {antideriv:.6f} (Exact: 4*sqrt(2)/3 ≈ 1.885618)")
@@ -85,7 +85,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli u-ikamesi adımları, analitik ilkel fonksiyon ve türev doğrulaması.',
     descriptionEn: 'Type-safe TypeScript implementation of u-substitution steps, analytical antiderivative, and derivative check.',
     code: `/**
- * Thomas' Calculus 13e Section 5.5 - Indefinite Integrals and the Substitution Method
+ * Section 5.5 - Indefinite Integrals and the Substitution Method
  * Model: \\int 2x \\sqrt{1 + x^2} dx, u = 1 + x^2, du = 2x dx
  * Developer: Kenan AY
  */
@@ -126,7 +126,7 @@ console.log(\`Definite Integral [0, 1] = \${defIntegral.toFixed(6)}\`); // 1.218
     descriptionTr: 'C++17 standardında yüksek hassasiyetli değişken değiştirme hesabı ve merkezi fark türev doğrulaması.',
     descriptionEn: 'High-precision C++17 implementation of the substitution method and central difference derivative test.',
     code: `/**
- * Thomas' Calculus 13e Section 5.5 - Indefinite Integrals and the Substitution Method
+ * Section 5.5 - Indefinite Integrals and the Substitution Method
  * Model: \\int 2x \\sqrt{1 + x^2} dx, u = 1 + x^2, du = 2x dx
  * Developer: Kenan AY
  */
@@ -177,7 +177,7 @@ int main() {
     descriptionTr: 'Rust ile bellek güvenli ve sıfır maliyetli soyutlamayla u-ikamesi ve türev denetimi.',
     descriptionEn: 'Zero-cost, memory-safe Rust implementation of u-substitution and derivative verification.',
     code: `/**
- * Thomas' Calculus 13e Section 5.5 - Indefinite Integrals and the Substitution Method
+ * Section 5.5 - Indefinite Integrals and the Substitution Method
  * Model: \\int 2x \\sqrt{1 + x^2} dx, u = 1 + x^2, du = 2x dx
  * Developer: Kenan AY
  */

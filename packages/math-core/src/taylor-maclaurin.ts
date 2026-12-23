@@ -1,13 +1,13 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.8: Taylor and Maclaurin Series
+ * Chapter 10.8: Taylor and Maclaurin Series
  * (Taylor ve Maclaurin Serileri, pp. 626–630)
  *
  * Pure mathematical engine separated from presentation.
  * Implements:
- * - Series Representations (p. 626): c_k = f^{(k)}(a) / k!
- * - Taylor Series at x = a and Maclaurin Series at a = 0 (p. 627):
+ * - Series Representations: c_k = f^{(k)}(a) / k!
+ * - Taylor Series at x = a and Maclaurin Series at a = 0:
  *   ∑_{k=0}^∞ [f^{(k)}(a) / k!] (x - a)^k
- * - Taylor Polynomial of Order n (p. 628):
+ * - Taylor Polynomial of Order n:
  *   P_n(x) = ∑_{k=0}^n [f^{(k)}(a) / k!] (x - a)^k
  *   including the distinction between order n and polynomial degree (Example 3, cos x).
  *
@@ -139,9 +139,9 @@ export const TAYLOR_MACLAURIN_MODELS: Record<
     plotYMin: -0.5,
     plotYMax: 8.0,
     theoremNoteTr:
-      'Thomas 10.8 Örnek 2 (s. 628): f(x) = e^x fonksiyonunun her mertebeden türevi f^(k)(x) = e^x olduğundan a = 0 merkezinde f^(k)(0) = 1 olur ve n. mertebe Maclaurin polinomu P_n(x) = 1 + x + x²/2! + ... + x^n/n! biçimini alır.',
+      '§10.8 Örnek 2: f(x) = e^x fonksiyonunun her mertebeden türevi f^(k)(x) = e^x olduğundan a = 0 merkezinde f^(k)(0) = 1 olur ve n. mertebe Maclaurin polinomu P_n(x) = 1 + x + x²/2! + ... + x^n/n! biçimini alır.',
     theoremNoteEn:
-      'Thomas 10.8 Example 2 (p. 628): Since every derivative of f(x) = e^x is f^(k)(x) = e^x, at a = 0 we have f^(k)(0) = 1, giving the order-n Maclaurin polynomial P_n(x) = 1 + x + x²/2! + ... + x^n/n!.',
+      '§10.8 Example 2: Since every derivative of f(x) = e^x is f^(k)(x) = e^x, at a = 0 we have f^(k)(0) = 1, giving the order-n Maclaurin polynomial P_n(x) = 1 + x + x²/2! + ... + x^n/n!.',
   },
   'maclaurin-sin': {
     id: 'maclaurin-sin',
@@ -163,9 +163,9 @@ export const TAYLOR_MACLAURIN_MODELS: Record<
     plotYMin: -2.0,
     plotYMax: 2.0,
     theoremNoteTr:
-      'Thomas 10.8 (s. 628): f(x) = sin x için a = 0 noktasında çift türevler f^(2m)(0) = 0 ve tek türevler f^(2m+1)(0) = (-1)^m olduğundan Maclaurin serisi yalnız tek dereceli terimler içerir. Mertebe n arttıkça P_n(x) sinüs dalgasına sarılır.',
+      '§10.8: f(x) = sin x için a = 0 noktasında çift türevler f^(2m)(0) = 0 ve tek türevler f^(2m+1)(0) = (-1)^m olduğundan Maclaurin serisi yalnız tek dereceli terimler içerir. Mertebe n arttıkça P_n(x) sinüs dalgasına sarılır.',
     theoremNoteEn:
-      'Thomas 10.8 (p. 628): For f(x) = sin x at a = 0, even derivatives vanish f^(2m)(0) = 0 while odd derivatives cycle f^(2m+1)(0) = (-1)^m, so the Maclaurin series contains only odd powers of x.',
+      '§10.8: For f(x) = sin x at a = 0, even derivatives vanish f^(2m)(0) = 0 while odd derivatives cycle f^(2m+1)(0) = (-1)^m, so the Maclaurin series contains only odd powers of x.',
   },
   'maclaurin-cos': {
     id: 'maclaurin-cos',
@@ -187,9 +187,9 @@ export const TAYLOR_MACLAURIN_MODELS: Record<
     plotYMin: -2.0,
     plotYMax: 2.0,
     theoremNoteTr:
-      'Thomas 10.8 Örnek 3 (s. 628–629): f(x) = cos x için a = 0’da tek mertebeli türevler sıfır olduğundan P_{2m}(x) ile P_{2m+1}(x) aynı polinomdur! Yani P_{2m+1}(x) polinomunun cebirsel DERECESİ 2m iken Taylor MERTEBESİ 2m+1’dir.',
+      '§10.8 Örnek 3: f(x) = cos x için a = 0’da tek mertebeli türevler sıfır olduğundan P_{2m}(x) ile P_{2m+1}(x) aynı polinomdur! Yani P_{2m+1}(x) polinomunun cebirsel DERECESİ 2m iken Taylor MERTEBESİ 2m+1’dir.',
     theoremNoteEn:
-      'Thomas 10.8 Example 3 (pp. 628–629): Because odd derivatives of cos x at a = 0 are zero, P_{2m}(x) and P_{2m+1}(x) are identical! Thus P_{2m+1}(x) has algebraic DEGREE 2m but Taylor ORDER 2m+1.',
+      '§10.8 Example 3: Because odd derivatives of cos x at a = 0 are zero, P_{2m}(x) and P_{2m+1}(x) are identical! Thus P_{2m+1}(x) has algebraic DEGREE 2m but Taylor ORDER 2m+1.',
   },
   'shifted-taylor-invx': {
     id: 'shifted-taylor-invx',
@@ -211,9 +211,9 @@ export const TAYLOR_MACLAURIN_MODELS: Record<
     plotYMin: -0.2,
     plotYMax: 2.5,
     theoremNoteTr:
-      'Thomas 10.8 Örnek 1 (s. 627): f(x) = 1/x fonksiyonunun a = 2 noktasındaki k. türevi f^(k)(2) = (-1)^k k! / 2^(k+1) olduğundan Taylor katsayısı c_k = (-1)^k / 2^(k+1) olur. Seri |x - 2| < 2 ⟺ (0, 4) açık aralığında 1/x’e yakınsar.',
+      '§10.8 Örnek 1: f(x) = 1/x fonksiyonunun a = 2 noktasındaki k. türevi f^(k)(2) = (-1)^k k! / 2^(k+1) olduğundan Taylor katsayısı c_k = (-1)^k / 2^(k+1) olur. Seri |x - 2| < 2 ⟺ (0, 4) açık aralığında 1/x’e yakınsar.',
     theoremNoteEn:
-      'Thomas 10.8 Example 1 (p. 627): For f(x) = 1/x at a = 2, the k-th derivative is f^(k)(2) = (-1)^k k! / 2^(k+1), giving c_k = (-1)^k / 2^(k+1). The Taylor series converges to 1/x on |x - 2| < 2 ⟺ (0, 4).',
+      '§10.8 Example 1: For f(x) = 1/x at a = 2, the k-th derivative is f^(k)(2) = (-1)^k k! / 2^(k+1), giving c_k = (-1)^k / 2^(k+1). The Taylor series converges to 1/x on |x - 2| < 2 ⟺ (0, 4).',
   },
 };
 
@@ -326,7 +326,7 @@ export function evaluateTaylorPolynomialAtX(
 }
 
 /**
- * Runs the pure mathematical simulation for Thomas 10.8 Taylor and Maclaurin Series.
+ * Runs the pure mathematical simulation for §10.8 Taylor and Maclaurin Series.
  */
 export function simulateTaylorMaclaurin(
   input: TaylorMaclaurinSimulationInput

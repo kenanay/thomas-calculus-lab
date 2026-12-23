@@ -6,7 +6,7 @@ import {
   INVERSE_TRIG_MODELS,
 } from './inverse-trig-derivatives';
 
-describe('Inverse Trigonometric Functions Math Engine (Thomas 3.9)', () => {
+describe('Inverse Trigonometric Functions Math Engine (§3.9)', () => {
   describe('Model Catalog & Metadata', () => {
     it('defines 5 inverse trig models with complete mathematical metadata', () => {
       const keys = Object.keys(INVERSE_TRIG_MODELS);

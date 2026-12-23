@@ -11,7 +11,7 @@ test.describe('Thomas 9.3 Diferansiyel Denklem Uygulamaları Laboratuvarı', () 
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §9.3 (s. 550–555)');
+    await expect(page.locator('body')).toContainText('§9.3');
     await expect(page.locator('body')).toContainText('Karışım Tankları, Newton Soğuma & RL Devreleri');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

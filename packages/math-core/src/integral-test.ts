@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.3: The Integral Test
+ * Chapter 10.3: The Integral Test
  * Pure Mathematical Engine for Positive Decreasing Series, The Integral Test (Theorem 9),
  * p-Series Convergence Threshold (p > 1), Integral Remainder Estimate Bounds,
  * and AI Robbins-Monro SGD Step-Size / Power-Law Tail Truncation Bounds.
@@ -99,8 +99,8 @@ export const INTEGRAL_TEST_MODELS: Record<
 > = {
   'p-series': {
     id: 'p-series',
-    titleTr: 'p-Serisi ve Basel Problemi: ∑ 1 / n^p (Thomas 10.3 Örnek 3 & 6)',
-    titleEn: 'The p-Series & Basel Problem: ∑ 1 / n^p (Thomas 10.3 Ex. 3 & 6)',
+    titleTr: 'p-Serisi ve Basel Problemi: ∑ 1 / n^p (§10.3 Örnek 3 & 6)',
+    titleEn: 'The p-Series & Basel Problem: ∑ 1 / n^p (§10.3 Ex. 3 & 6)',
     categoryTr: 'Teorem 9 / p > 1 Yakınsama Eşiği',
     categoryEn: 'Theorem 9 / p > 1 Convergence Threshold',
     seriesLatex: '\\sum_{n=1}^{\\infty} \\frac{1}{n^p}',
@@ -111,9 +111,9 @@ export const INTEGRAL_TEST_MODELS: Record<
     defaultParamP: 2.0,
     defaultMaxN: 10,
     descriptionTr:
-      'Thomas 10.3 Örnek 3 & 6: f(x) = 1/x^p fonksiyonu p > 0 için pozitif, sürekli ve azalandır. İntegral Testi (Teorem 9) uyarınca seri yalnız ve yalnız p > 1 olduğunda yakınsar. p = 2 (Basel Problemi, S = π²/6 ≈ 1.6449) için integral kalan sınırları 1/(n+1) ≤ R_n ≤ 1/n kıskacını verir.',
+      '§10.3 Örnek 3 & 6: f(x) = 1/x^p fonksiyonu p > 0 için pozitif, sürekli ve azalandır. İntegral Testi (Teorem 9) uyarınca seri yalnız ve yalnız p > 1 olduğunda yakınsar. p = 2 (Basel Problemi, S = π²/6 ≈ 1.6449) için integral kalan sınırları 1/(n+1) ≤ R_n ≤ 1/n kıskacını verir.',
     descriptionEn:
-      'Thomas 10.3 Example 3 & 6: For p > 0, f(x) = 1/x^p is positive, continuous, and decreasing. By the Integral Test (Theorem 9), the p-series converges if and only if p > 1. For p = 2 (Basel Problem, S = π²/6 ≈ 1.6449), the remainder bounds satisfy 1/(n+1) ≤ R_n ≤ 1/n.',
+      '§10.3 Example 3 & 6: For p > 0, f(x) = 1/x^p is positive, continuous, and decreasing. By the Integral Test (Theorem 9), the p-series converges if and only if p > 1. For p = 2 (Basel Problem, S = π²/6 ≈ 1.6449), the remainder bounds satisfy 1/(n+1) ≤ R_n ≤ 1/n.',
     evaluateFx: (x: number, p: number) => Math.pow(Math.max(1e-6, x), -p),
     evaluateTailIntegral: (lowerX: number, p: number) => {
       if (p <= 1.0001) return null;
@@ -123,8 +123,8 @@ export const INTEGRAL_TEST_MODELS: Record<
 
   'atan-cauchy': {
     id: 'atan-cauchy',
-    titleTr: 'Arktanjant Serisi: ∑ 1 / (n² + c²) (Thomas 10.3 Örnek 4)',
-    titleEn: 'Arctangent Series: ∑ 1 / (n² + c²) (Thomas 10.3 Ex. 4)',
+    titleTr: 'Arktanjant Serisi: ∑ 1 / (n² + c²) (§10.3 Örnek 4)',
+    titleEn: 'Arctangent Series: ∑ 1 / (n² + c²) (§10.3 Ex. 4)',
     categoryTr: 'Teorem 9 / Arktanjant Kuyruk İntegrali',
     categoryEn: 'Theorem 9 / Arctangent Tail Integral',
     seriesLatex: '\\sum_{n=1}^{\\infty} \\frac{1}{n^2 + c^2}',
@@ -137,9 +137,9 @@ export const INTEGRAL_TEST_MODELS: Record<
     defaultParamP: 1.0,
     defaultMaxN: 10,
     descriptionTr:
-      'Thomas 10.3 Örnek 4: f(x) = 1/(x² + c²) fonksiyonu x ≥ 1 üzerinde sürekli, pozitif ve azalandır. Has olmayan integrali (1/c)(π/2 - arctan(1/c)) sonlu değerine yakınsadığından seri her c > 0 için yakınsaktır.',
+      '§10.3 Örnek 4: f(x) = 1/(x² + c²) fonksiyonu x ≥ 1 üzerinde sürekli, pozitif ve azalandır. Has olmayan integrali (1/c)(π/2 - arctan(1/c)) sonlu değerine yakınsadığından seri her c > 0 için yakınsaktır.',
     descriptionEn:
-      'Thomas 10.3 Example 4: f(x) = 1/(x² + c²) is continuous, positive, and decreasing on [1, ∞). Because its improper integral converges to (1/c)(π/2 - arctan(1/c)), the series converges for any c > 0.',
+      '§10.3 Example 4: f(x) = 1/(x² + c²) is continuous, positive, and decreasing on [1, ∞). Because its improper integral converges to (1/c)(π/2 - arctan(1/c)), the series converges for any c > 0.',
     evaluateFx: (x: number, c: number) => {
       const safeC = Math.max(0.2, c);
       return 1 / (x * x + safeC * safeC);
@@ -152,8 +152,8 @@ export const INTEGRAL_TEST_MODELS: Record<
 
   'log-harmonic': {
     id: 'log-harmonic',
-    titleTr: 'Logaritmik Seri: ∑ 1 / [(n+1)·ln(n+1)] (Thomas 10.3)',
-    titleEn: 'Logarithmic Series: ∑ 1 / [(n+1)·ln(n+1)] (Thomas 10.3)',
+    titleTr: 'Logaritmik Seri: ∑ 1 / [(n+1)·ln(n+1)] (§10.3)',
+    titleEn: 'Logarithmic Series: ∑ 1 / [(n+1)·ln(n+1)] (§10.3)',
     categoryTr: 'Teorem 9 / ln(ln x) Iraksaması',
     categoryEn: 'Theorem 9 / ln(ln x) Divergence',
     seriesLatex: '\\sum_{n=1}^{\\infty} \\frac{1}{(n+1)\\,\\ln(n+1)}',
@@ -165,9 +165,9 @@ export const INTEGRAL_TEST_MODELS: Record<
     defaultParamP: 1.0,
     defaultMaxN: 10,
     descriptionTr:
-      'Thomas 10.3: a_n = 1/[(n+1)ln(n+1)] terimleri harmonik seriden bile hızlı sıfıra gider; ancak u = ln(x+1) değişken değiştirmesiyle has olmayan integral ln(ln(x+1)) → ∞ olduğundan İntegral Testi uyarınca seri ıraksaktır.',
+      '§10.3: a_n = 1/[(n+1)ln(n+1)] terimleri harmonik seriden bile hızlı sıfıra gider; ancak u = ln(x+1) değişken değiştirmesiyle has olmayan integral ln(ln(x+1)) → ∞ olduğundan İntegral Testi uyarınca seri ıraksaktır.',
     descriptionEn:
-      'Thomas 10.3: Although a_n = 1/[(n+1)ln(n+1)] shrinks faster than 1/n, the substitution u = ln(x+1) shows the improper integral grows as ln(ln(x+1)) → ∞, proving the series diverges.',
+      '§10.3: Although a_n = 1/[(n+1)ln(n+1)] shrinks faster than 1/n, the substitution u = ln(x+1) shows the improper integral grows as ln(ln(x+1)) → ∞, proving the series diverges.',
     evaluateFx: (x: number) => {
       const xp1 = Math.max(1.5, x + 1);
       return 1 / (xp1 * Math.log(xp1));
@@ -177,8 +177,8 @@ export const INTEGRAL_TEST_MODELS: Record<
 
   'exp-damped': {
     id: 'exp-damped',
-    titleTr: 'Üstel Sönümlü Seri: ∑ n·e^(-c·n) (Thomas 10.3 Örnek 5)',
-    titleEn: 'Exponentially Damped Series: ∑ n·e^(-c·n) (Thomas 10.3 Ex. 5)',
+    titleTr: 'Üstel Sönümlü Seri: ∑ n·e^(-c·n) (§10.3 Örnek 5)',
+    titleEn: 'Exponentially Damped Series: ∑ n·e^(-c·n) (§10.3 Ex. 5)',
     categoryTr: 'Teorem 9 / Kısmi İntegrasyon Kuyruğu',
     categoryEn: 'Theorem 9 / Integration by Parts Tail',
     seriesLatex: '\\sum_{n=1}^{\\infty} n e^{-c n} \\quad (c > 0)',
@@ -191,9 +191,9 @@ export const INTEGRAL_TEST_MODELS: Record<
     defaultParamP: 1.0,
     defaultMaxN: 10,
     descriptionTr:
-      'Thomas 10.3 Örnek 5: f(x) = x·e^(-cx) fonksiyonu f’(x) = (1 - cx)e^(-cx) < 0 olduğundan x > 1/c için azalandır. Kısmi integrasyonla kuyruk integrali ((cn+1)/c²)e^(-cn) sonlu değerini verir ve seri üstel hızla yakınsar.',
+      '§10.3 Örnek 5: f(x) = x·e^(-cx) fonksiyonu f’(x) = (1 - cx)e^(-cx) < 0 olduğundan x > 1/c için azalandır. Kısmi integrasyonla kuyruk integrali ((cn+1)/c²)e^(-cn) sonlu değerini verir ve seri üstel hızla yakınsar.',
     descriptionEn:
-      'Thomas 10.3 Example 5: Since f’(x) = (1 - cx)e^(-cx) < 0 for x > 1/c, f(x) = x·e^(-cx) is decreasing. Integration by parts yields a finite tail integral ((cn+1)/c²)e^(-cn), proving rapid convergence.',
+      '§10.3 Example 5: Since f’(x) = (1 - cx)e^(-cx) < 0 for x > 1/c, f(x) = x·e^(-cx) is decreasing. Integration by parts yields a finite tail integral ((cn+1)/c²)e^(-cn), proving rapid convergence.',
     evaluateFx: (x: number, c: number) => {
       const safeC = Math.max(0.3, c);
       return x * Math.exp(-safeC * x);

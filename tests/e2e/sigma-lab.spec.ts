@@ -30,7 +30,7 @@ test.describe('Thomas 5.2 Sigma Gösterimi ve Sonlu Toplamların Limitleri Labor
 
     // Switch to Riemann Limits mode
     await studio.getByRole('button', { name: /lim R_n/ }).click();
-    await expect(studio).toContainText('Thomas Kanonik Parabolü');
+    await expect(studio).toContainText('Kalkülüs Kanonik Parabolü');
     await expect(studio).toContainText('R_n = \\frac{1}{3} + \\frac{1}{2n} + \\frac{1}{6n^2}');
     await expect(studio).toContainText('0.38500'); // n=10
     await expect(studio).toContainText('0.33333'); // Exact limit

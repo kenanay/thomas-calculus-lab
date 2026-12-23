@@ -5,7 +5,7 @@ import {
   listQuadricSurfaceModels
 } from './quadric-surfaces';
 
-describe('quadric-surfaces math-core (Thomas 12.6)', () => {
+describe('quadric-surfaces math-core (§12.6)', () => {
   it('lists all 4 canonical quadric surface models', () => {
     const models = listQuadricSurfaceModels();
     expect(models).toHaveLength(4);
@@ -17,7 +17,7 @@ describe('quadric-surfaces math-core (Thomas 12.6)', () => {
     ]);
   });
 
-  it('evaluates ellipsoid-level-surface golden values at s = 1.00 (Thomas Ex. 2)', () => {
+  it('evaluates ellipsoid-level-surface golden values at s = 1.00 (Ex. 2)', () => {
     const res = evaluateQuadricSurface({
       modelId: 'ellipsoid-level-surface',
       parameterS: 1.0
@@ -31,7 +31,7 @@ describe('quadric-surfaces math-core (Thomas 12.6)', () => {
     expect(res.gaussianCurvatureProduct).toBeCloseTo(1 / 9, 6);
   });
 
-  it('evaluates elliptic-paraboloid-bowl golden values at s = 1.00 (Thomas Table 12.1)', () => {
+  it('evaluates elliptic-paraboloid-bowl golden values at s = 1.00 (Calculus Table 12.1)', () => {
     const res = evaluateQuadricSurface({
       modelId: 'elliptic-paraboloid-bowl',
       parameterS: 1.0
@@ -44,7 +44,7 @@ describe('quadric-surfaces math-core (Thomas 12.6)', () => {
     expect(res.gaussianCurvatureProduct).toBeCloseTo(1 / 9, 6);
   });
 
-  it('evaluates hyperbolic-paraboloid-saddle golden values at s = 1.00 (Thomas Ex. 4)', () => {
+  it('evaluates hyperbolic-paraboloid-saddle golden values at s = 1.00 (Ex. 4)', () => {
     const res = evaluateQuadricSurface({
       modelId: 'hyperbolic-paraboloid-saddle',
       parameterS: 1.0
@@ -57,7 +57,7 @@ describe('quadric-surfaces math-core (Thomas 12.6)', () => {
     expect(res.gaussianCurvatureProduct).toBeCloseTo(-0.25, 6);
   });
 
-  it('evaluates hyperboloid-one-sheet golden values at s = 1.00 (Thomas Ex. 3)', () => {
+  it('evaluates hyperboloid-one-sheet golden values at s = 1.00 (Ex. 3)', () => {
     const res = evaluateQuadricSurface({
       modelId: 'hyperboloid-one-sheet',
       parameterS: 1.0

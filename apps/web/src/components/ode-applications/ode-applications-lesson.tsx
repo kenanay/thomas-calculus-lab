@@ -107,7 +107,7 @@ export function OdeApplicationsLesson({ locale }: LessonProps) {
             : 'Applications of Differential Equations: Mixture Tanks, Newton’s Cooling, and RL Circuits'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          Thomas’ Calculus 13e, Chapter 9.3, s. 550–555 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
+          Chapter 9.3 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
         </p>
       </div>
 

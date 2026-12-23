@@ -5,8 +5,8 @@ import {
   listMultivariableChainModels
 } from './multivariable-chain-rule';
 
-describe('multivariable-chain-rule math-core (Thomas 14.4)', () => {
-  it('lists all 4 canonical Thomas 14.4 multivariable chain rule models', () => {
+describe('multivariable-chain-rule math-core (§14.4)', () => {
+  it('lists all 4 canonical §14.4 multivariable chain rule models', () => {
     const models = listMultivariableChainModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -17,7 +17,7 @@ describe('multivariable-chain-rule math-core (Thomas 14.4)', () => {
     ]);
   });
 
-  it('evaluates Thomas Ex. 1 (w = xy, x=cos t, y=sin t) matching cos(2t) and central finite difference', () => {
+  it('evaluates Ex. 1 (w = xy, x=cos t, y=sin t) matching cos(2t) and central finite difference', () => {
     const res = evaluateMultivariableChainRule({
       modelId: 'thomas-ex1-two-branch',
       paramT: 0.5,
@@ -30,7 +30,7 @@ describe('multivariable-chain-rule math-core (Thomas 14.4)', () => {
     expect(res.totalDerivPrimary).toBeCloseTo(res.totalDerivPrimaryNumeric, 6);
   });
 
-  it('evaluates Thomas Ex. 2 (3-branch helix w = xy + z) matching cos(2t) + 1', () => {
+  it('evaluates Ex. 2 (3-branch helix w = xy + z) matching cos(2t) + 1', () => {
     const res = evaluateMultivariableChainRule({
       modelId: 'thomas-ex2-three-branch',
       paramT: 0.5,

@@ -8,7 +8,7 @@ import {
   CARBON_K
 } from './exponential-differential';
 
-describe('Thomas 7.2 Exponential Change and Separable Differential Equations (Math Core)', () => {
+describe('§7.2 Exponential Change and Separable Differential Equations (Math Core)', () => {
   it('Model 1 Golden Case: Carbon-14 half-life (5730 yrs) matches analytical percentages', () => {
     const state = calculateDifferentialState('diff-carbon-dating', 100, CARBON_HALF_LIFE, 5730);
 

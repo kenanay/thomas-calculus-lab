@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 2.6
+ * Section 2.6
  * Limits Involving Infinity; Asymptotes of Graphs.
  */
 

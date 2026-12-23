@@ -19,7 +19,7 @@ export function LogarithmLab({ locale }: LogarithmLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §7.1 (s. 420–429)"}</span>
+          <span className="source-tag">{"§7.1"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Log-Likelihood, Çapraz Entropi & Log-Sum-Exp Sayısal Kararlılığı'

@@ -58,7 +58,7 @@ export function FunctionLab({locale}: FunctionLabProps) {
       {/* Hero / Topic Title Banner */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §1.1 (s. 1)</span>
+          <span className="source-tag">§1.1</span>
           <span className="source-tag bridge-tag">{isTr ? 'KÖPRÜ: AI Aktivasyon' : 'BRIDGE: AI Activation'}</span>
         </div>
         <h1 className="topic-title">

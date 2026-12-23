@@ -100,8 +100,8 @@ export function RatioRootTestsLesson({ locale }: RatioRootTestsLessonProps) {
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.5'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.5'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.5'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.5'}
         </span>
         <h2
           id="ratio-root-tests-lesson-heading"
@@ -119,7 +119,7 @@ export function RatioRootTestsLesson({ locale }: RatioRootTestsLessonProps) {
           <h3 className="text-sm font-bold text-emerald-400 uppercase tracking-wider mb-2">
             {isTr
               ? 'Katman 1–3 · Teorem 12: Mutlak Yakınsama (Absolute Convergence)'
-              : 'Layer 1–3 · Theorem 12: Absolute Convergence (Thomas p. 604)'}
+              : 'Layer 1–3 · Theorem 12: Absolute Convergence (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
@@ -140,7 +140,7 @@ export function RatioRootTestsLesson({ locale }: RatioRootTestsLessonProps) {
           <h3 className="text-sm font-bold text-sky-400 uppercase tracking-wider mb-2">
             {isTr
               ? 'Katman 4–6 · Teorem 13: Oran Testi (The Ratio Test)'
-              : 'Layer 4–6 · Theorem 13: The Ratio Test (Thomas p. 605)'}
+              : 'Layer 4–6 · Theorem 13: The Ratio Test (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-2">
             {isTr
@@ -159,7 +159,7 @@ export function RatioRootTestsLesson({ locale }: RatioRootTestsLessonProps) {
           <h3 className="text-sm font-bold text-amber-400 uppercase tracking-wider mb-2">
             {isTr
               ? 'Katman 7–8 · Teorem 14: Kök Testi (The Root Test)'
-              : 'Layer 7–8 · Theorem 14: The Root Test (Thomas p. 607)'}
+              : 'Layer 7–8 · Theorem 14: The Root Test (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-2">
             {isTr

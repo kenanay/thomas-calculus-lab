@@ -7,7 +7,7 @@ export const GREENS_GOLDEN_OUTPUT = [
 ].join('\n');
 
 export const GREENS_SNIPPETS: Record<GreensSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §16.4 — Green's Theorem in the Plane
+  python: `# §16.4 — Green's Theorem in the Plane
 # Author: Kenan AY | Verified 6-decimal golden parity (Python 3)
 import math
 
@@ -68,7 +68,7 @@ if __name__ == "__main__":
     tg_i = rect_interior(lambda x, y: 2.0 * math.pi * math.sin(math.pi * x) * math.sin(math.pi * y), 1.0, 1.0, 12)
     print(f"TaylorGreenCFD12: exact={8.0 / math.pi:.6f}, circB={tg_b:.6f}, circI={tg_i:.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §16.4 — Green's Theorem in the Plane
+  typescript: `// §16.4 — Green's Theorem in the Plane
 // Author: Kenan AY | Verified 6-decimal golden parity
 function segIntegral(
   fieldFn: (x: number, y: number) => [number, number],
@@ -124,7 +124,7 @@ console.log(\`DiskFlux12: exact=\${(1.5 * Math.PI).toFixed(6)}, fluxB=\${dfB.toF
 const tgF = (x: number, y: number): [number, number] => [Math.cos(Math.PI * y) * Math.sin(Math.PI * x), -Math.sin(Math.PI * y) * Math.cos(Math.PI * x)];
 console.log(\`TaylorGreenCFD12: exact=\${(8 / Math.PI).toFixed(6)}, circB=\${rectBoundary(tgF, 1, 1, 12, false).toFixed(6)}, circI=\${rectInterior((x, y) => 2 * Math.PI * Math.sin(Math.PI * x) * Math.sin(Math.PI * y), 1, 1, 12).toFixed(6)}\`);`,
 
-  cpp: `// Thomas' Calculus 13e §16.4 — Green's Theorem in the Plane
+  cpp: `// §16.4 — Green's Theorem in the Plane
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -O2 -std=c++17)
 #include <cmath>
 #include <iomanip>
@@ -187,7 +187,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §16.4 — Green's Theorem in the Plane
+  rust: `// §16.4 — Green's Theorem in the Plane
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

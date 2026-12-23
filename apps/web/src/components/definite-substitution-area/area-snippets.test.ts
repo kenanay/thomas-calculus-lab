@@ -4,7 +4,7 @@ import {
   AREA_POLYGLOT_SNIPPETS,
 } from './area-snippets';
 
-describe('area-snippets (Thomas 5.6)', () => {
+describe('area-snippets (§5.6)', () => {
   it('defines valid snippets for all 4 required languages', () => {
     const langs = ['python', 'typescript', 'cpp', 'rust'] as const;
     langs.forEach((lang) => {
@@ -14,7 +14,7 @@ describe('area-snippets (Thomas 5.6)', () => {
       expect(snip.filename).toBeTruthy();
       expect(snip.descriptionTr).toBeTruthy();
       expect(snip.descriptionEn).toBeTruthy();
-      expect(snip.code).toContain('Thomas');
+      expect(snip.code).toContain('5.6');
       expect(snip.code).toContain('Kenan AY');
     });
   });

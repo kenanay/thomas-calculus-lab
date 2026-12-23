@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 4.4
+ * Pure TypeScript Math Engine for Chapter 4.4
  * Concavity and Curve Sketching
  * (Dışbükeylik ve Eğri Çizimi)
  *

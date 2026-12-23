@@ -99,8 +99,8 @@ export function ImproperIntegralsLesson({ locale }: LessonProps) {
           </span>
           <h2 id="improper-lesson-title" className="text-2xl font-bold text-slate-100">
             {isTr
-              ? 'Has Olmayan İntegrallerin Kuramsal Temelleri (Thomas 8.8)'
-              : 'Theoretical Foundations of Improper Integrals (Thomas 8.8)'}
+              ? 'Has Olmayan İntegrallerin Kuramsal Temelleri (§8.8)'
+              : 'Theoretical Foundations of Improper Integrals (§8.8)'}
           </h2>
           <p className="text-xs text-slate-400 mt-1 max-w-3xl">
             {isTr

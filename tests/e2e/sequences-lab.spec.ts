@@ -11,7 +11,7 @@ test.describe('Thomas 10.1 Diziler (Sequences) Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Diziler');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.1 (s. 572–583)');
+    await expect(page.locator('body')).toContainText('§10.1');
     await expect(page.locator('body')).toContainText(
       'ε-N Yakınsama Tüpü, Sıkıştırma & Monoton Diziler'
     );

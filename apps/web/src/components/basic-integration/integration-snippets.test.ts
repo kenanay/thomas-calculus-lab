@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { INTEGRATION_SNIPPETS } from './integration-snippets';
 
-describe('integration-snippets (Thomas 8.1 Polyglot Benchmarks)', () => {
+describe('integration-snippets (§8.1 Polyglot Benchmarks)', () => {
   it('contains valid implementations in all four languages with developer attribution', () => {
     const langs: ('python' | 'typescript' | 'cpp' | 'rust')[] = [
       'python',

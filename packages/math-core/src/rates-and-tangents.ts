@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 2.1
+ * Chapter 2.1
  * Rates of Change and Tangents to Curves (Değişim Oranları ve Eğrilere Teğetler)
  *
  * Core mathematical engine for:

@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e - Section 9.4: Graphical Solutions of Autonomous Equations
+ * Section 9.4: Graphical Solutions of Autonomous Equations
  * Pure TypeScript Mathematical Engine
  *
  * Implements:
@@ -9,9 +9,9 @@
  * - Phase line intervals and direction vectors (up/down)
  * - Concavity and inflection points: d^2y/dt^2 = f'(y)f(y)
  * - 4 Canonical models:
- *   1. Verhulst Logistic Population Growth (Thomas 9.4 Ex. 1 & 2)
- *   2. Allee Critical Threshold Model (Thomas 9.4 Ex. 3)
- *   3. Terminal Velocity with Quadratic Drag (Thomas 9.4 Ex. 4)
+ * 1. Verhulst Logistic Population Growth (§9.4 Ex. 1 & 2)
+ * 2. Allee Critical Threshold Model (§9.4 Ex. 3)
+ * 3. Terminal Velocity with Quadratic Drag (§9.4 Ex. 4)
  *   4. Cubic Semi-Stable Node Model
  * - Synchronized phase line & t-y trajectory visual projection
  *
@@ -127,8 +127,8 @@ export interface TrajectoryVisualGeometry {
 export const AUTONOMOUS_MODELS: Record<AutonomousModelId, AutonomousModelDefinition> = {
   'verhulst-logistic': {
     id: 'verhulst-logistic',
-    titleTr: 'Verhulst Lojistik Nüfus Artışı (Thomas 9.4 Örnek 1 & 2)',
-    titleEn: 'Verhulst Logistic Population Growth (Thomas 9.4 Ex. 1 & 2)',
+    titleTr: 'Verhulst Lojistik Nüfus Artışı (§9.4 Örnek 1 & 2)',
+    titleEn: 'Verhulst Logistic Population Growth (§9.4 Ex. 1 & 2)',
     categoryTr: 'Nüfus Dinamiği / Sınırlı Büyüme',
     categoryEn: 'Population Dynamics / Bounded Growth',
     governingOdeLatex: '\\frac{dy}{dt} = r y \\left(1 - \\frac{y}{K}\\right)',
@@ -192,8 +192,8 @@ export const AUTONOMOUS_MODELS: Record<AutonomousModelId, AutonomousModelDefinit
 
   'allee-threshold': {
     id: 'allee-threshold',
-    titleTr: 'Allee Kritik Eşik ve Yok Oluş Modeli (Thomas 9.4 Örnek 3)',
-    titleEn: 'Allee Critical Threshold & Extinction Model (Thomas 9.4 Ex. 3)',
+    titleTr: 'Allee Kritik Eşik ve Yok Oluş Modeli (§9.4 Örnek 3)',
+    titleEn: 'Allee Critical Threshold & Extinction Model (§9.4 Ex. 3)',
     categoryTr: 'Ekoloji / Eşikli Nüfus Dinamiği',
     categoryEn: 'Ecology / Threshold Population Dynamics',
     governingOdeLatex: '\\frac{dy}{dt} = -r y \\left(1 - \\frac{y}{M}\\right)\\left(1 - \\frac{y}{K}\\right)',
@@ -266,8 +266,8 @@ export const AUTONOMOUS_MODELS: Record<AutonomousModelId, AutonomousModelDefinit
 
   'terminal-velocity': {
     id: 'terminal-velocity',
-    titleTr: 'Hava Direnci ve Limit Hız (Terminal Velocity - Thomas 9.4 Örnek 4)',
-    titleEn: 'Terminal Velocity with Air Resistance (Thomas 9.4 Ex. 4)',
+    titleTr: 'Hava Direnci ve Limit Hız (Terminal Velocity - §9.4 Örnek 4)',
+    titleEn: 'Terminal Velocity with Air Resistance (§9.4 Ex. 4)',
     categoryTr: 'Klasik Mekanik / Akışkan Sürtünmesi',
     categoryEn: 'Classical Mechanics / Fluid Drag',
     governingOdeLatex: '\\frac{dv}{dt} = g - \\frac{k}{m}v^2',

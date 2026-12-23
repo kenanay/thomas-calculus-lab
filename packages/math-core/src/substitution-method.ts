@@ -1,6 +1,6 @@
 /**
  * @file substitution-method.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Chapter 5.5:
+ * @description Pure TypeScript math engine for Chapter 5.5:
  * "Indefinite Integrals and the Substitution Method" (Belirsiz İntegraller ve Değişken Değiştirme Yöntemi).
  * 
  * Implements:
@@ -77,7 +77,7 @@ export interface NormalizingFlow1DResult {
 }
 
 /**
- * 4 Canonical Models for Thomas 5.5
+ * 4 Canonical Models for §5.5
  */
 export const SUBSTITUTION_MODELS: Record<SubstitutionModelId, SubstitutionModelConfig> = {
   'sub-poly-root': {
@@ -115,8 +115,8 @@ export const SUBSTITUTION_MODELS: Record<SubstitutionModelId, SubstitutionModelC
     defaultA: 0,
     defaultB: 1.8,
     defaultX: 1.0,
-    descriptionTr: 'Thomas 5.5 Örnek 2/3: Açı x³ karmaşık olduğundan u = x³ alınır. du = 3x² dx sayesinde integral saf cos(u) du formuna sadeleşir.',
-    descriptionEn: 'Thomas 5.5 Example 2/3: With inner angle x³, setting u = x³ gives du = 3x² dx, reducing the problem to simple cos(u) du.',
+    descriptionTr: '§5.5 Örnek 2/3: Açı x³ karmaşık olduğundan u = x³ alınır. du = 3x² dx sayesinde integral saf cos(u) du formuna sadeleşir.',
+    descriptionEn: '§5.5 Example 2/3: With inner angle x³, setting u = x³ gives du = 3x² dx, reducing the problem to simple cos(u) du.',
     evaluateIntegrand: (x: number) => 3 * x * x * Math.cos(x * x * x),
     evaluateU: (x: number) => x * x * x,
     evaluateUDerivative: (x: number) => 3 * x * x,
@@ -137,8 +137,8 @@ export const SUBSTITUTION_MODELS: Record<SubstitutionModelId, SubstitutionModelC
     defaultA: 0,
     defaultB: 2.0,
     defaultX: 1.0,
-    descriptionTr: "Thomas 5.5 Örnek 5: Kökün içi u = 2x + 1 iken dışarıdaki x fazlalığı x = (u - 1)/2 cebirsel çözümüyle u cinsinden ifade edilir.",
-    descriptionEn: 'Thomas 5.5 Example 5: When u = 2x + 1, the outer x term is eliminated by solving x = (u - 1)/2 in terms of u.',
+    descriptionTr: "§5.5 Örnek 5: Kökün içi u = 2x + 1 iken dışarıdaki x fazlalığı x = (u - 1)/2 cebirsel çözümüyle u cinsinden ifade edilir.",
+    descriptionEn: '§5.5 Example 5: When u = 2x + 1, the outer x term is eliminated by solving x = (u - 1)/2 in terms of u.',
     evaluateIntegrand: (x: number) => (2 * x + 1 >= 0 ? x * Math.sqrt(2 * x + 1) : 0),
     evaluateU: (x: number) => 2 * x + 1,
     evaluateUDerivative: () => 2,

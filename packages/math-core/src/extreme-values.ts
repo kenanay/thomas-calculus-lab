@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 4.1
+ * Pure TypeScript Math Engine for Chapter 4.1
  * Extreme Values of Functions (Fonksiyonların Ekstremum Değerleri)
  *
  * Core Concepts:
@@ -14,7 +14,7 @@
  *    and if f' is defined at c, then f'(c) = 0.
  * 4. Critical Points:
  *    An interior point c where f'(c) = 0 or f'(c) is undefined (corner/cusp).
- * 5. Thomas 3-Step Procedure on [a, b]:
+ * 5. Calculus 3-Step Procedure on [a, b]:
  *    Step 1: Find all critical points of f in (a, b).
  *    Step 2: Evaluate f at all critical points and at endpoints a and b.
  *    Step 3: The largest value is the absolute max, the smallest is the absolute min.
@@ -263,7 +263,7 @@ export function getModelCriticalPoints(
 }
 
 /**
- * Execute Thomas 3-Step Procedure on [a, b] for given model.
+ * Execute Calculus 3-Step Procedure on [a, b] for given model.
  */
 export function evaluateExtremeValues(
   modelId: ExtremeValueModelId,

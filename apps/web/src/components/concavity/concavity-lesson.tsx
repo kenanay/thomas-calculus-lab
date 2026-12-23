@@ -20,7 +20,7 @@ export function ConcavityLesson({ locale }: ConcavityLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Dışbükeylik ve Eğri Çizimi'
             : '📚 15-Layer Pedagogy: Concavity and Curve Sketching'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.4 (s. 248–258)"}</span>
+        <span className="source-tag">{"§4.4"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -93,7 +93,7 @@ export function ConcavityLesson({ locale }: ConcavityLessonProps) {
             </h3>
             <div className="math-box">
               <p className="font-semibold text-purple-300">
-                {isTr ? 'Tanım (Thomas 13e, s. 248):' : 'Definition (Thomas 13e, p. 248):'}
+                {isTr ? 'Tanım (Kalkülüs):' : 'Definition (Kalkülüs):'}
               </p>
               <p className="mt-2 text-slate-200">
                 {isTr
@@ -164,7 +164,7 @@ export function ConcavityLesson({ locale }: ConcavityLessonProps) {
             </h3>
             <div className="math-box">
               <p className="font-semibold text-sky-300">
-                {isTr ? 'Tanım (Thomas 13e, s. 250):' : 'Definition (Thomas 13e, p. 250):'}
+                {isTr ? 'Tanım (Kalkülüs):' : 'Definition (Kalkülüs):'}
               </p>
               <p className="mt-2 text-slate-200">
                 {isTr
@@ -200,8 +200,8 @@ export function ConcavityLesson({ locale }: ConcavityLessonProps) {
             <div className="math-box">
               <p className="font-semibold text-emerald-300">
                 {isTr
-                  ? 'Teorem 5 (Thomas 13e, s. 251):'
-                  : 'Theorem 5 (Thomas 13e, p. 251):'}
+                  ? 'Teorem 5 (Kalkülüs):'
+                  : 'Theorem 5 (Calculus):'}
               </p>
               <p className="mt-1 text-slate-200">
                 {isTr
@@ -280,8 +280,8 @@ export function ConcavityLesson({ locale }: ConcavityLessonProps) {
             <span className="layer-tag">{isTr ? 'KATMAN 8 · ADIM ADIM YOL HARİTASI' : 'LAYER 8 · CURVE SKETCHING GUIDE'}</span>
             <h3 className="layer-title">
               {isTr
-                ? 'Thomas 5 Adımlı Kusursuz Eğri Çizim Prosedürü'
-                : 'Thomas 5-Step Curve Sketching Procedure'}
+                ? 'Kalkülüs 5 Adımlı Kusursuz Eğri Çizim Prosedürü'
+                : 'Calculus 5-Step Curve Sketching Procedure'}
             </h3>
             <ol className="space-y-3 text-xs text-slate-300">
               <li className="rounded-lg border border-slate-700 bg-slate-800/40 p-2.5">
@@ -415,10 +415,10 @@ export function ConcavityLesson({ locale }: ConcavityLessonProps) {
             </p>
             <div className="mt-3 border-t border-slate-700/60 pt-3 text-xs text-slate-400">
               <p>
-                <strong>{isTr ? 'Kaynak Kitap:' : 'Source:'}</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. <em>Thomas’ Calculus</em>, 13th Edition, Chapter 4.4 “Concavity and Curve Sketching”, pp. 248–258.
+                <strong>{isTr ? 'Kaynak Kitap:' : 'Source:'}</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. <em>Calculus Lab</em>, 13th Edition, Chapter 4.4 “Concavity and Curve Sketching”.
               </p>
               <p className="mt-1">
-                <strong>{isTr ? 'Geliştirici & Mimari:' : 'Developer & Architecture:'}</strong> Kenan AY — Thomas’ Calculus Lab (2026).
+                <strong>{isTr ? 'Geliştirici & Mimari:' : 'Developer & Architecture:'}</strong> Kenan AY — Calculus Lab (2026).
               </p>
             </div>
           </article>

@@ -41,7 +41,7 @@ export function ComparisonTestsAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-5">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.4’teki <strong>Doğrudan Karşılaştırma Testi (Teorem 10)</strong> ve{' '}
+            10.4’teki <strong>Doğrudan Karşılaştırma Testi (Teorem 10)</strong> ve{' '}
             <strong>Limit Karşılaştırma Testi (Teorem 11)</strong>, bilgisayar bilimlerinde{' '}
             <em>Asimptotik Karmaşıklık Analizi (Big-O / Big-Theta)</em> ve sayısal yapay zekâ
             çekirdeklerinde <strong>Bounding Truncation Error (Kesme Hatasını Üstten Sınırlama)</strong>{' '}
@@ -52,7 +52,7 @@ export function ComparisonTestsAiBridgeCard({
         ) : (
           <>
             The <strong>Direct Comparison Test (Theorem 10)</strong> and{' '}
-            <strong>Limit Comparison Test (Theorem 11)</strong> in Thomas’ Calculus 10.4 form the
+            <strong>Limit Comparison Test (Theorem 11)</strong> in 10.4 form the
             mathematical backbone of <em>Asymptotic Complexity Analysis (Big-O / Big-Theta)</em> and{' '}
             <strong>Bounding Truncation Error</strong> in numerical AI kernels. When truncating an
             intractable infinite series after <code className="text-indigo-300">N</code> terms, a

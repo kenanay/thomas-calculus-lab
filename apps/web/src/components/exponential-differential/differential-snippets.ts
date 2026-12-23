@@ -1,7 +1,7 @@
 /**
- * Polyglot Code Snippets for Thomas 7.2 - Exponential Change and Separable Differential Equations (Üstel Değişim ve Ayrılabilir Diferansiyel Denklemler)
+ * Polyglot Code Snippets for §7.2 - Exponential Change and Separable Differential Equations (Üstel Değişim ve Ayrılabilir Diferansiyel Denklemler)
  *
- * Evaluates the Golden Case (Thomas 7.2 Example 2 & 3):
+ * Evaluates the Golden Case (§7.2 Example 2 & 3):
  * 1. Carbon-14 Radioactive Dating:
  *    t_{1/2} = 5730 years => k = -ln(2) / 5730 ~ -0.000120968
  *    y(t) = y_0 * exp(k * t)
@@ -49,7 +49,7 @@ export const DIFFERENTIAL_POLYGLOT_SNIPPETS: Record<
     descriptionEn:
       'Python 3 script computing Carbon-14 radioactive half-life, Newton’s law of cooling, Euler numerical steps, and continuous weight decay in neural networks.',
     code: `"""
-Thomas' Calculus 13e Section 7.2 - Exponential Change & Separable ODEs
+Section 7.2 - Exponential Change & Separable ODEs
 Golden Case: Carbon-14 Decay (t_1/2 = 5730 years, k ~ -0.000120968)
 Newton's Cooling: T(t) = 20 + 70 * exp(-0.05 * t)
 Euler Numerical Method: y_{n+1} = y_n + h * f(t_n, y_n)
@@ -85,7 +85,7 @@ if __name__ == "__main__":
     temp_20 = newtons_cooling(20.0)
     w_final = simulate_weight_decay(10.0, 0.1, 20)
 
-    print("--- Thomas 7.2 Exponential Change & Separable ODEs ---")
+    print("--- §7.2 Exponential Change & Separable ODEs ---")
     print(f"Carbon-14 at 1 half-life (5730 yrs):   {c14_5730:.4f}% (Exact: 50.0%)")
     print(f"Carbon-14 at 3 half-lives (17190 yrs): {c14_17190:.4f}% (Exact: 12.5%)")
     print(f"Newton Cooling at t=20 min:            {temp_20:.4f} °C (Exact: 45.7516 °C)")
@@ -100,7 +100,7 @@ if __name__ == "__main__":
     descriptionEn:
       'Type-safe TypeScript implementation of Carbon-14 decay, Newton’s cooling law, Euler numerical integration, and weight decay gradient flow.',
     code: `/**
- * Thomas' Calculus 13e Section 7.2 - Exponential Change & Separable ODEs
+ * Section 7.2 - Exponential Change & Separable ODEs
  * Golden Case: Carbon-14 Decay (t_1/2 = 5730 years, k ~ -0.000120968)
  *
  * Developer: Kenan AY
@@ -152,7 +152,7 @@ console.log('Newton Cooling at 20 min:', tempAt20.toFixed(4) + ' °C');
     descriptionEn:
       'C++17 implementation computing analytical exponential change, Newton’s cooling law, Euler integration, and L2 weight decay flow.',
     code: `/**
- * Thomas' Calculus 13e Section 7.2 - Exponential Change & Separable ODEs
+ * Section 7.2 - Exponential Change & Separable ODEs
  * Golden Case: Carbon-14 Decay (t_1/2 = 5730 years, k ~ -0.000120968)
  *
  * Developer: Kenan AY
@@ -201,7 +201,7 @@ int main() {
     descriptionEn:
       'Rust 2021 edition implementation with zero-cost abstractions evaluating Carbon-14 half-life, Newton’s thermal decay, and Euler numerical ODE solver.',
     code: `/**
- * Thomas' Calculus 13e Section 7.2 - Exponential Change & Separable ODEs
+ * Section 7.2 - Exponential Change & Separable ODEs
  * Golden Case: Carbon-14 Decay (t_1/2 = 5730 years, k ~ -0.000120968)
  *
  * Developer: Kenan AY

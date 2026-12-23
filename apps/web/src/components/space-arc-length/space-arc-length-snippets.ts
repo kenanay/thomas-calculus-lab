@@ -5,7 +5,7 @@ export const SPACE_ARC_LENGTH_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 13.3 Arc Length in Space)
+# Project: Calculus Lab — Interactive Lab (Section 13.3 Arc Length in Space)
 
 import math
 from typing import Tuple
@@ -42,7 +42,7 @@ if __name__ == "__main__":
     print(f"ConicalSpiral (t={t_val:.2f}, n={n_seg}): L_exact={l_spiral:.6f}, L_poly={p_spiral:.6f}, err={abs(l_spiral - p_spiral):.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.3 Arc Length in Space)
+// Project: Calculus Lab — Interactive Lab (Section 13.3 Arc Length in Space)
 
 type Vec3 = readonly [number, number, number];
 
@@ -81,7 +81,7 @@ console.log(\`Helix345 (t=\${tVal.toFixed(2)}, n=\${nSeg}): L_exact=\${lHelix.to
 console.log(\`ConicalSpiral (t=\${tVal.toFixed(2)}, n=\${nSeg}): L_exact=\${lSpiral.toFixed(6)}, L_poly=\${pSpiral.toFixed(6)}, err=\${Math.abs(lSpiral - pSpiral).toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.3 Arc Length in Space)
+// Project: Calculus Lab — Interactive Lab (Section 13.3 Arc Length in Space)
 
 #include <cmath>
 #include <iomanip>
@@ -136,7 +136,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.3 Arc Length in Space)
+// Project: Calculus Lab — Interactive Lab (Section 13.3 Arc Length in Space)
 
 type Vec3 = (f64, f64, f64);
 

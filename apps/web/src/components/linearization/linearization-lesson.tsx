@@ -20,7 +20,7 @@ export function LinearizationLesson({ locale }: LinearizationLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Lineerleştirme ve Diferansiyeller (Linearization & Differentials)'
             : '📚 15-Layer Pedagogy: Linearization & Differentials'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.11 (s. 202–211)"}</span>
+        <span className="source-tag">{"§3.11"}</span>
       </div>
 
       {/* Tabs */}
@@ -158,7 +158,7 @@ export function LinearizationLesson({ locale }: LinearizationLessonProps) {
 
           {/* Layer 5: Standard Approximations */}
           <article className="layer-card">
-            <span className="layer-badge">{isTr ? 'Katman 05 · Thomas Klasik Lineer Yaklaşımları' : 'Layer 05 · Common Thomas Approximations'}</span>
+            <span className="layer-badge">{isTr ? 'Katman 05 · Kalkülüs Klasik Lineer Yaklaşımları' : 'Layer 05 · Common Kalkülüs Approximations'}</span>
             <h3>{isTr ? 'x = 0 Merkezinde Sık Kullanılan Standart Formüller' : 'Standard Linear Formulas Centered at x = 0'}</h3>
             <div className="table-responsive">
               <table className="lesson-table">
@@ -312,7 +312,7 @@ export function LinearizationLesson({ locale }: LinearizationLessonProps) {
           {/* Layer 10: Golden Verification Table */}
           <article className="layer-card">
             <span className="layer-badge">{isTr ? 'Katman 10 · Altın Sayısal Doğrulama Tablosu' : 'Layer 10 · Golden Verification Table'}</span>
-            <h3>{isTr ? 'Thomas 13e s. 204 & 208 Altın Test Değerleri' : 'Thomas 13e pp. 204 & 208 Golden Values'}</h3>
+            <h3>{isTr ? 'Kalkülüs & 208 Altın Test Değerleri' : 'Kalkülüs & 208 Golden Values'}</h3>
             <div className="table-responsive">
               <table className="lesson-table">
                 <thead>
@@ -440,14 +440,14 @@ export function LinearizationLesson({ locale }: LinearizationLessonProps) {
               {isTr ? (
                 <>
                   Bu interaktif eğitim modülü <strong>Kenan AY</strong> tarafından geliştirilmiştir.
-                  İçerik Thomas’ Calculus 13. Basım Bölüm 3.11 (s. 202–211) müfredatına sadık kalınarak
+                  İçerik 13. Basım Bölüm 3.11 müfredatına sadık kalınarak
                   özgün metinler, dinamik simülasyonlar ve çok dilli algoritmalarla üretilmiştir.
                   Sistem istemci tarafında saf RAM üzerinde çalışır; kullanıcı verisi veya izleme kodu içermez.
                 </>
               ) : (
                 <>
                   Developed by <strong>Kenan AY</strong> as an independent open educational laboratory.
-                  Aligned with Thomas’ Calculus 13th Edition Section 3.11 (pp. 202–211) using original explanations,
+                  Aligned with 13th Edition Section 3.11 using original explanations,
                   real-time simulations, and polyglot code snippets. Runs strictly in volatile client RAM without tracking.
                 </>
               )}

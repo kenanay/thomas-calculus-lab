@@ -20,7 +20,7 @@ describe('Applied Optimization Polyglot Snippets', () => {
     }
   });
 
-  it('TypeScript referans çözümü Thomas 4.6 altın durumunu (L=24 => x=4, V=1024) tam sağlar', () => {
+  it('TypeScript referans çözümü §4.6 altın durumunu (L=24 => x=4, V=1024) tam sağlar', () => {
     const res = solveBoxOptimization(24.0);
     expect(res.sheetLength).toBe(24.0);
     expect(res.optimalCutX).toBe(4.0);

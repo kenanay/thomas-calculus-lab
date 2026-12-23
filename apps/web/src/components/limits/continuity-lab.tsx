@@ -59,7 +59,7 @@ export function ContinuityLab({locale}: ContinuityLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §2.5 (s. 93)</span>
+          <span className="source-tag">§2.5</span>
           <span className="source-tag bridge-tag">
             {isTr ? 'Yapay Zekâ Köprüsü: Sürekli Optimizasyon & Sigmoid Yaklaşımı' : 'AI Bridge: Continuous Optimization & Sigmoid Surrogate'}
           </span>
@@ -69,7 +69,7 @@ export function ContinuityLab({locale}: ContinuityLabProps) {
         </h1>
         <p className="topic-lead">
           {isTr
-            ? 'Bir noktada 3 koşullu süreklilik testi (f(c) tanımlı, limit mevcut ve eşit), kaldırılabilir delik, sıçrama ve sonsuz süreksizlik sınıflandırması, Thomas Teorem 11 Ara Değer Teoremi (IVT) ile kök bulma ve yapay zekâda gradyan inişinin süreklilik ön şartı.'
+            ? 'Bir noktada 3 koşullu süreklilik testi (f(c) tanımlı, limit mevcut ve eşit), kaldırılabilir delik, sıçrama ve sonsuz süreksizlik sınıflandırması, Teorem 11 Ara Değer Teoremi (IVT) ile kök bulma ve yapay zekâda gradyan inişinin süreklilik ön şartı.'
             : 'The 3-condition continuity test at a point (f(c) defined, limit exists, and equal), taxonomy of removable, jump, and infinite discontinuities, Theorem 11 Intermediate Value Theorem (IVT) root finding, and why continuous surrogates are mandatory for gradient descent.'}
         </p>
       </header>

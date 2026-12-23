@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 8.1 - Using Basic Integration Formulas
+ * Chapter 8.1 - Using Basic Integration Formulas
  *
  * Mathematical Foundations:
  * 1. Basic Integration Formulas:

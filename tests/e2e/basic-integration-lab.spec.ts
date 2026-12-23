@@ -9,7 +9,7 @@ test.describe('Thomas 8.1 Temel İntegral Formüllerinin Kullanımı Laboratuvar
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('8.1 Temel İntegral Formüllerinin Kullanımı');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §8.1 (s. 456–460)');
+    await expect(page.locator('body')).toContainText('§8.1');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Bilgisayarlı Cebir Sistemleri (CAS)');
 
     // Studio Heading

@@ -9,7 +9,7 @@ export const MULTIVARIABLE_FUNCTIONS_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 14.1 Functions of Several Variables)
+# Project: Calculus Lab — Interactive Lab (Section 14.1 Functions of Several Variables)
 
 import math
 
@@ -35,7 +35,7 @@ if __name__ == "__main__":
     print(f"LogExterior (3.00, 0.00): z={z2:.6f}, r={r2:.6f}, margin={m2:.6f}, in_domain={str(ok2).lower()}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.1 Functions of Several Variables)
+// Project: Calculus Lab — Interactive Lab (Section 14.1 Functions of Several Variables)
 
 function evalParaboloid(x: number, y: number) {
   const r = Math.hypot(x, y);
@@ -61,7 +61,7 @@ console.log(\`Paraboloid (3.00, 4.00): z=\${m1.z.toFixed(6)}, r=\${m1.r.toFixed(
 console.log(\`LogExterior (3.00, 0.00): z=\${m2.z.toFixed(6)}, r=\${m2.r.toFixed(6)}, margin=\${m2.margin.toFixed(6)}, in_domain=\${m2.inDomain}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.1 Functions of Several Variables)
+// Project: Calculus Lab — Interactive Lab (Section 14.1 Functions of Several Variables)
 
 #include <cmath>
 #include <iomanip>
@@ -100,7 +100,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.1 Functions of Several Variables)
+// Project: Calculus Lab — Interactive Lab (Section 14.1 Functions of Several Variables)
 
 fn eval_paraboloid(x: f64, y: f64) -> (f64, f64, f64, bool) {
     let r = x.hypot(y);

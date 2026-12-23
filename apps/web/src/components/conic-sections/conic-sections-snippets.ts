@@ -9,7 +9,7 @@ export const CONIC_SECTIONS_SNIPPETS: Record<
   string
 > = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.6: Conic Sections
+# Section 11.6: Conic Sections
 
 import math
 
@@ -43,7 +43,7 @@ print(
 )`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.6: Conic Sections
+// Section 11.6: Conic Sections
 
 const u = 0.60;
 
@@ -75,7 +75,7 @@ console.log(
 );`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.6: Conic Sections
+// Section 11.6: Conic Sections
 
 #include <cmath>
 #include <iomanip>
@@ -113,7 +113,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.6: Conic Sections
+// Section 11.6: Conic Sections
 
 fn main() {
     let u = 0.60_f64;

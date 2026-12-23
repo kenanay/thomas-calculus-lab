@@ -19,7 +19,7 @@ export function NewtonLab({ locale }: NewtonLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.7 (s. 276–284)"}</span>
+          <span className="source-tag">{"§4.7"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: 2. Mertebe Newton & Hessian'
@@ -31,8 +31,8 @@ export function NewtonLab({ locale }: NewtonLabProps) {
         </h1>
         <p className="topic-desc">
           {isTr
-            ? "Teğet doğruları ile lineerleştirme yaparak cebirsel ve transandantal denklemlerin köklerini karesel hızla bulun. Babil karekök algoritması (x² - 2 = 0), Thomas 13e kanonik kübik kök örneği (x³ - x - 1 = 0), kosinüs kesişimi ve periyodik döngü tuzaklarını (x³ - 5x = 0) canlı teğet animasyonlarıyla inceleyin; makine öğrenmesinde 1. mertebe Kademeli İniş (GD) ile 2. mertebe Newton-Raphson optimizasyonu arasındaki hız farkını keşfedin."
-            : "Locate roots of algebraic and transcendental equations with quadratic convergence through tangent line linearization. Explore the ancient Babylonian square root algorithm (x² - 2 = 0), the canonical Thomas 13e cubic example (x³ - x - 1 = 0), cosine crossing, and pathological 2-cycle traps (x³ - 5x = 0) via live tangent graphics; then bridge to AI by contrasting 1st-order Gradient Descent with 2nd-order Newton-Raphson optimization."}
+            ? "Teğet doğruları ile lineerleştirme yaparak cebirsel ve transandantal denklemlerin köklerini karesel hızla bulun. Babil karekök algoritması (x² - 2 = 0), Kalkülüs kanonik kübik kök örneği (x³ - x - 1 = 0), kosinüs kesişimi ve periyodik döngü tuzaklarını (x³ - 5x = 0) canlı teğet animasyonlarıyla inceleyin; makine öğrenmesinde 1. mertebe Kademeli İniş (GD) ile 2. mertebe Newton-Raphson optimizasyonu arasındaki hız farkını keşfedin."
+            : "Locate roots of algebraic and transcendental equations with quadratic convergence through tangent line linearization. Explore the ancient Babylonian square root algorithm (x² - 2 = 0), the canonical Calculus cubic example (x³ - x - 1 = 0), cosine crossing, and pathological 2-cycle traps (x³ - 5x = 0) via live tangent graphics; then bridge to AI by contrasting 1st-order Gradient Descent with 2nd-order Newton-Raphson optimization."}
         </p>
       </header>
 

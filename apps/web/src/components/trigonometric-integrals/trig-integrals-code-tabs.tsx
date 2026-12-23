@@ -44,8 +44,8 @@ export function TrigIntegralsCodeTabs({ locale }: TrigIntegralsCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? 'Thomas 8.3 Altın Durumlar: Tek sinüs (2/15 ≈ 0.133333), tek kosinüs (2/3 ≈ 0.666667), çift kuvvet yarım açı (π/16 ≈ 0.196350) ve frekans çarpımı (3/5 = 0.600000), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal FTC türev doğrulaması ile çalışır.'
-              : 'Thomas 8.3 Golden Cases: Odd sine (2/15 ≈ 0.133333), odd cosine (2/3 ≈ 0.666667), even powers half-angle (π/16 ≈ 0.196350), and product-to-sum (3/5 = 0.600000) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks.'}
+              ? '§8.3 Altın Durumlar: Tek sinüs (2/15 ≈ 0.133333), tek kosinüs (2/3 ≈ 0.666667), çift kuvvet yarım açı (π/16 ≈ 0.196350) ve frekans çarpımı (3/5 = 0.600000), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal FTC türev doğrulaması ile çalışır.'
+              : '§8.3 Golden Cases: Odd sine (2/15 ≈ 0.133333), odd cosine (2/3 ≈ 0.666667), even powers half-angle (π/16 ≈ 0.196350), and product-to-sum (3/5 = 0.600000) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks.'}
           </p>
         </div>
 

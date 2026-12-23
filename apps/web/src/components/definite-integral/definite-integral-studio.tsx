@@ -96,7 +96,7 @@ export function DefiniteIntegralStudio({ locale }: StudioProps) {
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div>
           <span className="inline-block rounded-full bg-emerald-500/20 px-3 py-0.5 text-xs font-semibold text-emerald-400">
-            Thomas 13e §5.3
+            §5.3
           </span>
           <h2 id="integral-studio-title" className="text-xl font-bold text-slate-100 mt-1">
             {isTr

@@ -61,8 +61,8 @@ export function MeanValueCodeTabs({ locale }: MeanValueCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Her kod örneği, Thomas 13e Bölüm 4.2 altın durumlarını hesaplar: [0, 2] aralığında f(x) = x² için sekant eğimi 2.0 ve paralel teğet noktası c = 1.0; [1, 4] aralığında f(x) = √x için sekant eğimi 1/3 ve c = 2.25.'
-              : 'Each snippet evaluates canonical Thomas 13e Section 4.2 golden cases: on [0, 2] for f(x) = x² with secant slope 2.0 and parallel tangent at c = 1.0; on [1, 4] for f(x) = √x with secant slope 1/3 and c = 2.25.'}
+              ? 'Her kod örneği, Bölüm 4.2 altın durumlarını hesaplar: [0, 2] aralığında f(x) = x² için sekant eğimi 2.0 ve paralel teğet noktası c = 1.0; [1, 4] aralığında f(x) = √x için sekant eğimi 1/3 ve c = 2.25.'
+              : 'Each snippet evaluates canonical Section 4.2 golden cases: on [0, 2] for f(x) = x² with secant slope 2.0 and parallel tangent at c = 1.0; on [1, 4] for f(x) = √x with secant slope 1/3 and c = 2.25.'}
           </p>
         </div>
       </header>

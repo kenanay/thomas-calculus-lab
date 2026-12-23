@@ -15,7 +15,7 @@ export const INFINITY_ASYMPTOTE_EXPECTED = {
 export const INFINITY_ASYMPTOTE_SNIPPETS: readonly InfinitySnippet[] = [
   {
     language: 'typescript', label: 'TypeScript', compiler: 'TypeScript 6.0 / Node 22',
-    code: `// Thomas §2.6: same asymptote + stable Softmax case in every language
+    code: `// §2.6: same asymptote + stable Softmax case in every language
 const shiftedReciprocal = (x: number) => 1 + 1 / (x - 2);
 function stableSoftmax(logits: number[]) {
   const max = Math.max(...logits);
@@ -30,7 +30,7 @@ console.log(stableSoftmax([1000, 999, 998]).map((p) => p.toFixed(8)).join(' '));
   },
   {
     language: 'python', label: 'Python', compiler: 'Python 3.11+',
-    code: `# Thomas §2.6: asymptote + overflow-safe normalization
+    code: `# §2.6: asymptote + overflow-safe normalization
 import math
 
 def shifted_reciprocal(x: float) -> float:
@@ -49,7 +49,7 @@ print(" ".join(f"{p:.8f}" for p in stable_softmax([1000.0, 999.0, 998.0])))
   },
   {
     language: 'rust', label: 'Rust', compiler: 'Rust 1.92+',
-    code: `// Thomas §2.6: asymptote + overflow-safe normalization
+    code: `// §2.6: asymptote + overflow-safe normalization
 fn shifted_reciprocal(x: f64) -> f64 { 1.0 + 1.0 / (x - 2.0) }
 fn stable_softmax(logits: &[f64]) -> Vec<f64> {
     let maximum = logits.iter().copied().fold(f64::NEG_INFINITY, f64::max);
@@ -65,7 +65,7 @@ fn main() {
   },
   {
     language: 'cpp', label: 'C++', compiler: 'C++20',
-    code: `// Thomas §2.6: asymptote + overflow-safe normalization
+    code: `// §2.6: asymptote + overflow-safe normalization
 #include <algorithm>
 #include <cmath>
 #include <iomanip>
@@ -87,7 +87,7 @@ int main() {
   },
   {
     language: 'c', label: 'C', compiler: 'C11',
-    code: `// Thomas §2.6: asymptote + overflow-safe normalization
+    code: `// §2.6: asymptote + overflow-safe normalization
 #include <math.h>
 #include <stdio.h>
 double shifted_reciprocal(double x) { return 1.0 + 1.0 / (x - 2.0); }

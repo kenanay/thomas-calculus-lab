@@ -1,6 +1,6 @@
 /**
  * Polyglot code snippets for Indeterminate Forms and L'Hôpital's Rule
- * Thomas' Calculus 13e Section 4.5 (pp. 258–266)
+ * Section 4.5
  * Python, TypeScript, C++, Rust implementations.
  * Canonical Golden Case:
  *   lim_{x -> 0} (1 - cos x) / x^2
@@ -76,7 +76,7 @@ def evaluate_lhopital_two_step() -> List[LHopitalStep]:
 
 # Altın durum testi:
 steps = evaluate_lhopital_two_step()
-print("Thomas 4.5 Belirsiz Şekiller ve L'Hôpital Kuralı:")
+print("§4.5 Belirsiz Şekiller ve L'Hôpital Kuralı:")
 for s in steps:
     status = "0/0 Belirsizliği" if s.is_indeterminate else f"Limit = {s.ratio:.4f}"
     print(f"Adım {s.order}: ({s.num_expr}) / ({s.den_expr}) -> {s.num_val:.1f} / {s.den_val:.1f} => {status}")
@@ -209,7 +209,7 @@ int main() {
     double lim = f_double_prime(0.0) / g_double_prime(0.0);
     steps.push_back({2, "cos(x)", "2", f_double_prime(0.0), g_double_prime(0.0), lim, false});
 
-    std::cout << "Thomas 4.5 L'Hopital Kurali (C++17):\\n";
+    std::cout << "§4.5 L'Hopital Kurali (C++17):\\n";
     for (const auto& s : steps) {
         if (s.indeterminate) {
             std::cout << "Adim " << s.order << ": " << s.num_expr << " / " << s.den_expr 

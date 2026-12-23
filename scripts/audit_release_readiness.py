@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pre-release comprehensive audit for Thomas' Calculus Lab (Kenan AY).
+"""Pre-release comprehensive audit for Calculus Lab (Kenan AY).
 
 Checks:
 1. 100% structural key parity between tr.json and en.json (no missing/extra keys, no empty strings).

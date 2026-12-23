@@ -6,7 +6,7 @@ import {
 } from './graphing-software';
 
 describe('Graphing Software Math Core', () => {
-  it('contains the four classic Thomas 1.4 catalog items', () => {
+  it('contains the four classic §1.4 catalog items', () => {
     expect(GRAPHING_CATALOG['cubic-roots']).toBeDefined();
     expect(GRAPHING_CATALOG['high-freq-sine']).toBeDefined();
     expect(GRAPHING_CATALOG['rational-asymptote']).toBeDefined();

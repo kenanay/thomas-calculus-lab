@@ -1,7 +1,7 @@
 /**
- * Polyglot code snippets for Extreme Values of Functions - Thomas' Calculus 13e Section 4.1
+ * Polyglot code snippets for Extreme Values of Functions - Section 4.1
  * Python, TypeScript, C++, Rust examples.
- * All examples evaluate canonical golden cases using Thomas 3-step procedure:
+ * All examples evaluate canonical golden cases using Calculus 3-step procedure:
  *   1. Cubic Polynomial f(x) = x^3 - 3x^2 + 1 on [-0.5, 4.0]:
  *      Critical points: f'(x) = 3x^2 - 6x = 0 => x = 0, x = 2
  *      Candidates:
@@ -29,8 +29,8 @@ export type CodeSnippet = Readonly<{
 const pythonSnippet: CodeSnippet = {
   language: 'python',
   title: {
-    tr: 'Python: Thomas 3-Adım Ekstremum Algoritması',
-    en: 'Python: Thomas 3-Step Extreme Value Algorithm',
+    tr: 'Python: Kalkülüs 3-Adım Ekstremum Algoritması',
+    en: 'Python: Calculus 3-Step Extreme Value Algorithm',
   },
   code: `def find_cubic_extrema(a: float = -0.5, b: float = 4.0):
     if a >= b:
@@ -82,8 +82,8 @@ print(f"Abs Min: {cusp['abs_min']['y']:.1f} at x={cusp['abs_min']['x']:.1f}")
 print(f"Abs Max: {cusp['abs_max']['y']:.1f} at x={cusp['abs_max']['x']:.1f}")
 `,
   explanation: {
-    tr: 'Thomas 3-adım prosedürünü kübik polinom ve sivri uçlu x^(2/3) fonksiyonu üzerinde uç noktalar ve f\'(x)=0 / tanımsız noktalarıyla hesaplar.',
-    en: 'Executes the Thomas 3-step procedure on the cubic polynomial and x^(2/3) cusp function across endpoints and critical points.',
+    tr: 'Kalkülüs 3-adım prosedürünü kübik polinom ve sivri uçlu x^(2/3) fonksiyonu üzerinde uç noktalar ve f\'(x)=0 / tanımsız noktalarıyla hesaplar.',
+    en: 'Executes the Calculus 3-step procedure on the cubic polynomial and x^(2/3) cusp function across endpoints and critical points.',
   },
 };
 
@@ -206,8 +206,8 @@ int main() {
 }
 `,
   explanation: {
-    tr: 'Modern C++ lambda ve std::vector kullanarak Thomas 3-adım prosedürünü minimum bellek tahsisiyle çalıştırır.',
-    en: 'Runs the Thomas 3-step procedure using modern C++ lambdas and std::vector with minimal overhead.',
+    tr: 'Modern C++ lambda ve std::vector kullanarak Kalkülüs 3-adım prosedürünü minimum bellek tahsisiyle çalıştırır.',
+    en: 'Runs the Calculus 3-step procedure using modern C++ lambdas and std::vector with minimal overhead.',
   },
 };
 

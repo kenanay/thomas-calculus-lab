@@ -55,7 +55,7 @@ export function SigmaCodeTabs({ locale }: SigmaCodeTabsProps) {
             ? '💻 Poliglot Kod Laboratuvarı: Dört Dilde Sigma ve Riemann Limiti'
             : '💻 Polyglot Code Lab: Sigma and Riemann Limits in 4 Languages'}
         </h2>
-        <span className="source-tag">Thomas 13e §5.2</span>
+        <span className="source-tag">§5.2</span>
       </div>
 
       <p className="mb-4 text-xs text-slate-300">

@@ -9,7 +9,7 @@ test.describe('Thomas 8.3 Trigonometrik İntegraller Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('8.3 Trigonometrik İntegraller');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §8.3 (s. 469–475)');
+    await expect(page.locator('body')).toContainText('§8.3');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Fourier Neural Operators (FNO)');
 
     // Studio Heading

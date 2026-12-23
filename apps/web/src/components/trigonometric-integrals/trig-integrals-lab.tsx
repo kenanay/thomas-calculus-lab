@@ -19,7 +19,7 @@ export function TrigIntegralsLab({ locale }: TrigIntegralsLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §8.3 (s. 469–475)"}</span>
+          <span className="source-tag">{"§8.3"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Fourier Neural Operators (FNO) ve Spektral Mod Ayrışımı'

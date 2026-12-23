@@ -9,7 +9,7 @@ test.describe('Thomas 7.2 Üstel Değişim ve Ayrılabilir Diferansiyel Denkleml
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('7.2 Üstel Değişim ve Ayrılabilir Diferansiyel Denklemler');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §7.2 (s. 429–438)');
+    await expect(page.locator('body')).toContainText('§7.2');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Öğrenme Oranı Azalımı, Ağırlık Çürümesi (Weight Decay) ve Gradyan Akışı');
 
     // Studio Heading

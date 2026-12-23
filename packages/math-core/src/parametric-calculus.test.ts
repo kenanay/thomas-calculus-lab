@@ -5,7 +5,7 @@ import {
   listParametricCalculusModels
 } from './parametric-calculus';
 
-describe('parametric-calculus math-core (Thomas 11.2)', () => {
+describe('parametric-calculus math-core (§11.2)', () => {
   it('lists all 4 canonical Calculus with Parametric Curves models', () => {
     const models = listParametricCalculusModels();
     expect(models.map((m) => m.id)).toEqual([

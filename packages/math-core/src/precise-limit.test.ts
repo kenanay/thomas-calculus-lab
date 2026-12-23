@@ -6,7 +6,7 @@ import {
   verifyEpsilonDeltaCondition
 } from './precise-limit';
 
-describe('Thomas 2.3 Precise Definition of a Limit Math Core', () => {
+describe('§2.3 Precise Definition of a Limit Math Core', () => {
   it('katalogtaki 4 modeli ve geçerli parametrelerini doğrular', () => {
     expect(PRECISE_LIMIT_CATALOG['linear-proof']).toBeDefined();
     expect(PRECISE_LIMIT_CATALOG['sqrt-asymmetric']).toBeDefined();
@@ -38,7 +38,7 @@ describe('Thomas 2.3 Precise Definition of a Limit Math Core', () => {
     expect(unsafe.violatingPoints.length).toBeGreaterThan(0);
   });
 
-  it('asimetrik karekök modelinde sol ve sağ delta ayrımını ve min seçimini doğrular (Thomas s. 79)', () => {
+  it('asimetrik karekök modelinde sol ve sağ delta ayrımını ve min seçimini doğrular (Kalkülüs)', () => {
     const eps = 0.5;
     const model = PRECISE_LIMIT_CATALOG['sqrt-asymmetric'];
     const deltas = model.calculateLeftRightDeltas!(eps)!;

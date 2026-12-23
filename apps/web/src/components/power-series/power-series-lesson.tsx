@@ -41,7 +41,7 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
             'Doğru! Teorem 21 uyarınca terim terim türev alma işlemi yakınsama yarıçapı R = 1’i aynen korur; ancak uç noktalarda yakınsama kaybolabilir: x = 1 için türev serisi ∑ (-1)^(n-1) ıraksar.',
         },
         {
-          q: '3. Thomas 10.7 Örnek 2c’deki ∑_{n=0}^∞ n! x^n kuvvet serisinin yakınsama yarıçapı R ve yakınsama kümesi I nedir?',
+          q: '3. §10.7 Örnek 2c’deki ∑_{n=0}^∞ n! x^n kuvvet serisinin yakınsama yarıçapı R ve yakınsama kümesi I nedir?',
           options: [
             'A) R = 1, I = (-1, 1)',
             'B) R = ∞, I = (-∞, ∞)',
@@ -79,7 +79,7 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
             'Correct! Theorem 21 guarantees that term-by-term differentiation preserves the exact radius of convergence R = 1, though convergence at endpoints may be lost (at x = 1, ∑ (-1)^(n-1) diverges).',
         },
         {
-          q: '3. What are the radius of convergence R and interval of convergence I for the factorial power series ∑_{n=0}^∞ n! x^n (Thomas 10.7 Example 2c)?',
+          q: '3. What are the radius of convergence R and interval of convergence I for the factorial power series ∑_{n=0}^∞ n! x^n (§10.7 Example 2c)?',
           options: [
             'A) R = 1, I = (-1, 1)',
             'B) R = ∞, I = (-∞, ∞)',
@@ -100,8 +100,8 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.7'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.7'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.7'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.7'}
         </span>
         <h2
           id="power-series-lesson-heading"
@@ -123,8 +123,8 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
-              ? 'x = a merkezli ∑ c_n (x - a)^n kuvvet serisi sonsuz dereceli bir polinom gibidir. Teorem 18 (s. 618) ve Sonucu (s. 619) uyarınca yakınsama için yalnızca 3 olasılık vardır:'
-              : 'A power series ∑ c_n (x - a)^n centered at x = a behaves like an infinite-degree polynomial. By Theorem 18 (p. 618) and its Corollary (p. 619), there are only 3 possibilities:'}
+              ? 'x = a merkezli ∑ c_n (x - a)^n kuvvet serisi sonsuz dereceli bir polinom gibidir. Teorem 18 ve Sonucu uyarınca yakınsama için yalnızca 3 olasılık vardır:'
+              : 'A power series ∑ c_n (x - a)^n centered at x = a behaves like an infinite-degree polynomial. By Theorem 18 and its Corollary, there are only 3 possibilities:'}
           </p>
           <ul className="text-xs text-slate-300 space-y-1.5 list-disc pl-4 font-mono">
             <li>
@@ -153,8 +153,8 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
-              ? 'Thomas 10.7 (s. 619) yakınsama aralığı I’yı bulmak için 2 aşamalı zorunlu algoritma tanımlar:'
-              : 'Thomas 10.7 (p. 619) defines a mandatory two-stage algorithm to find the interval of convergence I:'}
+              ? '§10.7 yakınsama aralığı I’yı bulmak için 2 aşamalı zorunlu algoritma tanımlar:'
+              : '§10.7 defines a mandatory two-stage algorithm to find the interval of convergence I:'}
           </p>
           <div className="bg-slate-900 border border-slate-700 rounded p-2.5 text-xs font-mono text-amber-300 mb-2">
             1. Oran/Kök Testi ⟹ |x - a| &lt; R
@@ -195,8 +195,8 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
       <div className="bg-rose-950/20 border border-rose-800/40 rounded-xl p-5">
         <h3 className="text-sm font-bold text-rose-300 uppercase tracking-wider mb-3">
           {isTr
-            ? 'Katman 10–12 · 3 Kritik Öğrenci Tuzağı (Thomas 10.7 Uyarıları)'
-            : 'Layers 10–12 · 3 Critical Student Pitfalls (Thomas 10.7 Warnings)'}
+            ? 'Katman 10–12 · 3 Kritik Öğrenci Tuzağı (§10.7 Uyarıları)'
+            : 'Layers 10–12 · 3 Critical Student Pitfalls (§10.7 Warnings)'}
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
           <div className="bg-slate-950/70 border border-rose-900/40 rounded-lg p-3.5">
@@ -244,8 +244,8 @@ export function PowerSeriesLesson({ locale }: PowerSeriesLessonProps) {
       <div className="border-t border-slate-800 pt-6">
         <h3 className="text-base font-bold text-emerald-400 mb-4">
           {isTr
-            ? 'Katman 13–15 · Kavramsal Doğrulama Testi (Thomas 10.7 Öz-Değerlendirme)'
-            : 'Layers 13–15 · Concept Verification Quiz (Thomas 10.7 Self-Check)'}
+            ? 'Katman 13–15 · Kavramsal Doğrulama Testi (§10.7 Öz-Değerlendirme)'
+            : 'Layers 13–15 · Concept Verification Quiz (§10.7 Self-Check)'}
         </h3>
         <div className="space-y-4">
           {quizQuestions.map((item, qIdx) => {

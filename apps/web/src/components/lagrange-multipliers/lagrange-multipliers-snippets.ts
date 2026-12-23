@@ -4,7 +4,7 @@ export const LAGRANGE_GOLDEN_OUTPUT = `ThomasEx1Max: x=2.000000, y=1.000000, f=2
 RidgeL2Min: x=1.493927, y=1.329730, f=3.166779, lambda=-1.008130, cross=0.000000`;
 
 export const LAGRANGE_SNIPPETS: Record<LagrangeSnippetLang, string> = {
-  python: `# Kenan AY - Thomas' Calculus 13e §14.8 Lagrange Multipliers
+  python: `# Kenan AY - §14.8 Lagrange Multipliers
 def solve_ridge_lambda() -> float:
     lo, hi = -5.0, 0.0
     for _ in range(80):
@@ -17,7 +17,7 @@ def solve_ridge_lambda() -> float:
     return 0.5 * (lo + hi)
 
 if __name__ == "__main__":
-    # Thomas §14.8 Example 1: f(x, y) = xy, g(x, y) = x^2/8 + y^2/2 - 1 = 0 at (2, 1)
+    # §14.8 Example 1: f(x, y) = xy, g(x, y) = x^2/8 + y^2/2 - 1 = 0 at (2, 1)
     x1, y1 = 2.0, 1.0
     fx1, fy1 = y1, x1
     gx1, gy1 = x1 / 4.0, y1
@@ -34,7 +34,7 @@ if __name__ == "__main__":
         cross2 = 0.0
     print(f"RidgeL2Min: x={x2:.6f}, y={y2:.6f}, f={f2:.6f}, lambda={lam2:.6f}, cross={cross2:.6f}")`,
 
-  typescript: `// Kenan AY - Thomas' Calculus 13e §14.8 Lagrange Multipliers
+  typescript: `// Kenan AY - §14.8 Lagrange Multipliers
 function solveRidgeLambda(): number {
   let lo = -5.0;
   let hi = 0.0;
@@ -69,7 +69,7 @@ console.log(
   \`RidgeL2Min: x=\${x2.toFixed(6)}, y=\${y2.toFixed(6)}, f=\${f2.toFixed(6)}, lambda=\${lam2.toFixed(6)}, cross=\${cross2.toFixed(6)}\`
 );`,
 
-  cpp: `// Kenan AY - Thomas' Calculus 13e §14.8 Lagrange Multipliers
+  cpp: `// Kenan AY - §14.8 Lagrange Multipliers
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -105,7 +105,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Kenan AY - Thomas' Calculus 13e §14.8 Lagrange Multipliers
+  rust: `// Kenan AY - §14.8 Lagrange Multipliers
 fn solve_ridge_lambda() -> f64 {
     let (mut lo, mut hi) = (-5.0_f64, 0.0_f64);
     for _ in 0..80 {

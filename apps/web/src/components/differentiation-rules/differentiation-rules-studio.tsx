@@ -1,5 +1,5 @@
 /**
- * Differentiation Rules Studio - Thomas 3.3
+ * Differentiation Rules Studio - §3.3
  * Synchronized f(x) and f'(x) graph visualization
  */
 

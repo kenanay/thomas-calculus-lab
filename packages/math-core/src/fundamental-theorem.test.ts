@@ -5,7 +5,7 @@ import {
   simulateNeuralODE,
 } from './fundamental-theorem';
 
-describe('Fundamental Theorem of Calculus (Thomas 5.4)', () => {
+describe('Fundamental Theorem of Calculus (§5.4)', () => {
   describe('Canonical Model 1: Parabola Accumulation f(t) = t^2', () => {
     it('verifies FTC Part 1 and Golden Case at x = 2', () => {
       const state = calculateFTCState('ftc-parabola-accum', 2.0);

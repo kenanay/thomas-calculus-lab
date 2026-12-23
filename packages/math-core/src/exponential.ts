@@ -1,6 +1,6 @@
 /**
  * @file exponential.ts
- * Pure TypeScript mathematics engine for Thomas' Calculus 13e Section 1.5:
+ * Pure TypeScript mathematics engine for Section 1.5:
  * "Exponential Functions" (Üstel Fonksiyonlar, s. 36).
  *
  * Covers:
@@ -45,7 +45,7 @@ export type SoftmaxResult = Readonly<{
 export const NATURAL_E = Math.E; // ~2.718281828459045
 
 /**
- * Standard preset bases from Thomas 1.5
+ * Standard preset bases from §1.5
  */
 export const PRESET_BASES = [
   {id: 'half', value: 0.5, labelTr: 'a = 1/2 (Azalma / Decay)', labelEn: 'a = 1/2 (Decay)'},

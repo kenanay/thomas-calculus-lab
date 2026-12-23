@@ -9,7 +9,7 @@ import {
   type MVTModelId
 } from './mean-value-theorem';
 
-describe('The Mean Value Theorem Math Engine (Thomas 4.2)', () => {
+describe('The Mean Value Theorem Math Engine (§4.2)', () => {
   it('exposes exactly 5 models with valid metadata', () => {
     expect(MVT_MODELS).toHaveLength(5);
     const meta = getMVTModelMeta('parabola');

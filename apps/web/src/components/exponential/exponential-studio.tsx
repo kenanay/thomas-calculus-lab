@@ -61,7 +61,7 @@ export function ExponentialStudio({
       {/* Preset base buttons */}
       <div className="presets-section">
         <span className="control-label">
-          {isTr ? 'Standart Taban Senaryoları (Thomas 1.5):' : 'Standard Base Scenarios (Thomas 1.5):'}
+          {isTr ? 'Standart Taban Senaryoları (§1.5):' : 'Standard Base Scenarios (§1.5):'}
         </span>
         <div className="presets-list" role="group" aria-label={isTr ? 'Taban senaryoları' : 'Base scenarios'}>
           {PRESET_BASES.map((preset) => {

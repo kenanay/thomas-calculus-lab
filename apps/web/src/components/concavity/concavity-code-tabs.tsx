@@ -61,8 +61,8 @@ export function ConcavityCodeTabs({ locale }: ConcavityCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Her kod örneği, Thomas 13e Bölüm 4.4 altın durumunu hesaplar: f(x) = x⁴ - 4x³ + 10 quartic fonksiyonunda kritik noktalar (0 ve 3), Teorem 5 sınıflandırması (x = 3 yerel minimum, x = 0 kararsız) ve konkavlığın yön değiştirdiği büküm noktaları ((0, 10) ve (2, -6)).'
-              : 'Each snippet evaluates canonical Thomas 13e Section 4.4 golden cases: for quartic f(x) = x⁴ - 4x³ + 10 with critical roots (0 and 3), Theorem 5 classification (local min at x = 3, inconclusive at x = 0), and points of inflection where concavity flips ((0, 10) and (2, -6)).'}
+              ? 'Her kod örneği, Bölüm 4.4 altın durumunu hesaplar: f(x) = x⁴ - 4x³ + 10 quartic fonksiyonunda kritik noktalar (0 ve 3), Teorem 5 sınıflandırması (x = 3 yerel minimum, x = 0 kararsız) ve konkavlığın yön değiştirdiği büküm noktaları ((0, 10) ve (2, -6)).'
+              : 'Each snippet evaluates canonical Section 4.4 golden cases: for quartic f(x) = x⁴ - 4x³ + 10 with critical roots (0 and 3), Theorem 5 classification (local min at x = 3, inconclusive at x = 0), and points of inflection where concavity flips ((0, 10) and (2, -6)).'}
           </p>
         </div>
       </header>

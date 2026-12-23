@@ -5,7 +5,7 @@ import {
   RATE_OF_CHANGE_MODELS,
 } from './rate-of-change';
 
-describe('rate-of-change math engine (Thomas 3.4)', () => {
+describe('rate-of-change math engine (§3.4)', () => {
   describe('Cubic Motion Model: s(t) = t^3 - 6t^2 + 9t', () => {
     it('computes initial state at t=0 correctly', () => {
       const state = computeRateOfChangeState('cubic-motion', 0);

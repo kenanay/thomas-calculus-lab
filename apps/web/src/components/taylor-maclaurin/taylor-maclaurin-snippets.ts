@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.8: Taylor and Maclaurin Series
+ * Chapter 10.8: Taylor and Maclaurin Series
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case at x = 1.0, order n = 6:
  * 1) Maclaurin Series for e^x = ∑_{k=0}^6 x^k / k!
@@ -35,7 +35,7 @@ export const TAYLOR_MACLAURIN_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'taylor_maclaurin_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.8 Taylor and Maclaurin Series
+    code: `# Developer: Kenan AY — §10.8 Taylor and Maclaurin Series
 import math
 
 def solve_taylor_maclaurin(x: float = 1.0, order_n: int = 6) -> None:
@@ -64,7 +64,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'taylorMaclaurinSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.8 Taylor and Maclaurin Series
+    code: `// Developer: Kenan AY — §10.8 Taylor and Maclaurin Series
 export function solveTaylorMaclaurin(x = 1.0, orderN = 6): string {
   let pExp = 0;
   let pSin = 0;
@@ -101,7 +101,7 @@ console.log(solveTaylorMaclaurin(1.0, 6));
     label: 'C++17',
     filename: 'taylor_maclaurin_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.8 Taylor and Maclaurin Series
+    code: `// Developer: Kenan AY — §10.8 Taylor and Maclaurin Series
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -140,7 +140,7 @@ int main() {
     label: 'Rust',
     filename: 'taylor_maclaurin_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.8 Taylor and Maclaurin Series
+    code: `// Developer: Kenan AY — §10.8 Taylor and Maclaurin Series
 fn main() {
     let x: f64 = 1.0;
     let order_n: i32 = 6;

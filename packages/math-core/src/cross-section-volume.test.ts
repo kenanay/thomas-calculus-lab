@@ -9,7 +9,7 @@ import {
   simulateVolumetricAiBridge,
 } from './cross-section-volume';
 
-describe('cross-section-volume math core (Thomas 6.1)', () => {
+describe('cross-section-volume math core (§6.1)', () => {
   it('Model 1: verifies disk method for y = √x on [0, 4] with exact V = 8π', () => {
     const a = 0;
     const b = 4;

@@ -2,7 +2,7 @@ export type SpaceCurvesSnippetLang = 'python' | 'typescript' | 'cpp' | 'rust';
 
 export const SPACE_CURVES_SNIPPETS: Record<SpaceCurvesSnippetLang, string> = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
+# Project: Calculus Lab — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
 
 import math
 from typing import Tuple
@@ -36,7 +36,7 @@ if __name__ == "__main__":
     print(f"TwistedCubic (t={t_param:.2f}): r=({r2[0]:.6f}, {r2[1]:.6f}, {r2[2]:.6f}), speed={s2:.6f}, T=({ut2[0]:.6f}, {ut2[1]:.6f}, {ut2[2]:.6f}), |a|={an2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
+// Project: Calculus Lab — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
 
 type Vec3 = readonly [number, number, number];
 
@@ -70,7 +70,7 @@ console.log(\`Helix (t=\${tParam.toFixed(2)}): r=(\${h.r[0].toFixed(6)}, \${h.r[
 console.log(\`TwistedCubic (t=\${tParam.toFixed(2)}): r=(\${c.r[0].toFixed(6)}, \${c.r[1].toFixed(6)}, \${c.r[2].toFixed(6)}), speed=\${c.speed.toFixed(6)}, T=(\${c.unitT[0].toFixed(6)}, \${c.unitT[1].toFixed(6)}, \${c.unitT[2].toFixed(6)}), |a|=\${c.accelNorm.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
+// Project: Calculus Lab — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
 
 #include <cmath>
 #include <iomanip>
@@ -121,7 +121,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
+// Project: Calculus Lab — Interactive Lab (Section 13.1 Curves in Space and Their Tangents)
 
 type Vec3 = (f64, f64, f64);
 

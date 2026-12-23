@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 7.2 - Exponential Change and Separable Differential Equations
+ * Chapter 7.2 - Exponential Change and Separable Differential Equations
  *
  * Implements:
  * 1. Law of Exponential Change:

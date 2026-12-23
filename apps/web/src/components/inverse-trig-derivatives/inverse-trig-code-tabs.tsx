@@ -61,8 +61,8 @@ export function InverseTrigCodeTabs({ locale }: InverseTrigCodeTabsProps) {
           </h2>
           <p className="code-desc">
             {isTr
-              ? "Thomas s. 188-191 altın durumlarını hesaplar: arcsin(0.5) için dy/dx = 2/√3 ≈ 1.154701 ve arctan(1.0) için dy/dx = 0.500000 tam IEEE 754 duyarlılığıyla üretilir."
-              : "Computes Thomas p. 188-191 golden cases: dy/dx = 2/√3 ≈ 1.154701 for arcsin(0.5) and dy/dx = 0.500000 for arctan(1.0) with full IEEE 754 precision."}
+              ? "Kalkülüs altın durumlarını hesaplar: arcsin(0.5) için dy/dx = 2/√3 ≈ 1.154701 ve arctan(1.0) için dy/dx = 0.500000 tam IEEE 754 duyarlılığıyla üretilir."
+              : "Computes Calculus golden cases: dy/dx = 2/√3 ≈ 1.154701 for arcsin(0.5) and dy/dx = 0.500000 for arctan(1.0) with full IEEE 754 precision."}
           </p>
         </div>
       </header>

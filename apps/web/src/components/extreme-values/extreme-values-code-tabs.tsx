@@ -56,13 +56,13 @@ export function ExtremeValuesCodeTabs({ locale }: ExtremeValuesCodeTabsProps) {
           </span>
           <h2 id="extreme-values-code-section-title" className="code-title">
             {isTr
-              ? '4 Dilde Eşdeğer Sayısal Doğrulama (Thomas 3-Adım Algoritması)'
-              : 'Equivalent Numerical Verification in 4 Languages (Thomas 3-Step Algorithm)'}
+              ? '4 Dilde Eşdeğer Sayısal Doğrulama (Kalkülüs 3-Adım Algoritması)'
+              : 'Equivalent Numerical Verification in 4 Languages (Calculus 3-Step Algorithm)'}
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Her kod örneği, Thomas 13e Bölüm 4.1 altın durumunu hesaplar: [-0.5, 4.0] aralığında f(x) = x³ - 3x² + 1 fonksiyonunun kritik ve uç noktalarını aday listesine ekler, Mutlak Min (-3.0) ve Mutlak Maks (17.0) değerlerini belirler.'
-              : 'Each snippet evaluates canonical Thomas 13e Section 4.1 golden cases: on [-0.5, 4.0] for f(x) = x³ - 3x² + 1, collects critical points and endpoints, computing Absolute Min (-3.0) and Absolute Max (17.0).'}
+              ? 'Her kod örneği, Bölüm 4.1 altın durumunu hesaplar: [-0.5, 4.0] aralığında f(x) = x³ - 3x² + 1 fonksiyonunun kritik ve uç noktalarını aday listesine ekler, Mutlak Min (-3.0) ve Mutlak Maks (17.0) değerlerini belirler.'
+              : 'Each snippet evaluates canonical Section 4.1 golden cases: on [-0.5, 4.0] for f(x) = x³ - 3x² + 1, collects critical points and endpoints, computing Absolute Min (-3.0) and Absolute Max (17.0).'}
           </p>
         </div>
       </header>

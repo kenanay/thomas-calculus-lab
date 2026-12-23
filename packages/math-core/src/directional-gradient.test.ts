@@ -5,8 +5,8 @@ import {
   listDirectionalGradientModels
 } from './directional-gradient';
 
-describe('directional-gradient math-core (Thomas 14.5)', () => {
-  it('lists all 4 canonical Thomas 14.5 directional derivative and gradient models', () => {
+describe('directional-gradient math-core (§14.5)', () => {
+  it('lists all 4 canonical §14.5 directional derivative and gradient models', () => {
     const models = listDirectionalGradientModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -79,7 +79,7 @@ describe('directional-gradient math-core (Thomas 14.5)', () => {
     expect(res.steepestAscentAngleDeg).toBeCloseTo(180, 6);
   });
 
-  it('verifies Thomas Ex. 3 ellipse normal and Saddle 4-3-5 gradient norm', () => {
+  it('verifies Ex. 3 ellipse normal and Saddle 4-3-5 gradient norm', () => {
     const ell = evaluateDirectionalGradient({
       modelId: 'thomas-ex3-ellipse-normal',
       x: 2.0,

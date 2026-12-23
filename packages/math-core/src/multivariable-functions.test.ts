@@ -5,8 +5,8 @@ import {
   listMultivariableModels
 } from './multivariable-functions';
 
-describe('multivariable-functions math-core (Thomas 14.1)', () => {
-  it('lists all 4 canonical Thomas 14.1 multivariable function models', () => {
+describe('multivariable-functions math-core (§14.1)', () => {
+  it('lists all 4 canonical §14.1 multivariable function models', () => {
     const models = listMultivariableModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([
@@ -17,7 +17,7 @@ describe('multivariable-functions math-core (Thomas 14.1)', () => {
     ]);
   });
 
-  it('evaluates Thomas Example 4 paraboloid dome f(x,y) = 100 - x^2 - y^2 at (3, 4)', () => {
+  it('evaluates Example 4 paraboloid dome f(x,y) = 100 - x^2 - y^2 at (3, 4)', () => {
     const res = evaluateMultivariableFunction({
       modelId: 'thomas-paraboloid-dome',
       x: 3,

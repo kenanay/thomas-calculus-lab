@@ -106,8 +106,8 @@ export function LimitCodeTabs({locale}: LimitCodeTabsProps) {
           <span className="compiler-badge">{currentSnippet.compiler}</span>
           <span className="snippet-hint">
             {isTr
-              ? 'Thomas s. 69 eşlenik rasyonelleştirme & IEEE 754 karşılaştırması'
-              : 'Thomas p. 69 conjugate rationalization & IEEE 754 float comparison'}
+              ? 'Kalkülüs eşlenik rasyonelleştirme & IEEE 754 karşılaştırması'
+              : 'Calculus conjugate rationalization & IEEE 754 float comparison'}
           </span>
         </div>
         <pre className="code-pre" tabIndex={0}>

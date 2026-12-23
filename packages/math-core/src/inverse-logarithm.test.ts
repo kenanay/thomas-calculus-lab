@@ -8,7 +8,7 @@ import {
   testHorizontalLine
 } from './inverse-logarithm';
 
-describe('Thomas 1.6 Inverse Functions & Logarithms Math Core', () => {
+describe('§1.6 Inverse Functions & Logarithms Math Core', () => {
   describe('evaluateForwardFunction & evaluateInverseFunction', () => {
     it('e^x ve ln(x) ters fonksiyon çiftini doğru hesaplar', () => {
       const yF = evaluateForwardFunction('exp-ln', 1);

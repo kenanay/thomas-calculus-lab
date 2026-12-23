@@ -8,7 +8,7 @@ import {
   INVERSE_DERIVATIVE_MODELS,
 } from './inverse-derivatives';
 
-describe('Inverse Derivatives Math Engine (Thomas 3.8)', () => {
+describe('Inverse Derivatives Math Engine (§3.8)', () => {
   describe('Model Catalog & Metadata', () => {
     it('defines 5 inverse/logarithmic models with required metadata', () => {
       const keys = Object.keys(INVERSE_DERIVATIVE_MODELS);
@@ -31,7 +31,7 @@ describe('Inverse Derivatives Math Engine (Thomas 3.8)', () => {
     });
   });
 
-  describe('Cubic and Cube Root (Thomas Ex. 1)', () => {
+  describe('Cubic and Cube Root (Ex. 1)', () => {
     it('evaluates f(2)=8, f\'(2)=12, (f^-1)\'(8)=1/12 with exact reciprocal product 1.0', () => {
       const res = evaluateInverseDerivative('cubic-cbrt', 2.0);
       expect(res.ok).toBe(true);

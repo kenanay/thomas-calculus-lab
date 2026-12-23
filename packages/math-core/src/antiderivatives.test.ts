@@ -9,7 +9,7 @@ import {
   solveInitialValueProblem,
 } from './antiderivatives';
 
-describe('Antiderivatives Math Engine (Thomas 13e §4.8)', () => {
+describe('Antiderivatives Math Engine (§4.8)', () => {
   it('defines 4 canonical models with complete metadata', () => {
     expect(ANTIDERIVATIVE_MODELS).toHaveLength(4);
     const ids = ANTIDERIVATIVE_MODELS.map((m) => m.id);

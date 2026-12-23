@@ -5,7 +5,7 @@ import {
   simulateInfiniteSeries,
 } from './infinite-series';
 
-describe('Thomas 10.2 Infinite Series Math Engine', () => {
+describe('§10.2 Infinite Series Math Engine', () => {
   it('exposes all 4 canonical infinite series models', () => {
     expect(Object.keys(INFINITE_SERIES_MODELS)).toEqual([
       'geometric-series',

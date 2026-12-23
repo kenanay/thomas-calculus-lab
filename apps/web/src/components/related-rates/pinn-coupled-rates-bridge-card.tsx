@@ -39,8 +39,8 @@ export function PinnCoupledRatesBridgeCard({ locale }: BridgeCardProps) {
         </h2>
         <p className="card-subtitle">
           {isTr
-            ? 'Geleneksel derin öğrenme modelleri yalnızca veri noktalarına uyum sağlarken fizik kurallarını ihlal edebilir. PINN mimarisi, Thomas 3.10 ilişkili diferansiyel denklemini (2x dx/dt + 2y dy/dt = 0) kayıp fonksiyonuna ceza rezidüeli olarak ekler ve ağın fiziksel yasalarla tam uyumlu tahminler üretmesini sağlar.'
-            : 'Standard neural networks can violate physical conservation laws. Physics-Informed Neural Networks (PINNs) directly embed Thomas 3.10 coupled rate equations (2x dx/dt + 2y dy/dt = 0) into the loss function, forcing predictions to obey kinematic and physical laws.'}
+            ? 'Geleneksel derin öğrenme modelleri yalnızca veri noktalarına uyum sağlarken fizik kurallarını ihlal edebilir. PINN mimarisi, §3.10 ilişkili diferansiyel denklemini (2x dx/dt + 2y dy/dt = 0) kayıp fonksiyonuna ceza rezidüeli olarak ekler ve ağın fiziksel yasalarla tam uyumlu tahminler üretmesini sağlar.'
+            : 'Standard neural networks can violate physical conservation laws. Physics-Informed Neural Networks (PINNs) directly embed §3.10 coupled rate equations (2x dx/dt + 2y dy/dt = 0) into the loss function, forcing predictions to obey kinematic and physical laws.'}
         </p>
       </header>
 

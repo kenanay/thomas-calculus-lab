@@ -1,6 +1,6 @@
 /**
  * @file definite-integral.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Chapter 5.3:
+ * @description Pure TypeScript math engine for Chapter 5.3:
  * "The Definite Integral" (Belirli İntegral).
  * 
  * Implements:
@@ -91,7 +91,7 @@ export interface MonteCarloTrialResult {
 }
 
 /**
- * 4 Canonical Models for Thomas 5.3
+ * 4 Canonical Models for §5.3
  */
 export const DEFINITE_INTEGRAL_MODELS: Record<DefiniteIntegralModelId, DefiniteIntegralModelConfig> = {
   'linear-signed': {
@@ -125,8 +125,8 @@ export const DEFINITE_INTEGRAL_MODELS: Record<DefiniteIntegralModelId, DefiniteI
     formulaLatex: 'f(x) = \\sqrt{1 - x^2}',
     defaultA: -1,
     defaultB: 1,
-    descriptionTr: 'Thomas 5.3 örnek 3: Yarıçapı r=1 olan dairenin üst yarısı. Geometrik kesin alan π/2 ≈ 1.570796.',
-    descriptionEn: 'Thomas 5.3 Example 3: The upper half of the unit circle. Exact geometric area is π/2 ≈ 1.570796.',
+    descriptionTr: '§5.3 örnek 3: Yarıçapı r=1 olan dairenin üst yarısı. Geometrik kesin alan π/2 ≈ 1.570796.',
+    descriptionEn: '§5.3 Example 3: The upper half of the unit circle. Exact geometric area is π/2 ≈ 1.570796.',
     evaluate: (x: number) => {
       const val = 1 - x * x;
       return val > 0 ? Math.sqrt(val) : 0;

@@ -69,8 +69,8 @@ export function ContinuityCodeTabs({locale}: ContinuityCodeTabsProps) {
 
       <p className="code-description">
         {isTr
-          ? 'Thomas §2.5 3 koşullu süreklilik testi, Teorem 11 Ara Değer Teoremi (IVT) bisection kök arayıcısı ve yapay zekâ sıcaklık ölçekli sürekli Sigmoid yaklaşımı aynı sayısal test durumuyla 5 dilde eşdeğer biçimde derlenir ve doğrulanır.'
-          : 'Thomas §2.5 3-condition continuity verification, Theorem 11 Intermediate Value Theorem (IVT) bisection solver, and AI temperature-scaled smooth sigmoid evaluation are verified identically across 5 programming languages.'}
+          ? '§2.5 3 koşullu süreklilik testi, Teorem 11 Ara Değer Teoremi (IVT) bisection kök arayıcısı ve yapay zekâ sıcaklık ölçekli sürekli Sigmoid yaklaşımı aynı sayısal test durumuyla 5 dilde eşdeğer biçimde derlenir ve doğrulanır.'
+          : '§2.5 3-condition continuity verification, Theorem 11 Intermediate Value Theorem (IVT) bisection solver, and AI temperature-scaled smooth sigmoid evaluation are verified identically across 5 programming languages.'}
       </p>
 
       {/* Tabs list */}

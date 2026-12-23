@@ -11,7 +11,7 @@ import {
   LHOPITAL_SNIPPETS,
 } from './lhopital-snippets';
 
-describe("Thomas 4.5 L'Hôpital Polyglot Snippets", () => {
+describe("§4.5 L'Hôpital Polyglot Snippets", () => {
   it('tüm 4 dili (python, typescript, cpp, rust) eksiksiz sağlar', () => {
     expect(LHOPITAL_SNIPPETS).toHaveLength(4);
     const py = getLHopitalSnippet('python');
@@ -25,7 +25,7 @@ describe("Thomas 4.5 L'Hôpital Polyglot Snippets", () => {
     expect(rs.code).toContain('evaluate_two_step_lhopital');
   });
 
-  it('TypeScript referans uygulaması Thomas iki adımlı altın durumunu tam doğrular', () => {
+  it('TypeScript referans uygulaması Kalkülüs iki adımlı altın durumunu tam doğrular', () => {
     // f(x) = 1 - cos(x), g(x) = x^2 at x = 0
     expect(f(0)).toBe(0);
     expect(g(0)).toBe(0);

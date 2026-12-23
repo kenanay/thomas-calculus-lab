@@ -190,8 +190,8 @@ export function VectorReductionBridgeCard({ locale }: VectorReductionBridgeCardP
         </h3>
         <p>
           {isTr
-            ? `Thomas 5.2'deki Sigma cebiri, toplamın sonlu elemanlarının sonsuza açılmasını incelerken bilgisayar mimarisi tam tersi bir kısıtla karşılaşır: Sonsuz basamaklı reel sayılar sonlu 32 bite sıkıştırılır. N = ${termCount.toLocaleString('tr-TR')} adımda düz toplama ${sim.naiveError.toFixed(5)} birim hata yaparken, Kahan algoritması hatayı ${sim.kahanError.toFixed(7)} seviyesine indirir. PyTorch ve TensorFlow çekirdekleri bu sebeple karmaşık loss ve gradyan toplamlarında Kahan veya bfloat16/float32 mixed-precision tree reduction tekniklerini kullanır.`
-            : `While Thomas 5.2 explores scaling discrete sums toward infinity, computer architectures face finite bit depth. Summing N = ${termCount.toLocaleString('en-US')} tiny increments produces a naive error of ${sim.naiveError.toFixed(5)}, whereas Kahan reduces error to ${sim.kahanError.toFixed(7)}. Deep learning runtimes employ mixed-precision tree reductions to ensure gradient fidelity.`}
+            ? `§5.2'deki Sigma cebiri, toplamın sonlu elemanlarının sonsuza açılmasını incelerken bilgisayar mimarisi tam tersi bir kısıtla karşılaşır: Sonsuz basamaklı reel sayılar sonlu 32 bite sıkıştırılır. N = ${termCount.toLocaleString('tr-TR')} adımda düz toplama ${sim.naiveError.toFixed(5)} birim hata yaparken, Kahan algoritması hatayı ${sim.kahanError.toFixed(7)} seviyesine indirir. PyTorch ve TensorFlow çekirdekleri bu sebeple karmaşık loss ve gradyan toplamlarında Kahan veya bfloat16/float32 mixed-precision tree reduction tekniklerini kullanır.`
+            : `While §5.2 explores scaling discrete sums toward infinity, computer architectures face finite bit depth. Summing N = ${termCount.toLocaleString('en-US')} tiny increments produces a naive error of ${sim.naiveError.toFixed(5)}, whereas Kahan reduces error to ${sim.kahanError.toFixed(7)}. Deep learning runtimes employ mixed-precision tree reductions to ensure gradient fidelity.`}
         </p>
       </div>
     </section>

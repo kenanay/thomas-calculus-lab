@@ -20,7 +20,7 @@ export function ContinuityLesson({locale}: ContinuityLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Süreklilik ve Ara Değer Teoremi'
             : '📚 15-Layer Pedagogy: Continuity & Intermediate Value Theorem'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §2.5 (s. 93)</span>
+        <span className="source-tag">§2.5</span>
       </div>
 
       {/* Tabs */}
@@ -119,7 +119,7 @@ export function ContinuityLesson({locale}: ContinuityLessonProps) {
           </h3>
 
           <div className="math-proof-box">
-            <h4>{isTr ? 'Thomas 13e Süreklilik Tanımı (Definition of Continuity)' : 'Thomas 13e Definition of Continuity'}</h4>
+            <h4>{isTr ? 'Kalkülüs Süreklilik Tanımı (Definition of Continuity)' : 'Kalkülüs Definition of Continuity'}</h4>
             <p>
               {isTr
                 ? 'Bir f(x) fonksiyonunun tanım kümesinin bir iç c noktasında sürekli olması için aşağıdaki üç koşulun eksiksiz sağlanması gerekir:'
@@ -164,8 +164,8 @@ export function ContinuityLesson({locale}: ContinuityLessonProps) {
         <div id="panel-ivt-theorem" role="tabpanel" aria-labelledby="tab-ivt-theorem" tabIndex={0} className="tab-content">
           <h3 className="section-title">
             {isTr
-              ? 'Katman 9-11: Thomas 13e Teorem 11 — Ara Değer Teoremi (IVT)'
-              : 'Layers 9-11: Thomas 13e Theorem 11 — Intermediate Value Theorem (IVT)'}
+              ? 'Katman 9-11: Kalkülüs Teorem 11 — Ara Değer Teoremi (IVT)'
+              : 'Layers 9-11: Calculus Theorem 11 — Intermediate Value Theorem (IVT)'}
           </h3>
 
           <div className="math-proof-box">

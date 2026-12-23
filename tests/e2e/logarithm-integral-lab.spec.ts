@@ -9,7 +9,7 @@ test.describe('Thomas 7.1 İntegral Olarak Tanımlanan Logaritma Laboratuvarı',
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('7.1 İntegral Olarak Tanımlanan Logaritma');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §7.1 (s. 420–429)');
+    await expect(page.locator('body')).toContainText('§7.1');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Log-Likelihood, Çapraz Entropi & Log-Sum-Exp Sayısal Kararlılığı');
 
     // Studio Heading

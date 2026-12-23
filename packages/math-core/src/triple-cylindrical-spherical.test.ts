@@ -4,7 +4,7 @@ import {
   getTripleCoordModels
 } from './triple-cylindrical-spherical';
 
-describe('triple-cylindrical-spherical (Thomas 15.7)', () => {
+describe('triple-cylindrical-spherical (§15.7)', () => {
   it('exposes 4 canonical 3D models and converges in their natural coordinate system', () => {
     const models = getTripleCoordModels();
     expect(models).toHaveLength(4);

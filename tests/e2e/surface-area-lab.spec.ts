@@ -9,7 +9,7 @@ test.describe('Thomas 6.4 Dönel Yüzeylerin Alanları Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('6.4 Dönel Yüzeylerin Alanları');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §6.4 (s. 390–395)');
+    await expect(page.locator('body')).toContainText('§6.4');
     await expect(page.locator('body')).toContainText('KÖPRÜ: 3B Mesh Alanı, UV Unwrapping & Fotometrik Akı (Radiance Flux)');
 
     // Studio Heading
@@ -88,7 +88,7 @@ test.describe('Thomas 6.4 Dönel Yüzeylerin Alanları Laboratuvarı', () => {
 
     // Switch to Quiz tab
     await page.getByRole('button', { name: /Kavrama Quizi/ }).click();
-    await expect(page.locator('body')).toContainText('Thomas 6.4 Dönel Yüzey Alanı Değerlendirmesi');
+    await expect(page.locator('body')).toContainText('§6.4 Dönel Yüzey Alanı Değerlendirmesi');
 
     // Answer Q1 with correct answer: dS = 2π f(x) √(1 + [f'(x)]²) dx
     await page.getByRole('button', { name: /dS = 2π f\(x\) √\(1 \+ \[f'\(x\)\]²\) dx/ }).click();
@@ -137,7 +137,7 @@ test.describe('Thomas 6.4 Dönel Yüzeylerin Alanları Laboratuvarı', () => {
 
     // Developer attribution
     await expect(page.locator('body')).toContainText('Kenan AY');
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e');
+    await expect(page.locator('body')).toContainText('Calculus Lab');
 
     // Axe-core accessibility scan: must have 0 violations
     const accessibilityScanResults = await new AxeBuilder({ page })

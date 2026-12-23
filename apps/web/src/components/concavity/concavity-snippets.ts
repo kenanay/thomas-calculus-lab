@@ -1,6 +1,6 @@
 /**
  * Polyglot code snippets for Concavity and Curve Sketching
- * Thomas' Calculus 13e Section 4.4 (pp. 248–258)
+ * Section 4.4
  * Python, TypeScript, C++, Rust implementations.
  * Canonical Golden Case:
  *   Quartic Polynomial f(x) = x^4 - 4x^3 + 10
@@ -83,7 +83,7 @@ def analyze_quartic_concavity():
 
 # Altın durum testi:
 crit, infl = analyze_quartic_concavity()
-print("Thomas 4.4 Dışbükeylik ve Eğri Çizimi (Quartic Model):")
+print("§4.4 Dışbükeylik ve Eğri Çizimi (Quartic Model):")
 print("Kritik Noktalar (2. Türev Testi - Teorem 5):")
 for cp in crit:
     print(f"  x = {cp.x:.1f}, y = {cp.y:.1f}, f''(x) = {cp.f_double_prime:.1f} -> {cp.test_result}")
@@ -220,7 +220,7 @@ int main() {
         inflection_pts.push_back({inf, f(inf), trans});
     }
 
-    std::cout << "Thomas 4.4 Dışbükeylik Analizi (C++17):\\n";
+    std::cout << "§4.4 Dışbükeylik Analizi (C++17):\\n";
     for (const auto& cp : critical_pts) {
         std::string res_str = (cp.result == TestResult::LocalMin) ? "Yerel Minimum" :
                               (cp.result == TestResult::LocalMax) ? "Yerel Maksimum" : "Kararsız (f''=0)";

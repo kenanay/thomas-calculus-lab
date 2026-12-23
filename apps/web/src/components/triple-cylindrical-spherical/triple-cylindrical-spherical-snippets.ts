@@ -5,7 +5,7 @@ ParaboloidCyl12: exact=33.510322, cyl=33.569206, err=0.058885
 AISphericalPDF10: exact=0.323324, cart=0.332899, sph=0.324663, err=0.001340`;
 
 export const TRIPLE_COORD_SNIPPETS: Record<TripleCoordSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
+  python: `# §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
 # Author: Kenan AY | Verified 6-decimal golden parity
 import math
 
@@ -85,7 +85,7 @@ if __name__ == "__main__":
     a_sph = integrate_spherical(ai_f, in_ball, 2.0, math.pi, 10)
     print(f"AISphericalPDF10: exact={ai_exact:.6f}, cart={a_cart:.6f}, sph={a_sph:.6f}, err={abs(a_sph - ai_exact):.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
+  typescript: `// §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
 // Author: Kenan AY | Verified 6-decimal golden parity
 const EPS = 1e-12;
 
@@ -173,7 +173,7 @@ const aCart = integrateCartesian(aiF, inBall, 2, -2, 2, 10);
 const aSph = integrateSpherical(aiF, inBall, 2, Math.PI, 10);
 console.log(\`AISphericalPDF10: exact=\${aiExact.toFixed(6)}, cart=\${aCart.toFixed(6)}, sph=\${aSph.toFixed(6)}, err=\${Math.abs(aSph - aiExact).toFixed(6)}\`);`,
 
-  cpp: `// Thomas' Calculus 13e §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
+  cpp: `// §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -std=c++17 -O2)
 #include <algorithm>
 #include <cmath>
@@ -268,7 +268,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
+  rust: `// §15.7 — Triple Integrals in Cylindrical & Spherical Coordinates
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

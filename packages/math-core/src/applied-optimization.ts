@@ -1,9 +1,9 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 4.6
+ * Pure TypeScript Math Engine for Chapter 4.6
  * Applied Optimization (Uygulamalı Optimizasyon, s. 264–276)
  *
  * Core Principles:
- * 1. Thomas 6-Step Applied Optimization Procedure:
+ * 1. Calculus 6-Step Applied Optimization Procedure:
  *    Step 1: Read and understand the problem. Identify given quantities and the target quantity.
  *    Step 2: Draw a diagram and assign variable names.
  *    Step 3: Write a formula for the target quantity Q to be maximized or minimized.
@@ -99,8 +99,8 @@ export const OPTIMIZATION_MODELS: readonly OptimizationModelMeta[] = [
     defaultDomainMin: 1.5,
     defaultDomainMax: 15.0,
     defaultX: 5.42,
-    descriptionTr: '1000 cm³ sabit hacimli silindirik kutunun en az malzeme ile üretilmesi için Thomas teoremi uyarınca h = 2r olmalıdır.',
-    descriptionEn: 'To enclose fixed volume 1000 cm³ with minimum material, Thomas theorem dictates height equals diameter (h = 2r).',
+    descriptionTr: '1000 cm³ sabit hacimli silindirik kutunun en az malzeme ile üretilmesi için Teorem i uyarınca h = 2r olmalıdır.',
+    descriptionEn: 'To enclose fixed volume 1000 cm³ with minimum material, Theorem dictates height equals diameter (h = 2r).',
   },
   {
     id: 'fermat-lifeguard',

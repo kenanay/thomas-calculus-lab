@@ -47,7 +47,7 @@ export function ShellsCodeTabs({ locale }: ShellsCodeTabsProps) {
             : '💻 Polyglot Code Lab: Cylindrical Shells in 4 Languages'}
         </h2>
         <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded">
-          {"Thomas' Calculus 13e §6.2"}
+          {"§6.2"}
         </span>
       </div>
 
@@ -139,7 +139,7 @@ export function ShellsCodeTabs({ locale }: ShellsCodeTabsProps) {
         </div>
 
         <div className="px-4 py-2 bg-slate-950/80 border-t border-slate-800 flex justify-between items-center text-[11px] text-slate-500">
-          <span>Thomas’ Calculus 13e — §6.2</span>
+          <span>§6.2</span>
           <span>
             {isTr ? 'Geliştirici:' : 'Developer:'}{' '}
             <strong className="text-slate-400">Kenan AY</strong>

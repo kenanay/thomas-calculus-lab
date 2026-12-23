@@ -5,7 +5,7 @@ import {
   listCrossProductModels
 } from './cross-product';
 
-describe('cross-product math-core (Thomas 12.4)', () => {
+describe('cross-product math-core (§12.4)', () => {
   it('lists all 4 canonical 3D cross product & box product models', () => {
     const models = listCrossProductModels();
     expect(models.map((m) => m.id)).toEqual([
@@ -16,7 +16,7 @@ describe('cross-product math-core (Thomas 12.4)', () => {
     ]);
   });
 
-  it('evaluates surface-normal-area golden values at t = 1.00 (Thomas Ex. 1)', () => {
+  it('evaluates surface-normal-area golden values at t = 1.00 (Ex. 1)', () => {
     const res = evaluateCrossProduct({
       modelId: 'surface-normal-area',
       t: 1.0
@@ -31,7 +31,7 @@ describe('cross-product math-core (Thomas 12.4)', () => {
     expect(res.boxVolume).toBeCloseTo(16.0, 6);
   });
 
-  it('evaluates plane-unit-normal golden values at t = 1.00 (Thomas Ex. 2–3)', () => {
+  it('evaluates plane-unit-normal golden values at t = 1.00 (Ex. 2–3)', () => {
     const res = evaluateCrossProduct({
       modelId: 'plane-unit-normal',
       t: 1.0
@@ -61,7 +61,7 @@ describe('cross-product math-core (Thomas 12.4)', () => {
     expect(res.boxVolume).toBeCloseTo(26.0, 6);
   });
 
-  it('evaluates parallelepiped-box-volume golden values at t = 1.00 (Thomas Ex. 6)', () => {
+  it('evaluates parallelepiped-box-volume golden values at t = 1.00 (Ex. 6)', () => {
     const res = evaluateCrossProduct({
       modelId: 'parallelepiped-box-volume',
       t: 1.0

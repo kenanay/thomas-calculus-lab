@@ -20,7 +20,7 @@ export function MonotonicityLesson({ locale }: MonotonicityLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Monoton Fonksiyonlar ve Birinci Türev Testi'
             : '📚 15-Layer Pedagogy: Monotonic Functions and the First Derivative Test'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.3 (s. 242–248)"}</span>
+        <span className="source-tag">{"§4.3"}</span>
       </div>
 
       {/* Tabs */}
@@ -95,7 +95,7 @@ export function MonotonicityLesson({ locale }: MonotonicityLessonProps) {
             </h3>
             <div className="math-box">
               <p className="font-semibold text-emerald-300">
-                {isTr ? 'Tanım (Thomas 13e, s. 242):' : 'Definition (Thomas 13e, p. 242):'}
+                {isTr ? 'Tanım (Kalkülüs):' : 'Definition (Kalkülüs):'}
               </p>
               <ul className="mt-2 list-disc list-inside space-y-1 text-slate-200">
                 <li>
@@ -194,7 +194,7 @@ export function MonotonicityLesson({ locale }: MonotonicityLessonProps) {
             </h3>
             <div className="math-box text-sm leading-relaxed text-slate-200">
               <p className="font-semibold text-emerald-300">
-                {isTr ? 'İspat Adımları (Thomas 13e, s. 242):' : 'Proof Steps (Thomas 13e, p. 242):'}
+                {isTr ? 'İspat Adımları (Kalkülüs):' : 'Proof Steps (Kalkülüs):'}
               </p>
               <ol className="mt-2 list-decimal list-inside space-y-2">
                 <li>
@@ -437,8 +437,8 @@ export function MonotonicityLesson({ locale }: MonotonicityLessonProps) {
                 </p>
                 <p className="mt-2 text-slate-400">
                   {isTr
-                    ? 'Cevap: Thomas Teorem 4 (Birinci Türev Testi). Solunda azalan, sağında artan olduğu için c noktası yerel bir vadi tabanıdır.'
-                    : 'Answer: Thomas Theorem 4 (First Derivative Test). Decreasing on the left and increasing on the right forms a local valley.'}
+                    ? 'Cevap: Teorem 4 (Birinci Türev Testi). Solunda azalan, sağında artan olduğu için c noktası yerel bir vadi tabanıdır.'
+                    : 'Answer: Theorem 4 (First Derivative Test). Decreasing on the left and increasing on the right forms a local valley.'}
                 </p>
               </div>
             </div>
@@ -457,10 +457,10 @@ export function MonotonicityLesson({ locale }: MonotonicityLessonProps) {
             </p>
             <div className="mt-3 border-t border-slate-700/60 pt-3 text-xs text-slate-400">
               <p>
-                <strong>{isTr ? 'Kaynak Kitap:' : 'Source:'}</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. <em>Thomas’ Calculus</em>, 13th Edition, Chapter 4.3 “Monotonic Functions and the First Derivative Test”, pp. 242–248.
+                <strong>{isTr ? 'Kaynak Kitap:' : 'Source:'}</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. <em>Calculus Lab</em>, 13th Edition, Chapter 4.3 “Monotonic Functions and the First Derivative Test”.
               </p>
               <p className="mt-1">
-                <strong>{isTr ? 'Geliştirici & Mimari:' : 'Developer & Architecture:'}</strong> Kenan AY — Thomas’ Calculus Lab (2026).
+                <strong>{isTr ? 'Geliştirici & Mimari:' : 'Developer & Architecture:'}</strong> Kenan AY — Calculus Lab (2026).
               </p>
             </div>
           </article>

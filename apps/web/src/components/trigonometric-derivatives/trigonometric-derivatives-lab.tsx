@@ -19,7 +19,7 @@ export function TrigDerivativesLab({ locale }: TrigDerivativesLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.5 (s. 156–163)"}</span>
+          <span className="source-tag">{"§3.5"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Transformer Konum Kodlaması & SIREN'

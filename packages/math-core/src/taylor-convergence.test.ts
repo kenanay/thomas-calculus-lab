@@ -5,7 +5,7 @@ import {
   simulateTaylorConvergence,
 } from './taylor-convergence';
 
-describe('taylor-convergence (Thomas 10.9 Convergence of Taylor Series)', () => {
+describe('taylor-convergence (§10.9 Convergence of Taylor Series)', () => {
   it('exposes all 4 canonical Taylor Remainder & Convergence models with bilingual metadata', () => {
     expect(Object.keys(TAYLOR_CONVERGENCE_MODELS)).toEqual([
       'remainder-exp',

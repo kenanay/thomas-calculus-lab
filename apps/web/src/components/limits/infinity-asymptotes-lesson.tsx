@@ -21,7 +21,7 @@ export function InfinityAsymptotesLesson({locale}: InfinityAsymptotesLessonProps
         <h2 id="infinity-lesson-heading" className="panel-title">
           {isTr ? '15 Katmanlı Ders: Ufuk Çizgileri ve Kaçış Duvarları' : '15-Layer Lesson: Horizons and Escape Walls'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §2.6 (s. 104)</span>
+        <span className="source-tag">§2.6</span>
       </div>
       <div className="tab-bar" role="tablist" aria-label={isTr ? 'Ders katmanları' : 'Lesson layers'}>
         {tabs.map((tab) => (
@@ -114,8 +114,8 @@ export function InfinityAsymptotesLesson({locale}: InfinityAsymptotesLessonProps
             : 'The next step is derivatives: rates, tangents, and later L’Hôpital’s rule extend this end-behavior analysis.'}</p>
           <h3>{isTr ? 'Katman 15 · Kaynak ve Sınırlamalar' : 'Layer 15 · Source & Limitations'}</h3>
           <p>{isTr
-            ? 'KİTAP: Thomas’ Calculus 13e §2.6, basılı s.104. Özgün model, grafik ve anlatım yeniden üretilmiştir. KÖPRÜ: overflow/normalization. Motor yalnız katalogdaki reel rasyonel modelleri değerlendirir; genel sembolik çözücü değildir.'
-            : 'BOOK: Thomas’ Calculus 13e §2.6, printed p.104. Models, graphs, and prose are original. BRIDGE: overflow/normalization. The engine evaluates only the catalogued real rational models; it is not a general symbolic solver.'}</p>
+            ? 'KİTAP: §2.6, basılı. Özgün model, grafik ve anlatım yeniden üretilmiştir. KÖPRÜ: overflow/normalization. Motor yalnız katalogdaki reel rasyonel modelleri değerlendirir; genel sembolik çözücü değildir.'
+            : 'BOOK: §2.6, printed. Models, graphs, and prose are original. BRIDGE: overflow/normalization. The engine evaluates only the catalogued real rational models; it is not a general symbolic solver.'}</p>
         </div>
       )}
     </section>

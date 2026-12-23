@@ -102,7 +102,7 @@ export function CrossSectionVolumeLesson({ locale }: CrossSectionVolumeLessonPro
             : '📚 15-Layer Pedagogy: Volumes Using Cross-Sections'}
         </h2>
         <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded">
-          {"Thomas' Calculus 13e §6.1 (s. 365–375)"}
+          {"§6.1"}
         </span>
       </div>
 
@@ -412,7 +412,7 @@ export function CrossSectionVolumeLesson({ locale }: CrossSectionVolumeLessonPro
 
       {/* Attribution Footer */}
       <div className="mt-8 pt-4 border-t border-slate-800 flex justify-between items-center text-xs text-slate-500">
-        <span>Thomas’ Calculus 13e — Section 6.1 (s. 365–375)</span>
+        <span>Section 6.1</span>
         <span>
           {isTr ? 'Geliştirici:' : 'Developer:'}{' '}
           <strong className="text-slate-400">Kenan AY</strong>

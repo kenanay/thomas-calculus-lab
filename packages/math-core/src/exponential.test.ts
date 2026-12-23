@@ -9,7 +9,7 @@ import {
   getTangentSlopeAtZero
 } from './exponential';
 
-describe('Thomas 1.5 Exponential Functions Math Core', () => {
+describe('§1.5 Exponential Functions Math Core', () => {
   describe('evaluateExponential', () => {
     it('hesaplar a^x değerlerini doğru biçimde türetir', () => {
       expect(evaluateExponential(2, 0)).toBe(1);

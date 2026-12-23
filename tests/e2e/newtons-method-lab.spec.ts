@@ -21,7 +21,7 @@ test.describe("Thomas 4.7 Newton Yöntemi Laboratuvarı", () => {
     await expect(studio).toContainText('1.416667'); // x2
 
     // Verification summary & table
-    await expect(studio).toContainText('Thomas Newton İterasyon Tablosu');
+    await expect(studio).toContainText('Kalkülüs Newton İterasyon Tablosu');
     await expect(studio).toContainText('köke başarıyla yakınsadı');
   });
 
@@ -126,7 +126,7 @@ test.describe("Thomas 4.7 Newton Yöntemi Laboratuvarı", () => {
     // Default tab: 1. Teğet Doğrusu & Newton Temeli
     await expect(lesson.getByRole('tab', { name: /1\. Teğet Doğrusu & Newton Temeli/ })).toHaveAttribute('aria-selected', 'true');
     await expect(lesson).toContainText('Teğet Doğrusundan Newton Yinelemesine');
-    await expect(lesson).toContainText('Thomas Örnek 1 (s. 277)');
+    await expect(lesson).toContainText('Örnek 1');
 
     // Switch to Tab 2
     await lesson.getByRole('tab', { name: /2\. Hata Analizi & Patolojiler/ }).click();

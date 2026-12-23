@@ -60,7 +60,7 @@ def solve_box_optimization(l: float = 24.0) -> BoxOptimizationResult:
 
 if __name__ == "__main__":
     res = solve_box_optimization(24.0)
-    print(f"Thomas 4.6 Altın Durum (L = {res.sheet_length} cm):")
+    print(f"§4.6 Altın Durum (L = {res.sheet_length} cm):")
     print(f"Optimal Kesim (x*): {res.optimal_cut_x:.2f} cm")
     print(f"Taban Kenarı: {res.base_length:.2f} cm")
     print(f"Maksimum Hacim: {res.max_volume:.2f} cm³")
@@ -164,7 +164,7 @@ BoxOptResult solve_box_optimization(double l = 24.0) {
 
 int main() {
     BoxOptResult res = solve_box_optimization(24.0);
-    std::cout << "Thomas 4.6 Uygulamali Optimizasyon (C++17):\\n";
+    std::cout << "§4.6 Uygulamali Optimizasyon (C++17):\\n";
     std::cout << "Levha Kenari: " << res.sheet_length << " cm\\n";
     std::cout << "Optimal Kesim: " << res.optimal_cut_x << " cm\\n";
     std::cout << "Taban Kenari: " << res.base_length << " cm\\n";
@@ -225,7 +225,7 @@ pub fn solve_box_optimization(l: f64) -> BoxOptResult {
 
 fn main() {
     let res = solve_box_optimization(24.0);
-    println!("Thomas 4.6 Uygulamali Optimizasyon (Rust):");
+    println!("§4.6 Uygulamali Optimizasyon (Rust):");
     println!("Levha Kenari: {} cm", res.sheet_length);
     println!("Optimal Kesim (x*): {:.2} cm", res.optimal_cut_x);
     println!("Taban Kenari: {:.2} cm", res.base_length);

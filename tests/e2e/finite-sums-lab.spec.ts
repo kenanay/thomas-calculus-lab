@@ -15,7 +15,7 @@ test.describe('Thomas 5.1 Alan ve Sonlu Toplamlarla Tahmin Laboratuvarı', () =>
     await expect(studio).toBeVisible();
 
     // Default model (Thomas ters parabol) checks
-    await expect(studio).toContainText('Thomas Ters Parabol');
+    await expect(studio).toContainText('Calculus Ters Parabol');
     await expect(studio).toContainText('f(x) = 1 - x^2');
     await expect(studio).toContainText('0.66667');
 

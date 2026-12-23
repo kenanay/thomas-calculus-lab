@@ -9,7 +9,7 @@ export const MULTIVARIABLE_CHAIN_RULE_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 14.4 The Chain Rule)
+# Project: Calculus Lab — Interactive Lab (Section 14.4 The Chain Rule)
 
 import math
 
@@ -37,7 +37,7 @@ if __name__ == "__main__":
     print(f"ResidualBackprop (t=1.00, s=1.00): L={l2:.6f}, branch_a={ba2:.6f}, branch_b={bb2:.6f}, dL/dt={dl2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.4 The Chain Rule)
+// Project: Calculus Lab — Interactive Lab (Section 14.4 The Chain Rule)
 
 function evalThomasEx1(t: number) {
   const x = Math.cos(t);
@@ -64,7 +64,7 @@ console.log(\`ThomasEx1 (t=0.50): w=\${m1.w.toFixed(6)}, branch_x=\${m1.bX.toFix
 console.log(\`ResidualBackprop (t=1.00, s=1.00): L=\${m2.loss.toFixed(6)}, branch_a=\${m2.bA.toFixed(6)}, branch_b=\${m2.bB.toFixed(6)}, dL/dt=\${m2.total.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.4 The Chain Rule)
+// Project: Calculus Lab — Interactive Lab (Section 14.4 The Chain Rule)
 
 #include <cmath>
 #include <iomanip>
@@ -103,7 +103,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.4 The Chain Rule)
+// Project: Calculus Lab — Interactive Lab (Section 14.4 The Chain Rule)
 
 fn eval_thomas_ex1(t: f64) -> (f64, f64, f64, f64) {
     let (x, y) = (t.cos(), t.sin());

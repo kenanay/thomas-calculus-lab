@@ -1,5 +1,5 @@
 /**
- * Math Core - Thomas 6.2 Volumes Using Cylindrical Shells (Silindirik Kabuklarla Hacim Hesabı)
+ * Math Core - §6.2 Volumes Using Cylindrical Shells (Silindirik Kabuklarla Hacim Hesabı)
  *
  * Implements:
  * 1. Cylindrical Shell Method:

@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.5: Absolute Convergence; The Ratio and Root Tests
+ * Chapter 10.5: Absolute Convergence; The Ratio and Root Tests
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case:
  * 1) Ratio Test (Theorem 13): a_n = 2^n / n! at N = 10
@@ -32,7 +32,7 @@ export const RATIO_ROOT_TESTS_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'ratio_root_tests_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.5 Ratio and Root Tests
+    code: `# Developer: Kenan AY — §10.5 Ratio and Root Tests
 import math
 
 def solve_ratio_root_tests(n_terms: int = 10) -> None:
@@ -55,7 +55,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'ratioRootTestsSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.5 Ratio and Root Tests
+    code: `// Developer: Kenan AY — §10.5 Ratio and Root Tests
 export function solveRatioRootTests(nTerms = 10): string {
   let sRatio = 0;
   let sRoot = 0;
@@ -83,7 +83,7 @@ console.log(solveRatioRootTests(10));
     label: 'C++17',
     filename: 'ratio_root_tests_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.5 Ratio and Root Tests
+    code: `// Developer: Kenan AY — §10.5 Ratio and Root Tests
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -120,7 +120,7 @@ int main() {
     label: 'Rust',
     filename: 'ratio_root_tests_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.5 Ratio and Root Tests
+    code: `// Developer: Kenan AY — §10.5 Ratio and Root Tests
 fn main() {
     let n_terms: usize = 10;
     let mut s_ratio: f64 = 0.0;

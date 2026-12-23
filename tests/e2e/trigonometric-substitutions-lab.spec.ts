@@ -9,7 +9,7 @@ test.describe('Thomas 8.4 Trigonometrik Değişken Değiştirme Laboratuvarı', 
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('8.4 Trigonometrik Değişken Değiştirme');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §8.4 (s. 475–480)');
+    await expect(page.locator('body')).toContainText('§8.4');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Normalizing Flows, Difeomorfizmler ve 1B Jacobian Koordinat Dönüşümleri');
 
     // Studio Heading

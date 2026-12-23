@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 5.1
+ * Pure TypeScript Math Engine for Chapter 5.1
  * Area and Estimating with Finite Sums (Alan ve Sonlu Toplamlarla Tahmin, s. 299–310)
  *
  * Core Mathematical Concepts:
@@ -63,12 +63,12 @@ export interface FiniteSumModelMeta {
 export const FINITE_SUM_MODELS: readonly FiniteSumModelMeta[] = [
   {
     id: 'thomas-parabola-inverted',
-    nameTr: 'Thomas Ters Parabol: f(x) = 1 - x²',
-    nameEn: 'Thomas Inverted Parabola: f(x) = 1 - x²',
+    nameTr: 'Calculus Ters Parabol: f(x) = 1 - x²',
+    nameEn: 'Calculus Inverted Parabola: f(x) = 1 - x²',
     formulaLatex: 'f(x) = 1 - x^2',
     antiderivativeLatex: 'F(x) = x - \\frac{x^3}{3}',
-    descriptionTr: "Thomas' Calculus 13e Bölüm 5.1 s. 300'deki kanonik alan problemi. [0, 1] aralığında kesin alan 2/3 ≈ 0.666667'dir. Fonksiyon azalan olduğundan LRAM üst toplam (0.78125), RRAM alt toplamdır (0.53125).",
-    descriptionEn: "The canonical area problem from Thomas' Calculus 13e §5.1 p. 300. On [0, 1], exact area is 2/3 ≈ 0.666667. Since f is decreasing, LRAM is an upper sum (0.78125) and RRAM is a lower sum (0.53125).",
+    descriptionTr: "Bölüm 5.1'deki kanonik alan problemi. [0, 1] aralığında kesin alan 2/3 ≈ 0.666667'dir. Fonksiyon azalan olduğundan LRAM üst toplam (0.78125), RRAM alt toplamdır (0.53125).",
+    descriptionEn: "The canonical area problem from §5.1. On [0, 1], exact area is 2/3 ≈ 0.666667. Since f is decreasing, LRAM is an upper sum (0.78125) and RRAM is a lower sum (0.53125).",
     defaultA: 0.0,
     defaultB: 1.0,
     minA: 0.0,

@@ -44,8 +44,8 @@ export function IntegrationCodeTabs({ locale }: IntegrationCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? "Thomas 8.1 Altın Durumlar: Standart ark-tanjant (π/4 ≈ 0.785398), tam kareye tamamlama (≈ 0.321751), kesir parçalama (≈ 0.791548) ve eşlenik formülü (1.000000), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal türev doğrulaması (FTC) ile çalışır."
-              : "Thomas 8.1 Golden Cases: Standard arctan (pi/4 ~ 0.785398), completing the square (~ 0.321751), splitting fractions (~ 0.791548), and conjugate multiplication (1.000000) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks."}
+              ? "§8.1 Altın Durumlar: Standart ark-tanjant (π/4 ≈ 0.785398), tam kareye tamamlama (≈ 0.321751), kesir parçalama (≈ 0.791548) ve eşlenik formülü (1.000000), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal türev doğrulaması (FTC) ile çalışır."
+              : "§8.1 Golden Cases: Standard arctan (pi/4 ~ 0.785398), completing the square (~ 0.321751), splitting fractions (~ 0.791548), and conjugate multiplication (1.000000) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks."}
           </p>
         </div>
 

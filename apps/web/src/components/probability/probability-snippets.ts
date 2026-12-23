@@ -1,5 +1,5 @@
 /**
- * Polyglot code implementations for Thomas' Calculus 13e Section 8.9: Probability
+ * Polyglot code implementations for Section 8.9: Probability
  * Developer: Kenan AY
  */
 
@@ -20,7 +20,7 @@ export const PROBABILITY_SNIPPETS: Record<string, PolyglotSnippet> = {
     explanationEn:
       'Continuous probability density (PDF), cumulative distribution (CDF), expected value, and variance in Python.',
     code: `"""
-Thomas' Calculus 13e - Section 8.9: Probability
+Section 8.9: Probability
 Geliştirici / Developer: Kenan AY
 
 Golden Cases:
@@ -70,7 +70,7 @@ if __name__ == "__main__":
     explanationEn:
       'Type-safe evaluation of continuous probability density and cumulative distribution in TypeScript.',
     code: `/**
- * Thomas' Calculus 13e - Section 8.9: Probability
+ * Section 8.9: Probability
  * Geliştirici / Developer: Kenan AY
  *
  * Golden Cases:
@@ -115,7 +115,7 @@ console.log(\`Uniform[0, 4] [1, 3]: P=\${resUni.intervalProbability.toFixed(6)},
       'C++17 yüksek performanslı matematiksel fonksiyonlarla sürekli olasılık ve varyans hesabı.',
     explanationEn:
       'High-performance C++17 implementation for continuous probability density and moments.',
-    code: `// Thomas' Calculus 13e - Section 8.9: Probability
+    code: `// Section 8.9: Probability
 // Geliştirici / Developer: Kenan AY
 // Golden Cases:
 //   1. Exponential (c = 0.5): mu = 2.0, P(0 <= X <= 2) = 1 - e^(-1) ~ 0.632121
@@ -169,7 +169,7 @@ int main() {
       'Rust ile sıfır maliyetli soyutlamalarla sürekli rastgele değişken yoğunlukları ve olasılık integralleri.',
     explanationEn:
       'Zero-cost abstractions in Rust for continuous random variable densities and probability integrals.',
-    code: `// Thomas' Calculus 13e - Section 8.9: Probability
+    code: `// Section 8.9: Probability
 // Geliştirici / Developer: Kenan AY
 // Golden Cases:
 //   1. Exponential (c = 0.5): mu = 2.0, P(0 <= X <= 2) = 1 - e^(-1) ~ 0.632121

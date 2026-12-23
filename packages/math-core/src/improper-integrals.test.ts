@@ -7,7 +7,7 @@ import {
   calculateImproperIntegralsState
 } from './improper-integrals';
 
-describe('Thomas 8.8 Improper Integrals Math Core', () => {
+describe('§8.8 Improper Integrals Math Core', () => {
   it('Model 1: Type I p-integral converges for p > 1 and diverges for p <= 1', () => {
     const model = IMPROPER_INTEGRAL_MODELS['type-1-p-integral'];
     expect(model.type).toBe('type-1');

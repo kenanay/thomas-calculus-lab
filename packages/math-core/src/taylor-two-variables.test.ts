@@ -5,7 +5,7 @@ import {
   listTaylor2DModels
 } from './taylor-two-variables';
 
-describe('taylor-two-variables pure math engine (Thomas 14.9)', () => {
+describe('taylor-two-variables pure math engine (§14.9)', () => {
   it('lists 4 canonical 2D Taylor models', () => {
     const models = listTaylor2DModels();
     expect(models).toHaveLength(4);

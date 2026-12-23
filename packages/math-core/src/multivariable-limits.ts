@@ -96,7 +96,7 @@ const MULTIVARIABLE_LIMIT_MODELS: Record<
   'parabolic-path-trap': {
     id: 'parabolic-path-trap',
     formulaLatex:
-      'f(x, y) = \\frac{2x^2 y}{x^4 + y^2} \\qquad (\\text{Thomas 14.2 Ex. 4})',
+      'f(x, y) = \\frac{2x^2 y}{x^4 + y^2} \\qquad (\\text{§14.2 Ex. 4})',
     diagnosticLatex:
       '\\forall m,\\; y = mx \\implies 0, \\quad \\text{yet } y = x^2 \\implies \\frac{2t^4}{2t^4} = 1 \\neq 0 \\implies \\text{DNE}',
     existenceStatus: 'does-not-exist-parabolic',

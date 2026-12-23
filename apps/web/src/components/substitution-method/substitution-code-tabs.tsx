@@ -56,7 +56,7 @@ export function SubstitutionCodeTabs({ locale }: SubstitutionCodeTabsProps) {
             ? '💻 Poliglot Kod Laboratuvarı: Dört Dilde Değişken Değiştirme Yöntemi'
             : '💻 Polyglot Code Lab: The Substitution Method in 4 Languages'}
         </h2>
-        <span className="source-tag">Thomas 13e §5.5</span>
+        <span className="source-tag">§5.5</span>
       </div>
 
       <p className="mb-4 text-xs text-slate-300">

@@ -5,7 +5,7 @@ export const ACCELERATION_COMPONENTS_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
+# Project: Calculus Lab — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
 
 import math
 from typing import Tuple
@@ -44,7 +44,7 @@ if __name__ == "__main__":
     print(f"Helix345 (t={t:.2f}): speed={s2:.6f}, a_T={at2:.6f}, a_N={an2:.6f}, kappa={k2:.6f}, tau={tau2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
+// Project: Calculus Lab — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
 
 type Vec3 = readonly [number, number, number];
 
@@ -85,7 +85,7 @@ console.log(\`TwistedCubic (t=\${t.toFixed(2)}): speed=\${m1.speed.toFixed(6)}, 
 console.log(\`Helix345 (t=\${t.toFixed(2)}): speed=\${m2.speed.toFixed(6)}, a_T=\${m2.aT.toFixed(6)}, a_N=\${m2.aN.toFixed(6)}, kappa=\${m2.kappa.toFixed(6)}, tau=\${m2.tau.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
+// Project: Calculus Lab — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
 
 #include <cmath>
 #include <iomanip>
@@ -143,7 +143,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
+// Project: Calculus Lab — Interactive Lab (Section 13.5 Tangential and Normal Components of Acceleration)
 
 type Vec3 = (f64, f64, f64);
 

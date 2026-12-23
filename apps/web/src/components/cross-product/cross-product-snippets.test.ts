@@ -5,7 +5,7 @@ import {
   CROSS_PRODUCT_SNIPPETS
 } from './cross-product-snippets';
 
-describe('cross-product polyglot snippets (Thomas 12.4)', () => {
+describe('cross-product polyglot snippets (§12.4)', () => {
   it('includes Kenan AY attribution and identical golden cases in all 4 languages', () => {
     for (const lang of ['python', 'typescript', 'cpp', 'rust'] as const) {
       const code = CROSS_PRODUCT_SNIPPETS[lang];

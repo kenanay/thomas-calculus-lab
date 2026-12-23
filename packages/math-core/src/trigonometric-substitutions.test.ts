@@ -11,7 +11,7 @@ import {
   verifyTrigSubFTC
 } from './trigonometric-substitutions';
 
-describe('Thomas 8.4 Trigonometric Substitutions Math Core', () => {
+describe('§8.4 Trigonometric Substitutions Math Core', () => {
   it('Model 1 (sine-substitution): evaluates golden integral ∫_0^2 √(4 - x²) dx = π ≈ 3.141593', () => {
     const lower = 0;
     const upper = 2;

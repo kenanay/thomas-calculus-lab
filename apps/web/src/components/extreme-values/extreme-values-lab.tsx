@@ -19,7 +19,7 @@ export function ExtremeValuesLab({ locale }: ExtremeValuesLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.1 (s. 223–231)"}</span>
+          <span className="source-tag">{"§4.1"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Kutu Kısıtlı Optimizasyon & Aktif Sınırlar'
@@ -33,8 +33,8 @@ export function ExtremeValuesLab({ locale }: ExtremeValuesLabProps) {
         </h1>
         <p className="topic-desc">
           {isTr
-            ? 'Kapalı ve sınırlı [a, b] aralığında sürekli fonksiyonların mutlak (global) ve yerel ekstremumlarını keşfedin. Ekstremum Değer Teoremi (EVT), Fermat Teoremi (f\'(c)=0), türevin tanımlı olmadığı sivri uçlar (cusp/corner) ve uç nokta adaylarını Thomas 3-adım algoritmasıyla test edin. Yapay zekâ hiperparametre aramasında kutu kısıtlı optimizasyon sınır dinamiklerini inceleyin.'
-            : 'Investigate absolute (global) and local extrema on a closed, bounded interval [a, b]. Test the Extreme Value Theorem (EVT), Fermat’s Theorem (f\'(c)=0), non-differentiable cusps/corners, and boundary endpoints using the canonical Thomas 3-step candidate procedure. Explore box-constrained optimization and boundary-pinned active constraints in machine learning.'}
+            ? 'Kapalı ve sınırlı [a, b] aralığında sürekli fonksiyonların mutlak (global) ve yerel ekstremumlarını keşfedin. Ekstremum Değer Teoremi (EVT), Fermat Teoremi (f\'(c)=0), türevin tanımlı olmadığı sivri uçlar (cusp/corner) ve uç nokta adaylarını Kalkülüs 3-adım algoritmasıyla test edin. Yapay zekâ hiperparametre aramasında kutu kısıtlı optimizasyon sınır dinamiklerini inceleyin.'
+            : 'Investigate absolute (global) and local extrema on a closed, bounded interval [a, b]. Test the Extreme Value Theorem (EVT), Fermat’s Theorem (f\'(c)=0), non-differentiable cusps/corners, and boundary endpoints using the canonical Calculus 3-step candidate procedure. Explore box-constrained optimization and boundary-pinned active constraints in machine learning.'}
         </p>
       </header>
 

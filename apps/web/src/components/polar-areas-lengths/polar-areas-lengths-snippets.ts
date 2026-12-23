@@ -9,7 +9,7 @@ export const POLAR_AREAS_LENGTHS_SNIPPETS: Record<
   string
 > = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.5: Areas and Lengths in Polar Coordinates
+# Section 11.5: Areas and Lengths in Polar Coordinates
 
 import math
 
@@ -39,7 +39,7 @@ print(
 )`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.5: Areas and Lengths in Polar Coordinates
+// Section 11.5: Areas and Lengths in Polar Coordinates
 
 const theta = 1.50;
 
@@ -65,7 +65,7 @@ console.log(
 );`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.5: Areas and Lengths in Polar Coordinates
+// Section 11.5: Areas and Lengths in Polar Coordinates
 
 #include <cmath>
 #include <iomanip>
@@ -99,7 +99,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.5: Areas and Lengths in Polar Coordinates
+// Section 11.5: Areas and Lengths in Polar Coordinates
 
 fn main() {
     let theta = 1.50_f64;

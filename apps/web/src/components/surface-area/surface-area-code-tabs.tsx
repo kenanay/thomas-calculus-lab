@@ -45,7 +45,7 @@ export function SurfaceAreaCodeTabs({ locale }: SurfaceAreaCodeTabsProps) {
             : '💻 Polyglot Code Lab: Surface Area of Revolution in 4 Languages'}
         </h2>
         <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded">
-          {"Thomas' Calculus 13e §6.4"}
+          {"§6.4"}
         </span>
       </div>
 
@@ -150,7 +150,7 @@ export function SurfaceAreaCodeTabs({ locale }: SurfaceAreaCodeTabsProps) {
             {'S = (8π/3)(3√3 - 2√2) ≈ 19.835809'}
           </span>
           <span className="ml-2 text-slate-300">
-            {isTr ? '(Thomas 6.4 Örnek 1)' : '(Thomas 6.4 Example 1)'}
+            {isTr ? '(§6.4 Örnek 1)' : '(§6.4 Example 1)'}
           </span>
         </div>
         <div className="text-slate-300">

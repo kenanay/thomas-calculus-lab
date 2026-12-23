@@ -19,7 +19,7 @@ export function IntegrationLab({ locale }: IntegrationLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §8.1 (s. 456–460)"}</span>
+          <span className="source-tag">{"§8.1"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Bilgisayarlı Cebir Sistemleri (CAS), Risch Algoritması ve Nöro-Sembolik İntegrasyon'

@@ -1,6 +1,6 @@
 /**
  * @file cross-section-volume.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Section 6.1:
+ * @description Pure TypeScript math engine for Section 6.1:
  * Volumes Using Cross-Sections (Kesitlerle Hacim Hesabı).
  *
  * Implements:

@@ -1,5 +1,5 @@
 /**
- * Math Core - Thomas 6.5 Work and Fluid Forces (İş ve Akışkan Kuvvetleri)
+ * Math Core - §6.5 Work and Fluid Forces (İş ve Akışkan Kuvvetleri)
  *
  * Implements:
  * 1. Work done by a Variable Force:
@@ -15,7 +15,7 @@
  *    - Pressure at depth y: P(y) = \rho g y
  *    - Force: F = \int_c^d \rho g y w(y) dy
  * 5. Four Canonical Models:
- *    - Model 1 ('work-spring-hooke'): Thomas 6.5 Example 1 (Golden Case).
+ * - Model 1 ('work-spring-hooke'): §6.5 Example 1 (Golden Case).
  *      F(0.05) = 40 N \implies k = 800 N/m. Stretched from 0.05 m to 0.08 m.
  *      W = 400 (0.08^2 - 0.05^2) = 1.56 J.
  *    - Model 2 ('work-tank-cylindrical'): Cylindrical water tank radius R = 2 m, H = 6 m, water level 4 m.
@@ -100,8 +100,8 @@ export const WORK_FLUID_MODELS: Record<WorkFluidModelId, WorkFluidModelConfig> =
   'work-spring-hooke': {
     id: 'work-spring-hooke',
     category: 'work',
-    nameTr: 'Hooke Yasası Yay İşi: F(x) = 800x, [0.05, 0.08] (Thomas 6.5 Örnek 1 - Altın Durum)',
-    nameEn: 'Hooke\'s Law Spring Work: F(x) = 800x, [0.05, 0.08] (Thomas 6.5 Example 1 - Golden Case)',
+    nameTr: 'Hooke Yasası Yay İşi: F(x) = 800x, [0.05, 0.08] (§6.5 Örnek 1 - Altın Durum)',
+    nameEn: 'Hooke\'s Law Spring Work: F(x) = 800x, [0.05, 0.08] (§6.5 Example 1 - Golden Case)',
     shortLabelTr: '1. Yay İşi (k=800 N/m)',
     shortLabelEn: '1. Spring Work (k=800 N/m)',
     forceOrPressureLatex: 'F(x) = 800x',
@@ -165,8 +165,8 @@ export const WORK_FLUID_MODELS: Record<WorkFluidModelId, WorkFluidModelConfig> =
   'work-cable-hauling': {
     id: 'work-cable-hauling',
     category: 'work',
-    nameTr: 'Asılı Ağır Kabloyu Yukarı Çekme İşi: L = 50m, 19.6 N/m (Thomas 6.5 Örnek 3)',
-    nameEn: 'Hauling Heavy Hanging Cable: L = 50m, 19.6 N/m (Thomas 6.5 Example 3)',
+    nameTr: 'Asılı Ağır Kabloyu Yukarı Çekme İşi: L = 50m, 19.6 N/m (§6.5 Örnek 3)',
+    nameEn: 'Hauling Heavy Hanging Cable: L = 50m, 19.6 N/m (§6.5 Example 3)',
     shortLabelTr: '4. Kablo Çekme (50m)',
     shortLabelEn: '4. Cable Hauling (50m)',
     forceOrPressureLatex: 'F(x) = 19.6 (50 - x)',

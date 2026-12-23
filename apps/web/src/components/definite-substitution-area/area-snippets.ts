@@ -1,7 +1,7 @@
 /**
  * @file area-snippets.ts
  * @description Polyglot code examples (Python, TypeScript, C++17, Rust)
- * calculating the golden case for Thomas' Calculus 13e Section 5.6:
+ * calculating the golden case for Section 5.6:
  * "Definite Integral Substitutions and the Area Between Curves"
  * Model: Area between parabola f(x) = 2 - x^2 and line g(x) = -x on [-1, 2].
  *
@@ -40,7 +40,7 @@ export const AREA_POLYGLOT_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'r
     descriptionTr: 'Python 3 ile iki eğri arasındaki alanın analitik ve Simpson sayısal integraliyle hesaplanması.',
     descriptionEn: 'Python 3 calculation of area between curves using analytical integration and composite Simpson rule.',
     code: `"""
-Thomas' Calculus 13e Section 5.6 - Definite Integral Substitutions & Area Between Curves
+Section 5.6 - Definite Integral Substitutions & Area Between Curves
 Model: f(x) = 2 - x^2, g(x) = -x on [-1, 2]
 Developer: Kenan AY
 """
@@ -81,7 +81,7 @@ if __name__ == "__main__":
     numerical = simpson_integrate(integrand, a, b, 100)
     error = abs(exact - numerical)
 
-    print("=== Thomas' Calculus 5.6: Area Between Curves Golden Case ===")
+    print("=== 5.6: Area Between Curves Golden Case ===")
     print(f"Interval: [{a:.1f}, {b:.1f}]")
     print(f"1. Exact Area = {exact:.6f} (Exact: 9/2 = 4.5)")
     print(f"2. Numerical Simpson Area = {numerical:.6f}")
@@ -95,7 +95,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli eğriler arası alan formülü ve kompozit Simpson sayısal integrasyonu.',
     descriptionEn: 'Type-safe TypeScript calculation of area between curves and composite Simpson rule integration.',
     code: `/**
- * Thomas' Calculus 13e Section 5.6 - Definite Integral Substitutions & Area Between Curves
+ * Section 5.6 - Definite Integral Substitutions & Area Between Curves
  * Model: f(x) = 2 - x^2, g(x) = -x on [-1, 2]
  * Developer: Kenan AY
  */
@@ -143,7 +143,7 @@ console.log(\`Absolute Error = \${Math.abs(exact - numerical).toExponential(2)}\
     descriptionTr: 'C++17 standardında yüksek hassasiyetli eğriler arası alan ve kompozit Simpson entegrasyonu.',
     descriptionEn: 'High-precision C++17 calculation of area between curves and composite Simpson rule integration.',
     code: `/**
- * Thomas' Calculus 13e Section 5.6 - Definite Integral Substitutions & Area Between Curves
+ * Section 5.6 - Definite Integral Substitutions & Area Between Curves
  * Model: f(x) = 2 - x^2, g(x) = -x on [-1, 2]
  * Developer: Kenan AY
  */
@@ -199,7 +199,7 @@ int main() {
     descriptionTr: 'Rust ile bellek güvenli ve sıfır maliyetli soyutlamayla eğriler arası alan hesabı.',
     descriptionEn: 'Zero-cost, memory-safe Rust implementation of area between curves and Simpson integration.',
     code: `/**
- * Thomas' Calculus 13e Section 5.6 - Definite Integral Substitutions & Area Between Curves
+ * Section 5.6 - Definite Integral Substitutions & Area Between Curves
  * Model: f(x) = 2 - x^2, g(x) = -x on [-1, 2]
  * Developer: Kenan AY
  */

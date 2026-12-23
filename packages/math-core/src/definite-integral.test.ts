@@ -8,7 +8,7 @@ import {
   type DefiniteIntegralModelId,
 } from './definite-integral';
 
-describe('Definite Integral Math Engine (Thomas 5.3)', () => {
+describe('Definite Integral Math Engine (§5.3)', () => {
   describe('Model Configurations & Canonical Invariants', () => {
     it('defines all 4 canonical models with required metadata', () => {
       const keys = Object.keys(DEFINITE_INTEGRAL_MODELS) as DefiniteIntegralModelId[];

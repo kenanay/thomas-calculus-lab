@@ -9,7 +9,7 @@ export const PARTIAL_DERIVATIVES_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 14.3 Partial Derivatives)
+# Project: Calculus Lab — Interactive Lab (Section 14.3 Partial Derivatives)
 
 import math
 
@@ -38,7 +38,7 @@ if __name__ == "__main__":
     print(f"Harmonic (0.50, 1.00): z={z2:.6f}, fx={fx2:.6f}, fy={fy2:.6f}, fxy={fxy2:.6f}, laplacian={lap2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.3 Partial Derivatives)
+// Project: Calculus Lab — Interactive Lab (Section 14.3 Partial Derivatives)
 
 function evalThomasEx1(x: number, y: number) {
   return {
@@ -71,7 +71,7 @@ console.log(\`ThomasEx1 (1.00, 2.00): z=\${m1.z.toFixed(6)}, fx=\${m1.fx.toFixed
 console.log(\`Harmonic (0.50, 1.00): z=\${m2.z.toFixed(6)}, fx=\${m2.fx.toFixed(6)}, fy=\${m2.fy.toFixed(6)}, fxy=\${m2.fxy.toFixed(6)}, laplacian=\${m2.lap.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.3 Partial Derivatives)
+// Project: Calculus Lab — Interactive Lab (Section 14.3 Partial Derivatives)
 
 #include <cmath>
 #include <iomanip>
@@ -106,7 +106,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.3 Partial Derivatives)
+// Project: Calculus Lab — Interactive Lab (Section 14.3 Partial Derivatives)
 
 fn eval_thomas_ex1(x: f64, y: f64) -> (f64, f64, f64, f64, f64) {
     (

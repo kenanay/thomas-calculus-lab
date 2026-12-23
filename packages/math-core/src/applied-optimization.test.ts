@@ -8,7 +8,7 @@ import {
   simulateGradientDescentOptimization,
 } from './applied-optimization';
 
-describe("Thomas 4.6 Uygulamalı Optimizasyon (Applied Optimization) Math Engine", () => {
+describe("§4.6 Uygulamalı Optimizasyon (Applied Optimization) Math Engine", () => {
   describe('Model 1: Açık Üstlü Kutu Hacim Maksimizasyonu (L = 24 cm)', () => {
     it('analitik olarak x* = 4 cm ve V_max = 1024 cm^3 olduğunu doğrular', () => {
       const optimum = getAnalyticalOptimum('box-folding');
@@ -40,7 +40,7 @@ describe("Thomas 4.6 Uygulamalı Optimizasyon (Applied Optimization) Math Engine
   });
 
   describe('Model 2: Silindirik Teneke Kutu Maliyet Minimizasyonu (V = 1000 cm³)', () => {
-    it('Thomas değişmezi h = 2r (h/r = 2.0) ve r = ∛(500/π) olduğunu doğrular', () => {
+    it('Kalkülüs değişmezi h = 2r (h/r = 2.0) ve r = ∛(500/π) olduğunu doğrular', () => {
       const optimum = getAnalyticalOptimum('cylindrical-can');
       const expectedR = Math.cbrt(1000.0 / (2.0 * Math.PI));
       expect(optimum.optimalX).toBeCloseTo(expectedR, 4);

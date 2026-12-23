@@ -4,7 +4,7 @@ import {
   VOLUME_POLYGLOT_SNIPPETS,
 } from './volume-snippets';
 
-describe('volume-snippets polyglot code twins (Thomas 6.1)', () => {
+describe('volume-snippets polyglot code twins (§6.1)', () => {
   it('defines valid golden case values for disk method', () => {
     expect(VOLUME_GOLDEN_CASE.a).toBe(0.0);
     expect(VOLUME_GOLDEN_CASE.b).toBe(4.0);

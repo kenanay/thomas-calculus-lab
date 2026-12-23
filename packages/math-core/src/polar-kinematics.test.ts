@@ -5,8 +5,8 @@ import {
   listPolarKinematicsModels
 } from './polar-kinematics';
 
-describe('polar-kinematics math-core (Thomas 13.6)', () => {
-  it('lists all 4 canonical Thomas 13.6 polar kinematics models', () => {
+describe('polar-kinematics math-core (§13.6)', () => {
+  it('lists all 4 canonical §13.6 polar kinematics models', () => {
     const models = listPolarKinematicsModels();
     expect(models).toHaveLength(4);
     expect(models.map((m) => m.id)).toEqual([

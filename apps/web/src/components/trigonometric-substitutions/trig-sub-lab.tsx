@@ -19,7 +19,7 @@ export function TrigSubLab({ locale }: TrigSubLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §8.4 (s. 475–480)"}</span>
+          <span className="source-tag">{"§8.4"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Normalizing Flows, Difeomorfizmler ve 1B Jacobian Koordinat Dönüşümleri'

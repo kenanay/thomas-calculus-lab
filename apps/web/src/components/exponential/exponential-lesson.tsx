@@ -16,7 +16,7 @@ export function ExponentialLesson({locale}: ExponentialLessonProps) {
     <article className="function-lesson-panel" aria-labelledby="lesson-exp-title">
       <header className="lesson-header">
         <div className="lesson-source-tag">
-          <span className="source-pill thomas-pill">Thomas’ Calculus 13e §1.5 (s. 36)</span>
+          <span className="source-pill thomas-pill">§1.5</span>
           <span className="source-pill ai-pill">
             {isTr ? 'KÖPRÜ: Softmax & Olasılık Dağılımları' : 'BRIDGE: Softmax & Probability Distributions'}
           </span>
@@ -95,7 +95,7 @@ export function ExponentialLesson({locale}: ExponentialLessonProps) {
                 : 'A bacterial culture doubles every 20 minutes (1, 2, 4, 8, 16...). Conversely, Carbon-14 radioactive atoms decay to half their mass every 5730 years. When the independent variable is in the exponent rather than the base, f(x) = aˣ is called an exponential function.'}
             </p>
             <div className="callout-box">
-              <strong>{isTr ? 'Kesin Tanım (Thomas 1.5):' : 'Rigorous Definition (Thomas 1.5):'}</strong>
+              <strong>{isTr ? 'Kesin Tanım (§1.5):' : 'Rigorous Definition (§1.5):'}</strong>
               <p style={{margin: '6px 0 0'}}>
                 {isTr
                   ? 'a > 0 ve a ≠ 1 olmak üzere f(x) = aˣ fonksiyonunun tanım kümesi (-∞, ∞) tüm reel sayılar, görüntü kümesi ise (0, ∞) pozitif reel sayılardır.'
@@ -182,7 +182,7 @@ export function ExponentialLesson({locale}: ExponentialLessonProps) {
           <section className="lesson-card">
             <h3 className="card-heading">
               <span className="layer-num">09–10</span>{' '}
-              {isTr ? 'Cebirsel Üs Yasaları (Thomas 1.5)' : 'Algebraic Laws of Exponents (Thomas 1.5)'}
+              {isTr ? 'Cebirsel Üs Yasaları (§1.5)' : 'Algebraic Laws of Exponents (§1.5)'}
             </h3>
             <ul className="lesson-bullets">
               <li><code>aˣ · aʸ = aˣ⁺ʸ</code> — Tabanlar aynıyken üsler toplanır.</li>

@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.7: Power Series
+ * Chapter 10.7: Power Series
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case at x = 0.5, N = 8:
  * 1) Geometric Power Series ∑_{n=0}^8 x^n = 1/(1-x) (R = 1, I = (-1, 1))
@@ -32,7 +32,7 @@ export const POWER_SERIES_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'power_series_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.7 Power Series
+    code: `# Developer: Kenan AY — §10.7 Power Series
 import math
 
 def solve_power_series(x: float = 0.5, degree_n: int = 8) -> None:
@@ -58,7 +58,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'powerSeriesSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.7 Power Series
+    code: `// Developer: Kenan AY — §10.7 Power Series
 export function solvePowerSeries(x = 0.5, degreeN = 8): string {
   let pGeom = 0;
   let dpGeom = 0;
@@ -94,7 +94,7 @@ console.log(solvePowerSeries(0.5, 8));
     label: 'C++17',
     filename: 'power_series_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.7 Power Series
+    code: `// Developer: Kenan AY — §10.7 Power Series
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -134,7 +134,7 @@ int main() {
     label: 'Rust',
     filename: 'power_series_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.7 Power Series
+    code: `// Developer: Kenan AY — §10.7 Power Series
 fn main() {
     let x: f64 = 0.5;
     let degree_n: i32 = 8;

@@ -4,7 +4,7 @@ import {
   getMultiSubModels
 } from './multiple-integral-substitutions';
 
-describe('MLI-008 · Thomas §15.8 Substitutions in Multiple Integrals', () => {
+describe('MLI-008 · §15.8 Substitutions in Multiple Integrals', () => {
   it('exposes 4 canonical models with positive UV domain areas', () => {
     const models = getMultiSubModels();
     expect(models).toHaveLength(4);
@@ -14,7 +14,7 @@ describe('MLI-008 · Thomas §15.8 Substitutions in Multiple Integrals', () => {
     }
   });
 
-  it('evaluates Thomas Ex. 2 linear parallelogram with invariant Jacobian |J|=2 and exact integral 2', () => {
+  it('evaluates Ex. 2 linear parallelogram with invariant Jacobian |J|=2 and exact integral 2', () => {
     const res1 = evaluateMultipleIntegralSubstitution({
       modelId: 'thomas-ex1-linear-parallelogram',
       warpK: 1,

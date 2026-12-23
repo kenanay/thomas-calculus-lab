@@ -2,7 +2,7 @@ export type BinomialSeriesSnippetLanguage = 'python' | 'typescript' | 'cpp' | 'r
 
 export const BINOMIAL_SERIES_SNIPPETS: Record<BinomialSeriesSnippetLanguage, string> = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 10.10: The Binomial Series & Taylor Applications
+# Section 10.10: The Binomial Series & Taylor Applications
 
 import math
 
@@ -32,7 +32,7 @@ print(f"Binomial (1+0.50)^(-0.5) (n=4): P_4 = {p_rsqrt:.6f}, exact = {ex_rsqrt:.
 print(f"Gaussian Integral int_0^0.50 exp(-t^2)dt (n=4): S_4 = {s_gauss:.6f}")`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 10.10: The Binomial Series & Taylor Applications
+// Section 10.10: The Binomial Series & Taylor Applications
 
 function binomCoeff(m: number, k: number): number {
   let c = 1;
@@ -69,7 +69,7 @@ console.log(\`Binomial (1+0.50)^(-0.5) (n=4): P_4 = \${pRsqrt.toFixed(6)}, exact
 console.log(\`Gaussian Integral int_0^0.50 exp(-t^2)dt (n=4): S_4 = \${sGauss.toFixed(6)}\`);`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 10.10: The Binomial Series & Taylor Applications
+// Section 10.10: The Binomial Series & Taylor Applications
 
 #include <cmath>
 #include <iomanip>
@@ -112,7 +112,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 10.10: The Binomial Series & Taylor Applications
+// Section 10.10: The Binomial Series & Taylor Applications
 
 fn binom_coeff(m: f64, k: usize) -> f64 {
     let mut c = 1.0_f64;

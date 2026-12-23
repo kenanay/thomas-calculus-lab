@@ -20,7 +20,7 @@ export function TrigonometryLesson({locale}: TrigonometryLessonProps) {
     >
       <header className="lesson-header">
         <div className="lesson-source-tag">
-          <span className="source-pill thomas-pill">Thomas’ Calculus 13e §1.3 (s. 21)</span>
+          <span className="source-pill thomas-pill">§1.3</span>
           <span className="source-pill ai-pill">
             {isTr ? 'AI Köprüsü: Transformer Konumsal Kodlama' : 'AI Bridge: Transformer Positional Encoding'}
           </span>

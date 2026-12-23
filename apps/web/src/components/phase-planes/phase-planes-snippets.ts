@@ -1,6 +1,6 @@
 /**
  * Polyglot Code Implementations for Section 9.5: Systems of Equations and Phase Planes
- * Evaluates the Canonical Lotka–Volterra Predator-Prey Golden Case (Thomas 9.5 Example 2):
+ * Evaluates the Canonical Lotka–Volterra Predator-Prey Golden Case (§9.5 Example 2):
  *   dx/dt = (a - b * y) * x,  dy/dt = (-c + d * x) * y
  *   Parameters: a = 1.0, b = 0.1, c = 1.5, d = 0.075
  *   Initial state: x(0) = 10.0 (rabbits), y(0) = 5.0 (foxes)
@@ -14,8 +14,8 @@
 
 export const PHASE_PLANES_SNIPPETS = {
   python: `"""
-Thomas' Calculus 13e - Section 9.5: Systems of Equations and Phase Planes
-Canonical Case: Lotka-Volterra Predator-Prey System (Thomas 9.5 Example 2)
+Section 9.5: Systems of Equations and Phase Planes
+Canonical Case: Lotka-Volterra Predator-Prey System (§9.5 Example 2)
 Developer: Kenan AY
 """
 import math
@@ -54,8 +54,8 @@ if __name__ == "__main__":
 `,
 
   typescript: `/**
- * Thomas' Calculus 13e - Section 9.5: Systems of Equations and Phase Planes
- * Canonical Case: Lotka-Volterra Predator-Prey System (Thomas 9.5 Example 2)
+ * Section 9.5: Systems of Equations and Phase Planes
+ * Canonical Case: Lotka-Volterra Predator-Prey System (§9.5 Example 2)
  * Developer: Kenan AY
  */
 
@@ -104,8 +104,8 @@ console.log(\`Lotka-Volterra at t = \${res.t}: x=\${res.x} (~18.6349), y=\${res.
 `,
 
   cpp: `/**
- * Thomas' Calculus 13e - Section 9.5: Systems of Equations and Phase Planes
- * Canonical Case: Lotka-Volterra Predator-Prey System (Thomas 9.5 Example 2)
+ * Section 9.5: Systems of Equations and Phase Planes
+ * Canonical Case: Lotka-Volterra Predator-Prey System (§9.5 Example 2)
  * Developer: Kenan AY
  */
 #include <iostream>
@@ -155,8 +155,8 @@ int main() {
 `,
 
   rust: `/**
- * Thomas' Calculus 13e - Section 9.5: Systems of Equations and Phase Planes
- * Canonical Case: Lotka-Volterra Predator-Prey System (Thomas 9.5 Example 2)
+ * Section 9.5: Systems of Equations and Phase Planes
+ * Canonical Case: Lotka-Volterra Predator-Prey System (§9.5 Example 2)
  * Developer: Kenan AY
  */
 

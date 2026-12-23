@@ -81,8 +81,8 @@ export function ConstrainedOptimizationBridgeCard({ locale }: BridgeCardProps) {
         </h2>
         <p className="card-subtitle">
           {isTr
-            ? 'Makine öğreniminde hiperparametre arama aralıkları, ağırlık kırpma (weight clipping) veya destek vektör makinelerinde (SVM) parametreler genellikle kapalı bir [w_min, w_max] kutu kısıtına hapsedilir. Thomas 4.1 Teorem 1 (EVT) gereği çözüm her zaman mevcuttur; fakat küresel minimum kutunun dışındaysa optimum noktada gradyan sıfır DEĞİLDİR (aktif kısıt).'
-            : 'In machine learning hyperparameter tuning, weight clipping, or Support Vector Machines (SVMs), weights are bounded within a box [w_min, w_max]. By Thomas 4.1 Theorem 1 (EVT), a solution is guaranteed. However, if the unconstrained minimum lies outside the box, the constrained optimum is pinned at the boundary with a NON-ZERO gradient (active constraint).'}
+            ? 'Makine öğreniminde hiperparametre arama aralıkları, ağırlık kırpma (weight clipping) veya destek vektör makinelerinde (SVM) parametreler genellikle kapalı bir [w_min, w_max] kutu kısıtına hapsedilir. §4.1 Teorem 1 (EVT) gereği çözüm her zaman mevcuttur; fakat küresel minimum kutunun dışındaysa optimum noktada gradyan sıfır DEĞİLDİR (aktif kısıt).'
+            : 'In machine learning hyperparameter tuning, weight clipping, or Support Vector Machines (SVMs), weights are bounded within a box [w_min, w_max]. By §4.1 Theorem 1 (EVT), a solution is guaranteed. However, if the unconstrained minimum lies outside the box, the constrained optimum is pinned at the boundary with a NON-ZERO gradient (active constraint).'}
         </p>
       </header>
 

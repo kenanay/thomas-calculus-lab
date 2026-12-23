@@ -19,7 +19,7 @@ export function CrossSectionVolumeLab({ locale }: CrossSectionVolumeLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §6.1 (s. 365–375)"}</span>
+          <span className="source-tag">{"§6.1"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: BT/MRI Dilimleme & NeRF'

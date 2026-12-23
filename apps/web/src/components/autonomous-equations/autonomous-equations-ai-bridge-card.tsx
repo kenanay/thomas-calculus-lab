@@ -101,8 +101,8 @@ export function AutonomousEquationsAiBridgeCard({ result, locale }: AiBridgeCard
         </h3>
         <p>
           {isTr
-            ? "Modern makine öğreniminde milyarlarca parametreli derin modellerin eğitimi, Thomas Calculus Bölüm 9.4'te incelenen tek boyutlu faz doğrusu prensiplerinin yüksek boyutlu vektör uzaylarına genelleştirilmesidir. Bir otonom denklemde f(y*) = 0 denge noktasının kararlılığı türevinin işaretine (f'(y*) < 0 kararlı, f'(y*) > 0 kararsız) bağlıdır. Çok boyutlu uzayda ise bu rolü kayıp fonksiyonunun Hessian matrisi (∇²L) üstlenir."
-            : "Training deep models with billions of parameters is the multidimensional extension of the phase line concepts taught in Thomas' Calculus Section 9.4. In an autonomous ODE, stability of equilibrium point f(y*) = 0 depends strictly on the eigenvalue / derivative sign (f'(y*) < 0 stable sink, f'(y*) > 0 unstable source). In multi-parameter machine learning, this role is governed by the eigenvalues of the Hessian matrix ∇²L."}
+            ? "Modern makine öğreniminde milyarlarca parametreli derin modellerin eğitimi, Bölüm 9.4'te incelenen tek boyutlu faz doğrusu prensiplerinin yüksek boyutlu vektör uzaylarına genelleştirilmesidir. Bir otonom denklemde f(y*) = 0 denge noktasının kararlılığı türevinin işaretine (f'(y*) < 0 kararlı, f'(y*) > 0 kararsız) bağlıdır. Çok boyutlu uzayda ise bu rolü kayıp fonksiyonunun Hessian matrisi (∇²L) üstlenir."
+            : "Training deep models with billions of parameters is the multidimensional extension of the phase line concepts taught in Section 9.4. In an autonomous ODE, stability of equilibrium point f(y*) = 0 depends strictly on the eigenvalue / derivative sign (f'(y*) < 0 stable sink, f'(y*) > 0 unstable source). In multi-parameter machine learning, this role is governed by the eigenvalues of the Hessian matrix ∇²L."}
         </p>
         <p>
           {isTr

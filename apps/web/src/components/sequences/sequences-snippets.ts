@@ -1,6 +1,6 @@
 /**
  * Polyglot Code Implementations for Section 10.1: Sequences
- * Evaluates the Canonical Compound Euler Limit Sequence Golden Case (Thomas 10.1 Theorem 5.5):
+ * Evaluates the Canonical Compound Euler Limit Sequence Golden Case (§10.1 Theorem 5.5):
  *   a_n = (1 + x / n)^n,  x = 1.0,  Limit L = e^1 ≈ 2.7183
  *   At n = 20: a_20 = (1.05)^20 ≈ 2.6533, error |a_20 - e| ≈ 0.0650
  *   For tolerance ε = 0.05: Threshold N(0.05) = 27 (where a_27 ≈ 2.6696, |a_27 - e| ≈ 0.0487 < 0.05)
@@ -10,7 +10,7 @@
 
 export const SEQUENCES_SNIPPETS = {
   python: `"""
-Thomas' Calculus 13e - Section 10.1: Sequences
+Section 10.1: Sequences
 Canonical Case: Compound Euler Limit Sequence & Epsilon-N Threshold (Theorem 5.5)
 Developer: Kenan AY
 """
@@ -44,7 +44,7 @@ if __name__ == "__main__":
 `,
 
   typescript: `/**
- * Thomas' Calculus 13e - Section 10.1: Sequences
+ * Section 10.1: Sequences
  * Canonical Case: Compound Euler Limit Sequence & Epsilon-N Threshold (Theorem 5.5)
  * Developer: Kenan AY
  */
@@ -90,7 +90,7 @@ console.log(\`Euler Sequence: a_20=\${res.a20} (~2.6533), L=\${res.limitL} (~2.7
 `,
 
   cpp: `/**
- * Thomas' Calculus 13e - Section 10.1: Sequences
+ * Section 10.1: Sequences
  * Canonical Case: Compound Euler Limit Sequence & Epsilon-N Threshold (Theorem 5.5)
  * Developer: Kenan AY
  */
@@ -136,7 +136,7 @@ int main() {
 `,
 
   rust: `/**
- * Thomas' Calculus 13e - Section 10.1: Sequences
+ * Section 10.1: Sequences
  * Canonical Case: Compound Euler Limit Sequence & Epsilon-N Threshold (Theorem 5.5)
  * Developer: Kenan AY
  */

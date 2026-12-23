@@ -9,7 +9,7 @@ import {
   type PartialFractionModelId
 } from './partial-fractions';
 
-describe('Thomas 8.5 Partial Fractions Math Core', () => {
+describe('§8.5 Partial Fractions Math Core', () => {
   it('Model 1 (Distinct Linear): computes golden case ln(3.2) ≈ 1.163151 on [2, 3]', () => {
     const val = evaluatePartialFractionDefinite('distinct-linear', 2, 3);
     const expected = Math.log(3.2);

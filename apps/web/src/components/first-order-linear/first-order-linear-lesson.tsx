@@ -107,7 +107,7 @@ export function FirstOrderLinearLesson({ locale }: LessonProps) {
             : 'First-Order Linear Differential Equations and the Integrating Factor'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          Thomas’ Calculus 13e, Chapter 9.2, s. 544–550 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
+          Chapter 9.2 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
         </p>
       </div>
 

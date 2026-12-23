@@ -20,7 +20,7 @@ export function GraphingLesson({locale}: GraphingLessonProps) {
     >
       <header className="lesson-header">
         <div className="lesson-source-tag">
-          <span className="source-pill thomas-pill">Thomas’ Calculus 13e §1.4 (s. 29)</span>
+          <span className="source-pill thomas-pill">§1.4</span>
           <span className="source-pill ai-pill">
             {isTr ? 'AI Köprüsü: Kayıp Yüzeyi (Loss Surface) Görselleştirme' : 'AI Bridge: Loss Surface Visualization'}
           </span>
@@ -217,8 +217,8 @@ export function GraphingLesson({locale}: GraphingLessonProps) {
             </p>
             <p>
               {isTr
-                ? 'Buradaki Thomas 1.4 dersi doğrudan yapay zekâya uzanır: Eğer loss yüzeyini kaba ızgaralarla örneklersek, dar ve keskin yerel minimumları (sharp minima) tamamen kaçırabilir veya düzensiz bir yüzeyi pürüzsüz sanabiliriz! Benzer şekilde adversarial perturbation (düşmanca gürültü), insan gözünün kaba örneklemede fark edemediği yüksek frekanslı sinüs dalgaları gibidir.'
-                : 'The principles of Thomas §1.4 translate directly to AI: Coarse grid sampling can entirely miss sharp local minima or produce misleadingly smooth projections. Furthermore, adversarial perturbations operate like imperceptible high-frequency ripples that fool neural classifiers.'}
+                ? 'Buradaki §1.4 dersi doğrudan yapay zekâya uzanır: Eğer loss yüzeyini kaba ızgaralarla örneklersek, dar ve keskin yerel minimumları (sharp minima) tamamen kaçırabilir veya düzensiz bir yüzeyi pürüzsüz sanabiliriz! Benzer şekilde adversarial perturbation (düşmanca gürültü), insan gözünün kaba örneklemede fark edemediği yüksek frekanslı sinüs dalgaları gibidir.'
+                : 'The principles of §1.4 translate directly to AI: Coarse grid sampling can entirely miss sharp local minima or produce misleadingly smooth projections. Furthermore, adversarial perturbations operate like imperceptible high-frequency ripples that fool neural classifiers.'}
             </p>
           </section>
 

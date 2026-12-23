@@ -1,7 +1,7 @@
 import {describe, expect, it} from 'vitest';
 import {evaluateLineIntegral, getLineIntModels} from './line-integrals';
 
-describe('VCA-001 · Thomas §16.1 Line Integrals', () => {
+describe('VCA-001 · §16.1 Line Integrals', () => {
   it('exposes 4 canonical models with positive exact integrals and arc lengths', () => {
     const models = getLineIntModels();
     expect(models).toHaveLength(4);

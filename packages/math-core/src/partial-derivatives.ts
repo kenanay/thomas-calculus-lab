@@ -61,7 +61,7 @@ const PARTIAL_DERIVATIVE_MODELS: Record<
   'thomas-cubic-paraboloid': {
     id: 'thomas-cubic-paraboloid',
     formulaLatex:
-      'f(x, y) = x^2 + 3xy + y - 1 \\qquad (\\text{Thomas 14.3 Ex. 1})',
+      'f(x, y) = x^2 + 3xy + y - 1 \\qquad (\\text{§14.3 Ex. 1})',
     partialsLatex:
       'f_x = 2x + 3y, \\quad f_y = 3x + 1, \\quad f_{xy} = f_{yx} = 3, \\quad \\Delta f = f_{xx} + f_{yy} = 2',
     minCoord: -5,

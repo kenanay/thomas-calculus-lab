@@ -8,7 +8,7 @@ import {
   analyzeQuarticConcavity,
 } from './concavity-snippets';
 
-describe('Thomas 4.4 Concavity Polyglot Snippets', () => {
+describe('§4.4 Concavity Polyglot Snippets', () => {
   it('tüm 4 dili (python, typescript, cpp, rust) eksiksiz sağlar', () => {
     expect(CONCAVITY_SNIPPETS).toHaveLength(4);
     const py = getConcavitySnippet('python');
@@ -22,7 +22,7 @@ describe('Thomas 4.4 Concavity Polyglot Snippets', () => {
     expect(rs.code).toContain('SecondDerivativeResult');
   });
 
-  it('TypeScript referans uygulaması Thomas altın quartic değerlerini tam doğrular', () => {
+  it('TypeScript referans uygulaması Kalkülüs altın quartic değerlerini tam doğrular', () => {
     // f(x) = x^4 - 4x^3 + 10
     // x = 0 => y = 10, f'(0) = 0, f''(0) = 0
     expect(f(0)).toBe(10);

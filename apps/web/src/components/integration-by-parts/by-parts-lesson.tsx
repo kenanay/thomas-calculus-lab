@@ -108,7 +108,7 @@ export function ByPartsLesson({ locale }: ByPartsLessonProps) {
       {/* Header */}
       <div className="border-b border-slate-800 pb-4 mb-6">
         <span className="text-xs font-bold uppercase tracking-wider text-cyan-400 block mb-1">
-          {isTr ? "THOMAS' CALCULUS 13E • BÖLÜM 8.2 ÖĞRETİCİSİ" : "THOMAS' CALCULUS 13E • SECTION 8.2 PEDAGOGICAL LESSON"}
+          {isTr ? "Calculus Lab • BÖLÜM 8.2 ÖĞRETİCİSİ" : "Calculus Lab • SECTION 8.2 PEDAGOGICAL LESSON"}
         </span>
         <h2 id="by-parts-lesson-title" className="text-2xl font-black text-white">
           {isTr
@@ -117,8 +117,8 @@ export function ByPartsLesson({ locale }: ByPartsLessonProps) {
         </h2>
         <p className="text-xs text-slate-400 mt-1">
           {isTr
-            ? "Thomas' Calculus 13. Baskı s. 461–468 temel alınarak hazırlanmıştır. Geliştirici: Kenan AY."
-            : "Based on Thomas' Calculus 13th Edition pp. 461–468. Developer: Kenan AY."}
+            ? "13. Baskı temel alınarak hazırlanmıştır. Geliştirici: Kenan AY."
+            : "Based on 13th Edition. Developer: Kenan AY."}
         </p>
       </div>
 

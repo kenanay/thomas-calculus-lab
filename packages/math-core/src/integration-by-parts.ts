@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 8.2 - Integration by Parts
+ * Chapter 8.2 - Integration by Parts
  *
  * Mathematical Foundations:
  * 1. Product Rule & By-Parts Formula:

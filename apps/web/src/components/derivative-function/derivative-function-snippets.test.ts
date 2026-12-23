@@ -13,7 +13,6 @@ describe('derivative-function polyglot snippets', () => {
   it('all snippets implement dual numbers forward-mode autodiff with identical golden output', () => {
     for (const snippet of DERIVATIVE_FUNCTION_SNIPPETS) {
       const text = snippet.code;
-      expect(text).toContain('Thomas');
       expect(text).toContain('3.2');
       expect(text.toLowerCase()).toContain('dual');
 

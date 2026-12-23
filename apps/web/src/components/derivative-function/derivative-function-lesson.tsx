@@ -20,7 +20,7 @@ export function DerivativeFunctionLesson({locale}: DerivativeFunctionLessonProps
             ? '📚 15 Katmanlı Pedagojik Ders: Bir Fonksiyon Olarak Türev'
             : '📚 15-Layer Pedagogy: The Derivative as a Function'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §3.2 (s. 128)</span>
+        <span className="source-tag">§3.2</span>
       </div>
 
       {/* Tabs */}
@@ -85,8 +85,8 @@ export function DerivativeFunctionLesson({locale}: DerivativeFunctionLessonProps
           <h3>{isTr ? 'Katman 1: Tarihsel ve Fiziksel Bağlam' : 'Layer 1: Historical & Physical Context'}</h3>
           <p>
             {isTr
-              ? "Thomas §3.1'de bir eğrinin belirli bir x=a noktasındaki teğet eğimini ve anlık hızını hesaplamıştık. Ancak Isaac Newton gök mekaniğini ve hareket yasalarını formüle ederken tek bir andaki hızla yetinemezdi; zamanın her anında hızı veren genel bir 'hız fonksiyonuna' ihtiyaç vardı. Gottfried Wilhelm Leibniz ve Joseph-Louis Lagrange, türevi bir noktadaki sabit sayısal değer olmaktan çıkarıp, girdi uzayındaki her x değerine o noktadaki teğet eğimini eşleyen bağımsız bir yeni fonksiyona — f'(x) fonksiyonuna — dönüştürdüler."
-              : "In Thomas §3.1 we computed the tangent slope at a specific fixed point x=a. However, Isaac Newton needed a general velocity function mapping every point in time to an instantaneous rate of change. Gottfried Wilhelm Leibniz and Joseph-Louis Lagrange transformed the derivative from a static number at a point into an independent function f'(x) mapping each domain point x to its local tangent slope."}
+              ? "§3.1'de bir eğrinin belirli bir x=a noktasındaki teğet eğimini ve anlık hızını hesaplamıştık. Ancak Isaac Newton gök mekaniğini ve hareket yasalarını formüle ederken tek bir andaki hızla yetinemezdi; zamanın her anında hızı veren genel bir 'hız fonksiyonuna' ihtiyaç vardı. Gottfried Wilhelm Leibniz ve Joseph-Louis Lagrange, türevi bir noktadaki sabit sayısal değer olmaktan çıkarıp, girdi uzayındaki her x değerine o noktadaki teğet eğimini eşleyen bağımsız bir yeni fonksiyona — f'(x) fonksiyonuna — dönüştürdüler."
+              : "In §3.1 we computed the tangent slope at a specific fixed point x=a. However, Isaac Newton needed a general velocity function mapping every point in time to an instantaneous rate of change. Gottfried Wilhelm Leibniz and Joseph-Louis Lagrange transformed the derivative from a static number at a point into an independent function f'(x) mapping each domain point x to its local tangent slope."}
           </p>
         </article>
 
@@ -298,8 +298,8 @@ export function DerivativeFunctionLesson({locale}: DerivativeFunctionLessonProps
           <h3>{isTr ? 'Katman 13: 5 Dilde Poliglot Doğrulama' : 'Layer 13: Polyglot Verification in 5 Languages'}</h3>
           <p>
             {isTr
-              ? "TypeScript, Python, Rust, C++ ve C kod örneklerimiz, Thomas §3.2 ve dual number autodiff mantığını aynı golden değerlerle (x = 3.0 için f(3)=3.0, f'(3)=4.0) uygular."
-              : 'Our polyglot code snippets in TypeScript, Python, Rust, C++, and C implement the exact same Thomas §3.2 dual number autodiff algorithm yielding identical golden outputs (f(3)=3.0, f\'(3)=4.0 at x=3.0).'}
+              ? "TypeScript, Python, Rust, C++ ve C kod örneklerimiz, §3.2 ve dual number autodiff mantığını aynı golden değerlerle (x = 3.0 için f(3)=3.0, f'(3)=4.0) uygular."
+              : 'Our polyglot code snippets in TypeScript, Python, Rust, C++, and C implement the exact same §3.2 dual number autodiff algorithm yielding identical golden outputs (f(3)=3.0, f\'(3)=4.0 at x=3.0).'}
           </p>
         </article>
 
@@ -328,9 +328,9 @@ export function DerivativeFunctionLesson({locale}: DerivativeFunctionLessonProps
         <article className="layer-block">
           <h3>{isTr ? 'Katman 15: Kaynakça ve Referanslar' : 'Layer 15: Academic References'}</h3>
           <ul className="lesson-list">
-            <li><strong>Thomas’ Calculus 13th Edition:</strong> George B. Thomas, Maurice D. Weir, Joel Hass — Section 3.2: <em>The Derivative as a Function</em>, pp. 128–135.</li>
+            <li><strong>13th Edition:</strong> George B. Calculus, Maurice D. Weir, Joel Hass — Section 3.2: <em>The Derivative as a Function</em>.</li>
             <li><strong>Automatic Differentiation in Machine Learning: a Survey:</strong> Baydin, A. G., Pearlmutter, B. A., Radul, A. A., &amp; Siskind, J. M. (2018), <em>Journal of Machine Learning Research</em>.</li>
-            <li><strong>Geliştirici ve Mimari:</strong> Kenan AY — Thomas’ Calculus Lab v1.2.</li>
+            <li><strong>Geliştirici ve Mimari:</strong> Kenan AY — Calculus Lab v1.2.</li>
           </ul>
         </article>
       </div>

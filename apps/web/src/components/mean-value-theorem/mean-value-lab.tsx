@@ -19,7 +19,7 @@ export function MeanValueLab({ locale }: MeanValueLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.2 (s. 232–241)"}</span>
+          <span className="source-tag">{"§4.2"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Lipschitz Sürekliliği & İniş Lemması'

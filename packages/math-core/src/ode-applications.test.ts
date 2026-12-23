@@ -4,8 +4,8 @@ import {
   generateOdeApplicationGeometry,
 } from './ode-applications';
 
-describe('ODE Applications Math Core (Thomas 9.3)', () => {
-  it('Model 1: solves constant-volume brine tank (Thomas 9.3 Ex. 1)', () => {
+describe('ODE Applications Math Core (§9.3)', () => {
+  it('Model 1: solves constant-volume brine tank (§9.3 Ex. 1)', () => {
     // V = 100 L, r = 5 L/min, c_in = 0.2 kg/L, y0 = 10 kg
     const res = solveOdeApplication('brine-tank', 10, {}, 31);
     expect(res.steadyState).toBe(20); // 0.2 * 100 = 20 kg
@@ -25,7 +25,7 @@ describe('ODE Applications Math Core (Thomas 9.3)', () => {
     expect(lastP.yExact).toBeCloseTo(20, 0);
   });
 
-  it('Model 2: solves Newton cooling law (Thomas 9.3 Ex. 3)', () => {
+  it('Model 2: solves Newton cooling law (§9.3 Ex. 3)', () => {
     // T_s = 20 °C, k = 0.05, T0 = 90 °C
     const res = solveOdeApplication('newton-cooling', 90, {}, 31);
     expect(res.steadyState).toBe(20);
@@ -40,7 +40,7 @@ describe('ODE Applications Math Core (Thomas 9.3)', () => {
     expect(res.points[0]!.dy_dt).toBeCloseTo(-3.5, 2);
   });
 
-  it('Model 3: solves series RL circuit (Thomas 9.3 Ex. 4)', () => {
+  it('Model 3: solves series RL circuit (§9.3 Ex. 4)', () => {
     // L = 2 H, R = 10 Ohm, V_0 = 50 V, i0 = 0 A
     const res = solveOdeApplication('rl-circuit', 0, {}, 31);
     expect(res.steadyState).toBe(5.0); // 50 / 10 = 5.0 A

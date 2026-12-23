@@ -1,7 +1,7 @@
 /**
- * Polyglot Code Snippets for Thomas 7.1 - The Logarithm Defined as an Integral (İntegral Olarak Tanımlanan Logaritma)
+ * Polyglot Code Snippets for §7.1 - The Logarithm Defined as an Integral (İntegral Olarak Tanımlanan Logaritma)
  *
- * Evaluates the Golden Case (Thomas 7.1 Example 1 & Euler constant e):
+ * Evaluates the Golden Case (§7.1 Example 1 & Euler constant e):
  * \ln(x) = \int_1^x \frac{1}{t}\,dt, \quad x > 0
  * \ln(2) = \int_1^2 \frac{1}{t}\,dt \approx 0.69314718056
  * Derivative at x = 2: d/dx ln(x) = 1/x = 0.5
@@ -40,7 +40,7 @@ export const LOGARITHM_POLYGLOT_SNIPPETS: Record<
     descriptionEn:
       'Python 3 script computing ln(2) = ∫₁² (1/t) dt via Simpson quadrature, derivative d/dx ln(x), root solving for Euler e, and the AI Log-Sum-Exp stabilization trick.',
     code: `"""
-Thomas' Calculus 13e Section 7.1 - The Logarithm Defined as an Integral
+Section 7.1 - The Logarithm Defined as an Integral
 Golden Case: ln(2) = \int_1^2 (1/t) dt ~ 0.69314718056
 Derivative: d/dx ln(x) |_{x=2} = 1/2 = 0.5
 Euler constant e: root of ln(x) = 1 => e ~ 2.71828182846
@@ -91,7 +91,7 @@ if __name__ == "__main__":
     logits = [1000.5, 1002.3, 998.1, 1004.8, 1001.2]
     lse = log_sum_exp(logits)
 
-    print("--- Thomas 7.1 The Logarithm Defined as an Integral ---")
+    print("--- §7.1 The Logarithm Defined as an Integral ---")
     print(f"ln(2) Simpson (N=64): {ln2_approx:.8f}")
     print(f"ln(2) Exact:          {exact_ln2:.8f}")
     print(f"Absolute Error:       {abs(ln2_approx - exact_ln2):.2e}")
@@ -108,7 +108,7 @@ if __name__ == "__main__":
     descriptionEn:
       'Type-safe TypeScript implementation calculating ln(2) integral, derivative evaluation, Euler e Newton-Raphson root solver, and Log-Sum-Exp stabilizer.',
     code: `/**
- * Thomas' Calculus 13e Section 7.1 - The Logarithm Defined as an Integral
+ * Section 7.1 - The Logarithm Defined as an Integral
  * Golden Case: ln(2) = \\int_1^2 (1/t) dt ~ 0.69314718056
  *
  * Developer: Kenan AY
@@ -171,7 +171,7 @@ console.log('Log-Sum-Exp:  ', lseVal.toFixed(6));
     descriptionEn:
       'C++17 implementation computing ln(2) via Simpson quadrature, 1/x derivative, Euler e root solver, and overflow-safe log_sum_exp optimization.',
     code: `/**
- * Thomas' Calculus 13e Section 7.1 - The Logarithm Defined as an Integral
+ * Section 7.1 - The Logarithm Defined as an Integral
  * Golden Case: ln(2) = \\int_1^2 (1/t) dt ~ 0.69314718056
  *
  * Developer: Kenan AY
@@ -246,7 +246,7 @@ int main() {
     descriptionEn:
       'Rust 2021 edition implementation with zero-cost abstractions computing ln(2) quadrature, Euler e convergence, and robust log_sum_exp stabilization.',
     code: `/**
- * Thomas' Calculus 13e Section 7.1 - The Logarithm Defined as an Integral
+ * Section 7.1 - The Logarithm Defined as an Integral
  * Golden Case: ln(2) = \\int_1^2 (1/t) dt ~ 0.69314718056
  *
  * Developer: Kenan AY

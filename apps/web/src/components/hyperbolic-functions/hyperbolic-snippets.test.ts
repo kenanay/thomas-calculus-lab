@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { HYPERBOLIC_SNIPPETS } from './hyperbolic-snippets';
 
-describe('Thomas 7.3 Hyperbolic Functions (Polyglot Snippets)', () => {
+describe('§7.3 Hyperbolic Functions (Polyglot Snippets)', () => {
   it('defines valid snippets for all 4 required languages with Kenan AY attribution', () => {
     const languages = ['python', 'typescript', 'cpp', 'rust'] as const;
 

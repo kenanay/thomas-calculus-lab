@@ -4,7 +4,7 @@ import {
   getDoublePolarModels
 } from './double-integrals-polar';
 
-describe('double-integrals-polar (Thomas 15.4)', () => {
+describe('double-integrals-polar (§15.4)', () => {
   it('exposes 4 canonical polar models and converges rapidly with r dr dtheta', () => {
     const models = getDoublePolarModels();
     expect(models).toHaveLength(4);

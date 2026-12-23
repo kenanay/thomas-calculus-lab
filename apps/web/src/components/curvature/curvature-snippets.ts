@@ -1,11 +1,11 @@
 /**
  * curvature-snippets.ts
  * Polyglot code examples: Python, TypeScript, C++, Rust
- * Thomas §13.4 Curvature and Normal Vectors
+ * §13.4 Curvature and Normal Vectors
  * Developer: Kenan AY
  */
 
-export const curvatureSnippetsPython = `# Thomas' Calculus §13.4: Curvature and Normal Vectors
+export const curvatureSnippetsPython = `# §13.4: Curvature and Normal Vectors
 # Developer: Kenan AY
 import math
 
@@ -44,7 +44,7 @@ result = compute_curvature_helix345(1.0)
 print(f"Helix345 t={result['t']:.2f}: κ={result['curvature']:.6f}, exact={result['exact']:.6f}")
 `;
 
-export const curvatureSnippetsTypeScript = `// Thomas' Calculus §13.4: Curvature and Normal Vectors
+export const curvatureSnippetsTypeScript = `// §13.4: Curvature and Normal Vectors
 // Developer: Kenan AY
 
 type Vec3 = [number, number, number];
@@ -85,7 +85,7 @@ const result = computeCurvatureHelix345(1.0);
 console.log(\`Helix345 t=\${result.t.toFixed(2)}: κ=\${result.curvature.toFixed(6)}, exact=\${result.exact.toFixed(6)}\`);
 `;
 
-export const curvatureSnippetsCpp = `// Thomas' Calculus §13.4: Curvature and Normal Vectors
+export const curvatureSnippetsCpp = `// §13.4: Curvature and Normal Vectors
 // Developer: Kenan AY
 #include <cmath>
 #include <array>
@@ -137,7 +137,7 @@ int main() {
 }
 `;
 
-export const curvatureSnippetsRust = `// Thomas' Calculus §13.4: Curvature and Normal Vectors
+export const curvatureSnippetsRust = `// §13.4: Curvature and Normal Vectors
 // Developer: Kenan AY
 
 type Vec3 = [f64; 3];

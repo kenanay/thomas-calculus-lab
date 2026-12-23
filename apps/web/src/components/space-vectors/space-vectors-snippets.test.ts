@@ -5,7 +5,7 @@ import {
   SPACE_VECTORS_SNIPPETS
 } from './space-vectors-snippets';
 
-describe('space-vectors polyglot snippets (Thomas 12.2)', () => {
+describe('space-vectors polyglot snippets (§12.2)', () => {
   it('includes Kenan AY developer attribution across all 4 languages', () => {
     for (const lang of ['python', 'typescript', 'cpp', 'rust'] as const) {
       expect(SPACE_VECTORS_SNIPPETS[lang]).toContain('Kenan AY');

@@ -18,7 +18,7 @@ export function LimitLesson({locale}: LimitLessonProps) {
         <h2 id="limit-lesson-heading" className="panel-title">
           {isTr ? '📚 15 Katmanlı Pedagojik Ders: Bir Fonksiyonun Limiti ve Limit Yasaları' : '📚 15-Layer Pedagogy: Limit of a Function & Limit Laws'}
         </h2>
-        <span className="source-tag">Thomas’ Calculus 13e §2.2 (s. 66)</span>
+        <span className="source-tag">§2.2</span>
       </div>
 
       {/* Tabs */}
@@ -99,8 +99,8 @@ export function LimitLesson({locale}: LimitLessonProps) {
             </h3>
             <p>
               {isTr
-                ? 'Thomas Calculus 13e Tanımı: Eğer f(x) değerleri, x değerleri c sayısına (c’ye eşit olmaksızın) her iki taraftan yeterince yakın seçildiğinde keyfi olarak L sayısına yaklaşıyorsa, "x, c’ye giderken f(x)’in limiti L’dir" deriz ve şöyle yazarız:'
-                : 'Thomas’ Calculus 13e Definition: If f(x) can be made arbitrarily close to L by taking x sufficiently close to c (without letting x equal c), we say that the limit of f(x) as x approaches c is L:'}
+                ? 'Calculus Lab Tanımı: Eğer f(x) değerleri, x değerleri c sayısına (c’ye eşit olmaksızın) her iki taraftan yeterince yakın seçildiğinde keyfi olarak L sayısına yaklaşıyorsa, "x, c’ye giderken f(x)’in limiti L’dir" deriz ve şöyle yazarız:'
+                : 'Calculus Lab Definition: If f(x) can be made arbitrarily close to L by taking x sufficiently close to c (without letting x equal c), we say that the limit of f(x) as x approaches c is L:'}
             </p>
             <div className="math-display">
               {'$$\\lim_{x \\to c} f(x) = L$$'}
@@ -120,7 +120,7 @@ export function LimitLesson({locale}: LimitLessonProps) {
           <section className="lesson-card">
             <h3 className="card-heading">
               <span className="layer-num">05–06</span>{' '}
-              {isTr ? 'Teorem 1: Temel Limit Yasaları (Thomas s. 67)' : 'Theorem 1: Fundamental Limit Laws (Thomas p. 67)'}
+              {isTr ? 'Teorem 1: Temel Limit Yasaları (Kalkülüs)' : 'Theorem 1: Fundamental Limit Laws (Kalkülüs)'}
             </h3>
             <p>
               {isTr
@@ -209,12 +209,12 @@ export function LimitLesson({locale}: LimitLessonProps) {
           <section className="lesson-card">
             <h3 className="card-heading">
               <span className="layer-num">13–14</span>{' '}
-              {isTr ? 'Thomas s. 69: Kayan Nokta Aritmetiği ve Katastrofik İptal' : 'Thomas p. 69: Floating-Point Arithmetic & Catastrophic Cancellation'}
+              {isTr ? 'Kalkülüs: Kayan Nokta Aritmetiği ve Katastrofik İptal' : 'Kalkülüs: Floating-Point Arithmetic & Catastrophic Cancellation'}
             </h3>
             <p>
               {isTr
-                ? 'Thomas Calculus 13e Sayfa 69, hesap makinelerinin limit hesaplarken neden feci şekilde yanılabileceğini açıklar. Fonksiyon: f(x) = (√(x² + 100) - 10) / x².'
-                : 'Thomas Calculus 13e, p. 69 demonstrates why digital calculators can fail catastrophically when evaluating limits numerically. Function: f(x) = (√(x² + 100) - 10) / x².'}
+                ? 'Calculus Lab Sayfa 69, hesap makinelerinin limit hesaplarken neden feci şekilde yanılabileceğini açıklar. Fonksiyon: f(x) = (√(x² + 100) - 10) / x².'
+                : 'Calculus Lab demonstrates why digital calculators can fail catastrophically when evaluating limits numerically. Function: f(x) = (√(x² + 100) - 10) / x².'}
             </p>
             <p style={{marginTop: '8px'}}>
               {isTr
@@ -243,8 +243,8 @@ export function LimitLesson({locale}: LimitLessonProps) {
             </div>
             <p>
               {isTr
-                ? 'Thomas Calculus’te gördüğümüz eşlenik dönüştürme gibi, yapay zekada da her logitten maksimum değer max(z) çıkarılarak limit durumlarında sıfır hatası önlenir. Calculus’ün limit kararlılığı kuralları, modern yapay zekanın sayısal omurgasını oluşturur.'
-                : 'Just like algebraic conjugate rationalization in Thomas Calculus, shifting logits by max(z) guarantees mathematical equivalence while shielding float hardware from catastrophic overflow and underflow.'}
+                ? 'Calculus Lab’te gördüğümüz eşlenik dönüştürme gibi, yapay zekada da her logitten maksimum değer max(z) çıkarılarak limit durumlarında sıfır hatası önlenir. Calculus’ün limit kararlılığı kuralları, modern yapay zekanın sayısal omurgasını oluşturur.'
+                : 'Just like algebraic conjugate rationalization in Calculus Lab, shifting logits by max(z) guarantees mathematical equivalence while shielding float hardware from catastrophic overflow and underflow.'}
             </p>
           </section>
         </div>

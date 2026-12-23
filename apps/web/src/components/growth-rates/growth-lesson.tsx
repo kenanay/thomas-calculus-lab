@@ -109,8 +109,8 @@ export function GrowthLesson({ locale }: GrowthLessonProps) {
           </span>
           <h2 id="growth-lesson-title" className="text-xl font-bold text-slate-100">
             {isTr
-              ? 'Thomas 7.4: Bağıl Büyüme Oranları, Büyük-O ve Algoritmik Karmaşıklık'
-              : 'Thomas 7.4: Relative Rates of Growth, Big-O & Algorithmic Complexity'}
+              ? '§7.4: Bağıl Büyüme Oranları, Büyük-O ve Algoritmik Karmaşıklık'
+              : '§7.4: Relative Rates of Growth, Big-O & Algorithmic Complexity'}
           </h2>
         </div>
 
@@ -326,7 +326,7 @@ export function GrowthLesson({ locale }: GrowthLessonProps) {
 
       {/* Developer Attribution */}
       <div className="mt-6 pt-4 border-t border-slate-800 text-center text-[11px] text-slate-500">
-        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Thomas’ Calculus 13e Bölüm 7.4 (s. 449–455)</span>
+        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Bölüm 7.4</span>
       </div>
     </section>
   );

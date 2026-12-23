@@ -61,8 +61,8 @@ export function ImplicitCodeTabs({ locale }: ImplicitCodeTabsProps) {
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Python, TypeScript, C++ ve Rust kodları Thomas 3.7 Örnek 2 kapalı diferansiyel denklemini (m = 1.25, m_norm = -0.80) birebir aynı mantıkla hesaplar.'
-              : 'Python, TypeScript, C++, and Rust verify Thomas 3.7 Example 2 implicit derivative (m = 1.25, m_norm = -0.80) with identical logic.'}
+              ? 'Python, TypeScript, C++ ve Rust kodları §3.7 Örnek 2 kapalı diferansiyel denklemini (m = 1.25, m_norm = -0.80) birebir aynı mantıkla hesaplar.'
+              : 'Python, TypeScript, C++, and Rust verify §3.7 Example 2 implicit derivative (m = 1.25, m_norm = -0.80) with identical logic.'}
           </p>
         </div>
         <button

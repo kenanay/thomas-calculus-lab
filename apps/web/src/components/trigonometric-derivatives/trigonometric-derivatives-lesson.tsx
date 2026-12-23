@@ -20,7 +20,7 @@ export function TrigDerivativesLesson({ locale }: TrigDerivativesLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Trigonometrik Fonksiyonların Türevleri'
             : '📚 15-Layer Pedagogy: Derivatives of Trigonometric Functions'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.5 (s. 156–163)"}</span>
+        <span className="source-tag">{"§3.5"}</span>
       </div>
 
       {/* Tabs */}
@@ -75,8 +75,8 @@ export function TrigDerivativesLesson({ locale }: TrigDerivativesLessonProps) {
             <h3>{isTr ? 'Sinüs Fonksiyonunun Türevi ve Fark Oranı İspatı' : 'Derivative of the Sine Function & Proof'}</h3>
             <p>
               {isTr
-                ? 'Thomas Calculus §3.5 uyarınca, f(x) = sin(x) fonksiyonunun türevi doğrudan türevin limit tanımı kullanılarak hesaplanır:'
-                : 'Following Thomas Calculus §3.5, the derivative of f(x) = sin(x) is derived directly from the limit definition of the derivative:'}
+                ? '§3.5 uyarınca, f(x) = sin(x) fonksiyonunun türevi doğrudan türevin limit tanımı kullanılarak hesaplanır:'
+                : 'Following §3.5, the derivative of f(x) = sin(x) is derived directly from the limit definition of the derivative:'}
             </p>
 
             <div className="formula-box">
@@ -99,7 +99,7 @@ export function TrigDerivativesLesson({ locale }: TrigDerivativesLessonProps) {
             </p>
 
             <div className="proof-steps-card">
-              <h4>{isTr ? 'Adım Adım Limit Ayrışımı (Thomas s. 157):' : 'Step-by-Step Limit Decomposition (Thomas p. 157):'}</h4>
+              <h4>{isTr ? 'Adım Adım Limit Ayrışımı (Kalkülüs):' : 'Step-by-Step Limit Decomposition (Kalkülüs):'}</h4>
               <ol className="proof-list">
                 <li>
                   <strong>{isTr ? 'Terimleri Gruplama:' : 'Grouping Terms:'}</strong>
@@ -156,8 +156,8 @@ export function TrigDerivativesLesson({ locale }: TrigDerivativesLessonProps) {
             <h3>{isTr ? 'Bölüm Kuralı ile 4 Fonksiyonun Türetilmesi' : 'Deriving the Remaining 4 Rules via the Quotient Rule'}</h3>
             <p>
               {isTr
-                ? 'Tanjant, kotanjant, sekant ve kosekant fonksiyonları sinüs ve kosinüsün oranları olduğundan, türevleri Thomas 3.3 Bölüm Kuralı (Quotient Rule) ile kolayca elde edilir:'
-                : 'Because tangent, cotangent, secant, and cosecant are ratios of sine and cosine, their derivatives follow directly from the Quotient Rule (Thomas 3.3):'}
+                ? 'Tanjant, kotanjant, sekant ve kosekant fonksiyonları sinüs ve kosinüsün oranları olduğundan, türevleri §3.3 Bölüm Kuralı (Quotient Rule) ile kolayca elde edilir:'
+                : 'Because tangent, cotangent, secant, and cosecant are ratios of sine and cosine, their derivatives follow directly from the Quotient Rule (§3.3):'}
             </p>
 
             <div className="proof-steps-card">
@@ -171,7 +171,7 @@ export function TrigDerivativesLesson({ locale }: TrigDerivativesLessonProps) {
             </div>
 
             <div className="rules-summary-table-wrapper mt-4">
-              <h4>{isTr ? 'Thomas 3.5 — 6 Temel Trigonometrik Türev Tablosu:' : 'Thomas 3.5 — The 6 Trigonometric Derivative Formulas:'}</h4>
+              <h4>{isTr ? '§3.5 — 6 Temel Trigonometrik Türev Tablosu:' : '§3.5 — The 6 Trigonometric Derivative Formulas:'}</h4>
               <table className="comparison-table">
                 <thead>
                   <tr>

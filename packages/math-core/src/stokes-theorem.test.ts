@@ -1,7 +1,7 @@
 import {describe, expect, it} from 'vitest';
 import {evaluateStokesTheorem, getStokesModels} from './stokes-theorem';
 
-describe('VCA-007 · Thomas §16.7 Stokes’ Theorem', () => {
+describe('VCA-007 · §16.7 Stokes’ Theorem', () => {
   it('exposes 4 canonical Stokes models', () => {
     expect(getStokesModels()).toHaveLength(4);
   });

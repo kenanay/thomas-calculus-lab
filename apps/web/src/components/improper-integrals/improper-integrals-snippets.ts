@@ -1,5 +1,5 @@
 /**
- * Polyglot code snippets for Thomas 8.8 Improper Integrals
+ * Polyglot code snippets for §8.8 Improper Integrals
  * Evaluates Type I (Infinite Upper Limit) and Type II (Vertical Asymptote) integrals with limit cutoffs.
  *
  * Developer: Kenan AY
@@ -21,7 +21,7 @@ export const IMPROPER_INTEGRALS_SNIPPETS: Record<string, PolyglotSnippet> = {
       'Python ile Tip I (sonsuz sınır) ve Tip II (düşey asimptot tekilliği) has olmayan integrallerin limit ve kesme sınırlarıyla hesaplanması.',
     explanationEn:
       'Type I (infinite limit) and Type II (vertical asymptote) improper integrals evaluated via limit cutoffs in Python.',
-    code: `# Thomas' Calculus 13e - Section 8.8: Improper Integrals
+    code: `# Section 8.8: Improper Integrals
 # Geliştirici / Developer: Kenan AY
 # Golden Cases:
 #   Type I:  integral_1^inf (1/x^2) dx = 1.0 (Convergent)
@@ -64,7 +64,7 @@ if __name__ == "__main__":
     explanationEn:
       'Type-safe evaluation and convergence testing of Type I and Type II improper integrals in TypeScript.',
     code: `/**
- * Thomas' Calculus 13e - Section 8.8: Improper Integrals
+ * Section 8.8: Improper Integrals
  * Geliştirici / Developer: Kenan AY
  * Golden Cases:
  *   Type I:  integral_1^inf (1/x^2) dx = 1.0
@@ -109,7 +109,7 @@ console.log(\`Type II (p=0.5, eps=1e-4): Cutoff=\${t2.cutoffIntegral.toFixed(6)}
       'C++17 std::optional ile analitik limit varlığını ve kesme integrallerini modelleyen yüksek başarımlı kod.',
     explanationEn:
       'High-performance C++17 implementation using std::optional to represent analytical improper limits.',
-    code: `// Thomas' Calculus 13e - Section 8.8: Improper Integrals
+    code: `// Section 8.8: Improper Integrals
 // Geliştirici / Developer: Kenan AY
 // Golden Cases:
 //   Type I:  integral_1^inf (1/x^2) dx = 1.0
@@ -163,7 +163,7 @@ int main() {
       'Rust Option<f64> tipiyle yakınsaklık durumunu ve kesme limitlerini derleme zamanında doğrulayan bellek güvenli kod.',
     explanationEn:
       'Memory-safe Rust implementation using Option<f64> to certify improper integral convergence at compile time.',
-    code: `// Thomas' Calculus 13e - Section 8.8: Improper Integrals
+    code: `// Section 8.8: Improper Integrals
 // Geliştirici / Developer: Kenan AY
 // Golden Cases:
 //   Type I:  integral_1^inf (1/x^2) dx = 1.0

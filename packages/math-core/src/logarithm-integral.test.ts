@@ -10,7 +10,7 @@ import {
   LN_2
 } from './logarithm-integral';
 
-describe('Thomas 7.1 The Logarithm Defined as an Integral (Math Core)', () => {
+describe('§7.1 The Logarithm Defined as an Integral (Math Core)', () => {
   it('Model 1 Golden Case: ln(2) integral on [1, 2] matches 0.69314718', () => {
     const state = calculateLogarithmState('log-integral-ln2', 2.0);
 

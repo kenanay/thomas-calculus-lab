@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 8.3 - Trigonometric Integrals
+ * Chapter 8.3 - Trigonometric Integrals
  *
  * Mathematical Foundations:
  * 1. Integrals of the form \int \sin^m(x) \cos^n(x) dx:
@@ -75,8 +75,8 @@ export const TRIG_INTEGRAL_MODELS: Record<TrigIntegralModelId, TrigIntegralModel
     substitutionLatex: 'u = \\cos(x), \\quad du = -\\sin(x)\\,dx',
     strategyTr: 'm tek olduğundan sin(x) dx çarpanı ayrılır, kalan sin²(x) yerine 1 - cos²(x) yazılarak u = cos(x) dönüşümü yapılır.',
     strategyEn: 'Since m is odd, factor out sin(x) dx, replace remaining sin²(x) with 1 - cos²(x), and substitute u = cos(x).',
-    descriptionTr: 'Thomas 8.3 Örnek 1: [0, π/2] aralığında kesin değer 2/15 ≈ 0.133333.',
-    descriptionEn: 'Thomas 8.3 Example 1: Exact value on [0, π/2] is 2/15 ≈ 0.133333.',
+    descriptionTr: '§8.3 Örnek 1: [0, π/2] aralığında kesin değer 2/15 ≈ 0.133333.',
+    descriptionEn: '§8.3 Example 1: Exact value on [0, π/2] is 2/15 ≈ 0.133333.',
     defaultM: 3,
     defaultN: 2,
     defaultLower: 0,
@@ -96,8 +96,8 @@ export const TRIG_INTEGRAL_MODELS: Record<TrigIntegralModelId, TrigIntegralModel
     substitutionLatex: 'u = \\sin(x), \\quad du = \\cos(x)\\,dx',
     strategyTr: 'n tek olduğundan cos(x) dx ayrılır, cos²(x) yerine 1 - sin²(x) yazılarak u = sin(x) dönüşümü yapılır.',
     strategyEn: 'Since n is odd, factor out cos(x) dx, replace cos²(x) with 1 - sin²(x), and substitute u = sin(x).',
-    descriptionTr: 'Thomas 8.3 Örnek 2: [0, π/2] aralığında kesin değer 2/3 ≈ 0.666667.',
-    descriptionEn: 'Thomas 8.3 Example 2: Exact value on [0, π/2] is 2/3 ≈ 0.666667.',
+    descriptionTr: '§8.3 Örnek 2: [0, π/2] aralığında kesin değer 2/3 ≈ 0.666667.',
+    descriptionEn: '§8.3 Example 2: Exact value on [0, π/2] is 2/3 ≈ 0.666667.',
     defaultM: 0,
     defaultN: 3,
     defaultLower: 0,
@@ -117,8 +117,8 @@ export const TRIG_INTEGRAL_MODELS: Record<TrigIntegralModelId, TrigIntegralModel
     substitutionLatex: 'Direct trigonometric reduction (Doğrudan trigonometrik indirgeme)',
     strategyTr: 'Hem m hem n çift olduğundan yarım açı formülleri ardışık uygulanarak integral derecesi düşürülür.',
     strategyEn: 'Since both m and n are even, repeated application of half-angle identities reduces the power to first degree.',
-    descriptionTr: 'Thomas 8.3 Örnek 3: [0, π/2] aralığında kesin değer π/16 ≈ 0.196350.',
-    descriptionEn: 'Thomas 8.3 Example 3: Exact value on [0, π/2] is π/16 ≈ 0.196350.',
+    descriptionTr: '§8.3 Örnek 3: [0, π/2] aralığında kesin değer π/16 ≈ 0.196350.',
+    descriptionEn: '§8.3 Example 3: Exact value on [0, π/2] is π/16 ≈ 0.196350.',
     defaultM: 2,
     defaultN: 2,
     defaultLower: 0,
@@ -138,8 +138,8 @@ export const TRIG_INTEGRAL_MODELS: Record<TrigIntegralModelId, TrigIntegralModel
     substitutionLatex: 'A = 3, B = 2 \\implies \\frac{1}{2}\\left[\\sin(x) + \\sin(5x)\\right]',
     strategyTr: 'Farklı açılara sahip sinüs ve kosinüs çarpımları, çarpımı toplama dönüştürme özdeşlikleriyle temel sinüslere açılır.',
     strategyEn: 'Products of sines and cosines with differing frequencies are converted into sums of simple sine/cosine terms.',
-    descriptionTr: 'Thomas 8.3 Örnek 5 & Fourier köprüsü: [0, π/2] aralığında kesin değer 3/5 = 0.600000.',
-    descriptionEn: 'Thomas 8.3 Example 5 & Fourier bridge: Exact value on [0, π/2] is 3/5 = 0.600000.',
+    descriptionTr: '§8.3 Örnek 5 & Fourier köprüsü: [0, π/2] aralığında kesin değer 3/5 = 0.600000.',
+    descriptionEn: '§8.3 Example 5 & Fourier bridge: Exact value on [0, π/2] is 3/5 = 0.600000.',
     defaultM: 3, // Frequency A
     defaultN: 2, // Frequency B
     defaultLower: 0,
@@ -159,8 +159,8 @@ export const TRIG_INTEGRAL_MODELS: Record<TrigIntegralModelId, TrigIntegralModel
     substitutionLatex: 'u = \\tan(x), \\quad du = \\sec^2(x)\\,dx',
     strategyTr: 'Sekant kuvveti çift olduğundan sec²(x) dx çarpanı ayrılır, kalan sec²(x) yerine 1 + tan²(x) yazılıp u = tan(x) dönüşümü yapılır.',
     strategyEn: 'Since secant power is even, factor out sec²(x) dx, replace sec²(x) with 1 + tan²(x), and substitute u = tan(x).',
-    descriptionTr: 'Thomas 8.3 Örnek 4: [0, π/4] aralığında kesin değer 4/3 ≈ 1.333333.',
-    descriptionEn: 'Thomas 8.3 Example 4: Exact value on [0, π/4] is 4/3 ≈ 1.333333.',
+    descriptionTr: '§8.3 Örnek 4: [0, π/4] aralığında kesin değer 4/3 ≈ 1.333333.',
+    descriptionEn: '§8.3 Example 4: Exact value on [0, π/4] is 4/3 ≈ 1.333333.',
     defaultM: 4, // Power of secant
     defaultN: 0,
     defaultLower: 0,

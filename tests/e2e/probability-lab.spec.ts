@@ -11,7 +11,7 @@ test.describe('Thomas 8.9 Olasılık Laboratuvarı', () => {
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §8.9 (s. 515–526)');
+    await expect(page.locator('body')).toContainText('§8.9');
     await expect(page.locator('body')).toContainText('Sürekli Rastgele Değişkenler & Yoğunluk İntegralleri');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

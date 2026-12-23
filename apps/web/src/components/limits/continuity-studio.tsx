@@ -180,8 +180,8 @@ export function ContinuityStudio({
 
         <p className="summary-subtitle">
           {isTr
-            ? `c = ${conditionCheck.c} noktasında Thomas 13e Bölüm 2.5 süreklilik şartları:`
-            : `Thomas 13e Section 2.5 continuity conditions evaluated at c = ${conditionCheck.c}:`}
+            ? `c = ${conditionCheck.c} noktasında Bölüm 2.5 süreklilik şartları:`
+            : `Section 2.5 continuity conditions evaluated at c = ${conditionCheck.c}:`}
         </p>
 
         <div className="limit-metrics-grid" style={{gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))'}}>

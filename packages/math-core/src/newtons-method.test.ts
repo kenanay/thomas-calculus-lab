@@ -12,7 +12,7 @@ describe('Newton Method Math Core', () => {
     expect(NEWTON_MODELS).toHaveLength(4);
     const ids = NEWTON_MODELS.map((m) => m.id);
     expect(ids).toContain('square-root-two');
-    expect(ids).toContain('cubic-thomas');
+    expect(ids).toContain('cubic-Calculus');
     expect(ids).toContain('cosine-crossing');
     expect(ids).toContain('pathological-cycle');
   });
@@ -47,8 +47,8 @@ describe('Newton Method Math Core', () => {
     expect(val.rootEstimate).toBeCloseTo(Math.SQRT2, 11);
   });
 
-  it('cubic-thomas: x0 = 1.0 ile Thomas 13e kanonik köküne (≈ 1.324718) yakınsar', () => {
-    const res = evaluateNewtonsMethod('cubic-thomas', 1.0, 8, 1e-11);
+  it('cubic-Kalkülüs: x0 = 1.0 ile Kalkülüs kanonik köküne (≈ 1.324718) yakınsar', () => {
+    const res = evaluateNewtonsMethod('cubic-Calculus', 1.0, 8, 1e-11);
     expect(res.ok).toBe(true);
     if (!res.ok) return;
 
@@ -59,7 +59,7 @@ describe('Newton Method Math Core', () => {
     // Step 0: x0 = 1 -> f(1) = -1, f'(1) = 2 => x1 = 1.5
     expect(val.steps[0]?.xNext).toBe(1.5);
 
-    // Final root is Thomas root x ≈ 1.324717957
+    // Final root is Calculus root x ≈ 1.324717957
     expect(val.rootEstimate).toBeCloseTo(1.324717957, 6);
     expect(Math.abs(val.finalF)).toBeLessThan(1e-10);
   });
@@ -108,7 +108,7 @@ describe('Newton Method Math Core', () => {
     expect(m1.fPrime).toBe(4.0); // 2*2
     expect(m1.fDoublePrime).toBe(2.0);
 
-    const m2 = evaluateModelFunction('cubic-thomas', 2.0);
+    const m2 = evaluateModelFunction('cubic-Calculus', 2.0);
     expect(m2.f).toBe(5.0); // 8 - 2 - 1
     expect(m2.fPrime).toBe(11.0); // 3*4 - 1
     expect(m2.fDoublePrime).toBe(12.0); // 6*2

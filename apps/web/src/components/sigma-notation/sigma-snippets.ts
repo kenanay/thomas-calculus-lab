@@ -17,8 +17,8 @@ export const SIGMA_SNIPPETS: Readonly<Record<SupportedLanguage, CodeSnippet>> = 
   python: {
     language: 'python',
     title: {
-      tr: 'Python: Thomas 5.2 Sigma Toplamları ve Riemann Limiti',
-      en: 'Python: Thomas 5.2 Sigma Sums and Riemann Limit',
+      tr: 'Python: §5.2 Sigma Toplamları ve Riemann Limiti',
+      en: 'Python: §5.2 Sigma Sums and Riemann Limit',
     },
     explanation: {
       tr: 'Kareler toplamı kapalı formülü n(n+1)(2n+1)/6 ile f(x)=x² eğrisinin [0, 1] aralığında R_n = 1/3 + 1/(2n) + 1/(6n²) rasyonel formunu ve n -> ∞ limitini hesaplar.',
@@ -37,7 +37,7 @@ def riemann_parabola_iterative(n: int) -> float:
     dx = 1.0 / n
     return sum(((k * dx) ** 2) * dx for k in range(1, n + 1))
 
-# Thomas 5.2 Kanonik Altın Durum: n = 10
+# §5.2 Kanonik Altın Durum: n = 10
 n = 10
 sq_sum = sum_of_squares(n)
 r_closed = riemann_parabola_closed(n)

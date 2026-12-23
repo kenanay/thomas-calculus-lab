@@ -20,7 +20,7 @@ export function InverseTrigLesson({ locale }: InverseTrigLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Ters Trigonometrik Fonksiyonlar'
             : '📚 15-Layer Pedagogy: Inverse Trigonometric Functions'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.9 (s. 187–193)"}</span>
+        <span className="source-tag">{"§3.9"}</span>
       </div>
 
       {/* Tabs */}
@@ -258,7 +258,7 @@ export function InverseTrigLesson({ locale }: InverseTrigLessonProps) {
             <p>
               {isTr ? (
                 <>
-                  Thomas s. 190&apos;da açıklandığı üzere:
+                  Kalkülüs&apos;da açıklandığı üzere:
                   <br />
                   <code>{"d/dx [arcsec(x)] = 1 / (|x| · √(x² - 1)), |x| > 1"}</code>.
                   <br /><br />
@@ -266,7 +266,7 @@ export function InverseTrigLesson({ locale }: InverseTrigLessonProps) {
                 </>
               ) : (
                 <>
-                  As detailed in Thomas p. 190:
+                  As detailed in Calculus:
                   <br />
                   <code>{"d/dx [arcsec(x)] = 1 / (|x| · √(x² - 1)), |x| > 1"}</code>.
                   <br /><br />
@@ -311,7 +311,7 @@ export function InverseTrigLesson({ locale }: InverseTrigLessonProps) {
           <article className="layer-card">
             <h3 className="layer-title">
               <span className="layer-num">10</span>
-              {isTr ? 'Thomas 3.9 Tam Ters Trigonometrik Türev Tablosu' : 'Thomas 3.9 Complete Inverse Trig Derivative Table'}
+              {isTr ? '§3.9 Tam Ters Trigonometrik Türev Tablosu' : '§3.9 Complete Inverse Trig Derivative Table'}
             </h3>
             <div className="math-proof-box">
               <div className="math-step">

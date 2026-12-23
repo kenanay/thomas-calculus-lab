@@ -4,7 +4,7 @@ import {
   getPathIndModels
 } from './path-independence-potential';
 
-describe('VCA-003 · Thomas §16.3 Path Independence, Conservative Fields & Potentials', () => {
+describe('VCA-003 · §16.3 Path Independence, Conservative Fields & Potentials', () => {
   it('exposes 4 canonical models (3 conservative, 1 non-conservative)', () => {
     const models = getPathIndModels();
     expect(models).toHaveLength(4);

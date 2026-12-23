@@ -1,6 +1,6 @@
 /**
  * @file fundamental-theorem.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Chapter 5.4:
+ * @description Pure TypeScript math engine for Chapter 5.4:
  * "The Fundamental Theorem of Calculus" (Kalkülüsün Temel Teoremi).
  * 
  * Implements:
@@ -81,7 +81,7 @@ export interface NeuralODEResult {
 }
 
 /**
- * 4 Canonical Models for Thomas 5.4
+ * 4 Canonical Models for §5.4
  */
 export const FTC_MODELS: Record<FTCModelId, FTCModelConfig> = {
   'ftc-parabola-accum': {
@@ -131,8 +131,8 @@ export const FTC_MODELS: Record<FTCModelId, FTCModelConfig> = {
     defaultB: 2.2,
     defaultX: 1,
     hasChainRule: true,
-    descriptionTr: 'Thomas 5.4 Örnek 4: Üst sınır x değil u(x) = x² olduğunda türev f(u(x)) · u\'(x) zincir kuralıyla çarpılır. x=1 için F\'(1) = √(4) · 2 = 4.0.',
-    descriptionEn: 'Thomas 5.4 Example 4: When the upper limit is u(x) = x², the derivative scales by u\'(x) = 2x. At x=1, F\'(1) = 4.0.',
+    descriptionTr: '§5.4 Örnek 4: Üst sınır x değil u(x) = x² olduğunda türev f(u(x)) · u\'(x) zincir kuralıyla çarpılır. x=1 için F\'(1) = √(4) · 2 = 4.0.',
+    descriptionEn: '§5.4 Example 4: When the upper limit is u(x) = x², the derivative scales by u\'(x) = 2x. At x=1, F\'(1) = 4.0.',
     evaluateF: (t: number) => (t + 3 >= 0 ? Math.sqrt(t + 3) : 0),
     evaluateUpperU: (x: number) => ({
       u: x * x,

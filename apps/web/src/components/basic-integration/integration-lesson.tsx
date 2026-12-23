@@ -108,7 +108,7 @@ export function IntegrationLesson({ locale }: IntegrationLessonProps) {
       {/* Header */}
       <div className="border-b border-slate-800 pb-4 mb-6">
         <span className="text-xs font-bold uppercase tracking-wider text-cyan-400 block mb-1">
-          {isTr ? "THOMAS' CALCULUS 13E • BÖLÜM 8.1 ÖĞRETİCİSİ" : "THOMAS' CALCULUS 13E • SECTION 8.1 PEDAGOGICAL LESSON"}
+          {isTr ? "Calculus Lab • BÖLÜM 8.1 ÖĞRETİCİSİ" : "Calculus Lab • SECTION 8.1 PEDAGOGICAL LESSON"}
         </span>
         <h2 id="basic-integration-lesson-title" className="text-2xl font-black text-white">
           {isTr
@@ -117,8 +117,8 @@ export function IntegrationLesson({ locale }: IntegrationLessonProps) {
         </h2>
         <p className="text-xs text-slate-400 mt-1">
           {isTr
-            ? "Thomas' Calculus 13. Baskı s. 456–460 temel alınarak hazırlanmıştır. Geliştirici: Kenan AY."
-            : "Based on Thomas' Calculus 13th Edition pp. 456–460. Developer: Kenan AY."}
+            ? "13. Baskı temel alınarak hazırlanmıştır. Geliştirici: Kenan AY."
+            : "Based on 13th Edition. Developer: Kenan AY."}
         </p>
       </div>
 
@@ -174,7 +174,7 @@ export function IntegrationLesson({ locale }: IntegrationLessonProps) {
             </h3>
             <p>
               {isTr
-                ? "Türev alma işlemi (Chain Rule, Product Rule, Quotient Rule) mekanik ve algoritmik bir süreç iken, integrasyon ters bir problemdir (inverse problem). Kalkülüste karşılaşılan fonksiyonların büyük bir kısmı doğrudan bir tablo formülüne uymaz. Thomas' Calculus Bölüm 8.1'in temel amacı; karmaşık rasyonel veya trigonometrik ifadeleri cebirsel manipülasyonlarla temel formüller tablosundaki standart formlara indirgemektir."
+                ? "Türev alma işlemi (Chain Rule, Product Rule, Quotient Rule) mekanik ve algoritmik bir süreç iken, integrasyon ters bir problemdir (inverse problem). Kalkülüste karşılaşılan fonksiyonların büyük bir kısmı doğrudan bir tablo formülüne uymaz. Bölüm 8.1'in temel amacı; karmaşık rasyonel veya trigonometrik ifadeleri cebirsel manipülasyonlarla temel formüller tablosundaki standart formlara indirgemektir."
                 : "While differentiation is algorithmic via the product, quotient, and chain rules, integration is an inverse problem. Most integrands encountered in calculus and engineering do not match standard integral tables directly. Section 8.1 teaches systematic algebraic procedures to manipulate expressions until they conform to basic table templates."}
             </p>
           </section>

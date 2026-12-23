@@ -41,7 +41,7 @@ export function NumericalIntegrationLab({ locale }: NumericalIntegrationLabProps
       <header className="border-b border-slate-800 pb-8 mb-8">
         <div className="flex flex-wrap items-center gap-3 mb-3">
           <span className="px-2.5 py-1 text-xs font-semibold rounded-md bg-cyan-950 text-cyan-400 border border-cyan-800">
-            Thomas 13e §8.7 (s. 494–504)
+            §8.7
           </span>
           <span className="px-2.5 py-1 text-xs font-semibold rounded-md bg-purple-950 text-purple-300 border border-purple-800 font-mono">
             O(h²) Trapez & O(h⁴) Simpson 1/3
@@ -79,7 +79,7 @@ export function NumericalIntegrationLab({ locale }: NumericalIntegrationLabProps
       {/* Footer Navigation */}
       <footer className="mt-12 pt-6 border-t border-slate-800 text-xs text-slate-500 flex flex-wrap justify-between items-center gap-4">
         <div>
-          <span>Thomas’ Calculus 13e Lab · </span>
+          <span>Calculus Lab · </span>
           <span className="text-slate-400 font-mono">{isTr ? 'Geliştirici: Kenan AY' : 'Developer: Kenan AY'}</span>
         </div>
         <div className="flex gap-4">

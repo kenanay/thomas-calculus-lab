@@ -19,7 +19,7 @@ export function AntiderivativesLab({ locale }: AntiderivativesLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.8 (s. 281–294)"}</span>
+          <span className="source-tag">{"§4.8"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Neural ODE & Gradyan Birikimi'

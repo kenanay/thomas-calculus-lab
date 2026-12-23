@@ -108,8 +108,8 @@ export function PhasePlanesAiBridgeCard({ result, locale }: AiBridgeCardProps) {
         </h3>
         <p>
           {isTr
-            ? "Tek bir kayıp fonksiyonunu minimize ederken (dθ/dt = -∇L) vektör alanı korunumludur (curl = 0) ve yörüngeler doğrudan vadi tabanına iner. Ancak Thomas Calculus Bölüm 9.5'te incelenen Lotka–Volterra av-avcı sisteminde olduğu gibi iki değişken birbirine zıt çıkarlarla bağlandığında (av çoğalmak isterken avcı avı tüketir; GAN'da üretici ayırt ediciyi yanıltmaya çalışırken ayırt edici yakalamaya çalışır), Jacobian matrisinin izi sıfır (tr(J) = 0), determinantı pozitif (det(J) > 0) olur."
-            : "When minimizing a single scalar loss (dθ/dt = -∇L), the vector field is conservative (curl-free) and trajectories descend directly into valleys. However, when two agents interact with opposing objectives—like rabbits and foxes in Thomas' Calculus Section 9.5 or Generator and Discriminator in a GAN—the Jacobian matrix has zero trace (tr(J) = 0) and positive determinant (det(J) > 0)."}
+            ? "Tek bir kayıp fonksiyonunu minimize ederken (dθ/dt = -∇L) vektör alanı korunumludur (curl = 0) ve yörüngeler doğrudan vadi tabanına iner. Ancak Bölüm 9.5'te incelenen Lotka–Volterra av-avcı sisteminde olduğu gibi iki değişken birbirine zıt çıkarlarla bağlandığında (av çoğalmak isterken avcı avı tüketir; GAN'da üretici ayırt ediciyi yanıltmaya çalışırken ayırt edici yakalamaya çalışır), Jacobian matrisinin izi sıfır (tr(J) = 0), determinantı pozitif (det(J) > 0) olur."
+            : "When minimizing a single scalar loss (dθ/dt = -∇L), the vector field is conservative (curl-free) and trajectories descend directly into valleys. However, when two agents interact with opposing objectives—like rabbits and foxes in Section 9.5 or Generator and Discriminator in a GAN—the Jacobian matrix has zero trace (tr(J) = 0) and positive determinant (det(J) > 0)."}
         </p>
         <p>
           {isTr

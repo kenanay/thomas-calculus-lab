@@ -5,7 +5,7 @@ import {
   getMoments3DModels
 } from './moments-centers-3d';
 
-describe('moments-centers-3d (Thomas 15.6)', () => {
+describe('moments-centers-3d (§15.6)', () => {
   it('reduces to the geometric centroid when density gradient alpha = 0 across all 4 models', () => {
     const models = getMoments3DModels();
     expect(models).toHaveLength(4);

@@ -9,7 +9,7 @@ import {
   simulateAUCMetrics,
 } from './finite-sums';
 
-describe('Finite Sums & Area Math Engine (Thomas 13e §5.1)', () => {
+describe('Finite Sums & Area Math Engine (§5.1)', () => {
   it('defines 4 canonical models with complete metadata', () => {
     expect(FINITE_SUM_MODELS).toHaveLength(4);
     const ids = FINITE_SUM_MODELS.map((m) => m.id);
@@ -20,7 +20,7 @@ describe('Finite Sums & Area Math Engine (Thomas 13e §5.1)', () => {
   });
 
   describe('evaluateFiniteSumFunction and evaluateExactArea', () => {
-    it('evaluates Thomas inverted parabola f(x) = 1 - x^2 and its exact area on [0, 1]', () => {
+    it('evaluates Calculus inverted parabola f(x) = 1 - x^2 and its exact area on [0, 1]', () => {
       expect(evaluateFiniteSumFunction('thomas-parabola-inverted', 0.0)).toBeCloseTo(1.0);
       expect(evaluateFiniteSumFunction('thomas-parabola-inverted', 0.5)).toBeCloseTo(0.75);
       expect(evaluateFiniteSumFunction('thomas-parabola-inverted', 1.0)).toBeCloseTo(0.0);
@@ -50,7 +50,7 @@ describe('Finite Sums & Area Math Engine (Thomas 13e §5.1)', () => {
     });
   });
 
-  describe('Golden Case: Thomas Parabola 1 - x^2 on [0, 1] with n = 4', () => {
+  describe('Golden Case: Calculus Parabola 1 - x^2 on [0, 1] with n = 4', () => {
     it('calculates LRAM (Upper Sum = 0.78125)', () => {
       const res = calculateFiniteSum('thomas-parabola-inverted', 'lram', 0.0, 1.0, 4);
       expect(res.dx).toBeCloseTo(0.25);

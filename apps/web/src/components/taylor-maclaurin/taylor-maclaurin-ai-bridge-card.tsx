@@ -42,7 +42,7 @@ export function TaylorMaclaurinAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-4">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.8’deki{' '}
+            10.8’deki{' '}
             <strong>Taylor ve Maclaurin Serileri</strong> ile{' '}
             <strong>n. Mertebe Taylor Polinomları P_n(x)</strong>, modern yapay zekâ
             hızlandırıcılarının (GPU / TPU özel fonksiyon birimleri) ve büyük dil
@@ -54,7 +54,7 @@ export function TaylorMaclaurinAiBridgeCard({
         ) : (
           <>
             <strong>Taylor and Maclaurin Series</strong> and{' '}
-            <strong>Order-n Taylor Polynomials P_n(x)</strong> in Thomas’ Calculus 10.8
+            <strong>Order-n Taylor Polynomials P_n(x)</strong> in 10.8
             directly power both hardware transcendental kernels on AI accelerators (
             <code className="text-emerald-300">exp(x)</code> in Softmax,{' '}
             <code className="text-emerald-300">sin(x)/cos(x)</code> in RoPE rotary position

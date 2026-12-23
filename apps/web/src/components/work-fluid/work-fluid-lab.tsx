@@ -19,7 +19,7 @@ export function WorkFluidLab({ locale }: WorkFluidLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §6.5 (s. 395–404)"}</span>
+          <span className="source-tag">{"§6.5"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Physics-Informed Neural Networks (PINNs) & İş-Enerji Korunumu'

@@ -1,5 +1,5 @@
 /**
- * Differentiation Rules Calculator - Thomas 3.3
+ * Differentiation Rules Calculator - §3.3
  * Interactive rule application with step-by-step explanations
  */
 

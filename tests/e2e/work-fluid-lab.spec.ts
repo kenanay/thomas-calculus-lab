@@ -9,7 +9,7 @@ test.describe('Thomas 6.5 İş ve Akışkan Kuvvetleri Laboratuvarı', () => {
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('6.5 İş ve Akışkan Kuvvetleri');
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e §6.5 (s. 395–404)');
+    await expect(page.locator('body')).toContainText('§6.5');
     await expect(page.locator('body')).toContainText('KÖPRÜ: Physics-Informed Neural Networks (PINNs) & İş-Enerji Korunumu');
 
     // Studio Heading
@@ -92,7 +92,7 @@ test.describe('Thomas 6.5 İş ve Akışkan Kuvvetleri Laboratuvarı', () => {
 
     // Switch to Quiz tab
     await page.getByRole('button', { name: /Kavrama Quizi/ }).click();
-    await expect(page.locator('body')).toContainText('Thomas 6.5 İş ve Akışkan Kuvvetleri Değerlendirmesi');
+    await expect(page.locator('body')).toContainText('§6.5 İş ve Akışkan Kuvvetleri Değerlendirmesi');
 
     // Answer Q1 with correct answer: W = ½ k (b² - a²)
     await page.getByRole('button', { name: 'W = ½ k (b² - a²)' }).click();
@@ -141,7 +141,7 @@ test.describe('Thomas 6.5 İş ve Akışkan Kuvvetleri Laboratuvarı', () => {
 
     // Developer attribution
     await expect(page.locator('body')).toContainText('Kenan AY');
-    await expect(page.locator('body')).toContainText('Thomas’ Calculus 13e');
+    await expect(page.locator('body')).toContainText('Calculus Lab');
 
     // Axe-core accessibility scan: must have 0 violations
     const accessibilityScanResults = await new AxeBuilder({ page })

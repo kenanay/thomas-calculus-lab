@@ -19,7 +19,7 @@ export function RelatedRatesLab({ locale }: RelatedRatesLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.10 (s. 193–201)"}</span>
+          <span className="source-tag">{"§3.10"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Fizik Bilgili Sinir Ağları (PINN) & Kinematik'

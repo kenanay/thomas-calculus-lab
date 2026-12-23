@@ -34,11 +34,6 @@ export function TopicFooter({locale}: TopicFooterProps) {
           ? 'İzleme veya kayıt tutulmaz (RAM belleğinde çalışır)'
           : 'No tracking or storage (Runs in volatile RAM)'}
       </p>
-      <p className="topic-footer-disclaimer">
-        {isTr
-          ? 'Bağımsız Açık Eğitim Projesi: Bu platform Kenan AY tarafından geliştirilmiş bağımsız bir açık öğrenme laboratuvarıdır. "Thomas’ Calculus" Pearson Education\'ın tescilli ticari markasıdır; bu projenin Pearson veya yazarlarıyla kurumsal bir bağı, resmi sponsorluğu veya onayı bulunmamaktadır. Tüm anlatım, simülasyon ve kodlar özgün olarak üretilmiştir.'
-          : 'Independent Open Educational Project: This platform is an independent open learning lab developed by Kenan AY. "Thomas’ Calculus" is a registered trademark of Pearson Education; this project is not affiliated with, sponsored, or endorsed by Pearson or the authors. All instructional texts, simulations, and code are originally authored.'}
-      </p>
     </footer>
   );
 }

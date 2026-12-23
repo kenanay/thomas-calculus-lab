@@ -11,7 +11,7 @@ describe('Extreme Values Polyglot Snippets', () => {
     expect(languages).toEqual(['python', 'typescript', 'cpp', 'rust']);
   });
 
-  it('her dilde altın nokta kübik polinom ve Thomas 3-adım ekstremum mantığı bulunur', () => {
+  it('her dilde altın nokta kübik polinom ve Kalkülüs 3-adım ekstremum mantığı bulunur', () => {
     for (const snippet of EXTREME_VALUES_SNIPPETS) {
       if (snippet.language === 'typescript' || snippet.language === 'cpp') {
         expect(snippet.code).toContain('findCubicExtrema');

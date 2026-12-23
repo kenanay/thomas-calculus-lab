@@ -107,7 +107,7 @@ export function AutonomousEquationsLesson({ locale }: LessonProps) {
             : 'Autonomous Differential Equations: Phase Lines, Stability & Qualitative Analysis'}
         </h2>
         <p className="text-xs text-slate-400 mt-1">
-          Thomas’ Calculus 13e, Chapter 9.4, s. 556–562 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
+          Chapter 9.4 · {isTr ? 'Geliştirici:' : 'Developer:'} Kenan AY
         </p>
       </div>
 

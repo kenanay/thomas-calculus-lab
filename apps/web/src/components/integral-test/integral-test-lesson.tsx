@@ -17,7 +17,7 @@ export function IntegralTestLesson({ locale }: IntegralTestLessonProps) {
   const quizQuestions = isTr
     ? [
         {
-          q: '1. Aşağıdaki p-serilerinden hangisi Thomas 10.3 p-Serisi Teoremi uyarınca YAKINSAKTIR?',
+          q: '1. Aşağıdaki p-serilerinden hangisi §10.3 p-Serisi Teoremi uyarınca YAKINSAKTIR?',
           options: [
             'A) ∑ 1 / n^(0.99)',
             'B) ∑ 1 / √n = ∑ 1 / n^(0.5)',
@@ -55,7 +55,7 @@ export function IntegralTestLesson({ locale }: IntegralTestLessonProps) {
       ]
     : [
         {
-          q: '1. Which of the following p-series CONVERGES according to the Thomas 10.3 p-Series Theorem?',
+          q: '1. Which of the following p-series CONVERGES according to the §10.3 p-Series Theorem?',
           options: [
             'A) ∑ 1 / n^(0.99)',
             'B) ∑ 1 / √n = ∑ 1 / n^(0.5)',
@@ -100,8 +100,8 @@ export function IntegralTestLesson({ locale }: IntegralTestLessonProps) {
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.3'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.3'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.3'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.3'}
         </span>
         <h2 id="integral-test-lesson-heading" className="text-2xl font-bold text-slate-100">
           {isTr
@@ -120,7 +120,7 @@ export function IntegralTestLesson({ locale }: IntegralTestLessonProps) {
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
-              ? 'Terimleri negatif olmayan (a_n ≥ 0) bir ∑ a_n serisinde her yeni terim kısmi toplamı büyütür: s_{n+1} = s_n + a_{n+1} ≥ s_n. Dolayısıyla Thomas 10.1 Monoton Dizi Teoremi (Teorem 6) doğrudan şu sonucu verir:'
+              ? 'Terimleri negatif olmayan (a_n ≥ 0) bir ∑ a_n serisinde her yeni terim kısmi toplamı büyütür: s_{n+1} = s_n + a_{n+1} ≥ s_n. Dolayısıyla §10.1 Monoton Dizi Teoremi (Teorem 6) doğrudan şu sonucu verir:'
               : 'For a series ∑ a_n with nonnegative terms (a_n ≥ 0), partial sums form a nondecreasing sequence: s_{n+1} = s_n + a_{n+1} ≥ s_n. By the Monotonic Sequence Theorem (Theorem 6):'}
           </p>
           <div className="bg-slate-900 border border-slate-800 rounded p-3 text-xs font-mono text-emerald-300 mb-2">
@@ -160,7 +160,7 @@ export function IntegralTestLesson({ locale }: IntegralTestLessonProps) {
         <div className="bg-slate-950/60 border border-slate-800 rounded-lg p-5">
           <h3 className="text-sm font-bold text-amber-400 uppercase tracking-wider mb-2">
             {isTr
-              ? 'Katman 7–8 · p-Serileri (∑ 1/n^p) ve p = 1 Keskin Sınırı (Thomas s. 595)'
+              ? 'Katman 7–8 · p-Serileri (∑ 1/n^p) ve p = 1 Keskin Sınırı (Kalkülüs)'
               : 'Layer 7–8 · The p-Series (∑ 1/n^p) & Sharp Threshold at p = 1'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-2">
@@ -181,8 +181,8 @@ export function IntegralTestLesson({ locale }: IntegralTestLessonProps) {
         <div className="bg-slate-950/60 border border-slate-800 rounded-lg p-5">
           <h3 className="text-sm font-bold text-purple-400 uppercase tracking-wider mb-2">
             {isTr
-              ? 'Katman 9–10 · İntegral Kalan Kestirimi ve Toplam Kıskacı (Thomas s. 597)'
-              : 'Layer 9–10 · Integral Remainder Estimate & Sum Bounds (Thomas p. 597)'}
+              ? 'Katman 9–10 · İntegral Kalan Kestirimi ve Toplam Kıskacı (Kalkülüs)'
+              : 'Layer 9–10 · Integral Remainder Estimate & Sum Bounds (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-2">
             {isTr

@@ -41,7 +41,7 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
             'Doğru! sin x için her mertebeden türev büyüklüğü M = 1 ile sınırlıdır. Dolayısıyla n = 6 için |R₆(1)| ≤ 1 · 1⁷ / 7! = 1 / 5040 ≈ 0.000198 bulunur (gerçek hata 0.000196 ≤ 0.000198).',
         },
         {
-          q: '3. Thomas 10.9 (s. 636) kapsamında e^(iθ) Maclaurin serisinin gerçek ve sanal kısımları ayrıştırıldığında hangi ünlü özdeşlik kanıtlanır?',
+          q: '3. §10.9 kapsamında e^(iθ) Maclaurin serisinin gerçek ve sanal kısımları ayrıştırıldığında hangi ünlü özdeşlik kanıtlanır?',
           options: [
             'A) Euler Özdeşliği: e^(iθ) = cos θ + i sin θ (ve θ = π için e^(iπ) + 1 = 0)',
             'B) Pisagor Teoremi',
@@ -79,7 +79,7 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
             'Correct! For sin x, all derivatives are bounded by M = 1. Thus at n = 6, |R₆(1)| ≤ 1 · 1⁷ / 7! = 1 / 5040 ≈ 0.000198 (with true error 0.000196 ≤ 0.000198).',
         },
         {
-          q: '3. In Thomas 10.9 (p. 636), separating the real and imaginary parts of the Maclaurin series for e^(iθ) proves which famous formula?',
+          q: '3. In §10.9, separating the real and imaginary parts of the Maclaurin series for e^(iθ) proves which famous formula?',
           options: [
             'A) Euler’s Identity: e^(iθ) = cos θ + i sin θ (and e^(iπ) + 1 = 0 at θ = π)',
             'B) Pythagorean Theorem',
@@ -100,8 +100,8 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.9'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.9'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.9'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.9'}
         </span>
         <h2
           id="taylor-convergence-lesson-heading"
@@ -123,8 +123,8 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
-              ? 'Ortalama Değer Teoreminin n. mertebeye genelleştirilmesi olan Teorem 23 (s. 631), a ile x arasında öyle bir c noktası bulur ki:'
-              : 'Generalizing the Mean Value Theorem to order n, Theorem 23 (p. 631) guarantees a point c strictly between a and x such that:'}
+              ? 'Ortalama Değer Teoreminin n. mertebeye genelleştirilmesi olan Teorem 23, a ile x arasında öyle bir c noktası bulur ki:'
+              : 'Generalizing the Mean Value Theorem to order n, Theorem 23 guarantees a point c strictly between a and x such that:'}
           </p>
           <div className="bg-slate-900 border border-slate-700 rounded p-2.5 text-xs font-mono text-emerald-300 mb-2">
             f(x) = P_n(x) + R_n(x)
@@ -167,8 +167,8 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
-              ? 'Thomas 10.9 (s. 636): eˣ, sin x ve cos x serilerinin her yerde yakınsadığı kanıtlandıktan sonra x = iθ konduğunda:'
-              : 'Thomas 10.9 (p. 636): Once eˣ, sin x, and cos x are proven to converge everywhere, substituting x = iθ yields:'}
+              ? '§10.9: eˣ, sin x ve cos x serilerinin her yerde yakınsadığı kanıtlandıktan sonra x = iθ konduğunda:'
+              : '§10.9: Once eˣ, sin x, and cos x are proven to converge everywhere, substituting x = iθ yields:'}
           </p>
           <div className="bg-slate-900 border border-slate-700 rounded p-2.5 text-xs font-mono text-indigo-300 mb-2">
             e^(iθ) = (1 - θ²/2! + θ⁴/4! - ...) + i(θ - θ³/3! + ...)
@@ -187,8 +187,8 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
       <div className="bg-rose-950/20 border border-rose-800/40 rounded-xl p-5">
         <h3 className="text-sm font-bold text-rose-300 uppercase tracking-wider mb-3">
           {isTr
-            ? 'Katman 10–12 · 3 Kritik Öğrenci Tuzağı (Thomas 10.9 Uyarıları)'
-            : 'Layers 10–12 · 3 Critical Student Pitfalls (Thomas 10.9 Warnings)'}
+            ? 'Katman 10–12 · 3 Kritik Öğrenci Tuzağı (§10.9 Uyarıları)'
+            : 'Layers 10–12 · 3 Critical Student Pitfalls (§10.9 Warnings)'}
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
           <div className="bg-slate-950/70 border border-rose-900/40 rounded-lg p-3.5">
@@ -236,8 +236,8 @@ export function TaylorConvergenceLesson({ locale }: TaylorConvergenceLessonProps
       <div className="border-t border-slate-800 pt-6">
         <h3 className="text-base font-bold text-emerald-400 mb-4">
           {isTr
-            ? 'Katman 13–15 · Kavramsal Doğrulama Testi (Thomas 10.9 Öz-Değerlendirme)'
-            : 'Layers 13–15 · Concept Verification Quiz (Thomas 10.9 Self-Check)'}
+            ? 'Katman 13–15 · Kavramsal Doğrulama Testi (§10.9 Öz-Değerlendirme)'
+            : 'Layers 13–15 · Concept Verification Quiz (§10.9 Self-Check)'}
         </h3>
         <div className="space-y-4">
           {quizQuestions.map((item, qIdx) => {

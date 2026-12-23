@@ -29,7 +29,7 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
             'Doğru! f(x) = ∑ c_k (x - a)^k serisinin k kez terim terim türevi alınıp x = a konduğunda f^(k)(a) = k! · c_k elde edilir; buradan c_k = f^(k)(a) / k! bulunur.',
         },
         {
-          q: '2. Thomas 10.8 Örnek 3’e göre f(x) = cos x fonksiyonunun a = 0 merkezli 5. mertebe Maclaurin polinomu P₅(x) = 1 - x²/2! + x⁴/4! için aşağıdakilerden hangisi doğrudur?',
+          q: '2. §10.8 Örnek 3’e göre f(x) = cos x fonksiyonunun a = 0 merkezli 5. mertebe Maclaurin polinomu P₅(x) = 1 - x²/2! + x⁴/4! için aşağıdakilerden hangisi doğrudur?',
           options: [
             'A) P₅(x) polinomunun Taylor MERTEBESİ 5, fakat en yüksek sıfırdan farklı kuvveti x⁴ olduğu için cebirsel DERECESİ 4’tür (P₅(x) = P₄(x))!',
             'B) P₅(x) polinomunun cebirsel derecesi 5’tir',
@@ -41,7 +41,7 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
             'Doğru! f(x) = cos x için f^(5)(x) = -sin x ve f^(5)(0) = 0 olduğundan 5. mertebe terimi sıfırdır. Dolayısıyla P₅(x) = P₄(x) = 1 - x²/2! + x⁴/4! polinomunun mertebesi 5, cebirsel derecesi ise 4’tür!',
         },
         {
-          q: '3. Thomas 10.8 Örnek 1’deki f(x) = 1/x fonksiyonunun a = 2 merkezli Taylor serisinde sabit terim c₀ = f(2) ve birinci mertebe katsayısı c₁ = f\'(2)/1! değerleri nedir?',
+          q: '3. §10.8 Örnek 1’deki f(x) = 1/x fonksiyonunun a = 2 merkezli Taylor serisinde sabit terim c₀ = f(2) ve birinci mertebe katsayısı c₁ = f\'(2)/1! değerleri nedir?',
           options: [
             'A) c₀ = 1, c₁ = -1',
             'B) c₀ = 1/2, c₁ = -1/4 (çünkü f(2) = 1/2 ve f\'(2) = -1/2² = -1/4)',
@@ -67,7 +67,7 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
             'Correct! Differentiating f(x) = ∑ c_k (x - a)^k term by term k times and evaluating at x = a yields f^(k)(a) = k! · c_k, so c_k = f^(k)(a) / k!.',
         },
         {
-          q: '2. According to Thomas 10.8 Example 3, which statement is true about the order-5 Maclaurin polynomial P₅(x) = 1 - x²/2! + x⁴/4! of f(x) = cos x at a = 0?',
+          q: '2. According to §10.8 Example 3, which statement is true about the order-5 Maclaurin polynomial P₅(x) = 1 - x²/2! + x⁴/4! of f(x) = cos x at a = 0?',
           options: [
             'A) P₅(x) has Taylor ORDER 5, but because f^(5)(0) = 0 its highest nonzero power is x⁴, giving algebraic DEGREE 4 (P₅(x) = P₄(x))!',
             'B) P₅(x) has algebraic degree 5',
@@ -79,7 +79,7 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
             'Correct! Because f^(5)(0) = -sin(0) = 0, the k = 5 term vanishes. Thus P₅(x) = P₄(x) = 1 - x²/2! + x⁴/4! is a Taylor polynomial of order 5, but of algebraic degree 4!',
         },
         {
-          q: '3. In Thomas 10.8 Example 1, what are the constant coefficient c₀ = f(2) and linear coefficient c₁ = f\'(2)/1! for the Taylor series of f(x) = 1/x centered at a = 2?',
+          q: '3. In §10.8 Example 1, what are the constant coefficient c₀ = f(2) and linear coefficient c₁ = f\'(2)/1! for the Taylor series of f(x) = 1/x centered at a = 2?',
           options: [
             'A) c₀ = 1, c₁ = -1',
             'B) c₀ = 1/2, c₁ = -1/4 (since f(2) = 1/2 and f\'(2) = -1/2² = -1/4)',
@@ -100,8 +100,8 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.8'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.8'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.8'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.8'}
         </span>
         <h2
           id="taylor-maclaurin-lesson-heading"
@@ -144,8 +144,8 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-3">
             {isTr
-              ? 'Thomas 10.8 (s. 627) genel merkez x = a ile özel merkez a = 0 durumunu tanımlar:'
-              : 'Thomas 10.8 (p. 627) defines the general expansion at x = a and the special case at a = 0:'}
+              ? '§10.8 genel merkez x = a ile özel merkez a = 0 durumunu tanımlar:'
+              : '§10.8 defines the general expansion at x = a and the special case at a = 0:'}
           </p>
           <div className="bg-slate-900 border border-slate-700 rounded p-2.5 text-xs font-mono text-amber-300 mb-2">
             Taylor (x=a): ∑ [f^(k)(a)/k!] (x - a)^k
@@ -185,8 +185,8 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
       <div className="bg-rose-950/20 border border-rose-800/40 rounded-xl p-5">
         <h3 className="text-sm font-bold text-rose-300 uppercase tracking-wider mb-3">
           {isTr
-            ? 'Katman 10–12 · 3 Kritik Öğrenci Tuzağı (Thomas 10.8 Uyarıları)'
-            : 'Layers 10–12 · 3 Critical Student Pitfalls (Thomas 10.8 Warnings)'}
+            ? 'Katman 10–12 · 3 Kritik Öğrenci Tuzağı (§10.8 Uyarıları)'
+            : 'Layers 10–12 · 3 Critical Student Pitfalls (§10.8 Warnings)'}
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs text-slate-300">
           <div className="bg-slate-950/70 border border-rose-900/40 rounded-lg p-3.5">
@@ -234,8 +234,8 @@ export function TaylorMaclaurinLesson({ locale }: TaylorMaclaurinLessonProps) {
       <div className="border-t border-slate-800 pt-6">
         <h3 className="text-base font-bold text-emerald-400 mb-4">
           {isTr
-            ? 'Katman 13–15 · Kavramsal Doğrulama Testi (Thomas 10.8 Öz-Değerlendirme)'
-            : 'Layers 13–15 · Concept Verification Quiz (Thomas 10.8 Self-Check)'}
+            ? 'Katman 13–15 · Kavramsal Doğrulama Testi (§10.8 Öz-Değerlendirme)'
+            : 'Layers 13–15 · Concept Verification Quiz (§10.8 Self-Check)'}
         </h3>
         <div className="space-y-4">
           {quizQuestions.map((item, qIdx) => {

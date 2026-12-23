@@ -99,7 +99,7 @@ export function DerivativeFunctionStudio({locale}: DerivativeFunctionStudioProps
     <section className="derivative-studio-panel" aria-labelledby="drv-studio-heading">
       <header className="studio-header">
         <div>
-          <span className="source-tag">THOMAS §3.2</span>
+          <span className="source-tag">§3.2</span>
           <h2 id="drv-studio-heading" className="studio-title">
             {isTr
               ? 'Etkileşimli Türev Fonksiyonu ve İzleme Stüdyosu'

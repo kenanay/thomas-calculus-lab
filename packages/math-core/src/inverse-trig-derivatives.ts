@@ -1,6 +1,6 @@
 /**
  * @file inverse-trig-derivatives.ts
- * Pure TypeScript mathematics engine for Thomas' Calculus 13e Section 3.9:
+ * Pure TypeScript mathematics engine for Section 3.9:
  * "Inverse Trigonometric Functions" (Ters Trigonometrik Fonksiyonlar, s. 187–193).
  *
  * Covers:
@@ -143,8 +143,8 @@ export const INVERSE_TRIG_MODELS: Record<InverseTrigModelId, InverseTrigModelMet
     derivativeLatex: '\\frac{dy}{dx} = \\frac{1}{|x|\\sqrt{x^2 - 1}} \\quad (|x| > 1)',
     domainLatex: '|x| \\ge 1',
     rangeLatex: '[0, \\frac{\\pi}{2}) \\cup (\\frac{\\pi}{2}, \\pi]',
-    descriptionTr: "Thomas s. 190: Tanım kümesi |x| ≥ 1'dir. Mutlak değer terimi türevin her iki dalda da pozitif kalmasını sağlar.",
-    descriptionEn: "Thomas p. 190: Domain is |x| ≥ 1. The absolute value term guarantees the derivative remains strictly positive on both branches.",
+    descriptionTr: "Kalkülüs: Tanım kümesi |x| ≥ 1'dir. Mutlak değer terimi türevin her iki dalda da pozitif kalmasını sağlar.",
+    descriptionEn: "Calculus: Domain is |x| ≥ 1. The absolute value term guarantees the derivative remains strictly positive on both branches.",
     domainRange: [1.0, 5.0],
     defaultX: 2.0,
     minX: 1.05,

@@ -1,5 +1,5 @@
 /**
- * Polyglot code snippets for Linearization and Differentials - Thomas' Calculus 13e Section 3.11
+ * Polyglot code snippets for Linearization and Differentials - Section 3.11
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate the canonical golden cases:
  *   1. Linearization of f(x) = sqrt(1 + x) at a = 0 for x = 0.2:

@@ -8,7 +8,7 @@ import {
   WORK_FLUID_MODELS,
 } from './work-fluid-forces';
 
-describe('Work and Fluid Forces Math Engine (Thomas 6.5)', () => {
+describe('Work and Fluid Forces Math Engine (§6.5)', () => {
   it('Golden Case: evaluates spring work for F(x)=800x on [0.05, 0.08] to exact 1.56 J', () => {
     const model = WORK_FLUID_MODELS['work-spring-hooke'];
     const exact = model.exactIntegralAnalytical(0.05, 0.08);

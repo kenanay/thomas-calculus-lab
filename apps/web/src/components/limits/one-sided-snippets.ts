@@ -12,7 +12,7 @@ export const ONE_SIDED_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §2.4 - One-Sided Limits & AI ReLU Subgradients
+    code: `// §2.4 - One-Sided Limits & AI ReLU Subgradients
 // Theorem 6: lim_{x -> c} f(x) = L <=> lim_{x -> c-} f(x) = lim_{x -> c+} f(x) = L
 
 interface OneSidedResult {
@@ -66,7 +66,7 @@ console.log("ReLU at 0:", reluDirectionalDerivatives());
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.11+ / PyPy',
-    code: `# Thomas' Calculus 13e §2.4 - One-Sided Limits & AI ReLU Subgradients
+    code: `# §2.4 - One-Sided Limits & AI ReLU Subgradients
 # Theorem 6: lim_{x -> c} f(x) = L <=> lim_{x -> c-} f(x) = lim_{x -> c+} f(x) = L
 
 def heaviside(x: float) -> float:
@@ -104,7 +104,7 @@ if __name__ == "__main__":
     language: 'rust',
     label: 'Rust',
     compiler: 'Rust 1.92+ (rustc / cargo)',
-    code: `// Thomas' Calculus 13e §2.4 - One-Sided Limits & AI ReLU Subgradients
+    code: `// §2.4 - One-Sided Limits & AI ReLU Subgradients
 // Theorem 6: Two-Sided Limit Existence
 
 fn heaviside(x: f64) -> f64 {
@@ -145,7 +145,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'C++20 (clang++ / g++)',
-    code: `// Thomas' Calculus 13e §2.4 - One-Sided Limits & AI ReLU Subgradients
+    code: `// §2.4 - One-Sided Limits & AI ReLU Subgradients
 #include <iostream>
 #include <cmath>
 #include <optional>
@@ -193,7 +193,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'C11 (clang / gcc)',
-    code: `// Thomas' Calculus 13e §2.4 - One-Sided Limits & AI ReLU Subgradients
+    code: `// §2.4 - One-Sided Limits & AI ReLU Subgradients
 #include <stdio.h>
 #include <math.h>
 #include <stdbool.h>

@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { BY_PARTS_SNIPPETS } from './by-parts-snippets';
 
-describe('by-parts-snippets (Thomas 8.2 Polyglot Benchmarks)', () => {
+describe('by-parts-snippets (§8.2 Polyglot Benchmarks)', () => {
   it('contains valid implementations in all four languages with developer attribution', () => {
     const langs: ('python' | 'typescript' | 'cpp' | 'rust')[] = [
       'python',

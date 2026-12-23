@@ -22,7 +22,7 @@ export function SubstitutionLesson({ locale }: SubstitutionLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Belirsiz İntegraller ve Değişken Değiştirme Yöntemi'
             : '📚 15-Layer Pedagogy: Indefinite Integrals & The Substitution Method'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §5.5 (s. 339–347)"}</span>
+        <span className="source-tag">{"§5.5"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -114,8 +114,8 @@ export function SubstitutionLesson({ locale }: SubstitutionLessonProps) {
           <div className="rounded-xl border border-emerald-500/30 bg-emerald-950/20 p-4">
             <h3 className="text-sm font-bold text-emerald-400 mb-2">
               {isTr
-                ? '3. Teorem: Değişken Değiştirme Kuralı (Thomas 13e Teorem 5.5)'
-                : '3. Theorem: The Substitution Rule for Indefinite Integrals (Thomas 13e Theorem 5.5)'}
+                ? '3. Teorem: Değişken Değiştirme Kuralı (Kalkülüs Teorem 5.5)'
+                : '3. Theorem: The Substitution Rule for Indefinite Integrals (Calculus Theorem 5.5)'}
             </h3>
             <div className="text-xs text-slate-200 font-mono bg-slate-900/80 p-3 rounded-lg border border-slate-700 space-y-1">
               <div>u = g(x) türevlenebilir bir fonksiyon ve f, g&apos;nin görüntü kümesinde sürekli ise:</div>
@@ -203,7 +203,7 @@ export function SubstitutionLesson({ locale }: SubstitutionLessonProps) {
 
             <div className="rounded-xl border border-slate-700 bg-slate-900/50 p-4 space-y-2">
               <span className="font-bold text-rose-400 block">
-                {isTr ? 'Örnek Olay 2: Cebirsel Öteleme (Thomas Örnek 5)' : 'Case Study 2: Algebraic Shift (Thomas Example 5)'}
+                {isTr ? 'Örnek Olay 2: Cebirsel Öteleme (Örnek 5)' : 'Case Study 2: Algebraic Shift (Örnek 5)'}
               </span>
               <p className="text-slate-300">
                 {"∫ x √(2x + 1) dx ⟹ u = 2x + 1 ⟹ x = (u - 1)/2"}
@@ -332,8 +332,8 @@ export function SubstitutionLesson({ locale }: SubstitutionLessonProps) {
           {/* Layer 15: Developer Attribution */}
           <div className="rounded-xl border border-slate-800 bg-slate-950/40 p-3 text-center text-xs text-slate-500">
             {isTr
-              ? "Thomas' Calculus 13e Bölüm 5.5 için Kenan AY tarafından geliştirilmiştir."
-              : "Developed by Kenan AY for Thomas' Calculus 13e Section 5.5."}
+              ? "Bölüm 5.5 için Kenan AY tarafından geliştirilmiştir."
+              : "Developed by Kenan AY for Section 5.5."}
           </div>
         </div>
       )}

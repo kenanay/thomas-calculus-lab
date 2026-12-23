@@ -130,8 +130,8 @@ export function MomentsLesson({ locale }: MomentsLessonProps) {
         <div className="prose prose-invert max-w-none text-xs text-slate-300 space-y-4">
           <h3 className="text-base font-bold text-slate-100 border-b border-slate-800 pb-2">
             {isTr
-              ? 'Thomas 6.6: Momentler, Ağırlık Merkezleri & Pappus Teoremi'
-              : 'Thomas 6.6: Moments, Centers of Mass & Pappus Theorem'}
+              ? '§6.6: Momentler, Ağırlık Merkezleri & Pappus Teoremi'
+              : '§6.6: Moments, Centers of Mass & Pappus Theorem'}
           </h3>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -225,7 +225,7 @@ export function MomentsLesson({ locale }: MomentsLessonProps) {
         <div className="space-y-6 text-xs">
           <div className="flex justify-between items-center border-b border-slate-800 pb-3">
             <span className="font-bold text-slate-200">
-              {isTr ? 'Thomas 6.6 Momentler ve Kütle Merkezleri Değerlendirmesi' : 'Thomas 6.6 Moments & Centroid Assessment'}
+              {isTr ? '§6.6 Momentler ve Kütle Merkezleri Değerlendirmesi' : '§6.6 Moments & Centroid Assessment'}
             </span>
             <span className="text-cyan-400 font-mono">
               {Object.keys(selectedAnswers).length} / {quizQuestions.length} {isTr ? 'Yanıtlandı' : 'Answered'}
@@ -302,7 +302,7 @@ export function MomentsLesson({ locale }: MomentsLessonProps) {
       )}
 
       <div className="mt-6 pt-4 border-t border-slate-800 flex justify-between text-[11px] text-slate-400 font-mono">
-        <span>{isTr ? 'Müfredat: Thomas\' Calculus 13e Bölüm 6.6' : 'Curriculum: Thomas\' Calculus 13e Chapter 6.6'}</span>
+        <span>{isTr ? 'Müfredat: Kalkülüs\' Calculus Bölüm 6.6' : 'Curriculum: Kalkülüs\' Calculus Chapter 6.6'}</span>
         <span>{isTr ? 'Geliştirici: Kenan AY' : 'Developer: Kenan AY'}</span>
       </div>
     </article>

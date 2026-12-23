@@ -1,7 +1,7 @@
 import {describe, expect, it} from 'vitest';
 import {evaluateGreensTheorem, getGreensModels} from './greens-theorem';
 
-describe('VCA-004 · Thomas §16.4 Green’s Theorem in the Plane', () => {
+describe('VCA-004 · §16.4 Green’s Theorem in the Plane', () => {
   it('exposes 4 canonical models with valid symbolic labels', () => {
     const models = getGreensModels();
     expect(models).toHaveLength(4);

@@ -1,5 +1,5 @@
 /**
- * Differentiation Rules Lesson - Thomas 3.3
+ * Differentiation Rules Lesson - §3.3
  * Turkish/English bilingual lesson content
  */
 
@@ -25,7 +25,7 @@ export function DifferentiationRulesLesson({ locale }: DifferentiationRulesLesso
             ? '📚 15 Katmanlı Pedagojik Ders: Türev Kuralları'
             : '📚 15-Layer Pedagogy: Differentiation Rules'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §3.3 (s. 136)"}</span>
+        <span className="source-tag">{"§3.3"}</span>
       </div>
 
       {/* Tabs */}

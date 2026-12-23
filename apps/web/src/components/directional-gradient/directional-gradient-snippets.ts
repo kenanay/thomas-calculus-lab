@@ -9,7 +9,7 @@ export const DIRECTIONAL_GRADIENT_SNIPPETS: Record<
   string
 > = {
   python: `# Author: Kenan AY
-# Project: Thomas' Calculus 13e — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
+# Project: Calculus Lab — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
 
 import math
 
@@ -28,7 +28,7 @@ if __name__ == "__main__":
     print(f"GaussianPeak (2.00, 0.00, a=180): |grad|={g2:.6f}, D_u={d2:.6f}, descent={sd2:.6f}")
 `,
   typescript: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
+// Project: Calculus Lab — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
 
 function evalDirectional(gx: number, gy: number, angleDeg: number) {
   const rad = (angleDeg * Math.PI) / 180;
@@ -45,7 +45,7 @@ console.log(\`EllipticBowl (3.00, 2.00, a=0): |grad|=\${m1.gnorm.toFixed(6)}, D_
 console.log(\`GaussianPeak (2.00, 0.00, a=180): |grad|=\${m2.gnorm.toFixed(6)}, D_u=\${m2.du.toFixed(6)}, descent=\${m2.descent.toFixed(6)}\`);
 `,
   cpp: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
+// Project: Calculus Lab — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
 
 #include <cmath>
 #include <iomanip>
@@ -76,7 +76,7 @@ int main() {
 }
 `,
   rust: `// Author: Kenan AY
-// Project: Thomas' Calculus 13e — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
+// Project: Calculus Lab — Interactive Lab (Section 14.5 Directional Derivatives and Gradient Vectors)
 
 fn eval_directional(gx: f64, gy: f64, angle_deg: f64) -> (f64, f64, f64) {
     let rad = angle_deg.to_radians();

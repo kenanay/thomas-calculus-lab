@@ -1,5 +1,5 @@
 /**
- * Rate of Change - Thomas' Calculus 13e §3.4
+ * Rate of Change - §3.4
  * Position s(t), Velocity v(t), Speed |v(t)|, Acceleration a(t), Jerk j(t).
  * Pure math calculation engine without presentation/DOM dependencies.
  */
@@ -55,8 +55,8 @@ export const RATE_OF_CHANGE_MODELS: Record<RateOfChangeModelId, RateOfChangeMode
   'cubic-motion': {
     id: 'cubic-motion',
     title: {
-      tr: 'Yatay Çizgide Kübik Hareket (Thomas Örnek 2)',
-      en: 'Cubic Motion on Horizontal Line (Thomas Example 2)',
+      tr: 'Yatay Çizgide Kübik Hareket (Örnek 2)',
+      en: 'Cubic Motion on Horizontal Line (Example 2)',
     },
     formulaLatex: 's(t) = t^3 - 6t^2 + 9t',
     velocityLatex: "v(t) = 3t^2 - 12t + 9 = 3(t-1)(t-3)",

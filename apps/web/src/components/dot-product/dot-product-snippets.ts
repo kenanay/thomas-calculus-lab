@@ -6,7 +6,7 @@ export const DOT_PRODUCT_EXPECTED_OUTPUT = [
 ].join('\n');
 
 export const DOT_PRODUCT_SNIPPETS: Record<DotProductCodeLanguage, string> = {
-  python: `# Developer: Kenan AY - Thomas' Calculus 13e §12.3 The Dot Product Solver
+  python: `# Developer: Kenan AY - §12.3 The Dot Product Solver
 import math
 
 def solve_dot(label: str, u: tuple[float, float, float], v: tuple[float, float, float]) -> str:
@@ -28,7 +28,7 @@ def solve_dot(label: str, u: tuple[float, float, float], v: tuple[float, float, 
 print(solve_dot("AngleProj3D (t=2.00)", (1.0, -2.0, 2.0), (3.0, 0.0, 4.0)))
 print(solve_dot("WorkTransfer (t=2.00)", (5.0, 4.0, 2.0), (4.0, 0.0, 3.0)))`,
 
-  typescript: `// Developer: Kenan AY - Thomas' Calculus 13e §12.3 The Dot Product Solver
+  typescript: `// Developer: Kenan AY - §12.3 The Dot Product Solver
 type Vec3 = readonly [number, number, number];
 
 function solveDot(label: string, u: Vec3, v: Vec3): string {
@@ -46,7 +46,7 @@ function solveDot(label: string, u: Vec3, v: Vec3): string {
 console.log(solveDot("AngleProj3D (t=2.00)", [1.0, -2.0, 2.0], [3.0, 0.0, 4.0]));
 console.log(solveDot("WorkTransfer (t=2.00)", [5.0, 4.0, 2.0], [4.0, 0.0, 3.0]));`,
 
-  cpp: `// Developer: Kenan AY - Thomas' Calculus 13e §12.3 The Dot Product Solver
+  cpp: `// Developer: Kenan AY - §12.3 The Dot Product Solver
 #include <cmath>
 #include <cstdio>
 
@@ -74,7 +74,7 @@ int main() {
     return 0;
 }`,
 
-  rust: `// Developer: Kenan AY - Thomas' Calculus 13e §12.3 The Dot Product Solver
+  rust: `// Developer: Kenan AY - §12.3 The Dot Product Solver
 use std::f64::consts::PI;
 
 fn solve_dot(label: &str, u: (f64, f64, f64), v: (f64, f64, f64)) {

@@ -103,8 +103,8 @@ export function IntegralTablesCasLesson({ locale }: IntegralTablesCasLessonProps
         </h2>
         <p className="text-xs text-slate-400 mt-1 max-w-3xl">
           {isTr
-            ? 'Thomas’ Calculus 13e Bölüm 8.6 standartlarına tam uyumlu 15 katmanlı teori, 3 kritik öğrenci tuzağı ve kavram testi.'
-            : 'Fully aligned 15-layer pedagogical theory, 3 critical student traps, and concept quiz conforming to Thomas’ Calculus 13e Chapter 8.6.'}
+            ? 'Bölüm 8.6 standartlarına tam uyumlu 15 katmanlı teori, 3 kritik öğrenci tuzağı ve kavram testi.'
+            : 'Fully aligned 15-layer pedagogical theory, 3 critical student traps, and concept quiz conforming to Chapter 8.6.'}
         </p>
 
         {/* Tab Navigation */}

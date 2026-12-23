@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 7.3
+ * Chapter 7.3
  * Hyperbolic Functions (Hiperbolik Fonksiyonlar)
  *
  * Mathematical definitions, catenary curves, unit hyperbola geometry,

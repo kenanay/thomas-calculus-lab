@@ -4,7 +4,7 @@ export const TANGENT_PLANE_GOLDEN_OUTPUT = `Paraboloid: L=5.800000, true=5.85000
 SoftplusLoss: L=1.955685, true=1.990417, dz=0.392423, err=0.034732`;
 
 export const TANGENT_PLANE_SNIPPETS: Record<TangentPlaneSnippetLang, string> = {
-  python: `# Kenan AY - Thomas' Calculus 13e §14.6 Tangent Planes & Differentials
+  python: `# Kenan AY - §14.6 Tangent Planes & Differentials
 import math
 
 def sigmoid(u: float) -> float:
@@ -31,7 +31,7 @@ if __name__ == "__main__":
     report("Paraboloid", paraboloid, 1.0, 2.0, 0.2, 0.1)
     report("SoftplusLoss", softplus_loss, 1.0, 0.0, 0.2, -0.2)`,
 
-  typescript: `// Kenan AY - Thomas' Calculus 13e §14.6 Tangent Planes & Differentials
+  typescript: `// Kenan AY - §14.6 Tangent Planes & Differentials
 type SurfaceFn = (x: number, y: number) => [number, number, number];
 
 const sigmoid = (u: number): number => 1 / (1 + Math.exp(-u));
@@ -66,7 +66,7 @@ function report(
 report('Paraboloid', paraboloid, 1.0, 2.0, 0.2, 0.1);
 report('SoftplusLoss', softplusLoss, 1.0, 0.0, 0.2, -0.2);`,
 
-  cpp: `// Kenan AY - Thomas' Calculus 13e §14.6 Tangent Planes & Differentials
+  cpp: `// Kenan AY - §14.6 Tangent Planes & Differentials
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -104,7 +104,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Kenan AY - Thomas' Calculus 13e §14.6 Tangent Planes & Differentials
+  rust: `// Kenan AY - §14.6 Tangent Planes & Differentials
 fn sigmoid(u: f64) -> f64 {
     1.0 / (1.0 + (-u).exp())
 }

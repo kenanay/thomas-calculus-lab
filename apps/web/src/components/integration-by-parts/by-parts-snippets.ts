@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 8.2 - Integration by Parts
+ * Section 8.2 - Integration by Parts
  * Polyglot code benchmarks in Python, TypeScript, C++17, and Rust.
  *
  * All implementations evaluate identical cases:
@@ -29,7 +29,7 @@ export const BY_PARTS_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'rust',
     descriptionTr: 'Python 3 ile kısmi integrasyon, tablo yöntemi, döngüsel integraller ve FTC doğrulaması.',
     descriptionEn: 'Python 3 evaluation of integration by parts, tabular method, looping integrals, and FTC checks.',
     code: `"""
-Thomas' Calculus 13e Section 8.2 - Integration by Parts
+Section 8.2 - Integration by Parts
 Golden Cases:
 1. Linear Poly × Exp: int_0^1 x e^x dx = 1.000000
 2. Hidden Factor ln(x): int_1^e ln(x) dx = 1.000000
@@ -87,7 +87,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tip güvenli kısmi integrasyon ve analitik çözüm doğrulaması.',
     descriptionEn: 'Type-safe TypeScript integration by parts and analytical verification.',
     code: `/**
- * Thomas' Calculus 13e Section 8.2 - Integration by Parts
+ * Section 8.2 - Integration by Parts
  *
  * Developer: Kenan AY
  */
@@ -134,7 +134,7 @@ console.log('5. FTC delta at x=0.7:', verifyFTC().delta);
     descriptionTr: 'C++17 <cmath> ile yüksek başarımlı kısmi integrasyon ve türev kontrolü.',
     descriptionEn: 'High-performance integration by parts and derivative verification using C++17 <cmath>.',
     code: `/**
- * Thomas' Calculus 13e Section 8.2 - Integration by Parts
+ * Section 8.2 - Integration by Parts
  * Target: C++17
  *
  * Developer: Kenan AY
@@ -189,7 +189,7 @@ int main() {
     descriptionTr: 'Rust 2021 sıfır maliyetli fonksiyonel kısmi integrasyon ve sayısal doğrulama.',
     descriptionEn: 'Rust 2021 zero-cost functional integration by parts and numerical verification.',
     code: `/**
- * Thomas' Calculus 13e Section 8.2 - Integration by Parts
+ * Section 8.2 - Integration by Parts
  * Target: Rust 2021
  *
  * Developer: Kenan AY

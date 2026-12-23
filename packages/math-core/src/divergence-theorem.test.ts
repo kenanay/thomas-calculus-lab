@@ -4,7 +4,7 @@ import {
   getDivModels
 } from './divergence-theorem';
 
-describe('VCA-008 · Thomas §16.8 The Divergence Theorem', () => {
+describe('VCA-008 · §16.8 The Divergence Theorem', () => {
   it('exposes 4 canonical Divergence Theorem models', () => {
     expect(getDivModels()).toHaveLength(4);
   });

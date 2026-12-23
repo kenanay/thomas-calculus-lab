@@ -165,7 +165,7 @@ export function PeriodicLossBridgeCard({ locale }: PeriodicLossBridgeCardProps) 
         <table className="comparison-table">
           <thead>
             <tr>
-              <th>{isTr ? 'Matematiksel İlke (Thomas 3.5)' : 'Mathematical Principle (Thomas 3.5)'}</th>
+              <th>{isTr ? 'Matematiksel İlke (§3.5)' : 'Mathematical Principle (§3.5)'}</th>
               <th>{isTr ? 'Analitik Türev Kuralı' : 'Analytical Derivative Rule'}</th>
               <th>{isTr ? 'Yapay Zekâ ve Bilgisayar Bilimi Karşılığı' : 'AI & Computing Application'}</th>
             </tr>

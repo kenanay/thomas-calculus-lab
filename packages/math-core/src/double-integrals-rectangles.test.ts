@@ -4,7 +4,7 @@ import {
   listDoubleRectModels
 } from './double-integrals-rectangles';
 
-describe('double-integrals-rectangles pure math engine (Thomas 15.1)', () => {
+describe('double-integrals-rectangles pure math engine (§15.1)', () => {
   it('lists 4 canonical double integral models over rectangles', () => {
     const models = listDoubleRectModels();
     expect(models).toHaveLength(4);
@@ -16,7 +16,7 @@ describe('double-integrals-rectangles pure math engine (Thomas 15.1)', () => {
     ]);
   });
 
-  it('computes exact volume 48 and 4x4 midpoint sum 48.25 for Thomas §15.1 paraboloid 16 - x^2 - 2y^2', () => {
+  it('computes exact volume 48 and 4x4 midpoint sum 48.25 for §15.1 paraboloid 16 - x^2 - 2y^2', () => {
     const res = evaluateDoubleRectIntegral({
       modelId: 'thomas-ex1-paraboloid-volume',
       gridX: 4,

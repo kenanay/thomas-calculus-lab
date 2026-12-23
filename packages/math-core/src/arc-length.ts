@@ -1,5 +1,5 @@
 /**
- * Math Core - Thomas 6.3 Arc Length (Yay Uzunluğu)
+ * Math Core - §6.3 Arc Length (Yay Uzunluğu)
  *
  * Implements:
  * 1. Arc Length Formulas:
@@ -9,9 +9,9 @@
  *      L = \int_c^d \sqrt{1 + [g'(y)]^2} dy
  *    - Differential element: dL = \sqrt{dx^2 + dy^2} = \sqrt{1 + (dy/dx)^2} dx
  * 2. Four Canonical Models:
- *    - Model 1 ('arc-power-three-halves'): y = (4\sqrt{2}/3) x^(3/2) - 1 on [0, 1] (Thomas 6.3 Example 1 - Golden Case).
+ * - Model 1 ('arc-power-three-halves'): y = (4\sqrt{2}/3) x^(3/2) - 1 on [0, 1] (§6.3 Example 1 - Golden Case).
  *      y' = 2\sqrt{2} x^(1/2), 1 + (y')^2 = 1 + 8x. L = 13/6 \approx 2.16666667.
- *    - Model 2 ('arc-rational-dy'): x = y^3/3 + 1/(4y) on [1, 3] (Thomas 6.3 Example 2 - dy integral).
+ * - Model 2 ('arc-rational-dy'): x = y^3/3 + 1/(4y) on [1, 3] (§6.3 Example 2 - dy integral).
  *      x' = y^2 - 1/(4y^2), 1 + (x')^2 = (y^2 + 1/(4y^2))^2. L = 53/6 \approx 8.83333333.
  *    - Model 3 ('arc-rational-dx'): y = x^3/6 + 1/(2x) on [1, 2].
  *      y' = x^2/2 - 1/(2x^2), 1 + (y')^2 = (x^2/2 + 1/(2x^2))^2. L = 17/12 \approx 1.41666667.
@@ -107,8 +107,8 @@ export const ARC_LENGTH_GOLDEN_CASE = {
 export const ARC_LENGTH_MODELS: Record<ArcLengthModelId, ArcLengthModelConfig> = {
   'arc-power-three-halves': {
     id: 'arc-power-three-halves',
-    nameTr: 'y = (4√2/3) x^(3/2) - 1 (Thomas 6.3 Örnek 1 - Altın Durum)',
-    nameEn: 'y = (4√2/3) x^(3/2) - 1 (Thomas 6.3 Example 1 - Golden Case)',
+    nameTr: 'y = (4√2/3) x^(3/2) - 1 (§6.3 Örnek 1 - Altın Durum)',
+    nameEn: 'y = (4√2/3) x^(3/2) - 1 (§6.3 Example 1 - Golden Case)',
     shortLabelTr: '1. y = (4√2/3) x^(3/2) - 1 [0, 1]',
     shortLabelEn: '1. y = (4√2/3) x^(3/2) - 1 [0, 1]',
     formulaLatex: 'y = \\frac{4\\sqrt{2}}{3}x^{3/2} - 1',
@@ -131,8 +131,8 @@ export const ARC_LENGTH_MODELS: Record<ArcLengthModelId, ArcLengthModelConfig> =
 
   'arc-rational-dy': {
     id: 'arc-rational-dy',
-    nameTr: 'x = y³/3 + 1/(4y) [1, 3] (y-İntegrali, Thomas 6.3 Örnek 2)',
-    nameEn: 'x = y³/3 + 1/(4y) [1, 3] (dy-Integral, Thomas 6.3 Example 2)',
+    nameTr: 'x = y³/3 + 1/(4y) [1, 3] (y-İntegrali, §6.3 Örnek 2)',
+    nameEn: 'x = y³/3 + 1/(4y) [1, 3] (dy-Integral, §6.3 Example 2)',
     shortLabelTr: '2. x = y³/3 + 1/(4y) [1, 3] (dy)',
     shortLabelEn: '2. x = y³/3 + 1/(4y) [1, 3] (dy)',
     formulaLatex: 'x = \\frac{y^3}{3} + \\frac{1}{4y}',

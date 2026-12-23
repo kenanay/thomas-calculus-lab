@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 4.8
+ * Pure TypeScript Math Engine for Chapter 4.8
  * Antiderivatives (Ters Türevler / Belirsiz İntegral, s. 281–294)
  *
  * Core Principles:

@@ -64,8 +64,8 @@ export function MomentumSensitivityBridgeCard({ locale }: MomentumSensitivityBri
             </h4>
             <p>
               {isTr
-                ? 'Thomas 3.4\'te türevin genel tanımı bir büyüklüğün diğerine göre anlık duyarlılığıdır (dy/dx). İktisatta bu marjinal maliyet ve marjinal gelirdir; yapay zekâda ise bir ağırlık bozulduğunda model çıktısının ne kadar değişeceğini ölçen duyarlılık gradyanıdır:'
-                : 'In Thomas 3.4, the derivative broadly represents the sensitivity of one quantity to changes in another (dy/dx). In economics this is marginal cost/revenue; in AI it measures output sensitivity to weight perturbations:'}
+                ? '§3.4\'te türevin genel tanımı bir büyüklüğün diğerine göre anlık duyarlılığıdır (dy/dx). İktisatta bu marjinal maliyet ve marjinal gelirdir; yapay zekâda ise bir ağırlık bozulduğunda model çıktısının ne kadar değişeceğini ölçen duyarlılık gradyanıdır:'
+                : 'In §3.4, the derivative broadly represents the sensitivity of one quantity to changes in another (dy/dx). In economics this is marginal cost/revenue; in AI it measures output sensitivity to weight perturbations:'}
             </p>
             <div className="formula-box">
               <span className="formula-display">
@@ -84,7 +84,7 @@ export function MomentumSensitivityBridgeCard({ locale }: MomentumSensitivityBri
                 <thead>
                   <tr>
                     <th>{isTr ? 'Kavram' : 'Concept'}</th>
-                    <th>{isTr ? 'Fiziksel Anlam (Thomas 3.4)' : 'Physical Meaning (Thomas 3.4)'}</th>
+                    <th>{isTr ? 'Fiziksel Anlam (§3.4)' : 'Physical Meaning (§3.4)'}</th>
                     <th>{isTr ? 'Yapay Zekâ Eşdeğeri' : 'AI Equivalent'}</th>
                   </tr>
                 </thead>

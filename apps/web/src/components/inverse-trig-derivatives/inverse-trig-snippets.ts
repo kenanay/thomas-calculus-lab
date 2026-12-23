@@ -1,5 +1,5 @@
 /**
- * Code snippets for Inverse Trigonometric Functions - Thomas' Calculus 13e Section 3.9
+ * Code snippets for Inverse Trigonometric Functions - Section 3.9
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate the golden points:
  *   1. y = arcsin(x) at x = 0.5:

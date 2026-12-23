@@ -24,7 +24,7 @@ export function InfiniteSeriesLesson({ locale }: InfiniteSeriesLessonProps) {
             'Doğru! |r| = 1/3 < 1 olduğundan seri yakınsaktır ve toplamı S = a / (1 - r) = 3 / (1 - 1/3) = 3 / (2/3) = 9/2 = 4.5 olur.',
         },
         {
-          q: '2. Bir ∑ a_n serisi için lim_{n→∞} a_n = 0 olduğu biliniyor. Thomas 10.2 Teorem 7 (n. Terim Testi) uyarınca bu seri hakkında ne söylenebilir?',
+          q: '2. Bir ∑ a_n serisi için lim_{n→∞} a_n = 0 olduğu biliniyor. §10.2 Teorem 7 (n. Terim Testi) uyarınca bu seri hakkında ne söylenebilir?',
           options: [
             'A) Seri kesinlikle yakınsaktır',
             'B) Seri kesinlikle 0 toplamına yakınsar',
@@ -57,7 +57,7 @@ export function InfiniteSeriesLesson({ locale }: InfiniteSeriesLessonProps) {
             'Correct! Since |r| = 1/3 < 1, the series converges to S = a / (1 - r) = 3 / (1 - 1/3) = 9/2 = 4.5.',
         },
         {
-          q: '2. Suppose lim_{n→∞} a_n = 0 for a series ∑ a_n. According to Thomas 10.2 Theorem 7 (n-th Term Test), what can we conclude?',
+          q: '2. Suppose lim_{n→∞} a_n = 0 for a series ∑ a_n. According to §10.2 Theorem 7 (n-th Term Test), what can we conclude?',
           options: [
             'A) The series definitely converges',
             'B) The series converges to 0',
@@ -90,8 +90,8 @@ export function InfiniteSeriesLesson({ locale }: InfiniteSeriesLessonProps) {
       <div className="border-b border-slate-800 pb-4">
         <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider block mb-1">
           {isTr
-            ? '15 KATMANLI PEDAGOJİK DERS · THOMAS’ CALCULUS 13E §10.2'
-            : '15-LAYER PEDAGOGICAL LESSON · THOMAS’ CALCULUS 13E §10.2'}
+            ? '15 KATMANLI PEDAGOJİK DERS · §10.2'
+            : '15-LAYER PEDAGOGICAL LESSON · §10.2'}
         </span>
         <h2 id="infinite-series-lesson-heading" className="text-2xl font-bold text-slate-100">
           {isTr
@@ -126,8 +126,8 @@ export function InfiniteSeriesLesson({ locale }: InfiniteSeriesLessonProps) {
         <div className="bg-slate-950/60 border border-slate-800 rounded-lg p-5">
           <h3 className="text-sm font-bold text-sky-400 uppercase tracking-wider mb-2">
             {isTr
-              ? 'Katman 3–5 · Geometrik Seri Teoremi ve Cebirsel İspat (Thomas s. 585)'
-              : 'Layer 3–5 · Geometric Series Theorem & Algebraic Proof (Thomas p. 585)'}
+              ? 'Katman 3–5 · Geometrik Seri Teoremi ve Cebirsel İspat (Kalkülüs)'
+              : 'Layer 3–5 · Geometric Series Theorem & Algebraic Proof (Calculus)'}
           </h3>
           <p className="text-xs text-slate-300 leading-relaxed mb-2">
             {isTr
@@ -139,7 +139,7 @@ export function InfiniteSeriesLesson({ locale }: InfiniteSeriesLessonProps) {
           </div>
           <p className="text-xs text-slate-400 leading-relaxed">
             {isTr
-              ? 'Thomas 10.1 Teorem 5(4) uyarınca |r| < 1 ise lim r^n = 0 olur ve S = a / (1 - r) bulunur. |r| ≥ 1 ise terimler sıfıra gitmez ve seri ıraksar.'
+              ? '§10.1 Teorem 5(4) uyarınca |r| < 1 ise lim r^n = 0 olur ve S = a / (1 - r) bulunur. |r| ≥ 1 ise terimler sıfıra gitmez ve seri ıraksar.'
               : 'By Theorem 5(4), when |r| < 1 we have lim r^n = 0, yielding S = a / (1 - r). When |r| ≥ 1, terms do not approach 0 and the series diverges.'}
           </p>
         </div>

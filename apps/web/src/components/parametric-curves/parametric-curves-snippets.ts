@@ -2,7 +2,7 @@ export type ParametricCurvesSnippetLanguage = 'python' | 'typescript' | 'cpp' | 
 
 export const PARAMETRIC_CURVES_SNIPPETS: Record<ParametricCurvesSnippetLanguage, string> = {
   python: `# Developer: Kenan AY
-# Thomas' Calculus 13e — Section 11.1: Parametrizations of Plane Curves
+# Section 11.1: Parametrizations of Plane Curves
 
 import math
 
@@ -25,7 +25,7 @@ print(f"Parabola (t=1.00): pos=({px:.6f}, {py:.6f}), vel=({pvx:.6f}, {pvy:.6f}),
 print(f"Cycloid (t=1.00): pos=({wx:.6f}, {wy:.6f}), vel=({wvx:.6f}, {wvy:.6f}), speed={wspeed:.6f}")`,
 
   typescript: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.1: Parametrizations of Plane Curves
+// Section 11.1: Parametrizations of Plane Curves
 
 const t = 1.0;
 
@@ -46,7 +46,7 @@ console.log(\`Parabola (t=1.00): pos=(\${px.toFixed(6)}, \${py.toFixed(6)}), vel
 console.log(\`Cycloid (t=1.00): pos=(\${wx.toFixed(6)}, \${wy.toFixed(6)}), vel=(\${wvx.toFixed(6)}, \${wvy.toFixed(6)}), speed=\${wspeed.toFixed(6)}\`);`,
 
   cpp: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.1: Parametrizations of Plane Curves
+// Section 11.1: Parametrizations of Plane Curves
 
 #include <cmath>
 #include <iomanip>
@@ -78,7 +78,7 @@ int main() {
 }`,
 
   rust: `// Developer: Kenan AY
-// Thomas' Calculus 13e — Section 11.1: Parametrizations of Plane Curves
+// Section 11.1: Parametrizations of Plane Curves
 
 fn main() {
     let t = 1.0_f64;

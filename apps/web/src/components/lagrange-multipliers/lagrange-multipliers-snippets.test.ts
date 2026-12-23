@@ -18,7 +18,7 @@ describe('lagrange-multipliers polyglot snippets', () => {
     }
   });
 
-  it('matches math-core golden output for Thomas Example 1 and Ridge L2 constrained minimum', () => {
+  it('matches math-core golden output for Example 1 and Ridge L2 constrained minimum', () => {
     const t1 = evaluateLagrangeMultiplier({
       modelId: 'thomas-ex1-hyperbola-ellipse',
       angleDeg: 45

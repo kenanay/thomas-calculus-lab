@@ -418,7 +418,7 @@ export function LinearizationStudio({ locale }: LinearizationStudioProps) {
               </span>
             </div>
 
-            {/* Quick Presets for Thomas classic points */}
+            {/* Quick Presets for Calculus classic points */}
             <div className="preset-buttons" style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
               <button
                 type="button"

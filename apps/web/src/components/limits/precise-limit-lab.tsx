@@ -66,7 +66,7 @@ export function PreciseLimitLab({locale}: PreciseLimitLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §2.3 (s. 77)</span>
+          <span className="source-tag">§2.3</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: ε-Ball Adversarial Robustness & Sayısal Tolerans'

@@ -5,7 +5,7 @@ import {
   getTripleRectModels
 } from './triple-integrals-rectangular';
 
-describe('triple-integrals-rectangular (Thomas 15.5)', () => {
+describe('triple-integrals-rectangular (§15.5)', () => {
   it('exposes 4 canonical 3D models and converges as voxel grid refines from 4^3 to 16^3', () => {
     const models = getTripleRectModels();
     expect(models).toHaveLength(4);

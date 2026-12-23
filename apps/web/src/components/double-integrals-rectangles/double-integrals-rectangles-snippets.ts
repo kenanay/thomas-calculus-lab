@@ -4,7 +4,7 @@ export const DOUBLE_RECT_GOLDEN_OUTPUT = `ParaboloidVol: exact=48.000000, mid4x4
 Density2D: exact=0.373823, mid8x8=0.371882, err=0.001941`;
 
 export const DOUBLE_RECT_SNIPPETS: Record<DoubleRectSnippetLang, string> = {
-  python: `# Kenan AY - Thomas' Calculus 13e §15.1 Double & Iterated Integrals over Rectangles
+  python: `# Kenan AY - §15.1 Double & Iterated Integrals over Rectangles
 import math
 
 def midpoint_2d(fn, a: float, b: float, c: float, d: float, nx: int, ny: int) -> float:
@@ -26,7 +26,7 @@ if __name__ == "__main__":
     d_mid = midpoint_2d(lambda x, y: math.exp(-x - 2.0 * y), 0.0, 2.0, 0.0, 1.0, 8, 8)
     print(f"Density2D: exact={d_exact:.6f}, mid8x8={d_mid:.6f}, err={abs(d_mid - d_exact):.6f}")`,
 
-  typescript: `// Kenan AY - Thomas' Calculus 13e §15.1 Double & Iterated Integrals over Rectangles
+  typescript: `// Kenan AY - §15.1 Double & Iterated Integrals over Rectangles
 function midpoint2D(
   fn: (x: number, y: number) => number,
   a: number,
@@ -61,7 +61,7 @@ console.log(
   \`Density2D: exact=\${dExact.toFixed(6)}, mid8x8=\${dMid.toFixed(6)}, err=\${Math.abs(dMid - dExact).toFixed(6)}\`
 );`,
 
-  cpp: `// Kenan AY - Thomas' Calculus 13e §15.1 Double & Iterated Integrals over Rectangles
+  cpp: `// Kenan AY - §15.1 Double & Iterated Integrals over Rectangles
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -99,7 +99,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Kenan AY - Thomas' Calculus 13e §15.1 Double & Iterated Integrals over Rectangles
+  rust: `// Kenan AY - §15.1 Double & Iterated Integrals over Rectangles
 fn midpoint_2d<F: Fn(f64, f64) -> f64>(
     f: F,
     a: f64,

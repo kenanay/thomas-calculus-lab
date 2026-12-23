@@ -23,7 +23,7 @@ export const EULER_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'rust', Co
     label: 'Python 3',
     filename: 'euler_simulation.py',
     code: `"""
-Thomas' Calculus 13e - Section 9.1: Slope Fields and Euler's Method
+Section 9.1: Slope Fields and Euler's Method
 Canonical Golden Case: dy/dx = y, y(0) = 1, x_end = 1.0
 Developer: Kenan AY
 """
@@ -63,7 +63,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'euler-simulation.ts',
     code: `/**
- * Thomas' Calculus 13e - Section 9.1: Slope Fields and Euler's Method
+ * Section 9.1: Slope Fields and Euler's Method
  * Canonical Golden Case: dy/dx = y, y(0) = 1, x_end = 1.0
  * Developer: Kenan AY
  */
@@ -115,7 +115,7 @@ console.log(\`O(h) Ratio: \${(resH02.absError / resH01.absError).toFixed(2)}x\`)
     label: 'C++17',
     filename: 'euler_simulation.cpp',
     code: `/**
- * Thomas' Calculus 13e - Section 9.1: Slope Fields and Euler's Method
+ * Section 9.1: Slope Fields and Euler's Method
  * Canonical Golden Case: dy/dx = y, y(0) = 1, x_end = 1.0
  * Developer: Kenan AY
  */
@@ -168,7 +168,7 @@ int main() {
     label: 'Rust',
     filename: 'euler_simulation.rs',
     code: `/**
- * Thomas' Calculus 13e - Section 9.1: Slope Fields and Euler's Method
+ * Section 9.1: Slope Fields and Euler's Method
  * Canonical Golden Case: dy/dx = y, y(0) = 1, x_end = 1.0
  * Developer: Kenan AY
  */

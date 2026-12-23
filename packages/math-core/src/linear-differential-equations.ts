@@ -1,6 +1,6 @@
 /**
  * @file linear-differential-equations.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Section 9.2:
+ * @description Pure TypeScript math engine for Section 9.2:
  * First-Order Linear Equations (Birinci Derece Lineer Diferansiyel Denklemler).
  * Covers:
  *  - Standard form dy/dx + P(x)y = Q(x)
@@ -82,8 +82,8 @@ export const LINEAR_ODE_MODELS: Record<LinearOdeModelId, LinearOdeModelDefinitio
 
   'variable-rational': {
     id: 'variable-rational',
-    titleTr: 'Değişken Katsayılı Rasyonel Denklem (Thomas 9.2 Örnek 2)',
-    titleEn: 'Variable Coefficient Rational ODE (Thomas 9.2 Example 2)',
+    titleTr: 'Değişken Katsayılı Rasyonel Denklem (§9.2 Örnek 2)',
+    titleEn: 'Variable Coefficient Rational ODE (§9.2 Example 2)',
     originalFormLatex: 'x \\frac{dy}{dx} - 3y = x^2 \\quad (x > 0)',
     standardFormLatex: '\\frac{dy}{dx} - \\frac{3}{x}y = x',
     pLatex: 'P(x) = -\\frac{3}{x}',
@@ -142,8 +142,8 @@ export const LINEAR_ODE_MODELS: Record<LinearOdeModelId, LinearOdeModelDefinitio
 
   'gaussian-decay': {
     id: 'gaussian-decay',
-    titleTr: 'Gauss Sönümlü Katsayı (Thomas 9.2 Örnek 3)',
-    titleEn: 'Gaussian Rate & Fast Relaxation (Thomas 9.2 Example 3)',
+    titleTr: 'Gauss Sönümlü Katsayı (§9.2 Örnek 3)',
+    titleEn: 'Gaussian Rate & Fast Relaxation (§9.2 Example 3)',
     originalFormLatex: '\\frac{dy}{dx} + 2x y = 4x',
     standardFormLatex: '\\frac{dy}{dx} + 2x y = 4x',
     pLatex: 'P(x) = 2x',

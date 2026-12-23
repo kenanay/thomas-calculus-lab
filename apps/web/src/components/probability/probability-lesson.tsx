@@ -94,8 +94,8 @@ export function ProbabilityLesson({ locale }: LessonProps) {
           </span>
           <h2 id="prob-lesson-title" className="text-2xl font-bold text-slate-100">
             {isTr
-              ? 'Sürekli Olasılık Yoğunluğu ve Dağılımların Kuramsal Temelleri (Thomas 8.9)'
-              : 'Theoretical Foundations of Continuous Probability & Distributions (Thomas 8.9)'}
+              ? 'Sürekli Olasılık Yoğunluğu ve Dağılımların Kuramsal Temelleri (§8.9)'
+              : 'Theoretical Foundations of Continuous Probability & Distributions (§8.9)'}
           </h2>
           <p className="text-xs text-slate-400 mt-1 max-w-3xl">
             {isTr

@@ -19,7 +19,7 @@ export function ImplicitDifferentiationLab({ locale }: ImplicitLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.7 (s. 171–177)"}</span>
+          <span className="source-tag">{"§3.7"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: 3B Sinirsel Örtük Yüzeyler & SDF'

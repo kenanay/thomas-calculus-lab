@@ -99,8 +99,8 @@ export function FirstOrderLinearAiBridgeCard({
         </h3>
         <p>
           {isTr
-            ? 'Transformer modellerindeki öz-dikkat (Self-Attention) mekanizması girdi dizisi uzunluğu L büyüdükçe O(L²) bellek ve hesaplama maliyeti yaratır. Buna karşın 1. derece lineer diferansiyel denklemler (Thomas 9.2), integral çarpanı v(t) sayesinde tam olarak kapalı formda çözülebilir. Doğuştan gelen doğrusallık özelliği, iki durum dönüşümünün birleşimini birleşik bir matris-vektör çarpımına dönüştürür:'
-            : 'The self-attention mechanism in Transformers scales with quadratic complexity O(L²) in memory and compute. By contrast, first-order linear differential equations (Thomas 9.2) are analytically solvable via integrating factors. Their inherent linearity enables combining sequential state transitions via associative operators:'}
+            ? 'Transformer modellerindeki öz-dikkat (Self-Attention) mekanizması girdi dizisi uzunluğu L büyüdükçe O(L²) bellek ve hesaplama maliyeti yaratır. Buna karşın 1. derece lineer diferansiyel denklemler (§9.2), integral çarpanı v(t) sayesinde tam olarak kapalı formda çözülebilir. Doğuştan gelen doğrusallık özelliği, iki durum dönüşümünün birleşimini birleşik bir matris-vektör çarpımına dönüştürür:'
+            : 'The self-attention mechanism in Transformers scales with quadratic complexity O(L²) in memory and compute. By contrast, first-order linear differential equations (§9.2) are analytically solvable via integrating factors. Their inherent linearity enables combining sequential state transitions via associative operators:'}
         </p>
         <div className="bg-slate-900/90 p-3 rounded font-mono text-xs text-indigo-300 border border-indigo-900/40">
           <code>{"(A₂, b₂) ∘ (A₁, b₁) = (A₂ · A₁,  A₂ · b₁ + b₂)"}</code>

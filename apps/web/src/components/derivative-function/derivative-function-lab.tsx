@@ -19,7 +19,7 @@ export function DerivativeFunctionLab({locale}: DerivativeFunctionLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §3.2 (s. 128)</span>
+          <span className="source-tag">§3.2</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Dual Sayılar & İleri Yönlü Autodiff (PyTorch/JAX)'

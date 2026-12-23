@@ -22,7 +22,7 @@ export function DefiniteSubAreaLesson({ locale }: LessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Belirli İntegralde Değişken Değiştirme ve Eğriler Arasındaki Alan'
             : '📚 15-Layer Pedagogy: Definite Substitutions & Area Between Curves'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §5.6 (s. 347–356)"}</span>
+        <span className="source-tag">{"§5.6"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -189,7 +189,7 @@ export function DefiniteSubAreaLesson({ locale }: LessonProps) {
           {/* Layer 7: Case Study 1 */}
           <div className="rounded-xl border border-slate-700 bg-slate-900/50 p-4">
             <h3 className="text-sm font-bold text-emerald-400 mb-2">
-              {isTr ? 'Örnek Olay 1: Parabol ve Doğru Kesişimi (Thomas Örnek 5)' : 'Case Study 1: Parabola and Line (Thomas Example 5)'}
+              {isTr ? 'Örnek Olay 1: Parabol ve Doğru Kesişimi (Örnek 5)' : 'Case Study 1: Parabola and Line (Örnek 5)'}
             </h3>
             <p className="text-xs text-slate-300 leading-relaxed mb-2">
               <strong>y = 2 - x²</strong> ve <strong>y = -x</strong> eğrileri:
@@ -205,7 +205,7 @@ export function DefiniteSubAreaLesson({ locale }: LessonProps) {
           {/* Layer 8: Case Study 2 - Cross Over Partition */}
           <div className="rounded-xl border border-slate-700 bg-slate-900/50 p-4">
             <h3 className="text-sm font-bold text-amber-400 mb-2">
-              {isTr ? 'Örnek Olay 2: Kesişen Eğrilerde Parçalı Alan (Thomas Örnek 6)' : 'Case Study 2: Intersecting Curves Split (Thomas Example 6)'}
+              {isTr ? 'Örnek Olay 2: Kesişen Eğrilerde Parçalı Alan (Örnek 6)' : 'Case Study 2: Intersecting Curves Split (Örnek 6)'}
             </h3>
             <p className="text-xs text-slate-300 leading-relaxed mb-2">
               <strong>y = sin(x)</strong> ve <strong>y = cos(x)</strong>, [0, π/2] aralığında:
@@ -352,8 +352,8 @@ export function DefiniteSubAreaLesson({ locale }: LessonProps) {
           {/* Layer 15: Developer Attribution */}
           <div className="rounded-xl border border-slate-800 bg-slate-950/40 p-3 text-center text-xs text-slate-500">
             {isTr
-              ? "Thomas' Calculus 13e Bölüm 5.6 için Kenan AY tarafından geliştirilmiştir."
-              : "Developed by Kenan AY for Thomas' Calculus 13e Section 5.6."}
+              ? "Bölüm 5.6 için Kenan AY tarafından geliştirilmiştir."
+              : "Developed by Kenan AY for Section 5.6."}
           </div>
         </div>
       )}

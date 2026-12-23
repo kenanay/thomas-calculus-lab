@@ -49,8 +49,8 @@ export function FirstOrderBridgeCard({ locale }: BridgeCardProps) {
         </h2>
         <p className="card-subtitle">
           {isTr
-            ? 'Derin öğrenmede yapay sinir ağları milyarlarca parametreli karmaşık kayıp yüzeylerini optimize eder. Standart gradyan inişi (SGD/Adam), her adımda kayıp fonksiyonunun teğet düzlemini—yani Thomas 3.11 standart lineerleştirmesini—kullanır. Öğrenme oranı (η), bu lineer yaklaşımın geçerli kaldığı "güven bölgesi" genişliğini tayin eder.'
-            : 'Deep learning optimizers navigate highly non-linear loss landscapes. First-order gradient descent (SGD/Adam) relies on local linearization—the exact tangent line approximation of Thomas 3.11. The learning rate (η) dictates whether the step remains within the safe trust region where linear approximation holds.'}
+            ? 'Derin öğrenmede yapay sinir ağları milyarlarca parametreli karmaşık kayıp yüzeylerini optimize eder. Standart gradyan inişi (SGD/Adam), her adımda kayıp fonksiyonunun teğet düzlemini—yani §3.11 standart lineerleştirmesini—kullanır. Öğrenme oranı (η), bu lineer yaklaşımın geçerli kaldığı "güven bölgesi" genişliğini tayin eder.'
+            : 'Deep learning optimizers navigate highly non-linear loss landscapes. First-order gradient descent (SGD/Adam) relies on local linearization—the exact tangent line approximation of §3.11. The learning rate (η) dictates whether the step remains within the safe trust region where linear approximation holds.'}
         </p>
       </header>
 

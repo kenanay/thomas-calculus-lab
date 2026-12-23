@@ -1,5 +1,5 @@
 /**
- * Code snippets for Trigonometric Derivatives - Thomas 3.5
+ * Code snippets for Trigonometric Derivatives - §3.5
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate sin(x), cos(x), tan(x) and their derivatives at x = pi / 3.
  */
@@ -27,7 +27,7 @@ def evaluate_trig_derivatives(x: float):
     cos_val = math.cos(x)
     tan_val = math.tan(x)
     
-    # Analitik türevler (Thomas 3.5)
+    # Analitik türevler (§3.5)
     # d/dx[sin(x)] = cos(x)
     d_sin = cos_val
     # d/dx[cos(x)] = -sin(x)
@@ -85,7 +85,7 @@ function computeTrigDerivatives(x: number): TrigDerivatives {
   const cosVal = Math.cos(x);
   const tanVal = Math.tan(x);
 
-  // Thomas 3.5 türev kuralları
+  // §3.5 türev kuralları
   const dSin = cosVal;
   const dCos = -sinVal;
   const dTan = 1 / (cosVal * cosVal);
@@ -139,7 +139,7 @@ TrigDerivativeResult compute_trig_derivatives(double x) {
     double cos_v = std::cos(x);
     double tan_v = std::tan(x);
     
-    // Thomas 3.5 kuralları
+    // §3.5 kuralları
     double d_sin = cos_v;
     double d_cos = -sin_v;
     double d_tan = 1.0 / (cos_v * cos_v);
@@ -190,7 +190,7 @@ pub fn evaluate_trig_derivatives(x: f64) -> TrigDerivatives {
     let cos_val = x.cos();
     let tan_val = x.tan();
 
-    // Thomas 3.5 analitik türev kuralları
+    // §3.5 analitik türev kuralları
     let d_sin = cos_val;
     let d_cos = -sin_val;
     let d_tan = 1.0 / (cos_val * cos_val);

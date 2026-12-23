@@ -7,7 +7,7 @@ export const VEC_FIELD_GOLDEN_OUTPUT = [
 ].join('\n');
 
 export const VEC_FIELD_SNIPPETS: Record<VecFieldSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §16.2 — Vector Fields: Work, Circulation & Flux
+  python: `# §16.2 — Vector Fields: Work, Circulation & Flux
 # Author: Kenan AY | Verified 6-decimal golden parity (Python 3)
 import math
 
@@ -52,7 +52,7 @@ if __name__ == "__main__":
     ow, of = integrate_work_flux_parabola(lambda x, y: (x * y, y * y + x), 1.0, 20)
     print(f"AIOpenParabola20: exactW=1.250000, work={ow:.6f}, exactF=-0.300000, flux={of:.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §16.2 — Vector Fields: Work, Circulation & Flux
+  typescript: `// §16.2 — Vector Fields: Work, Circulation & Flux
 // Author: Kenan AY | Verified 6-decimal golden parity
 const cleanZero = (v: number) => (Math.abs(v) < 1e-12 ? 0 : v);
 
@@ -97,7 +97,7 @@ console.log(\`MixedSpiral20: circ=\${mw.toFixed(6)}, flux=\${mf.toFixed(6)}\`);
 const [ow, of] = integrateWorkFluxParabola((x, y) => [x * y, y * y + x], 1, 20);
 console.log(\`AIOpenParabola20: exactW=1.250000, work=\${ow.toFixed(6)}, exactF=-0.300000, flux=\${of.toFixed(6)}\`);`,
 
-  cpp: `// Thomas' Calculus 13e §16.2 — Vector Fields: Work, Circulation & Flux
+  cpp: `// §16.2 — Vector Fields: Work, Circulation & Flux
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -O2 -std=c++17)
 #include <cmath>
 #include <iomanip>
@@ -146,7 +146,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §16.2 — Vector Fields: Work, Circulation & Flux
+  rust: `// §16.2 — Vector Fields: Work, Circulation & Flux
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

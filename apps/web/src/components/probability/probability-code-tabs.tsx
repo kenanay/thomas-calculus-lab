@@ -107,7 +107,7 @@ export function ProbabilityCodeTabs({ locale }: CodeTabsProps) {
       <div className="relative rounded-lg overflow-hidden bg-slate-950 border border-slate-800">
         <div className="flex items-center justify-between px-4 py-2 bg-slate-900 border-b border-slate-800 text-[11px] font-mono text-slate-400">
           <span>{currentSnippet.filename}</span>
-          <span className="text-cyan-400">Kenan AY · Thomas 13e §8.9</span>
+          <span className="text-cyan-400">Kenan AY · §8.9</span>
         </div>
         <pre className="p-4 text-xs font-mono text-slate-200 overflow-x-auto leading-relaxed">
           <code>{currentSnippet.code}</code>

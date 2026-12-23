@@ -4,7 +4,7 @@ import {
   listConicSectionModels
 } from './conic-sections';
 
-describe('conic-sections math engine (Thomas 11.6)', () => {
+describe('conic-sections math engine (§11.6)', () => {
   it('lists all 4 canonical conic section models', () => {
     const models = listConicSectionModels();
     expect(models.map((m) => m.id)).toEqual([

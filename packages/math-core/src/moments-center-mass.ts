@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 6.6 - Moments and Centers of Mass
+ * Chapter 6.6 - Moments and Centers of Mass
  *
  * Implements:
  * 1. 1D Mass, Moments and Center of Mass:

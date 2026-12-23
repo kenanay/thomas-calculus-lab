@@ -20,7 +20,7 @@ export function OptimizationLesson({ locale }: OptimizationLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Uygulamalı Optimizasyon'
             : '📚 15-Layer Pedagogy: Applied Optimization'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §4.6 (s. 264–276)"}</span>
+        <span className="source-tag">{"§4.6"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -34,7 +34,7 @@ export function OptimizationLesson({ locale }: OptimizationLessonProps) {
           className={`tab-btn ${activeTab === 'procedure-and-box' ? 'active' : ''}`}
           onClick={() => setActiveTab('procedure-and-box')}
         >
-          {isTr ? '1. Thomas 6-Adım & Kutu Problemi' : '1. Thomas 6-Step & Box Problem'}
+          {isTr ? '1. Kalkülüs 6-Adım & Kutu Problemi' : '1. Kalkülüs 6-Step & Box Problem'}
         </button>
 
         <button
@@ -93,7 +93,7 @@ export function OptimizationLesson({ locale }: OptimizationLessonProps) {
               {isTr ? 'KATMAN 2 · ÇEKİRDEK YÖNTEM' : 'LAYER 2 · CORE PROCEDURE'}
             </span>
             <h3 className="text-base font-bold text-slate-100 mb-2">
-              {isTr ? 'Thomas 6-Adımlı Uygulamalı Optimizasyon Prosedürü' : 'Thomas 6-Step Applied Optimization Procedure'}
+              {isTr ? 'Kalkülüs 6-Adımlı Uygulamalı Optimizasyon Prosedürü' : 'Kalkülüs 6-Step Applied Optimization Procedure'}
             </h3>
             <div className="space-y-2 text-xs">
               <p><strong>1. Problemi Anla ve Şematize Et:</strong> Bilinenleri ve optimize edilecek hedef büyüklüğü belirle; geometrik bir şekil çiz.</p>
@@ -231,7 +231,7 @@ export function OptimizationLesson({ locale }: OptimizationLessonProps) {
             </h3>
             <p>
               {isTr
-                ? 'Derin öğrenmede milyarlarca parametreli ağırlık matrisleri eğitilirken f\'(w) = 0 analitik denklemi çözülemez. Bunun yerine yinelemeli kademeli iniş algoritması (SGD, Adam) kullanılır: w_{t+1} = w_t - α ∇L(w_t). Ağırlıkların bütçeyi aşmaması veya fiziksel sınırları çiğnememesi için kısıt bölgesine izdüşüm (Projected Gradient Descent - PGD) uygulanır. Thomas 4.6\'daki kutu ve teneke kutu problemleri, yapay zekâ kısıtlı optimizasyonunun en saf 1-boyutlu analojisidir.'
+                ? 'Derin öğrenmede milyarlarca parametreli ağırlık matrisleri eğitilirken f\'(w) = 0 analitik denklemi çözülemez. Bunun yerine yinelemeli kademeli iniş algoritması (SGD, Adam) kullanılır: w_{t+1} = w_t - α ∇L(w_t). Ağırlıkların bütçeyi aşmaması veya fiziksel sınırları çiğnememesi için kısıt bölgesine izdüşüm (Projected Gradient Descent - PGD) uygulanır. §4.6\'daki kutu ve teneke kutu problemleri, yapay zekâ kısıtlı optimizasyonunun en saf 1-boyutlu analojisidir.'
                 : 'When training billion-parameter neural networks, analytical solutions f\'(w) = 0 are impossible. Numerical iterative optimizers (SGD, Adam) update weights iteratively: w_{t+1} = w_t - α ∇L(w_t). To satisfy constraints like weight ceilings or sparsity, Projected Gradient Descent (PGD) maps weights back into allowed bounds.'}
             </p>
           </div>
@@ -304,8 +304,8 @@ export function OptimizationLesson({ locale }: OptimizationLessonProps) {
                 : 'Applied optimization stands as the most directly deployed branch of calculus across industry and machine learning, converting constraints into derivatives to unlock optimal equilibria.'}
             </p>
             <div className="text-xs text-slate-400 space-y-1">
-              <p><strong>Kaynak Kitap:</strong> George B. Thomas Jr., Maurice D. Weir, Joel Hass. Thomas’ Calculus, 13th Edition, Chapter 4.6 “Applied Optimization”, pp. 264–276.</p>
-              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Thomas’ Calculus Lab (2026).</p>
+              <p><strong>Kaynak Kitap:</strong> George B. Calculus Jr., Maurice D. Weir, Joel Hass. 13th Edition, Chapter 4.6 “Applied Optimization”.</p>
+              <p><strong>Geliştirici & Mimari:</strong> Kenan AY — Calculus Lab (2026).</p>
             </div>
           </div>
         </div>

@@ -1,5 +1,5 @@
 /**
- * Computational Differentiation Rules Bridge Card - Thomas 3.3
+ * Computational Differentiation Rules Bridge Card - §3.3
  * Connects symbolic differentiation to automatic differentiation systems
  */
 
@@ -45,8 +45,8 @@ export function ComputationalDiffRulesBridgeCard({
             </h4>
             <p>
               {isTr
-                ? 'Thomas 3.3\'te öğrendiğimiz türev kuralları, modern bilgisayar sistemlerinin iki temel türev hesaplama yönteminin temelidir: sembolik türevleme (symbolic differentiation) ve otomatik türevleme (automatic differentiation).'
-                : 'The differentiation rules we learned in Thomas 3.3 form the foundation of two fundamental approaches in modern computing: symbolic differentiation and automatic differentiation.'}
+                ? '§3.3\'te öğrendiğimiz türev kuralları, modern bilgisayar sistemlerinin iki temel türev hesaplama yönteminin temelidir: sembolik türevleme (symbolic differentiation) ve otomatik türevleme (automatic differentiation).'
+                : 'The differentiation rules we learned in §3.3 form the foundation of two fundamental approaches in modern computing: symbolic differentiation and automatic differentiation.'}
             </p>
           </section>
 
@@ -155,7 +155,7 @@ print(x.grad)  # tensor(17.)`}
                     <td>
                       <strong>{isTr ? 'El ile' : 'By Hand'}</strong>
                       <br />
-                      (Thomas 3.3)
+                      (§3.3)
                     </td>
                     <td>{isTr ? 'Formül' : 'Formula'}</td>
                     <td>{isTr ? 'Öğrenme, ispat' : 'Learning, proofs'}</td>

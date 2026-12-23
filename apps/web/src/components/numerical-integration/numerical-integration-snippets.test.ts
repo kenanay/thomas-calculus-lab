@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { NUMERICAL_INTEGRATION_SNIPPETS } from './numerical-integration-snippets';
 
-describe('Thomas 8.7 Polyglot Snippets', () => {
+describe('§8.7 Polyglot Snippets', () => {
   it('contains Python, TypeScript, C++, and Rust implementations', () => {
     const keys = Object.keys(NUMERICAL_INTEGRATION_SNIPPETS);
     expect(keys).toContain('python');

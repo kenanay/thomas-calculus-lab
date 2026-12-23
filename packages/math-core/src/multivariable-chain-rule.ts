@@ -69,7 +69,7 @@ const MULTIVARIABLE_CHAIN_MODELS: Record<
   'thomas-ex1-two-branch': {
     id: 'thomas-ex1-two-branch',
     formulaLatex:
-      'w = xy, \\quad x = \\cos t, \\quad y = \\sin t \\qquad (\\text{Thomas 14.4 Ex. 1})',
+      'w = xy, \\quad x = \\cos t, \\quad y = \\sin t \\qquad (\\text{§14.4 Ex. 1})',
     chainRuleLatex:
       '\\frac{dw}{dt} = \\frac{\\partial w}{\\partial x}\\frac{dx}{dt} + \\frac{\\partial w}{\\partial y}\\frac{dy}{dt} = -\\sin^2 t + \\cos^2 t = \\cos(2t)',
     outputSymbol: 'w',
@@ -85,7 +85,7 @@ const MULTIVARIABLE_CHAIN_MODELS: Record<
   'thomas-ex2-three-branch': {
     id: 'thomas-ex2-three-branch',
     formulaLatex:
-      'w = xy + z, \\quad x = \\cos t, \\; y = \\sin t, \\; z = t \\qquad (\\text{Thomas 14.4 Ex. 2})',
+      'w = xy + z, \\quad x = \\cos t, \\; y = \\sin t, \\; z = t \\qquad (\\text{§14.4 Ex. 2})',
     chainRuleLatex:
       '\\frac{dw}{dt} = w_x x_t + w_y y_t + w_z z_t = -\\sin^2 t + \\cos^2 t + 1 = \\cos(2t) + 1',
     outputSymbol: 'w',

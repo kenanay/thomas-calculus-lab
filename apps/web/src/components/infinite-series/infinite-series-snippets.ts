@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e — Chapter 10.2: Infinite Series
+ * Chapter 10.2: Infinite Series
  * Polyglot Code Twins (Python, TypeScript, C++, Rust)
  * Computing the Golden Case: Geometric Series ∑_{n=1}^∞ a·r^(n-1)
  * with a = 1.0, r = 0.5 at N = 10 -> s_10 = 1.9980, S = 2.0000, R_10 = 0.0020
@@ -30,7 +30,7 @@ export const INFINITE_SERIES_SNIPPETS: Record<
     label: 'Python 3',
     filename: 'infinite_series_solver.py',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `# Developer: Kenan AY — Thomas' Calculus 13e §10.2 Infinite Series
+    code: `# Developer: Kenan AY — §10.2 Infinite Series
 def solve_geometric_series(a: float = 1.0, r: float = 0.5, n_terms: int = 10) -> None:
     s_n = sum(a * (r ** (k - 1)) for k in range(1, n_terms + 1))
     exact_s = a / (1.0 - r)
@@ -54,7 +54,7 @@ if __name__ == "__main__":
     label: 'TypeScript',
     filename: 'infiniteSeriesSolver.ts',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.2 Infinite Series
+    code: `// Developer: Kenan AY — §10.2 Infinite Series
 export function solveInfiniteSeriesGolden(a = 1.0, r = 0.5, nTerms = 10): string {
   let sGeo = 0;
   let sTel = 0;
@@ -82,7 +82,7 @@ console.log(solveInfiniteSeriesGolden(1.0, 0.5, 10));
     label: 'C++17',
     filename: 'infinite_series_solver.cpp',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.2 Infinite Series
+    code: `// Developer: Kenan AY — §10.2 Infinite Series
 #include <cmath>
 #include <iomanip>
 #include <iostream>
@@ -117,7 +117,7 @@ int main() {
     label: 'Rust',
     filename: 'infinite_series_solver.rs',
     expectedOutput: EXPECTED_OUTPUT,
-    code: `// Developer: Kenan AY — Thomas' Calculus 13e §10.2 Infinite Series
+    code: `// Developer: Kenan AY — §10.2 Infinite Series
 fn main() {
     let a: f64 = 1.0;
     let r: f64 = 0.5;

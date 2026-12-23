@@ -44,8 +44,8 @@ export function ByPartsCodeTabs({ locale }: ByPartsCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? "Thomas 8.2 Altın Durumlar: Doğrusal polinom × üstel (1.000000), gizli çarpan ln x (1.000000), tablo yöntemi x² eˣ (e - 2 ≈ 0.718282) ve döngüsel integral (≈ 1.905239), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal FTC türev doğrulaması ile çalışır."
-              : "Thomas 8.2 Golden Cases: Linear poly × exponential (1.000000), hidden factor ln x (1.000000), tabular method x² eˣ (e - 2 ~ 0.718282), and looping integral (~ 1.905239) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks."}
+              ? "§8.2 Altın Durumlar: Doğrusal polinom × üstel (1.000000), gizli çarpan ln x (1.000000), tablo yöntemi x² eˣ (e - 2 ≈ 0.718282) ve döngüsel integral (≈ 1.905239), Python, TypeScript, C++17 ve Rust dillerinde özdeş analitik ve sayısal FTC türev doğrulaması ile çalışır."
+              : "§8.2 Golden Cases: Linear poly × exponential (1.000000), hidden factor ln x (1.000000), tabular method x² eˣ (e - 2 ~ 0.718282), and looping integral (~ 1.905239) evaluated across Python, TypeScript, C++17, and Rust with numerical FTC derivative checks."}
           </p>
         </div>
 

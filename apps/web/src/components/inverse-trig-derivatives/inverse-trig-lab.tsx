@@ -19,7 +19,7 @@ export function InverseTrigLab({ locale }: InverseTrigLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.9 (s. 187–193)"}</span>
+          <span className="source-tag">{"§3.9"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Robotik Lokalizasyon & atan2 Jacobian'

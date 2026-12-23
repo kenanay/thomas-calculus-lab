@@ -4,7 +4,7 @@ import {
   getAreaDoubleModels
 } from './area-double-integration';
 
-describe('area-double-integration (Thomas 15.3)', () => {
+describe('area-double-integration (§15.3)', () => {
   it('provides 4 canonical models with exact Type I and Type II area agreement', () => {
     const models = getAreaDoubleModels();
     expect(models).toHaveLength(4);
@@ -51,7 +51,7 @@ describe('area-double-integration (Thomas 15.3)', () => {
     expect(resDyDx.stripLength).toBeCloseTo(2, 10);
   });
 
-  it('computes Thomas Example 2 horizontal-strip area 9/2 and flags split in dy-dx order', () => {
+  it('computes Example 2 horizontal-strip area 9/2 and flags split in dy-dx order', () => {
     const resDxDy = evaluateAreaDoubleIntegration({
       modelId: 'thomas-ex2-horizontal-strip',
       gridN: 12,

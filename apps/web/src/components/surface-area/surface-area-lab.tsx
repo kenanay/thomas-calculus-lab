@@ -20,7 +20,7 @@ export function SurfaceAreaLab({ locale }: SurfaceAreaLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §6.4 (s. 390–395)"}</span>
+          <span className="source-tag">{"§6.4"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: 3B Mesh Alanı, UV Unwrapping & Fotometrik Akı (Radiance Flux)'

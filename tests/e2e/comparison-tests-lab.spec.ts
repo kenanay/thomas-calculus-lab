@@ -6,7 +6,7 @@ test.describe('SEQ-004: Comparison Tests Lab (/tr/konular/karsilastirma-testleri
     await page.goto('/tr/konular/karsilastirma-testleri');
 
     await expect(page.locator('h1')).toContainText('Karşılaştırma Testleri');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.4');
+    await expect(page.locator('body')).toContainText('§10.4');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Default model: direct-cosine-p2 at k = 1, N = 10 -> s_10(a) = 3.4164, s_10(b) = 4.6493, R_10 <= 0.3000
@@ -86,7 +86,7 @@ test.describe('SEQ-004: Comparison Tests Lab (/tr/konular/karsilastirma-testleri
     await page.goto('/en/topics/comparison-tests');
 
     await expect(page.locator('h1')).toContainText('Comparison Tests');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.4');
+    await expect(page.locator('body')).toContainText('§10.4');
     await expect(page.locator('body')).toContainText('3.4164');
     await expect(page.locator('body')).toContainText('4.6493');
 

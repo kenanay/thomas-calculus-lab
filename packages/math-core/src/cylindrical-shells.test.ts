@@ -7,7 +7,7 @@ import {
   simulateLidarCylindricalGrid,
 } from './cylindrical-shells';
 
-describe('Cylindrical Shells Math Engine (Thomas 6.2)', () => {
+describe('Cylindrical Shells Math Engine (§6.2)', () => {
   it('Golden Case: evaluates y = 2x^2 - x^3 on [0, 2] rotated about y-axis to exact 16*pi/5', () => {
     const model = CYLINDRICAL_SHELL_MODELS['shell-cubic-y-axis'];
     const exact = model.exactVolumeAnalytical(0, 2);

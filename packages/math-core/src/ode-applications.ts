@@ -1,6 +1,6 @@
 /**
  * @file ode-applications.ts
- * @description Pure TypeScript math engine for Thomas' Calculus 13e Section 9.3:
+ * @description Pure TypeScript math engine for Section 9.3:
  * Applications of First-Order Differential Equations (Diferansiyel Denklem Uygulamaları).
  * Covers:
  *  - Constant-volume brine / chemical mixing tank (dy/dt + (r/V)y = r*c_in)
@@ -52,8 +52,8 @@ export const ODE_APPLICATION_MODELS: Record<
 > = {
   'brine-tank': {
     id: 'brine-tank',
-    titleTr: 'Sabit Hacimli Karışım Tankı (Thomas 9.3 Örnek 1)',
-    titleEn: 'Constant Volume Brine Tank (Thomas 9.3 Example 1)',
+    titleTr: 'Sabit Hacimli Karışım Tankı (§9.3 Örnek 1)',
+    titleEn: 'Constant Volume Brine Tank (§9.3 Example 1)',
     categoryTr: 'Kütle Korunumu / Kimyasal Karışım',
     categoryEn: 'Mass Conservation / Chemical Mixing',
     governingOdeLatex: '\\frac{dy}{dt} = r_{\\text{in}} c_{\\text{in}} - r_{\\text{out}} \\frac{y}{V}',
@@ -104,8 +104,8 @@ export const ODE_APPLICATION_MODELS: Record<
 
   'newton-cooling': {
     id: 'newton-cooling',
-    titleTr: 'Newton Soğuma Yasası (Termal Isı Yayılımı - Thomas 9.3 Örnek 3)',
-    titleEn: "Newton's Law of Cooling (Thermal Conduction - Thomas 9.3 Ex. 3)",
+    titleTr: 'Newton Soğuma Yasası (Termal Isı Yayılımı - §9.3 Örnek 3)',
+    titleEn: "Newton's Law of Cooling (Thermal Conduction - §9.3 Ex. 3)",
     categoryTr: 'Termodinamik / Isı Akısı',
     categoryEn: 'Thermodynamics / Heat Transfer',
     governingOdeLatex: '\\frac{dT}{dt} = -k(T - T_s)',

@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { PROBABILITY_SNIPPETS } from './probability-snippets';
 
-describe('Thomas 8.9 Polyglot Snippets', () => {
+describe('§8.9 Polyglot Snippets', () => {
   it('contains Python, TypeScript, C++, and Rust implementations', () => {
     const keys = Object.keys(PROBABILITY_SNIPPETS);
     expect(keys).toContain('python');

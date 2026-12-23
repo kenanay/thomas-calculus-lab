@@ -68,8 +68,8 @@ export function GrowthAiBridgeCard({ locale }: GrowthAiBridgeCardProps) {
           </h2>
           <p className="text-xs text-slate-400 mt-1 max-w-3xl">
             {isTr
-              ? 'Büyük dil modellerinde (LLM) standart Self-Attention mekanizması N token dizisi için N × N boyutunda dikkat matrisi üretir. Thomas 7.4 kalkülüs kuralı gereğince lim N²/N = ∞ olduğundan, bağlam penceresi uzadıkça O(N²) kuadratik büyüme O(N) doğrusal belleği katbekat aşar ve GPU bellek tıkanıklığı yaratır.'
-              : 'In Large Language Models (LLMs), full Self-Attention materializes an N × N attention matrix. By Thomas 7.4 calculus principles (lim N²/N = ∞), quadratic O(N²) growth outpaces linear O(N) models as sequence length N scales up, causing GPU VRAM memory bottlenecks.'}
+              ? 'Büyük dil modellerinde (LLM) standart Self-Attention mekanizması N token dizisi için N × N boyutunda dikkat matrisi üretir. §7.4 kalkülüs kuralı gereğince lim N²/N = ∞ olduğundan, bağlam penceresi uzadıkça O(N²) kuadratik büyüme O(N) doğrusal belleği katbekat aşar ve GPU bellek tıkanıklığı yaratır.'
+              : 'In Large Language Models (LLMs), full Self-Attention materializes an N × N attention matrix. By §7.4 calculus principles (lim N²/N = ∞), quadratic O(N²) growth outpaces linear O(N) models as sequence length N scales up, causing GPU VRAM memory bottlenecks.'}
           </p>
         </div>
       </div>

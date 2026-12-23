@@ -11,7 +11,7 @@ import {
   type PolynomialTerm,
 } from './differentiation-rules';
 
-describe('Differentiation Rules - Thomas 3.3', () => {
+describe('Differentiation Rules - §3.3', () => {
   describe('Power Rule', () => {
     it('differentiates x^2 correctly', () => {
       const result = applyPowerRule(2, 1);

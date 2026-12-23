@@ -1,6 +1,6 @@
 /**
  * Polyglot code snippets for Monotonic Functions and the First Derivative Test
- * Thomas' Calculus 13e Section 4.3
+ * Section 4.3
  * Python, TypeScript, C++, Rust examples.
  * All examples evaluate canonical golden cases:
  *   Cubic Polynomial f(x) = x^3 - 3x^2 - 9x + 5:
@@ -74,7 +74,7 @@ def analyze_cubic_monotonicity() -> List[CriticalPoint]:
 
 # Altın durum testi:
 results = analyze_cubic_monotonicity()
-print("Thomas 4.3 Monotonluk ve Birinci Türev Testi Sonuçları:")
+print("§4.3 Monotonluk ve Birinci Türev Testi Sonuçları:")
 for cp in results:
     print(f"Kritik Nokta: x = {cp.x:.1f}, y = {cp.y:.1f}")
     print(f"  İşaret Değişimi: ({cp.left_sign} -> {cp.right_sign})")
@@ -181,7 +181,7 @@ int main() {
         results.push_back({r, f(r), ext, left_sign, right_sign});
     }
 
-    std::cout << "Thomas 4.3 C++17 Monotonicity Golden Results:\\n";
+    std::cout << "§4.3 C++17 Monotonicity Golden Results:\\n";
     for (const auto& cp : results) {
         std::cout << "x = " << cp.x << ", y = " << cp.y 
                   << " -> " << cp.type << " (" << cp.left_sign << " -> " << cp.right_sign << ")\\n";

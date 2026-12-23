@@ -58,7 +58,7 @@ export function SlopeFieldsEulerLab({ locale }: SlopeFieldsEulerLabProps) {
       <header className="border-b border-slate-800 pb-8 mb-8">
         <div className="flex flex-wrap items-center gap-3 mb-3">
           <span className="px-2.5 py-1 text-xs font-semibold rounded-md bg-amber-950 text-amber-400 border border-amber-800">
-            Thomas 13e §9.1 (s. 536–543)
+            §9.1
           </span>
           <span className="px-2.5 py-1 text-xs font-semibold rounded-md bg-indigo-950 text-indigo-300 border border-indigo-800 font-mono">
             Sürekli Dinamik Sistemler & Sayısal Simülasyon
@@ -96,7 +96,7 @@ export function SlopeFieldsEulerLab({ locale }: SlopeFieldsEulerLabProps) {
       {/* Footer Navigation */}
       <footer className="mt-12 pt-6 border-t border-slate-300 text-xs text-slate-600 flex flex-wrap justify-between items-center gap-4">
         <div>
-          <span>Thomas’ Calculus 13e Lab · </span>
+          <span>Calculus Lab · </span>
           <span className="font-mono">{isTr ? 'Geliştirici: Kenan AY' : 'Developer: Kenan AY'}</span>
         </div>
         <div className="flex gap-4">

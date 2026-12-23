@@ -19,7 +19,7 @@ export function MomentsLab({ locale }: MomentsLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §6.6 (s. 404–416)"}</span>
+          <span className="source-tag">{"§6.6"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: İnsansı Robotik, ZMP & Kütle Merkezi (CoM) Denge Kontrolü'

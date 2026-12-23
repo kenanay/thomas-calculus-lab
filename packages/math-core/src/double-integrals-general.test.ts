@@ -5,7 +5,7 @@ import {
   getDoubleGeneralModels
 } from './double-integrals-general';
 
-describe('double-integrals-general (Thomas 15.2)', () => {
+describe('double-integrals-general (§15.2)', () => {
   it('exposes 4 canonical general-region models with Fubini Type I & Type II agreement', () => {
     const models = getDoubleGeneralModels();
     expect(models).toHaveLength(4);

@@ -165,7 +165,7 @@ export function FundamentalTheoremStudio({ locale }: StudioProps) {
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
         <div>
           <span className="inline-block rounded-full bg-emerald-500/20 px-3 py-0.5 text-xs font-semibold text-emerald-400">
-            Thomas 13e §5.4
+            §5.4
           </span>
           <h2 id="ftc-studio-title" className="text-xl font-bold text-slate-100 mt-1">
             {isTr
@@ -522,11 +522,11 @@ export function FundamentalTheoremStudio({ locale }: StudioProps) {
             <p className="text-xs text-slate-300 leading-relaxed">
               {isTr ? (
                 <>
-                  Yukarıdaki iki grafiği kıyaslayın: Sol grafikteki dikey mavi çizgi <strong>f({currentX.toFixed(2)}) = {state.currentIntegrandValue.toFixed(4)}</strong> yüksekliğindedir. Sağ grafikteki turuncu teğet doğrusunun eğimi ise tam olarak <strong>F&apos;({currentX.toFixed(2)}) = {state.analyticalDerivative.toFixed(4)}</strong> değeridir. Bu iki büyüklük Thomas 13e Bölüm 5.4 Teorem 1 uyarınca <em>özdeştir</em>.
+                  Yukarıdaki iki grafiği kıyaslayın: Sol grafikteki dikey mavi çizgi <strong>f({currentX.toFixed(2)}) = {state.currentIntegrandValue.toFixed(4)}</strong> yüksekliğindedir. Sağ grafikteki turuncu teğet doğrusunun eğimi ise tam olarak <strong>F&apos;({currentX.toFixed(2)}) = {state.analyticalDerivative.toFixed(4)}</strong> değeridir. Bu iki büyüklük Bölüm 5.4 Teorem 1 uyarınca <em>özdeştir</em>.
                 </>
               ) : (
                 <>
-                  Compare the two plots: The vertical blue line in the left plot has height <strong>f({currentX.toFixed(2)}) = {state.currentIntegrandValue.toFixed(4)}</strong>. The slope of the orange tangent line on the right is exactly <strong>F&apos;({currentX.toFixed(2)}) = {state.analyticalDerivative.toFixed(4)}</strong>. By Thomas 13e Section 5.4 Theorem 1, these two quantities are identical.
+                  Compare the two plots: The vertical blue line in the left plot has height <strong>f({currentX.toFixed(2)}) = {state.currentIntegrandValue.toFixed(4)}</strong>. The slope of the orange tangent line on the right is exactly <strong>F&apos;({currentX.toFixed(2)}) = {state.analyticalDerivative.toFixed(4)}</strong>. By Section 5.4 Theorem 1, these two quantities are identical.
                 </>
               )}
             </p>

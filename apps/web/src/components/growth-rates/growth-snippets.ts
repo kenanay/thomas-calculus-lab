@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 7.4 - Relative Rates of Growth
+ * Section 7.4 - Relative Rates of Growth
  * Polyglot code benchmarks in Python, TypeScript, C++17, and Rust.
  *
  * All implementations evaluate identical cases:
@@ -28,7 +28,7 @@ export const GROWTH_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'rust', C
     descriptionTr: 'Python 3 ile bağıl büyüme oranları, L\'Hôpital limiti ve Transformer O(N²) karmaşıklığı.',
     descriptionEn: 'Python 3 evaluation of relative growth rates, L\'Hôpital limits, and Transformer O(N²) complexity.',
     code: `"""
-Thomas' Calculus 13e Section 7.4 - Relative Rates of Growth
+Section 7.4 - Relative Rates of Growth
 Golden Case:
 1. e^10 vs 10^3 -> ratio ~ 22.0265 (e^x dominates x^3)
 2. ln(100) vs sqrt(100) -> ratio ~ 0.4605 (ln x is slower than sqrt(x))
@@ -70,7 +70,7 @@ if __name__ == "__main__":
     f3, g3, r3 = same_rate_growth(50.0, 5.0)
     std_flops, lin_flops, mem_ratio = transformer_attention_scaling(2048, 64)
 
-    print("--- Thomas 7.4 Relative Rates of Growth ---")
+    print("--- §7.4 Relative Rates of Growth ---")
     print(f"e^10 vs 10^3: e^10={f1:.4f}, 10^3={g1:.0f}, Ratio={r1:.4f}")
     print(f"ln(100) vs sqrt(100): ln={f2:.4f}, sqrt={g2:.1f}, Ratio={r2:.4f}")
     print(f"sqrt(50^2+5) vs 50: f={f3:.4f}, g={g3:.1f}, Ratio={r3:.4f} -> Limit: 1.0")
@@ -83,7 +83,7 @@ if __name__ == "__main__":
     filename: 'growth-rates.ts',
     descriptionTr: 'TypeScript ile bağıl büyüme fonksiyonları, Big-O / Little-o karşılaştırması ve AI dikkat ölçeklemesi.',
     descriptionEn: 'TypeScript pure implementation of growth comparisons, Big-O / Little-o relations, and AI attention scaling.',
-    code: `// Thomas' Calculus 13e Section 7.4 - Relative Rates of Growth
+    code: `// Section 7.4 - Relative Rates of Growth
 // Developer: Kenan AY
 
 export function evaluateExponentialDominance(x = 10, k = 3) {
@@ -131,7 +131,7 @@ console.log(\`Attention scaling ratio = \${r4.memoryRatio.toFixed(1)}x\`);
     filename: 'growth_rates.cpp',
     descriptionTr: 'Modern C++17 <cmath> ile bağıl büyüme oranları ve L\'Hôpital analizi.',
     descriptionEn: 'Modern C++17 std::exp, std::log relative growth rates and L\'Hôpital verification.',
-    code: `// Thomas' Calculus 13e Section 7.4 - Relative Rates of Growth
+    code: `// Section 7.4 - Relative Rates of Growth
 // Developer: Kenan AY
 
 #include <iostream>
@@ -168,7 +168,7 @@ int main() {
     auto sameRes = compareSameRate(50.0, 5.0);
 
     std::cout << std::fixed << std::setprecision(4);
-    std::cout << "--- Thomas 7.4 Relative Rates of Growth (C++17) ---" << std::endl;
+    std::cout << "--- §7.4 Relative Rates of Growth (C++17) ---" << std::endl;
     std::cout << "e^10 / 10^3 = " << expRes.ratio << " (Dominance)" << std::endl;
     std::cout << "ln(100) / sqrt(100) = " << logRes.ratio << " (Slowness)" << std::endl;
     std::cout << "sqrt(50^2+5) / 50 = " << sameRes.ratio << " (Same rate -> 1.0)" << std::endl;
@@ -192,7 +192,7 @@ int main() {
     filename: 'growth_rates.rs',
     descriptionTr: 'Rust sıfır maliyetli soyutlama ile bağıl büyüme limitleri ve Transformer bellek oranı.',
     descriptionEn: 'Zero-cost Rust implementation of relative growth limits and Transformer memory scaling.',
-    code: `// Thomas' Calculus 13e Section 7.4 - Relative Rates of Growth
+    code: `// Section 7.4 - Relative Rates of Growth
 // Developer: Kenan AY
 
 pub struct GrowthMetrics {
@@ -235,7 +235,7 @@ fn main() {
     let m3 = same_rate(50.0, 5.0);
     let (std_f, lin_f, mem_r) = attention_complexity(2048, 64);
 
-    println!("--- Thomas 7.4 Relative Rates of Growth (Rust) ---");
+    println!("--- §7.4 Relative Rates of Growth (Rust) ---");
     println!("e^10 / 10^3 = {:.4}", m1.ratio);
     println!("ln(100) / sqrt(100) = {:.4}", m2.ratio);
     println!("sqrt(50^2+5) / 50 = {:.4}", m3.ratio);

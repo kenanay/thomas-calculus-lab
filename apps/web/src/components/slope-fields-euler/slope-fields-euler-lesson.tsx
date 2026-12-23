@@ -123,8 +123,8 @@ export function SlopeFieldsEulerLesson({ locale }: LessonProps) {
         </h2>
         <p className="text-xs text-slate-400 mt-1">
           {isTr
-            ? "Thomas' Calculus 13e Bölüm 9.1 (s. 536–543) müfredatına tam uyumlu pedagojik derinlik."
-            : "Fully aligned with Thomas' Calculus 13e Chapter 9.1 (pp. 536–543) curriculum standard."}
+            ? "Bölüm 9.1 müfredatına tam uyumlu pedagojik derinlik."
+            : "Fully aligned with Chapter 9.1 curriculum standard."}
         </p>
       </div>
 

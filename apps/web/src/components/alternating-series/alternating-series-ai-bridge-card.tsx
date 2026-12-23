@@ -42,7 +42,7 @@ export function AlternatingSeriesAiBridgeCard({
       <p className="text-sm text-slate-300 leading-relaxed mb-4">
         {isTr ? (
           <>
-            Thomas’ Calculus 10.6’daki{' '}
+            10.6’daki{' '}
             <strong>Alternanslı Seri Kestirim Teoremi (Teorem 16)</strong> ve{' '}
             <strong>Yeniden Düzenleme Teoremi (Teorem 17)</strong>, modern yapay zekâ
             hızlandırıcılarında (GPU / TPU) kullanılan hızlı fonksiyon yaklaşımlarının
@@ -55,7 +55,7 @@ export function AlternatingSeriesAiBridgeCard({
         ) : (
           <>
             The <strong>Alternating Series Estimation Theorem (Theorem 16)</strong> and{' '}
-            <strong>Rearrangement Theorem (Theorem 17)</strong> in Thomas’ Calculus 10.6
+            <strong>Rearrangement Theorem (Theorem 17)</strong> in 10.6
             underpin fast transcendental kernels (<code className="text-emerald-300">GELU</code>,{' '}
             <code className="text-emerald-300">erf(x)</code>,{' '}
             <code className="text-emerald-300">sin/cos</code>,{' '}

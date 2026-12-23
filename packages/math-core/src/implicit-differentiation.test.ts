@@ -6,7 +6,7 @@ import {
 } from './implicit-differentiation';
 
 describe('implicit-differentiation math core', () => {
-  describe('circle model (Thomas Ex. 1)', () => {
+  describe('circle model (Ex. 1)', () => {
     it('evaluates at (3, 4) with tangent slope -0.75 and normal slope 4/3', () => {
       const res = evaluateImplicitFunction('circle', 3, 4);
       expect(res.ok).toBe(true);
@@ -33,7 +33,7 @@ describe('implicit-differentiation math core', () => {
     });
   });
 
-  describe('folium-of-descartes model (Thomas Ex. 2)', () => {
+  describe('folium-of-descartes model (Ex. 2)', () => {
     it('evaluates golden point (4, 2) with slope 1.25 and normal -0.80', () => {
       const res = evaluateImplicitFunction('folium-of-descartes', 4, 2);
       expect(res.ok).toBe(true);

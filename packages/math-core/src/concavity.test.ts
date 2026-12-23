@@ -9,7 +9,7 @@ import {
   simulateNewtonVsGradientDescent
 } from './concavity';
 
-describe('Thomas 4.4 Concavity and Curve Sketching Math Core', () => {
+describe('§4.4 Concavity and Curve Sketching Math Core', () => {
   it('tüm 4 modelin üstverilerini eksiksiz sağlar', () => {
     expect(CONCAVITY_MODELS).toHaveLength(4);
     const meta = getConcavityModelMeta('quartic-w');

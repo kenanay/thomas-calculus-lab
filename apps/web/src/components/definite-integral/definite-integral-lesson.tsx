@@ -24,7 +24,7 @@ export function DefiniteIntegralLesson({ locale }: DefiniteIntegralLessonProps) 
             ? '📚 15 Katmanlı Pedagojik Ders: Belirli İntegral ve Riemann Toplamları'
             : '📚 15-Layer Pedagogy: The Definite Integral & Riemann Sums'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §5.3 (s. 316–328)"}</span>
+        <span className="source-tag">{"§5.3"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -446,7 +446,7 @@ export function DefiniteIntegralLesson({ locale }: DefiniteIntegralLessonProps) 
           {/* Layer 11: Developer Attribution */}
           <div className="rounded-xl border border-slate-800 bg-slate-950/70 p-3 text-center text-[11px] text-slate-400">
             {isTr ? 'Geliştirici:' : 'Developer:'}{' '}
-            <strong className="text-slate-200">Kenan AY</strong> | Thomas’ Calculus 13e Bölüm 5.3 Laboratuvarı
+            <strong className="text-slate-200">Kenan AY</strong> | Bölüm 5.3 Laboratuvarı
           </div>
         </div>
       )}

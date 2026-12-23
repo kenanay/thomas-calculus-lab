@@ -11,7 +11,7 @@ test.describe('Thomas 9.4 Otonom Denklemlerin Grafik Çözümleri Laboratuvarı'
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §9.4 (s. 556–562)');
+    await expect(page.locator('body')).toContainText('§9.4');
     await expect(page.locator('body')).toContainText('Faz Doğrusu, Denge Noktaları & Kararlılık');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

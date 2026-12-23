@@ -51,8 +51,8 @@ export function LogarithmLesson({ locale }: LogarithmLessonProps) {
         'It is merely the ratio of a circle\'s circumference to diameter.',
       ],
       correctIndex: 0,
-      explanationTr: 'Thomas 7.1 tanımı: e sayısı, doğal logaritmanın tanım kümesinde ∫₁ᵉ (1/t) dt = 1 eşitliğini sağlayan biricik sayıdır. Sayısal değeri e ≈ 2.718281828459\'dur.',
-      explanationEn: 'Thomas 7.1 definition: The number e is that unique real number in the domain of the natural logarithm satisfying ∫₁ᵉ (1/t) dt = 1. Numerically e ≈ 2.718281828459.',
+      explanationTr: '§7.1 tanımı: e sayısı, doğal logaritmanın tanım kümesinde ∫₁ᵉ (1/t) dt = 1 eşitliğini sağlayan biricik sayıdır. Sayısal değeri e ≈ 2.718281828459\'dur.',
+      explanationEn: '§7.1 definition: The number e is that unique real number in the domain of the natural logarithm satisfying ∫₁ᵉ (1/t) dt = 1. Numerically e ≈ 2.718281828459.',
     },
     {
       id: 3,
@@ -99,8 +99,8 @@ export function LogarithmLesson({ locale }: LogarithmLessonProps) {
           </span>
           <h2 id="log-lesson-title" className="text-xl font-bold text-slate-100">
             {isTr
-              ? 'Thomas 7.1: İntegral Olarak Tanımlanan Doğal Logaritma ve Euler Sayısı'
-              : 'Thomas 7.1: The Natural Logarithm Defined as an Integral & Euler\'s Number'}
+              ? '§7.1: İntegral Olarak Tanımlanan Doğal Logaritma ve Euler Sayısı'
+              : '§7.1: The Natural Logarithm Defined as an Integral & Euler\'s Number'}
           </h2>
         </div>
 
@@ -344,7 +344,7 @@ export function LogarithmLesson({ locale }: LogarithmLessonProps) {
 
       {/* Developer Attribution */}
       <div className="mt-6 pt-4 border-t border-slate-800 text-center text-[11px] text-slate-500">
-        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Thomas’ Calculus 13e Bölüm 7.1 (s. 420–429)</span>
+        <span>{isTr ? 'Geliştirici:' : 'Developer:'} <strong className="text-slate-400">Kenan AY</strong> | Bölüm 7.1</span>
       </div>
     </section>
   );

@@ -12,7 +12,7 @@ export const CONTINUITY_SNIPPETS: readonly CodeSnippet[] = [
     language: 'typescript',
     label: 'TypeScript',
     compiler: 'TypeScript 6.0 (Node 22 / Bun)',
-    code: `// Thomas' Calculus 13e §2.5 - Continuity, IVT & AI Smooth Surrogates
+    code: `// §2.5 - Continuity, IVT & AI Smooth Surrogates
 // 3-Condition Continuity Test:
 // 1. f(c) is defined
 // 2. lim_{x -> c} f(x) exists
@@ -72,7 +72,7 @@ console.log("AI Smooth Sigmoid at 0.5 (k=4):", smoothSigmoid(0.5, 4.0));
     language: 'python',
     label: 'Python',
     compiler: 'Python 3.11+ / PyPy',
-    code: `# Thomas' Calculus 13e §2.5 - Continuity, IVT & AI Smooth Surrogates
+    code: `# §2.5 - Continuity, IVT & AI Smooth Surrogates
 import math
 
 def check_continuity(f, c: float, h: float = 1e-5, tol: float = 1e-4):
@@ -122,7 +122,7 @@ if __name__ == "__main__":
     language: 'rust',
     label: 'Rust',
     compiler: 'Rust 1.92+ (rustc / cargo)',
-    code: `// Thomas' Calculus 13e §2.5 - Continuity, IVT & AI Smooth Surrogates
+    code: `// §2.5 - Continuity, IVT & AI Smooth Surrogates
 
 fn check_continuity<F: Fn(f64) -> Option<f64>>(f: F, c: f64, h: f64, tol: f64) -> bool {
     let fc = match f(c) {
@@ -180,7 +180,7 @@ fn main() {
     language: 'cpp',
     label: 'C++',
     compiler: 'C++20 (clang++ / g++)',
-    code: `// Thomas' Calculus 13e §2.5 - Continuity, IVT & AI Smooth Surrogates
+    code: `// §2.5 - Continuity, IVT & AI Smooth Surrogates
 #include <iostream>
 #include <cmath>
 #include <optional>
@@ -236,7 +236,7 @@ int main() {
     language: 'c',
     label: 'C',
     compiler: 'C11 (clang / gcc)',
-    code: `// Thomas' Calculus 13e §2.5 - Continuity, IVT & AI Smooth Surrogates
+    code: `// §2.5 - Continuity, IVT & AI Smooth Surrogates
 #include <stdio.h>
 #include <math.h>
 #include <stdbool.h>

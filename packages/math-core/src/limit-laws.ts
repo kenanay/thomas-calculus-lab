@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Chapter 2.2
+ * Chapter 2.2
  * Limit of a Function and Limit Laws (Bir Fonksiyonun Limiti ve Limit Yasaları)
  *
  * Core mathematical engine for:
@@ -58,8 +58,8 @@ export const LIMIT_CATALOG: Readonly<Record<LimitModelId, LimitModelInfo>> = {
   },
   'conjugate-cancellation': {
     id: 'conjugate-cancellation',
-    nameTr: 'Eşlenik ve Kayan Nokta Tuzağı (Thomas s. 69): f(x) = (√(x²+100) - 10) / x²',
-    nameEn: 'Conjugate & Float Cancellation (Thomas p. 69): f(x) = (√(x²+100) - 10) / x²',
+    nameTr: 'Eşlenik ve Kayan Nokta Tuzağı (Kalkülüs): f(x) = (√(x²+100) - 10) / x²',
+    nameEn: 'Conjugate & Float Cancellation (Calculus): f(x) = (√(x²+100) - 10) / x²',
     formulaLatex: 'f(x) = \\frac{\\sqrt{x^2 + 100} - 10}{x^2}',
     targetC: 0.0,
     analyticLimit: 0.05, // 1/20
@@ -212,7 +212,7 @@ export type NumericalStabilityComparison = Readonly<{
 
 /**
  * Evaluates naive floating-point vs stabilized algebraic conjugate form
- * for f(x) = (sqrt(x^2 + 100) - 10) / x^2 (Thomas 13e, p. 69).
+ * for f(x) = (sqrt(x^2 + 100) - 10) / x^2 (Calculus).
  */
 export function compareNumericalStability(x: number): NumericalStabilityComparison {
   const analyticLimit = 0.05; // 1/20

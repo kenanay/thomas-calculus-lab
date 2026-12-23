@@ -11,8 +11,8 @@
 
 export const AUTONOMOUS_SNIPPETS = {
   python: `"""
-Thomas' Calculus 13e - Section 9.4: Graphical Solutions of Autonomous Equations
-Canonical Case: Verhulst Logistic Population Growth (Thomas 9.4 Example 1 & 2)
+Section 9.4: Graphical Solutions of Autonomous Equations
+Canonical Case: Verhulst Logistic Population Growth (§9.4 Example 1 & 2)
 Developer: Kenan AY
 """
 import math
@@ -41,8 +41,8 @@ if __name__ == "__main__":
 `,
 
   typescript: `/**
- * Thomas' Calculus 13e - Section 9.4: Graphical Solutions of Autonomous Equations
- * Canonical Case: Verhulst Logistic Population Growth (Thomas 9.4 Example 1 & 2)
+ * Section 9.4: Graphical Solutions of Autonomous Equations
+ * Canonical Case: Verhulst Logistic Population Growth (§9.4 Example 1 & 2)
  * Developer: Kenan AY
  */
 
@@ -84,8 +84,8 @@ console.log(\`  d2y/dt2 = \${result.d2y_dt2}\`);
 `,
 
   cpp: `/**
- * Thomas' Calculus 13e - Section 9.4: Graphical Solutions of Autonomous Equations
- * Canonical Case: Verhulst Logistic Population Growth (Thomas 9.4 Example 1 & 2)
+ * Section 9.4: Graphical Solutions of Autonomous Equations
+ * Canonical Case: Verhulst Logistic Population Growth (§9.4 Example 1 & 2)
  * Developer: Kenan AY
  */
 #include <iostream>
@@ -122,8 +122,8 @@ int main() {
 `,
 
   rust: `/**
- * Thomas' Calculus 13e - Section 9.4: Graphical Solutions of Autonomous Equations
- * Canonical Case: Verhulst Logistic Population Growth (Thomas 9.4 Example 1 & 2)
+ * Section 9.4: Graphical Solutions of Autonomous Equations
+ * Canonical Case: Verhulst Logistic Population Growth (§9.4 Example 1 & 2)
  * Developer: Kenan AY
  */
 

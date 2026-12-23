@@ -96,6 +96,6 @@ describe('function and relation evaluator', () => {
     const catalog = FUNCTION_CATALOG;
     expect(catalog['semi-circle'].domainDescription.tr).toBe('[-2, 2]');
     expect(catalog['semi-circle'].rangeDescription.tr).toBe('[0, 2]');
-    expect(catalog['semi-circle'].sourceSection).toContain('Thomas §1.1');
+    expect(catalog['semi-circle'].sourceSection).toContain('§1.1');
   });
 });

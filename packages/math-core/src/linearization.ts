@@ -1,5 +1,5 @@
 /**
- * Pure TypeScript Math Engine for Thomas' Calculus 13e Chapter 3.11
+ * Pure TypeScript Math Engine for Chapter 3.11
  * Linearization and Differentials (Lineerleştirme ve Diferansiyeller)
  *
  * Core Concept:

@@ -5,7 +5,7 @@ import {
   listPolarAreaLengthModels
 } from './polar-areas-lengths';
 
-describe('polar-areas-lengths math engine (Thomas 11.5)', () => {
+describe('polar-areas-lengths math engine (§11.5)', () => {
   it('lists all 4 canonical polar area and arc length models', () => {
     const models = listPolarAreaLengthModels();
     expect(models.map((m) => m.id)).toEqual([

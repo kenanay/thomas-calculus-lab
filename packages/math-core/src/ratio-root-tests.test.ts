@@ -5,7 +5,7 @@ import {
   simulateRatioRootTest,
 } from './ratio-root-tests';
 
-describe('Thomas 10.5 Absolute Convergence, Ratio Test, and Root Test Math Engine', () => {
+describe('§10.5 Absolute Convergence, Ratio Test, and Root Test Math Engine', () => {
   it('exposes all 4 canonical Ratio & Root Test models', () => {
     expect(Object.keys(RATIO_ROOT_MODELS)).toEqual([
       'ratio-factorial-exp',
@@ -60,7 +60,7 @@ describe('Thomas 10.5 Absolute Convergence, Ratio Test, and Root Test Math Engin
     expect(divRes.isConvergent).toBe(false);
   });
 
-  it('computes the Root Test (Theorem 14) for ∑ (x·n / (2n + 1))^n (Thomas Ex. 4)', () => {
+  it('computes the Root Test (Theorem 14) for ∑ (x·n / (2n + 1))^n (Ex. 4)', () => {
     const res = simulateRatioRootTest({
       modelId: 'root-nth-power',
       paramX: 1.0,

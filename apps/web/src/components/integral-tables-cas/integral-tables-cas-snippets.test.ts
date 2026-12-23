@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { INTEGRAL_TABLES_CAS_SNIPPETS } from './integral-tables-cas-snippets';
 
-describe('Thomas 8.6 Integral Tables and CAS Code Snippets', () => {
+describe('§8.6 Integral Tables and CAS Code Snippets', () => {
   it('contains code snippets for Python, TypeScript, C++, and Rust', () => {
     expect(INTEGRAL_TABLES_CAS_SNIPPETS.python).toBeDefined();
     expect(INTEGRAL_TABLES_CAS_SNIPPETS.typescript).toBeDefined();

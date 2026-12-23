@@ -5,7 +5,7 @@ import {
   generatePhasePlaneGeometries,
 } from './phase-planes';
 
-describe('Thomas 9.5 Systems of Equations and Phase Planes Math Engine', () => {
+describe('§9.5 Systems of Equations and Phase Planes Math Engine', () => {
   it('Model 1 (Lotka-Volterra): identifies saddle (0,0) and neutral center (20,10), conserves Hamiltonian H(x,y)', () => {
     const result = solvePhasePlaneSystem('lotka-volterra', 10, 5, undefined, 120);
 

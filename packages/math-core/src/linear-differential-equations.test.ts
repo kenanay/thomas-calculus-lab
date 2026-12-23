@@ -5,7 +5,7 @@ import {
   generateLinearOdeVisualGeometry,
 } from './linear-differential-equations';
 
-describe('Linear Differential Equations Math Core (Thomas 9.2)', () => {
+describe('Linear Differential Equations Math Core (§9.2)', () => {
   it('Model 1: solves constant-coefficient cooling/saturation ODE dy/dx + 2y = 4', () => {
     const res = solveLinearOde('constant-cooling', 0, 0, 21);
     expect(res.cConstant).toBe(-2);
@@ -29,7 +29,7 @@ describe('Linear Differential Equations Math Core (Thomas 9.2)', () => {
     expect(Math.abs(lastStep.yTransient)).toBeLessThan(0.01);
   });
 
-  it('Model 2: solves variable rational ODE x dy/dx - 3y = x^2 (Thomas 9.2 Ex. 2)', () => {
+  it('Model 2: solves variable rational ODE x dy/dx - 3y = x^2 (§9.2 Ex. 2)', () => {
     // Initial condition y(1) = 1 -> C = 2 -> y(x) = 2x^3 - x^2
     const res = solveLinearOde('variable-rational', 1, 1, 31);
     expect(res.cConstant).toBe(2);
@@ -62,7 +62,7 @@ describe('Linear Differential Equations Math Core (Thomas 9.2)', () => {
     expect(resTransient.steps[0]!.yTransient).toBe(2);
   });
 
-  it('Model 4: solves Gaussian decay ODE dy/dx + 2xy = 4x (Thomas 9.2 Ex. 3)', () => {
+  it('Model 4: solves Gaussian decay ODE dy/dx + 2xy = 4x (§9.2 Ex. 3)', () => {
     // With y(0) = 0 -> C = -2 -> y(x) = 2 - 2*exp(-x^2)
     const res = solveLinearOde('gaussian-decay', 0, 0, 31);
     expect(res.cConstant).toBe(-2);

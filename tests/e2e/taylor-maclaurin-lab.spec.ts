@@ -6,7 +6,7 @@ test.describe('SEQ-008: Taylor and Maclaurin Series Lab (/tr/konular/taylor-ve-m
     await page.goto('/tr/konular/taylor-ve-maclaurin-serileri');
 
     await expect(page.locator('h1')).toContainText('Taylor ve Maclaurin Serileri');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.8');
+    await expect(page.locator('body')).toContainText('§10.8');
     await expect(page.locator('body')).toContainText('Kenan AY');
 
     // Default model: maclaurin-exp at x = 1.00, n = 6 -> P_6 = 2.7181, f(x) = 2.7183, |f - P_6| = 0.0002
@@ -87,7 +87,7 @@ test.describe('SEQ-008: Taylor and Maclaurin Series Lab (/tr/konular/taylor-ve-m
     await page.goto('/en/topics/taylor-and-maclaurin-series');
 
     await expect(page.locator('h1')).toContainText('Taylor and Maclaurin Series');
-    await expect(page.locator('body')).toContainText('Thomas 13e §10.8');
+    await expect(page.locator('body')).toContainText('§10.8');
     await expect(page.locator('body')).toContainText('2.7181');
     await expect(page.locator('body')).toContainText('2.7183');
 

@@ -5,7 +5,7 @@ import {
   RELATED_RATES_MODELS,
 } from './related-rates';
 
-describe('Related Rates Math Engine (Thomas 3.10)', () => {
+describe('Related Rates Math Engine (§3.10)', () => {
   describe('Kayan Merdiven (Sliding Ladder: x^2 + y^2 = 10^2)', () => {
     it('Altın nokta: x = 6 m, dx/dt = 1 m/s için y = 8 m ve dy/dt = -0.75 m/s üretir', () => {
       const res = evaluateRelatedRate('sliding-ladder', 6.0, 1.0);

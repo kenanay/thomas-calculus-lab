@@ -72,8 +72,8 @@ export function AccumulatedMetricsBridgeCard({ locale }: AccumulatedMetricsBridg
         </h2>
         <p className="mt-1.5 text-sm text-slate-300">
           {isTr
-            ? "Makine öğreniminde ikili sınıflandırıcıların başarısı ROC eğrisinin altındaki alanla (AUC-ROC) ölçülür. Karar eşiği θ değiştirildikçe modelin Yanlış Pozitif Oranı (FPR) ve Doğru Pozitif Oranı (TPR) hesaplanır. Scikit-learn ve PyTorch, bu ayrık noktaların altındaki alanı tam olarak Thomas 5.1'deki Yamuk (Trapezoidal) kuralı ile toplar."
-            : "In machine learning, binary classifiers are evaluated by the Area Under the ROC Curve (AUC-ROC). Varying the decision threshold θ generates pairs of False Positive Rates (FPR) and True Positive Rates (TPR). Libraries like scikit-learn and PyTorch integrate this curve using the exact Trapezoidal Riemann summation introduced in Thomas 5.1."}
+            ? "Makine öğreniminde ikili sınıflandırıcıların başarısı ROC eğrisinin altındaki alanla (AUC-ROC) ölçülür. Karar eşiği θ değiştirildikçe modelin Yanlış Pozitif Oranı (FPR) ve Doğru Pozitif Oranı (TPR) hesaplanır. Scikit-learn ve PyTorch, bu ayrık noktaların altındaki alanı tam olarak §5.1'deki Yamuk (Trapezoidal) kuralı ile toplar."
+            : "In machine learning, binary classifiers are evaluated by the Area Under the ROC Curve (AUC-ROC). Varying the decision threshold θ generates pairs of False Positive Rates (FPR) and True Positive Rates (TPR). Libraries like scikit-learn and PyTorch integrate this curve using the exact Trapezoidal Riemann summation introduced in §5.1."}
         </p>
       </header>
 
@@ -207,7 +207,7 @@ export function AccumulatedMetricsBridgeCard({ locale }: AccumulatedMetricsBridg
       <footer className="mt-4 rounded-lg bg-sky-950/40 p-3 text-xs leading-relaxed text-sky-200/90 border border-sky-800/40">
         <strong>{isTr ? 'Yapay Zekâ ve İstatistiksel Anlamı:' : 'AI & Statistical Insight:'}</strong>{' '}
         {isTr
-          ? "AUC-ROC değeri, rastgele seçilen pozitif bir örneğin model tarafından rastgele seçilen negatif bir örnekten daha yüksek olasılık alma ihtimalini (Wilcoxon-Mann-Whitney istatistiği) temsil eder. Scikit-learn'deki roc_auc_score fonksiyonu, tahmin eşiklerini sıralayıp ardışık noktalar arasında Thomas 5.1 Yamuk kuralını (np.trapz) çalıştırır. Ayrık adımların sayısı arttıkça yamuk toplamı eğrinin gerçek integraline yakınsar."
+          ? "AUC-ROC değeri, rastgele seçilen pozitif bir örneğin model tarafından rastgele seçilen negatif bir örnekten daha yüksek olasılık alma ihtimalini (Wilcoxon-Mann-Whitney istatistiği) temsil eder. Scikit-learn'deki roc_auc_score fonksiyonu, tahmin eşiklerini sıralayıp ardışık noktalar arasında §5.1 Yamuk kuralını (np.trapz) çalıştırır. Ayrık adımların sayısı arttıkça yamuk toplamı eğrinin gerçek integraline yakınsar."
           : "The AUC-ROC metric represents the probability that a classifier will rank a randomly chosen positive instance higher than a randomly chosen negative one (equivalent to the Wilcoxon-Mann-Whitney statistic). In scikit-learn, roc_auc_score sorts model predictions and executes trapezoidal numerical integration (np.trapz) across the threshold sweep. As the number of evaluation points increases, finite trapezoids converge to the true continuous curve integral."}
       </footer>
     </section>

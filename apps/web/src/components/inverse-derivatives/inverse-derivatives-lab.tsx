@@ -19,7 +19,7 @@ export function InverseDerivativesLab({ locale }: InverseLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.8 (s. 177–187)"}</span>
+          <span className="source-tag">{"§3.8"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Çapraz Entropi (Log-Loss) & Ters Dönüşümler'

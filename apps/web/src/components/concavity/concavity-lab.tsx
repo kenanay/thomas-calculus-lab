@@ -19,7 +19,7 @@ export function ConcavityLab({ locale }: ConcavityLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §4.4 (s. 248–258)"}</span>
+          <span className="source-tag">{"§4.4"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Eğrilik, Hessian & 2. Mertebe Optimizasyon (Newton-Raphson)'

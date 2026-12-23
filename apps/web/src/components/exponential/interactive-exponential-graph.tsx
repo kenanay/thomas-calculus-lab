@@ -293,7 +293,7 @@ export function InteractiveExponentialGraph({
       {/* Observation Card */}
       <div className="plotter-insight-card">
         <div className="insight-header">
-          <span className="insight-pill">{isTr ? 'Thomas 1.5 Temel Kuralı' : 'Thomas 1.5 Fundamental Rule'}</span>
+          <span className="insight-pill">{isTr ? '§1.5 Temel Kuralı' : '§1.5 Fundamental Rule'}</span>
           <h3 className="insight-title">
             {curve.behavior === 'growth'
               ? (isTr ? 'Üstel Büyüme (a > 1)' : 'Exponential Growth (a > 1)')

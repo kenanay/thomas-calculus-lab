@@ -19,7 +19,7 @@ export function ChainRuleLab({ locale }: ChainRuleLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §3.6 (s. 163–170)"}</span>
+          <span className="source-tag">{"§3.6"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Geriye Yayılım (Backprop) & Autodiff'

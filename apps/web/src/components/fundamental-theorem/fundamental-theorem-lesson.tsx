@@ -22,7 +22,7 @@ export function FundamentalTheoremLesson({ locale }: FTCLessonProps) {
             ? '📚 15 Katmanlı Pedagojik Ders: Kalkülüsün Temel Teoremi (FTC)'
             : '📚 15-Layer Pedagogy: The Fundamental Theorem of Calculus (FTC)'}
         </h2>
-        <span className="source-tag">{"Thomas' Calculus 13e §5.4 (s. 328–339)"}</span>
+        <span className="source-tag">{"§5.4"}</span>
       </div>
 
       {/* Tab Navigation */}
@@ -114,8 +114,8 @@ export function FundamentalTheoremLesson({ locale }: FTCLessonProps) {
           <div className="rounded-xl border border-emerald-500/30 bg-emerald-950/20 p-4">
             <h3 className="text-sm font-bold text-emerald-400 mb-2">
               {isTr
-                ? '3. Teorem: Kalkülüsün Temel Teoremi 1. Kısım (Thomas 13e Teorem 1)'
-                : '3. Theorem: Fundamental Theorem of Calculus Part 1 (Thomas 13e Theorem 1)'}
+                ? '3. Teorem: Kalkülüsün Temel Teoremi 1. Kısım (Kalkülüs Teorem 1)'
+                : '3. Theorem: Fundamental Theorem of Calculus Part 1 (Calculus Theorem 1)'}
             </h3>
             <div className="text-xs text-slate-200 font-mono bg-slate-900/80 p-3 rounded-lg border border-slate-700 space-y-1">
               <div>f, [a, b] kapalı aralığında sürekli bir fonksiyon ise;</div>
@@ -145,7 +145,7 @@ export function FundamentalTheoremLesson({ locale }: FTCLessonProps) {
               </div>
               <p>
                 {isTr
-                  ? 'Thomas 13e Bölüm 5.3 Teorem 3 (Belirli İntegraller İçin Ortalama Değer Teoremi) gereğince, f sürekli olduğundan x ile x + h arasında öyle bir c noktası vardır ki:'
+                  ? 'Bölüm 5.3 Teorem 3 (Belirli İntegraller İçin Ortalama Değer Teoremi) gereğince, f sürekli olduğundan x ile x + h arasında öyle bir c noktası vardır ki:'
                   : 'By the Mean Value Theorem for Definite Integrals, since f is continuous, there exists c between x and x + h such that:'}
               </p>
               <div className="font-mono bg-slate-950 p-2 rounded text-emerald-400">
@@ -165,7 +165,7 @@ export function FundamentalTheoremLesson({ locale }: FTCLessonProps) {
           {/* Layer 5: Leibniz Generalization (Chain Rule) */}
           <div className="rounded-xl border border-sky-500/30 bg-sky-950/20 p-4">
             <h3 className="text-sm font-bold text-sky-400 mb-2">
-              {isTr ? '5. Leibniz Genellemesi & Zincir Kuralı (Thomas 5.4 Örnek 4)' : '5. Leibniz Generalization & Chain Rule (Thomas 5.4 Example 4)'}
+              {isTr ? '5. Leibniz Genellemesi & Zincir Kuralı (§5.4 Örnek 4)' : '5. Leibniz Generalization & Chain Rule (§5.4 Example 4)'}
             </h3>
             <p className="text-xs text-slate-300 leading-relaxed mb-2">
               {isTr
@@ -410,8 +410,8 @@ export function FundamentalTheoremLesson({ locale }: FTCLessonProps) {
           {/* Layer 15: Developer Attribution */}
           <div className="rounded-xl border border-slate-800 bg-slate-950/40 p-3 text-center text-xs text-slate-500">
             {isTr
-              ? "Thomas' Calculus 13e Bölüm 5.4 için Kenan AY tarafından geliştirilmiştir."
-              : "Developed by Kenan AY for Thomas' Calculus 13e Section 5.4."}
+              ? "Bölüm 5.4 için Kenan AY tarafından geliştirilmiştir."
+              : "Developed by Kenan AY for Section 5.4."}
           </div>
         </div>
       )}

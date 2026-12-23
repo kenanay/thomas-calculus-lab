@@ -19,7 +19,7 @@ export function ByPartsLab({ locale }: ByPartsLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">{"Thomas’ Calculus 13e §8.2 (s. 461–468)"}</span>
+          <span className="source-tag">{"§8.2"}</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Neural ODE Adjoint Yöntemi ve Sürekli Geriye Yayılım'

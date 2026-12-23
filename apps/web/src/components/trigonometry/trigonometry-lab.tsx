@@ -47,7 +47,7 @@ export function TrigonometryLab({locale}: TrigonometryLabProps) {
       {/* Hero Header */}
       <header className="topic-hero">
         <div className="topic-meta-bar">
-          <span className="source-tag">Thomas’ Calculus 13e §1.3 (s. 21)</span>
+          <span className="source-tag">§1.3</span>
           <span className="source-tag bridge-tag">
             {isTr
               ? 'KÖPRÜ: Transformer Konumsal Kodlama (Positional Encoding)'

@@ -5,7 +5,7 @@ CardioidArea: exact=4.712389, withR=4.712389, omitR=6.283185, err=0.000000
 AIRadialGauss: exact=0.864665, withR=0.865581, omitR=1.196464, err=0.000916`;
 
 export const DOUBLE_POLAR_SNIPPETS: Record<DoublePolarSnippetLang, string> = {
-  python: `# Thomas' Calculus 13e §15.4 — Double Integrals in Polar Form
+  python: `# §15.4 — Double Integrals in Polar Form
 # Author: Kenan AY | Verified 6-decimal golden parity
 import math
 
@@ -53,7 +53,7 @@ if __name__ == "__main__":
     a_exact = 1.0 - math.exp(-2.0)
     print(f"AIRadialGauss: exact={a_exact:.6f}, withR={a_w:.6f}, omitR={a_no:.6f}, err={abs(a_w - a_exact):.6f}")`,
 
-  typescript: `// Thomas' Calculus 13e §15.4 — Double Integrals in Polar Form
+  typescript: `// §15.4 — Double Integrals in Polar Form
 // Author: Kenan AY | Verified 6-decimal golden parity
 interface PolarSums {
   withR: number;
@@ -112,7 +112,7 @@ console.log(
   \`AIRadialGauss: exact=\${aExact.toFixed(6)}, withR=\${a.withR.toFixed(6)}, omitR=\${a.withoutR.toFixed(6)}, err=\${Math.abs(a.withR - aExact).toFixed(6)}\`
 );`,
 
-  cpp: `// Thomas' Calculus 13e §15.4 — Double Integrals in Polar Form
+  cpp: `// §15.4 — Double Integrals in Polar Form
 // Author: Kenan AY | Verified 6-decimal golden parity (g++ -std=c++17 -O2)
 #include <algorithm>
 #include <cmath>
@@ -177,7 +177,7 @@ int main() {
   return 0;
 }`,
 
-  rust: `// Thomas' Calculus 13e §15.4 — Double Integrals in Polar Form
+  rust: `// §15.4 — Double Integrals in Polar Form
 // Author: Kenan AY | Verified 6-decimal golden parity (rustc -O)
 use std::f64::consts::PI;
 

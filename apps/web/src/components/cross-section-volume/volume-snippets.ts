@@ -1,7 +1,7 @@
 /**
  * @file volume-snippets.ts
  * @description Polyglot code examples (Python, TypeScript, C++17, Rust)
- * calculating the golden case for Thomas' Calculus 13e Section 6.1:
+ * calculating the golden case for Section 6.1:
  * "Volumes Using Cross-Sections" (Kesitlerle Hacim Hesabı)
  * Model: Solid of revolution formed by revolving y = √x on [0, 4] about the x-axis.
  *
@@ -44,7 +44,7 @@ export const VOLUME_POLYGLOT_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 
     descriptionTr: 'Python 3 ile dönel katı hacminin analitik ve Simpson sayısal integraliyle hesaplanması.',
     descriptionEn: 'Python 3 calculation of volume of revolution using analytical integration and composite Simpson rule.',
     code: `"""
-Thomas' Calculus 13e Section 6.1 - Volumes Using Cross-Sections
+Section 6.1 - Volumes Using Cross-Sections
 Solid of Revolution: y = sqrt(x) on [0, 4] revolved about the x-axis
 Developer: Kenan AY
 """
@@ -91,7 +91,7 @@ if __name__ == "__main__":
     num_v = simpson_volume(cross_section_area, a, b, 100)
     riemann_v = riemann_cylinder_sum(cross_section_area, a, b, 10)
 
-    print(f"Thomas 6.1 Disk Yontemi Dogrulamasi (y = sqrt(x) uzerinde [{a}, {b}]):")
+    print(f"§6.1 Disk Yontemi Dogrulamasi (y = sqrt(x) uzerinde [{a}, {b}]):")
     print(f"Analitik Hacim (V = 8*pi): {exact_v:.6f}")
     print(f"Simpson Sayisal Hacmi:    {num_v:.6f}")
     print(f"Riemann Silindir Hacmi:   {riemann_v:.6f}")
@@ -104,7 +104,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tür güvenli disk kesit alanı ve kompozit sayısal hacim entegrasyonu.',
     descriptionEn: 'Type-safe TypeScript computation of disk cross-section area and composite numerical volume integration.',
     code: `/**
- * Thomas' Calculus 13e Section 6.1 - Volumes Using Cross-Sections
+ * Section 6.1 - Volumes Using Cross-Sections
  * Solid of Revolution: y = sqrt(x) on [0, 4] revolved about x-axis
  * Developer: Kenan AY
  */
@@ -174,7 +174,7 @@ console.log(\`Riemann Silindir:     \${riemann.toFixed(6)}\`);
     filename: 'volume_cross_sections.cpp',
     descriptionTr: 'Modern C++17 ile yüksek performanslı dilimleme ve Simpson entegrasyonu.',
     descriptionEn: 'Modern C++17 high-performance slicing and composite Simpson volume integration.',
-    code: `// Thomas' Calculus 13e Section 6.1 - Volumes Using Cross-Sections
+    code: `// Section 6.1 - Volumes Using Cross-Sections
 // Solid of Revolution: y = sqrt(x) on [0, 4] revolved about x-axis
 // Developer: Kenan AY
 
@@ -230,7 +230,7 @@ int main() {
     double riemannV = riemannCylinderSum(crossSectionArea, a, b, 10);
 
     std::cout << std::fixed << std::setprecision(6);
-    std::cout << "Thomas 6.1 Disk Yontemi (y = sqrt(x) uzerinde [0, 4]):\\n";
+    std::cout << "§6.1 Disk Yontemi (y = sqrt(x) uzerinde [0, 4]):\\n";
     std::cout << "Analitik Hacim (V = 8*pi): " << exactV << "\\n";
     std::cout << "Simpson Sayisal Hacmi:    " << numV << "\\n";
     std::cout << "Riemann Silindir Hacmi:   " << riemannV << "\\n";
@@ -245,7 +245,7 @@ int main() {
     filename: 'volume_cross_sections.rs',
     descriptionTr: 'Rust ile sıfır maliyetli soyutlama ve güvenli sayısal hacim hesabı.',
     descriptionEn: 'Rust zero-cost abstractions and memory-safe numerical volume quadrature.',
-    code: `// Thomas' Calculus 13e Section 6.1 - Volumes Using Cross-Sections
+    code: `// Section 6.1 - Volumes Using Cross-Sections
 // Solid of Revolution: y = sqrt(x) on [0, 4] revolved about x-axis
 // Developer: Kenan AY
 
@@ -301,7 +301,7 @@ fn main() {
     let num_v = simpson_volume(cross_section_area, a, b, 100);
     let riemann_v = riemann_cylinder_sum(cross_section_area, a, b, 10);
 
-    println!("Thomas 6.1 Disk Yontemi (y = sqrt(x) uzerinde [0, 4]):");
+    println!("§6.1 Disk Yontemi (y = sqrt(x) uzerinde [0, 4]):");
     println!("Analitik Hacim (V = 8*pi): {:.6}", exact_v);
     println!("Simpson Sayisal Hacmi:    {:.6}", num_v);
     println!("Riemann Silindir Hacmi:   {:.6}", riemann_v);

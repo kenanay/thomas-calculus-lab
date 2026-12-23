@@ -5,7 +5,7 @@ import {
   normalizeVector3D
 } from './space-vectors';
 
-describe('space-vectors math-core (Thomas 12.2)', () => {
+describe('space-vectors math-core (§12.2)', () => {
   it('lists all 4 canonical 3D vector models', () => {
     const models = listSpaceVectorModels();
     expect(models.map((m) => m.id)).toEqual([
@@ -16,7 +16,7 @@ describe('space-vectors math-core (Thomas 12.2)', () => {
     ]);
   });
 
-  it('evaluates Displacement Combination u=<-2,-2,1>, v=<4,2,4> at k = 1.50 (Thomas Example 1 & 3)', () => {
+  it('evaluates Displacement Combination u=<-2,-2,1>, v=<4,2,4> at k = 1.50 (Example 1 & 3)', () => {
     const result = evaluateSpaceVectorLab({
       modelId: 'displacement-combination',
       k: 1.5

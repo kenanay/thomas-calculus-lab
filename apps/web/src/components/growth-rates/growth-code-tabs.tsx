@@ -44,8 +44,8 @@ export function GrowthCodeTabs({ locale }: GrowthCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? "Thomas 7.4 Altın Durum: e^10 / 10³ ≈ 22.0265 üstel baskınlığı, ln(100)/√100 ≈ 0.4605 logaritmik sönümlemesi ve Transformer N=2048, d=64 bellek/FLOPs karmaşıklık analizi, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir."
-              : "Thomas 7.4 Golden Case: Evaluating exponential dominance (e^10 / 10³ ~ 22.0265), logarithmic slowness (ln(100)/sqrt(100) ~ 0.4605), and Transformer N=2048, d=64 complexity across Python, TypeScript, C++17, and Rust."}
+              ? "§7.4 Altın Durum: e^10 / 10³ ≈ 22.0265 üstel baskınlığı, ln(100)/√100 ≈ 0.4605 logaritmik sönümlemesi ve Transformer N=2048, d=64 bellek/FLOPs karmaşıklık analizi, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir."
+              : "§7.4 Golden Case: Evaluating exponential dominance (e^10 / 10³ ~ 22.0265), logarithmic slowness (ln(100)/sqrt(100) ~ 0.4605), and Transformer N=2048, d=64 complexity across Python, TypeScript, C++17, and Rust."}
           </p>
         </div>
 

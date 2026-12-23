@@ -26,8 +26,8 @@ export function NumericalStabilityBridgeCard({locale}: NumericalStabilityBridgeC
       <div className="panel-header">
         <h2 className="panel-title" style={{color: '#38bdf8'}}>
           {isTr
-            ? '🤖 AI ve Sayısal Hesaplama Köprüsü: Kayan Nokta Tuzağı (Thomas s. 69)'
-            : '🤖 AI & Scientific Computing Bridge: Floating-Point Cancellation Trap (Thomas p. 69)'}
+            ? '🤖 AI ve Sayısal Hesaplama Köprüsü: Kayan Nokta Tuzağı (Kalkülüs)'
+            : '🤖 AI & Scientific Computing Bridge: Floating-Point Cancellation Trap (Calculus)'}
         </h2>
         <span
           id="stability-status-badge"
@@ -52,8 +52,8 @@ export function NumericalStabilityBridgeCard({locale}: NumericalStabilityBridgeC
 
       <p style={{fontSize: '13px', color: '#94a3b8', lineHeight: '1.5', margin: '4px 0 12px 0'}}>
         {isTr
-          ? 'Thomas Calculus 13e Sayfa 69’da incelenen klasik hesap makinesi tuzağı: f(x) = (√(x² + 100) - 10) / x² fonksiyonunda x → 0 limitinin cebirsel değeri tam 1/20 = 0.05’tir. Ancak modern bilgisayarların IEEE 754 64-bit float mimarisinde x küçüldükçe √(x²+100) mantisi 10.0’a yuvarlanır, çıkarma sonucu sıfırlanır ve naive formül tamamen çöker!'
-          : 'Classic computational trap from Thomas Calculus 13e, p. 69: The algebraic limit of f(x) = (√(x² + 100) - 10) / x² as x → 0 is exactly 1/20 = 0.05. In IEEE 754 64-bit floating point hardware, as x shrinks, √(x²+100) rounds to 10.0, the subtraction vanishes to 0.0, and the naive formula collapses!'}
+          ? 'Calculus Lab Sayfa 69’da incelenen klasik hesap makinesi tuzağı: f(x) = (√(x² + 100) - 10) / x² fonksiyonunda x → 0 limitinin cebirsel değeri tam 1/20 = 0.05’tir. Ancak modern bilgisayarların IEEE 754 64-bit float mimarisinde x küçüldükçe √(x²+100) mantisi 10.0’a yuvarlanır, çıkarma sonucu sıfırlanır ve naive formül tamamen çöker!'
+          : 'Classic computational trap from Calculus Lab: The algebraic limit of f(x) = (√(x² + 100) - 10) / x² as x → 0 is exactly 1/20 = 0.05. In IEEE 754 64-bit floating point hardware, as x shrinks, √(x²+100) rounds to 10.0, the subtraction vanishes to 0.0, and the naive formula collapses!'}
       </p>
 
       {/* Preset Buttons for X */}

@@ -13,7 +13,7 @@ test.describe('Thomas 9.5 Denklem Sistemleri ve Faz Düzlemleri Laboratuvarı', 
     );
 
     // Metadata badges
-    await expect(page.locator('body')).toContainText('Thomas 13e §9.5 (s. 563–570)');
+    await expect(page.locator('body')).toContainText('§9.5');
     await expect(page.locator('body')).toContainText('Faz Düzlemi, Sıfır Eğrileri & Lotka–Volterra');
     await expect(page.locator('body')).toContainText('Geliştirici: Kenan AY');
 

@@ -8,7 +8,7 @@ import {
   simulateRobotTrajectoryParameterization,
 } from './arc-length';
 
-describe('Arc Length Math Engine (Thomas 6.3)', () => {
+describe('Arc Length Math Engine (§6.3)', () => {
   it('Golden Case: evaluates y = (4√2/3) x^(3/2) - 1 on [0, 1] to exact 13/6', () => {
     const model = ARC_LENGTH_MODELS['arc-power-three-halves'];
     const exact = model.exactLengthAnalytical(0, 1);

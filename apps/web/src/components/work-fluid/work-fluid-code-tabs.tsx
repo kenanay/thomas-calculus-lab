@@ -45,7 +45,7 @@ export function WorkFluidCodeTabs({ locale }: WorkFluidCodeTabsProps) {
             : '💻 Polyglot Code Lab: Variable Force & Work in 4 Languages'}
         </h2>
         <span className="text-xs font-mono text-slate-400 bg-slate-800 px-2.5 py-1 rounded">
-          {"Thomas' Calculus 13e §6.5"}
+          {"§6.5"}
         </span>
       </div>
 
@@ -150,7 +150,7 @@ export function WorkFluidCodeTabs({ locale }: WorkFluidCodeTabsProps) {
             {'W = 1.560000 J (Joules)'}
           </span>
           <span className="ml-2 text-slate-300">
-            {isTr ? '(Thomas 6.5 Örnek 1)' : '(Thomas 6.5 Example 1)'}
+            {isTr ? '(§6.5 Örnek 1)' : '(§6.5 Example 1)'}
           </span>
         </div>
         <div className="text-slate-300">

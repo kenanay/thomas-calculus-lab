@@ -4,7 +4,7 @@ import {
   listConstrainedPartialModels
 } from './constrained-partials';
 
-describe('constrained-partials pure math engine (Thomas 14.10)', () => {
+describe('constrained-partials pure math engine (§14.10)', () => {
   it('lists 4 canonical constrained partial derivative models', () => {
     const models = listConstrainedPartialModels();
     expect(models).toHaveLength(4);
@@ -16,7 +16,7 @@ describe('constrained-partials pure math engine (Thomas 14.10)', () => {
     ]);
   });
 
-  it('proves (dw/dx)_y = 44 vs (dw/dx)_z = 0 vs naive f_x = 4 on Thomas §14.10 Paraboloid at (2, 1, 5)', () => {
+  it('proves (dw/dx)_y = 44 vs (dw/dx)_z = 0 vs naive f_x = 4 on §14.10 Paraboloid at (2, 1, 5)', () => {
     const res = evaluateConstrainedPartials({
       modelId: 'thomas-ex1-paraboloid-constraint',
       x: 2.0,

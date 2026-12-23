@@ -1,5 +1,5 @@
 /**
- * Thomas' Calculus 13e Section 8.4 - Trigonometric Substitutions
+ * Section 8.4 - Trigonometric Substitutions
  * Polyglot code benchmarks in Python, TypeScript, C++17, and Rust.
  *
  * All implementations evaluate identical cases:
@@ -29,7 +29,7 @@ export const TRIG_SUB_SNIPPETS: Record<'python' | 'typescript' | 'cpp' | 'rust',
     descriptionTr: 'Python 3 ile trigonometrik değişken değiştirme, dik üçgen analitik çözümleri ve FTC türev doğrulaması.',
     descriptionEn: 'Python 3 evaluation of trigonometric substitutions, right-triangle geometry, and numerical FTC validation.',
     code: `"""
-Thomas' Calculus 13e Section 8.4 - Trigonometric Substitutions
+Section 8.4 - Trigonometric Substitutions
 Golden Cases:
 1. Sine: int_0^2 sqrt(4 - x^2) dx = pi ≈ 3.141593
 2. Tangent: int_0^1 1/(1 + x^2)^(3/2) dx = 1/sqrt(2) ≈ 0.707107
@@ -95,7 +95,7 @@ if __name__ == "__main__":
     descriptionTr: 'TypeScript ile tam tipli dik üçgen trigonometrik dönüşümü ve analitik integrasyon.',
     descriptionEn: 'TypeScript strongly-typed right-triangle trigonometric substitution and analytical integration.',
     code: `/**
- * Thomas' Calculus 13e Section 8.4 - Trigonometric Substitutions
+ * Section 8.4 - Trigonometric Substitutions
  * Developer: Kenan AY
  */
 
@@ -147,7 +147,7 @@ console.log('5. FTC Error:', verifyFTC().err.toExponential(2));
     descriptionTr: 'C++17 ile standart kütüphane matematik fonksiyonları ve lambda ifadeleriyle trigonometrik dönüşümler.',
     descriptionEn: 'High-performance C++17 evaluation of trigonometric substitutions via standard math and lambdas.',
     code: `/**
- * Thomas' Calculus 13e Section 8.4 - Trigonometric Substitutions
+ * Section 8.4 - Trigonometric Substitutions
  * Developer: Kenan AY
  * Compile: g++ -O3 -std=c++17 trigonometric_substitutions.cpp -o trig_sub
  */
@@ -211,7 +211,7 @@ int main() {
     filename: 'trigonometric_substitutions.rs',
     descriptionTr: 'Rust ile güvenli bellek ve sıfır maliyetli soyutlama ile trigonometrik değişken dönüşümleri.',
     descriptionEn: 'Memory-safe, zero-cost trigonometric substitution integration in Rust.',
-    code: `//! Thomas' Calculus 13e Section 8.4 - Trigonometric Substitutions
+    code: `//! Section 8.4 - Trigonometric Substitutions
 //! Developer: Kenan AY
 //! Compile: rustc --opt-level=3 trigonometric_substitutions.rs
 

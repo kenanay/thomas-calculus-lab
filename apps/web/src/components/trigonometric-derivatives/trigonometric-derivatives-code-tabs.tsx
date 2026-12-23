@@ -61,8 +61,8 @@ export function TrigDerivativesCodeTabs({ locale }: TrigDerivativesCodeTabsProps
           </h2>
           <p className="code-subtitle">
             {isTr
-              ? 'Python, TypeScript, C++ ve Rust kodları Thomas 3.5 trigonometrik türev kurallarını birebir aynı matematiksel girdilerle doğrular.'
-              : 'Python, TypeScript, C++, and Rust verify Thomas 3.5 trigonometric derivative rules using identical mathematical inputs.'}
+              ? 'Python, TypeScript, C++ ve Rust kodları §3.5 trigonometrik türev kurallarını birebir aynı matematiksel girdilerle doğrular.'
+              : 'Python, TypeScript, C++, and Rust verify §3.5 trigonometric derivative rules using identical mathematical inputs.'}
           </p>
         </div>
         <button

@@ -33,8 +33,8 @@ export function IntegrationAiBridgeCard({ locale }: IntegrationAiBridgeCardProps
           </h2>
           <p className="text-xs text-slate-400 mt-1 max-w-3xl">
             {isTr
-              ? "Bilgisayarlı Cebir Sistemleri (CAS; SymPy, Mathematica) ve modern yapay zekâ nöro-sembolik modelleri (Transformer tabanlı matematiksel ağaç çeviriciler), integralleri doğrudan saymak yerine Thomas 8.1'deki gibi cebirsel AST (Soyut Sözdizim Ağacı) şablon eşlemeleri ve Risch algoritması karar prosedürüyle temel biçimlere dönüştürür. Çıkarılan her F(x) adayı, halüsinasyon riskini sıfıra indirmek amacıyla FTC gereğince otomatik türev sınamasından (d/dx F(x) == f(x)) geçirilir."
-              : "Computer Algebra Systems (CAS; SymPy, Mathematica) and modern neural-symbolic AI models (Transformer AST sequence-to-sequence converters) solve integrals by pattern-matching algebraic AST rewrite rules and Risch decision procedures as taught in Thomas 8.1. Every candidate antiderivative F(x) is automatically verified against hallucination via symbolic FTC differentiation (d/dx F(x) == f(x))."}
+              ? "Bilgisayarlı Cebir Sistemleri (CAS; SymPy, Mathematica) ve modern yapay zekâ nöro-sembolik modelleri (Transformer tabanlı matematiksel ağaç çeviriciler), integralleri doğrudan saymak yerine §8.1'deki gibi cebirsel AST (Soyut Sözdizim Ağacı) şablon eşlemeleri ve Risch algoritması karar prosedürüyle temel biçimlere dönüştürür. Çıkarılan her F(x) adayı, halüsinasyon riskini sıfıra indirmek amacıyla FTC gereğince otomatik türev sınamasından (d/dx F(x) == f(x)) geçirilir."
+              : "Computer Algebra Systems (CAS; SymPy, Mathematica) and modern neural-symbolic AI models (Transformer AST sequence-to-sequence converters) solve integrals by pattern-matching algebraic AST rewrite rules and Risch decision procedures as taught in §8.1. Every candidate antiderivative F(x) is automatically verified against hallucination via symbolic FTC differentiation (d/dx F(x) == f(x))."}
           </p>
         </div>
       </div>

@@ -44,8 +44,8 @@ export function HyperbolicCodeTabs({ locale }: HyperbolicCodeTabsProps) {
           </h2>
           <p className="panel-desc">
             {isTr
-              ? 'Thomas 7.3 Altın Durum: t = ln(2) noktasında cosh = 1.25, sinh = 0.75, tanh = 0.60 ve cosh² - sinh² = 1.0000 özdeşliği ile asılı katenar kablo sarkması ve AI Tanh aktivasyon türevi, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir.'
-              : 'Thomas 7.3 Golden Case: Evaluating cosh = 1.25, sinh = 0.75, tanh = 0.60, cosh² - sinh² = 1.0000 at t = ln(2), catenary cable sag, and AI Tanh activation derivative across Python, TypeScript, C++17, and Rust.'}
+              ? '§7.3 Altın Durum: t = ln(2) noktasında cosh = 1.25, sinh = 0.75, tanh = 0.60 ve cosh² - sinh² = 1.0000 özdeşliği ile asılı katenar kablo sarkması ve AI Tanh aktivasyon türevi, Python, TypeScript, C++17 ve Rust dillerinde özdeş altın sonuçları üretir.'
+              : '§7.3 Golden Case: Evaluating cosh = 1.25, sinh = 0.75, tanh = 0.60, cosh² - sinh² = 1.0000 at t = ln(2), catenary cable sag, and AI Tanh activation derivative across Python, TypeScript, C++17, and Rust.'}
           </p>
         </div>
 
@@ -124,8 +124,8 @@ export function HyperbolicCodeTabs({ locale }: HyperbolicCodeTabsProps) {
       <div className="snippet-footer">
         <span className="source-note">
           {isTr
-            ? 'Thomas’ Calculus 13e Bölüm 7.3 (s. 439–448) · Geliştirici: Kenan AY'
-            : 'Thomas’ Calculus 13e Section 7.3 (pp. 439–448) · Developer: Kenan AY'}
+            ? 'Bölüm 7.3 · Geliştirici: Kenan AY'
+            : 'Section 7.3 · Developer: Kenan AY'}
         </span>
         <span className="gold-indicator">
           cosh(ln 2) = 1.25 | sinh(ln 2) = 0.75 | tanh(ln 2) = 0.60 | cosh² - sinh² = 1.0000
